@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[api/entities/CorporateActionBase/types.ts:17](https://github.com/PolymathNetwork/polymesh-sdk/blob/6a55cda3/src/api/entities/CorporateActionBase/types.ts#L17)
+[api/entities/CorporateActionBase/types.ts:17](https://github.com/PolymathNetwork/polymesh-sdk/blob/5b5b4535/src/api/entities/CorporateActionBase/types.ts#L17)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateActionBase/types.ts:18](https://github.com/PolymathNetwork/polymesh-sdk/blob/6a55cda3/src/api/entities/CorporateActionBase/types.ts#L18)
+[api/entities/CorporateActionBase/types.ts:18](https://github.com/PolymathNetwork/polymesh-sdk/blob/5b5b4535/src/api/entities/CorporateActionBase/types.ts#L18)

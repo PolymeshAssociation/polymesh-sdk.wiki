@@ -17,14 +17,14 @@
 
 #### Defined in
 
-[types/index.ts:347](https://github.com/PolymathNetwork/polymesh-sdk/blob/6a55cda3/src/types/index.ts#L347)
+[types/index.ts:350](https://github.com/PolymathNetwork/polymesh-sdk/blob/5b5b4535/src/types/index.ts#L350)
 
 ___
 
 ### tag
 
-• **tag**: `TxTag`
+• **tag**: [`TxTag`](../wiki/generated.types#txtag)
 
 #### Defined in
 
-[types/index.ts:346](https://github.com/PolymathNetwork/polymesh-sdk/blob/6a55cda3/src/types/index.ts#L346)
+[types/index.ts:349](https://github.com/PolymathNetwork/polymesh-sdk/blob/5b5b4535/src/types/index.ts#L349)
