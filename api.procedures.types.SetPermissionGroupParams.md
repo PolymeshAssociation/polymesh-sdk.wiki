@@ -20,8 +20,8 @@ This procedure can be called with:
 
 ### group
 
-• **group**: [`KnownPermissionGroup`](../wiki/api.entities.KnownPermissionGroup.KnownPermissionGroup) \| [`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup.CustomPermissionGroup) \| [`TransactionsParams`](../wiki/api.procedures.types.TransactionsParams) \| [`TxGroupParams`](../wiki/api.procedures.types.TxGroupParams)
+• **group**: [`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup.CustomPermissionGroup) \| [`KnownPermissionGroup`](../wiki/api.entities.KnownPermissionGroup.KnownPermissionGroup) \| [`TransactionsParams`](../wiki/api.procedures.types.TransactionsParams) \| [`TxGroupParams`](../wiki/api.procedures.types.TxGroupParams)
 
 #### Defined in
 
-[api/procedures/types.ts:766](https://github.com/PolymathNetwork/polymesh-sdk/blob/5b5b4535/src/api/procedures/types.ts#L766)
+[api/procedures/types.ts:766](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/api/procedures/types.ts#L766)

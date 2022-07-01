@@ -29,7 +29,7 @@ TransferRestrictionInputBase.exemptedIdentities
 
 #### Defined in
 
-[api/procedures/types.ts:75](https://github.com/PolymathNetwork/polymesh-sdk/blob/5b5b4535/src/api/procedures/types.ts#L75)
+[api/procedures/types.ts:75](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/api/procedures/types.ts#L75)
 
 ___
 
@@ -41,4 +41,4 @@ maximum percentage (0-100) of the total supply of the Asset that can be held by 
 
 #### Defined in
 
-[api/procedures/types.ts:89](https://github.com/PolymathNetwork/polymesh-sdk/blob/5b5b4535/src/api/procedures/types.ts#L89)
+[api/procedures/types.ts:89](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/api/procedures/types.ts#L89)

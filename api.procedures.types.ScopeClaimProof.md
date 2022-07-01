@@ -25,7 +25,7 @@
 
 #### Defined in
 
-[api/procedures/types.ts:235](https://github.com/PolymathNetwork/polymesh-sdk/blob/5b5b4535/src/api/procedures/types.ts#L235)
+[api/procedures/types.ts:235](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/api/procedures/types.ts#L235)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:234](https://github.com/PolymathNetwork/polymesh-sdk/blob/5b5b4535/src/api/procedures/types.ts#L234)
+[api/procedures/types.ts:234](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/api/procedures/types.ts#L234)

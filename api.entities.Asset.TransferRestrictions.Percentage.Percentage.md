@@ -35,7 +35,7 @@ Add a Percentage Transfer Restriction to this Asset
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/Percentage.ts:25](https://github.com/PolymathNetwork/polymesh-sdk/blob/5b5b4535/src/api/entities/Asset/TransferRestrictions/Percentage.ts#L25)
+[api/entities/Asset/TransferRestrictions/Percentage.ts:25](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/api/entities/Asset/TransferRestrictions/Percentage.ts#L25)
 
 ___
 
@@ -63,7 +63,7 @@ Retrieve all active Percentage Transfer Restrictions
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/Percentage.ts:54](https://github.com/PolymathNetwork/polymesh-sdk/blob/5b5b4535/src/api/entities/Asset/TransferRestrictions/Percentage.ts#L54)
+[api/entities/Asset/TransferRestrictions/Percentage.ts:54](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/api/entities/Asset/TransferRestrictions/Percentage.ts#L54)
 
 ___
 
@@ -81,7 +81,7 @@ Removes all Percentage Transfer Restrictions from this Asset
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/Percentage.ts:45](https://github.com/PolymathNetwork/polymesh-sdk/blob/5b5b4535/src/api/entities/Asset/TransferRestrictions/Percentage.ts#L45)
+[api/entities/Asset/TransferRestrictions/Percentage.ts:45](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/api/entities/Asset/TransferRestrictions/Percentage.ts#L45)
 
 ___
 
@@ -99,4 +99,4 @@ Sets all Percentage Transfer Restrictions on this Asset
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/Percentage.ts:35](https://github.com/PolymathNetwork/polymesh-sdk/blob/5b5b4535/src/api/entities/Asset/TransferRestrictions/Percentage.ts#L35)
+[api/entities/Asset/TransferRestrictions/Percentage.ts:35](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/api/entities/Asset/TransferRestrictions/Percentage.ts#L35)

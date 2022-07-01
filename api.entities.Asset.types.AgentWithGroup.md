@@ -17,14 +17,14 @@
 
 #### Defined in
 
-[api/entities/Asset/types.ts:56](https://github.com/PolymathNetwork/polymesh-sdk/blob/5b5b4535/src/api/entities/Asset/types.ts#L56)
+[api/entities/Asset/types.ts:56](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/api/entities/Asset/types.ts#L56)
 
 ___
 
 ### group
 
-• **group**: [`KnownPermissionGroup`](../wiki/api.entities.KnownPermissionGroup.KnownPermissionGroup) \| [`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup.CustomPermissionGroup)
+• **group**: [`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup.CustomPermissionGroup) \| [`KnownPermissionGroup`](../wiki/api.entities.KnownPermissionGroup.KnownPermissionGroup)
 
 #### Defined in
 
-[api/entities/Asset/types.ts:57](https://github.com/PolymathNetwork/polymesh-sdk/blob/5b5b4535/src/api/entities/Asset/types.ts#L57)
+[api/entities/Asset/types.ts:57](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/api/entities/Asset/types.ts#L57)
