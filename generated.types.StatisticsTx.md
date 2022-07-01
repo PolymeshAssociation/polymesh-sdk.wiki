@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[generated/types.ts:634](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/generated/types.ts#L634)
+[generated/types.ts:634](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/generated/types.ts#L634)
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:632](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/generated/types.ts#L632)
+[generated/types.ts:632](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/generated/types.ts#L632)
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:639](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/generated/types.ts#L639)
+[generated/types.ts:639](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/generated/types.ts#L639)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:635](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/generated/types.ts#L635)
+[generated/types.ts:635](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/generated/types.ts#L635)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:633](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/generated/types.ts#L633)
+[generated/types.ts:633](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/generated/types.ts#L633)
 
 ___
 
@@ -73,7 +73,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:638](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/generated/types.ts#L638)
+[generated/types.ts:638](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/generated/types.ts#L638)
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:636](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/generated/types.ts#L636)
+[generated/types.ts:636](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/generated/types.ts#L636)
 
 ___
 
@@ -93,4 +93,4 @@ ___
 
 #### Defined in
 
-[generated/types.ts:637](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/generated/types.ts#L637)
+[generated/types.ts:637](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/generated/types.ts#L637)

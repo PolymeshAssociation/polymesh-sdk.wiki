@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[types/index.ts:363](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/types/index.ts#L363)
+[types/index.ts:363](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/types/index.ts#L363)
 
 ___
 
@@ -35,4 +35,4 @@ a null value means that the issuer is trusted for all claim types
 
 #### Defined in
 
-[types/index.ts:367](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/types/index.ts#L367)
+[types/index.ts:367](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/types/index.ts#L367)

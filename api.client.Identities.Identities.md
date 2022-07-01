@@ -38,7 +38,7 @@ Create a new Portfolio under the ownership of the signing Identity
 
 #### Defined in
 
-[api/client/Identities.ts:60](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/api/client/Identities.ts#L60)
+[api/client/Identities.ts:60](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/api/client/Identities.ts#L60)
 
 ___
 
@@ -63,7 +63,7 @@ Create an Identity instance from a DID
 
 #### Defined in
 
-[api/client/Identities.ts:69](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/api/client/Identities.ts#L69)
+[api/client/Identities.ts:69](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/api/client/Identities.ts#L69)
 
 ___
 
@@ -86,7 +86,7 @@ Return whether the supplied Identity/DID exists
 
 #### Defined in
 
-[api/client/Identities.ts:76](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/api/client/Identities.ts#L76)
+[api/client/Identities.ts:76](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/api/client/Identities.ts#L76)
 
 ___
 
@@ -121,4 +121,4 @@ Register an Identity
 
 #### Defined in
 
-[api/client/Identities.ts:50](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/api/client/Identities.ts#L50)
+[api/client/Identities.ts:50](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/api/client/Identities.ts#L50)

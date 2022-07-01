@@ -35,7 +35,7 @@ Add a Count Transfer Restriction to this Asset
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/Count.ts:25](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/api/entities/Asset/TransferRestrictions/Count.ts#L25)
+[api/entities/Asset/TransferRestrictions/Count.ts:25](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/api/entities/Asset/TransferRestrictions/Count.ts#L25)
 
 ___
 
@@ -63,7 +63,7 @@ Retrieve all active Count Transfer Restrictions
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/Count.ts:54](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/api/entities/Asset/TransferRestrictions/Count.ts#L54)
+[api/entities/Asset/TransferRestrictions/Count.ts:54](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/api/entities/Asset/TransferRestrictions/Count.ts#L54)
 
 ___
 
@@ -81,7 +81,7 @@ Removes all Count Transfer Restrictions from this Asset
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/Count.ts:45](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/api/entities/Asset/TransferRestrictions/Count.ts#L45)
+[api/entities/Asset/TransferRestrictions/Count.ts:45](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/api/entities/Asset/TransferRestrictions/Count.ts#L45)
 
 ___
 
@@ -99,4 +99,4 @@ Sets all Count Transfer Restrictions on this Asset
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/Count.ts:35](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/api/entities/Asset/TransferRestrictions/Count.ts#L35)
+[api/entities/Asset/TransferRestrictions/Count.ts:35](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/api/entities/Asset/TransferRestrictions/Count.ts#L35)

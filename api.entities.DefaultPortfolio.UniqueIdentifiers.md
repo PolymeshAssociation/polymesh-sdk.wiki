@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[api/entities/DefaultPortfolio.ts:4](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/api/entities/DefaultPortfolio.ts#L4)
+[api/entities/DefaultPortfolio.ts:4](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/api/entities/DefaultPortfolio.ts#L4)

@@ -53,7 +53,6 @@
 - [api/entities/Instruction](../wiki/api.entities.Instruction)
 - [api/entities/Instruction/types](../wiki/api.entities.Instruction.types)
 - [api/entities/KnownPermissionGroup](../wiki/api.entities.KnownPermissionGroup)
-- [api/entities/Namespace](../wiki/api.entities.Namespace)
 - [api/entities/NumberedPortfolio](../wiki/api.entities.NumberedPortfolio)
 - [api/entities/Offering](../wiki/api.entities.Offering)
 - [api/entities/Offering/types](../wiki/api.entities.Offering.types)

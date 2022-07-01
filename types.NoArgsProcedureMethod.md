@@ -27,7 +27,7 @@
 
 #### Defined in
 
-[types/index.ts:1331](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/types/index.ts#L1331)
+[types/index.ts:1331](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/types/index.ts#L1331)
 
 ## Table of contents
 
@@ -53,4 +53,4 @@
 
 #### Defined in
 
-[types/index.ts:1332](https://github.com/PolymathNetwork/polymesh-sdk/blob/3bc9fab4/src/types/index.ts#L1332)
+[types/index.ts:1332](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/types/index.ts#L1332)
