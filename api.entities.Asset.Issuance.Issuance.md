@@ -41,4 +41,4 @@ Issue a certain amount of Asset tokens to the caller's default portfolio
 
 #### Defined in
 
-[api/entities/Asset/Issuance.ts:35](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/api/entities/Asset/Issuance.ts#L35)
+[api/entities/Asset/Issuance.ts:35](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/entities/Asset/Issuance.ts#L35)

@@ -39,7 +39,7 @@ Retrieve all documents linked to the Asset
 
 #### Defined in
 
-[api/entities/Asset/Documents.ts:49](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/api/entities/Asset/Documents.ts#L49)
+[api/entities/Asset/Documents.ts:49](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/entities/Asset/Documents.ts#L49)
 
 ___
 
@@ -67,4 +67,4 @@ This requires two transactions
 
 #### Defined in
 
-[api/entities/Asset/Documents.ts:40](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/api/entities/Asset/Documents.ts#L40)
+[api/entities/Asset/Documents.ts:40](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/entities/Asset/Documents.ts#L40)

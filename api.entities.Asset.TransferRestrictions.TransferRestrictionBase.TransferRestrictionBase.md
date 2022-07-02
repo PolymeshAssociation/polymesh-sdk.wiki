@@ -55,7 +55,7 @@ Add a Transfer Restriction of the corresponding type to this Asset
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts:106](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts#L106)
+[api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts:106](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts#L106)
 
 ___
 
@@ -75,7 +75,7 @@ Retrieve all active Transfer Restrictions of the corresponding type
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts:141](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts#L141)
+[api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts:141](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts#L141)
 
 ___
 
@@ -102,7 +102,7 @@ Removes all Transfer Restrictions of the corresponding type from this Asset
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts:130](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts#L130)
+[api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts:130](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts#L130)
 
 ___
 
@@ -130,4 +130,4 @@ Sets all Transfer Restrictions of the corresponding type on this Asset
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts:118](https://github.com/PolymathNetwork/polymesh-sdk/blob/477f54fd/src/api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts#L118)
+[api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts:118](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts#L118)
