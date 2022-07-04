@@ -33,7 +33,7 @@ Handles all Asset Corporate Actions related functionality
 
 #### Defined in
 
-[api/entities/Asset/CorporateActions/index.ts:38](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/entities/Asset/CorporateActions/index.ts#L38)
+[api/entities/Asset/CorporateActions/index.ts:38](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Asset/CorporateActions/index.ts#L38)
 
 ## Methods
 
@@ -49,7 +49,7 @@ Retrieve a list of agent Identities
 
 #### Defined in
 
-[api/entities/Asset/CorporateActions/index.ts:128](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/entities/Asset/CorporateActions/index.ts#L128)
+[api/entities/Asset/CorporateActions/index.ts:128](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Asset/CorporateActions/index.ts#L128)
 
 ___
 
@@ -69,7 +69,7 @@ Retrieve default config comprising of targets, global tax withholding percentage
 
 #### Defined in
 
-[api/entities/Asset/CorporateActions/index.ts:163](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/entities/Asset/CorporateActions/index.ts#L163)
+[api/entities/Asset/CorporateActions/index.ts:163](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Asset/CorporateActions/index.ts#L163)
 
 ___
 
@@ -95,7 +95,7 @@ Remove a Corporate Action
 
 #### Defined in
 
-[api/entities/Asset/CorporateActions/index.ts:121](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/entities/Asset/CorporateActions/index.ts#L121)
+[api/entities/Asset/CorporateActions/index.ts:121](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Asset/CorporateActions/index.ts#L121)
 
 ___
 
@@ -124,7 +124,7 @@ Remove the Corporate Actions Agent of the Asset
 
 #### Defined in
 
-[api/entities/Asset/CorporateActions/index.ts:111](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/entities/Asset/CorporateActions/index.ts#L111)
+[api/entities/Asset/CorporateActions/index.ts:111](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Asset/CorporateActions/index.ts#L111)
 
 ___
 
@@ -156,7 +156,7 @@ Assign a new Corporate Actions Agent for the Asset
 
 #### Defined in
 
-[api/entities/Asset/CorporateActions/index.ts:97](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/entities/Asset/CorporateActions/index.ts#L97)
+[api/entities/Asset/CorporateActions/index.ts:97](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Asset/CorporateActions/index.ts#L97)
 
 ___
 
@@ -186,4 +186,4 @@ Assign default config values(targets, global tax withholding percentage and per-
 
 #### Defined in
 
-[api/entities/Asset/CorporateActions/index.ts:81](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/entities/Asset/CorporateActions/index.ts#L81)
+[api/entities/Asset/CorporateActions/index.ts:81](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Asset/CorporateActions/index.ts#L81)

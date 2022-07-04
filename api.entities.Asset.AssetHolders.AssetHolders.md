@@ -38,4 +38,4 @@ Retrieve all the Asset Holders with their respective balance
 
 #### Defined in
 
-[api/entities/Asset/AssetHolders.ts:17](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/entities/Asset/AssetHolders.ts#L17)
+[api/entities/Asset/AssetHolders.ts:17](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Asset/AssetHolders.ts#L17)

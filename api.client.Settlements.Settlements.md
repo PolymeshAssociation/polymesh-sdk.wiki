@@ -38,7 +38,7 @@ Create an Instruction to exchange Assets
 
 #### Defined in
 
-[api/client/Settlements.ts:122](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/client/Settlements.ts#L122)
+[api/client/Settlements.ts:122](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/client/Settlements.ts#L122)
 
 ___
 
@@ -64,7 +64,7 @@ Affirm an Instruction (authorize)
 
 #### Defined in
 
-[api/client/Settlements.ts:132](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/client/Settlements.ts#L132)
+[api/client/Settlements.ts:132](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/client/Settlements.ts#L132)
 
 ___
 
@@ -90,7 +90,7 @@ Create a Venue under the ownership of the signing Identity
 
 #### Defined in
 
-[api/client/Settlements.ts:112](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/client/Settlements.ts#L112)
+[api/client/Settlements.ts:112](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/client/Settlements.ts#L112)
 
 ___
 
@@ -113,7 +113,7 @@ Retrieve an Instruction by its ID
 
 #### Defined in
 
-[api/client/Settlements.ts:90](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/client/Settlements.ts#L90)
+[api/client/Settlements.ts:90](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/client/Settlements.ts#L90)
 
 ___
 
@@ -136,4 +136,4 @@ Retrieve a Venue by its ID
 
 #### Defined in
 
-[api/client/Settlements.ts:69](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/client/Settlements.ts#L69)
+[api/client/Settlements.ts:69](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/client/Settlements.ts#L69)

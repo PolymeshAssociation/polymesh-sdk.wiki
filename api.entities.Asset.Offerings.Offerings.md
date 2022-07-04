@@ -39,7 +39,7 @@ Retrieve all of the Asset's Offerings and their details. Can be filtered using p
 
 #### Defined in
 
-[api/entities/Asset/Offerings.ts:79](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/entities/Asset/Offerings.ts#L79)
+[api/entities/Asset/Offerings.ts:79](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Asset/Offerings.ts#L79)
 
 ___
 
@@ -64,7 +64,7 @@ Retrieve a single Offering associated to this Asset by its ID
 
 #### Defined in
 
-[api/entities/Asset/Offerings.ts:54](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/entities/Asset/Offerings.ts#L54)
+[api/entities/Asset/Offerings.ts:54](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Asset/Offerings.ts#L54)
 
 ___
 
@@ -94,4 +94,4 @@ Launch an Asset Offering
 
 #### Defined in
 
-[api/entities/Asset/Offerings.ts:45](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/entities/Asset/Offerings.ts#L45)
+[api/entities/Asset/Offerings.ts:45](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Asset/Offerings.ts#L45)

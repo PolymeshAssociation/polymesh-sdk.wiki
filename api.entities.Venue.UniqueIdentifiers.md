@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[api/entities/Venue/index.ts:27](https://github.com/PolymathNetwork/polymesh-sdk/blob/0c231a2e/src/api/entities/Venue/index.ts#L27)
+[api/entities/Venue/index.ts:27](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Venue/index.ts#L27)
