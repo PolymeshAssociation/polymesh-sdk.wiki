@@ -15,6 +15,7 @@
 - [assetType](../wiki/api.procedures.types.CreateAssetParams#assettype)
 - [documents](../wiki/api.procedures.types.CreateAssetParams#documents)
 - [fundingRound](../wiki/api.procedures.types.CreateAssetParams#fundinground)
+- [initialStatistics](../wiki/api.procedures.types.CreateAssetParams#initialstatistics)
 - [initialSupply](../wiki/api.procedures.types.CreateAssetParams#initialsupply)
 - [isDivisible](../wiki/api.procedures.types.CreateAssetParams#isdivisible)
 - [name](../wiki/api.procedures.types.CreateAssetParams#name)
@@ -33,7 +34,7 @@ type of security that the Asset represents (i.e. Equity, Debt, Commodity, etc). 
 
 #### Defined in
 
-[api/procedures/types.ts:172](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L172)
+[api/procedures/types.ts:306](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L306)
 
 ___
 
@@ -43,7 +44,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:181](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L181)
+[api/procedures/types.ts:315](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L315)
 
 ___
 
@@ -55,7 +56,28 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:180](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L180)
+[api/procedures/types.ts:314](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L314)
+
+___
+
+### initialStatistics
+
+• `Optional` **initialStatistics**: [`InputStatType`](../wiki/types#inputstattype)[]
+
+(optional) type of statistics that should be enabled for the Asset
+
+Enabling statistics allows for TransferRestrictions to be made. For example the SEC requires registration for a company that
+has either more than 2000 investors, or more than 500 non accredited investors. To prevent crossing this limit two restrictions are
+needed, a `Count` of 2000, and a `ScopedCount` of non accredited with a maximum of 500. [source](https://www.sec.gov/info/smallbus/secg/jobs-act-section-12g-small-business-compliance-guide.htm)
+
+These restrictions require a `Count` and `ScopedCount` statistic to be created. Although they an be created after the Asset is made, it is recommended to create statistics
+before the Asset is circulated. Count statistics made after Asset creation need their initial value set, so it is simpler to create them before investors hold the Asset.
+If you do need to create a stat for an Asset after creation, you can use the [enableStat](../wiki/api.entities.Asset.TransferRestrictions.TransferRestrictionBase.TransferRestrictionBase#enablestat) method in
+the appropriate namespace
+
+#### Defined in
+
+[api/procedures/types.ts:334](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L334)
 
 ___
 
@@ -67,7 +89,7 @@ amount of Asset tokens that will be minted on creation (optional, default doesn'
 
 #### Defined in
 
-[api/procedures/types.ts:162](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L162)
+[api/procedures/types.ts:296](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L296)
 
 ___
 
@@ -79,7 +101,7 @@ whether a single Asset token can be divided into decimal parts
 
 #### Defined in
 
-[api/procedures/types.ts:166](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L166)
+[api/procedures/types.ts:300](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L300)
 
 ___
 
@@ -89,7 +111,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:158](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L158)
+[api/procedures/types.ts:292](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L292)
 
 ___
 
@@ -102,7 +124,7 @@ whether this asset requires investors to have a Investor Uniqueness Claim in ord
 
 #### Defined in
 
-[api/procedures/types.ts:186](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L186)
+[api/procedures/types.ts:320](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L320)
 
 ___
 
@@ -114,4 +136,4 @@ array of domestic or international alphanumeric security identifiers for the Ass
 
 #### Defined in
 
-[api/procedures/types.ts:176](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L176)
+[api/procedures/types.ts:310](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L310)

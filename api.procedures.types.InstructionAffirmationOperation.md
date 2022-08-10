@@ -14,28 +14,28 @@
 
 ### Affirm
 
-• **Affirm**
+• **Affirm** = ``"Affirm"``
 
 #### Defined in
 
-[api/procedures/types.ts:310](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L310)
+[api/procedures/types.ts:458](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L458)
 
 ___
 
 ### Reject
 
-• **Reject**
+• **Reject** = ``"Reject"``
 
 #### Defined in
 
-[api/procedures/types.ts:312](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L312)
+[api/procedures/types.ts:460](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L460)
 
 ___
 
 ### Withdraw
 
-• **Withdraw**
+• **Withdraw** = ``"Withdraw"``
 
 #### Defined in
 
-[api/procedures/types.ts:311](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L311)
+[api/procedures/types.ts:459](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L459)

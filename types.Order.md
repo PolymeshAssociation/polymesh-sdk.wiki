@@ -13,18 +13,18 @@
 
 ### Asc
 
-• **Asc**
+• **Asc** = ``"ASC"``
 
 #### Defined in
 
-[middleware/types.ts:1194](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/middleware/types.ts#L1194)
+[middleware/types.ts:1194](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/middleware/types.ts#L1194)
 
 ___
 
 ### Desc
 
-• **Desc**
+• **Desc** = ``"DESC"``
 
 #### Defined in
 
-[middleware/types.ts:1195](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/middleware/types.ts#L1195)
+[middleware/types.ts:1195](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/middleware/types.ts#L1195)

@@ -14,28 +14,28 @@
 
 ### Add
 
-• **Add**
+• **Add** = ``"Add"``
 
 #### Defined in
 
-[api/procedures/types.ts:203](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L203)
+[api/procedures/types.ts:351](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L351)
 
 ___
 
 ### Edit
 
-• **Edit**
+• **Edit** = ``"Edit"``
 
 #### Defined in
 
-[api/procedures/types.ts:204](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L204)
+[api/procedures/types.ts:352](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L352)
 
 ___
 
 ### Revoke
 
-• **Revoke**
+• **Revoke** = ``"Revoke"``
 
 #### Defined in
 
-[api/procedures/types.ts:202](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L202)
+[api/procedures/types.ts:350](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L350)

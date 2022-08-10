@@ -13,18 +13,18 @@
 
 ### Disbursement
 
-• **Disbursement**
+• **Disbursement** = ``"treasury.disbursement"``
 
 #### Defined in
 
-[generated/types.ts:652](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/generated/types.ts#L652)
+[generated/types.ts:652](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/generated/types.ts#L652)
 
 ___
 
 ### Reimbursement
 
-• **Reimbursement**
+• **Reimbursement** = ``"treasury.reimbursement"``
 
 #### Defined in
 
-[generated/types.ts:653](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/generated/types.ts#L653)
+[generated/types.ts:653](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/generated/types.ts#L653)

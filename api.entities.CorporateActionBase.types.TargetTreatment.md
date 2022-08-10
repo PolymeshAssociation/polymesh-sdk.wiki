@@ -13,18 +13,18 @@
 
 ### Exclude
 
-• **Exclude**
+• **Exclude** = ``"Exclude"``
 
 #### Defined in
 
-[api/entities/CorporateActionBase/types.ts:8](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/CorporateActionBase/types.ts#L8)
+[api/entities/CorporateActionBase/types.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/CorporateActionBase/types.ts#L8)
 
 ___
 
 ### Include
 
-• **Include**
+• **Include** = ``"Include"``
 
 #### Defined in
 
-[api/entities/CorporateActionBase/types.ts:7](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/CorporateActionBase/types.ts#L7)
+[api/entities/CorporateActionBase/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/CorporateActionBase/types.ts#L7)

@@ -6,25 +6,47 @@
 
 ### Enumeration Members
 
+- [ClaimCount](../wiki/types.TransferRestrictionType#claimcount)
+- [ClaimPercentage](../wiki/types.TransferRestrictionType#claimpercentage)
 - [Count](../wiki/types.TransferRestrictionType#count)
 - [Percentage](../wiki/types.TransferRestrictionType#percentage)
 
 ## Enumeration Members
 
-### Count
+### ClaimCount
 
-• **Count**
+• **ClaimCount** = ``"ClaimCount"``
 
 #### Defined in
 
-[types/index.ts:1288](https://github.com/PolymathNetwork/polymesh-sdk/blob/6a55cda3/src/types/index.ts#L1288)
+[types/index.ts:1340](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1340)
+
+___
+
+### ClaimPercentage
+
+• **ClaimPercentage** = ``"ClaimPercentage"``
+
+#### Defined in
+
+[types/index.ts:1341](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1341)
+
+___
+
+### Count
+
+• **Count** = ``"Count"``
+
+#### Defined in
+
+[types/index.ts:1338](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1338)
 
 ___
 
 ### Percentage
 
-• **Percentage**
+• **Percentage** = ``"Percentage"``
 
 #### Defined in
 
-[types/index.ts:1289](https://github.com/PolymathNetwork/polymesh-sdk/blob/6a55cda3/src/types/index.ts#L1289)
+[types/index.ts:1339](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1339)

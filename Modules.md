@@ -29,6 +29,8 @@
 - [api/entities/Asset/Permissions](../wiki/api.entities.Asset.Permissions)
 - [api/entities/Asset/Settlements](../wiki/api.entities.Asset.Settlements)
 - [api/entities/Asset/TransferRestrictions](../wiki/api.entities.Asset.TransferRestrictions)
+- [api/entities/Asset/TransferRestrictions/ClaimCount](../wiki/api.entities.Asset.TransferRestrictions.ClaimCount)
+- [api/entities/Asset/TransferRestrictions/ClaimPercentage](../wiki/api.entities.Asset.TransferRestrictions.ClaimPercentage)
 - [api/entities/Asset/TransferRestrictions/Count](../wiki/api.entities.Asset.TransferRestrictions.Count)
 - [api/entities/Asset/TransferRestrictions/Percentage](../wiki/api.entities.Asset.TransferRestrictions.Percentage)
 - [api/entities/Asset/TransferRestrictions/TransferRestrictionBase](../wiki/api.entities.Asset.TransferRestrictions.TransferRestrictionBase)

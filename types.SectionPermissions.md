@@ -8,7 +8,7 @@ Signer/agent permissions for a specific type
 
 | Name | Description |
 | :------ | :------ |
-| `T` | type of Permissions (Asset, Transaction, Portfolio, etc) |
+| `T` |  |
 
 ## Hierarchy
 
@@ -33,7 +33,7 @@ Whether the permissions are inclusive or exclusive
 
 #### Defined in
 
-[types/index.ts:903](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L903)
+[types/index.ts:935](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L935)
 
 ___
 
@@ -45,4 +45,4 @@ Values to be included/excluded
 
 #### Defined in
 
-[types/index.ts:899](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L899)
+[types/index.ts:931](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L931)

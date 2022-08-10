@@ -29,6 +29,7 @@ Represents an Identity in the Polymesh blockchain
 - [exists](../wiki/api.entities.Identity.Identity#exists)
 - [getAssetBalance](../wiki/api.entities.Identity.Identity#getassetbalance)
 - [getHeldAssets](../wiki/api.entities.Identity.Identity#getheldassets)
+- [getHeldAssetsV2](../wiki/api.entities.Identity.Identity#getheldassetsv2)
 - [getInstructions](../wiki/api.entities.Identity.Identity#getinstructions)
 - [getPendingDistributions](../wiki/api.entities.Identity.Identity#getpendingdistributions)
 - [getPendingInstructions](../wiki/api.entities.Identity.Identity#getpendinginstructions)
@@ -36,6 +37,7 @@ Represents an Identity in the Polymesh blockchain
 - [getScopeId](../wiki/api.entities.Identity.Identity#getscopeid)
 - [getSecondaryAccounts](../wiki/api.entities.Identity.Identity#getsecondaryaccounts)
 - [getTrustingAssets](../wiki/api.entities.Identity.Identity#gettrustingassets)
+- [getTrustingAssetsV2](../wiki/api.entities.Identity.Identity#gettrustingassetsv2)
 - [getVenues](../wiki/api.entities.Identity.Identity#getvenues)
 - [hasRole](../wiki/api.entities.Identity.Identity#hasrole)
 - [hasRoles](../wiki/api.entities.Identity.Identity#hasroles)
@@ -55,7 +57,7 @@ Represents an Identity in the Polymesh blockchain
 
 #### Defined in
 
-[api/entities/Identity/index.ts:99](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L99)
+[api/entities/Identity/index.ts:106](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/Identity/index.ts#L106)
 
 ___
 
@@ -65,7 +67,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:97](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L97)
+[api/entities/Identity/index.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/Identity/index.ts#L104)
 
 ___
 
@@ -77,7 +79,7 @@ Identity ID as stored in the blockchain
 
 #### Defined in
 
-[api/entities/Identity/index.ts:94](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L94)
+[api/entities/Identity/index.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/Identity/index.ts#L101)
 
 ___
 
@@ -87,7 +89,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:98](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L98)
+[api/entities/Identity/index.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/Identity/index.ts#L105)
 
 ___
 
@@ -101,7 +103,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -111,15 +113,13 @@ ___
 
 Check whether secondary Accounts are frozen
 
-**`note`** can be subscribed to
+**`Note`**
+
+ can be subscribed to
 
 #### Returns
 
 `Promise`<`boolean`\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:596](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L596)
 
 ▸ **areSecondaryAccountsFrozen**(`callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
@@ -132,10 +132,6 @@ Check whether secondary Accounts are frozen
 #### Returns
 
 `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:597](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L597)
 
 ___
 
@@ -155,10 +151,6 @@ Check whether this Identity possesses all specified roles
 
 `Promise`<[`CheckRolesResult`](../wiki/types.CheckRolesResult)\>
 
-#### Defined in
-
-[api/entities/Identity/index.ts:364](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L364)
-
 ___
 
 ### exists
@@ -167,7 +159,9 @@ ___
 
 Determine whether this Identity exists on chain
 
-**`note`** asset Identities aren't considered to exist for the
+**`Note`**
+
+ asset Identities aren't considered to exist for this check
 
 #### Returns
 
@@ -177,10 +171,6 @@ Determine whether this Identity exists on chain
 
 [Entity](../wiki/api.entities.Entity.Entity).[exists](../wiki/api.entities.Entity.Entity#exists)
 
-#### Defined in
-
-[api/entities/Identity/index.ts:753](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L753)
-
 ___
 
 ### getAssetBalance
@@ -189,7 +179,9 @@ ___
 
 Retrieve the balance of a particular Asset
 
-**`note`** can be subscribed to
+**`Note`**
+
+ can be subscribed to
 
 #### Parameters
 
@@ -201,10 +193,6 @@ Retrieve the balance of a particular Asset
 #### Returns
 
 `Promise`<`BigNumber`\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:168](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L168)
 
 ▸ **getAssetBalance**(`args`, `callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
@@ -220,10 +208,6 @@ Retrieve the balance of a particular Asset
 
 `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
-#### Defined in
-
-[api/entities/Identity/index.ts:169](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L169)
-
 ___
 
 ### getHeldAssets
@@ -232,9 +216,13 @@ ___
 
 Retrieve a list of all Assets which were held at one point by this Identity
 
-**`note`** uses the middleware
+**`Note`**
 
-**`note`** supports pagination
+ uses the middleware
+
+**`Note`**
+
+ supports pagination
 
 #### Parameters
 
@@ -249,9 +237,34 @@ Retrieve a list of all Assets which were held at one point by this Identity
 
 `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`Asset`](../wiki/api.entities.Asset.Asset)\>\>
 
-#### Defined in
+___
 
-[api/entities/Identity/index.ts:322](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L322)
+### getHeldAssetsV2
+
+▸ **getHeldAssetsV2**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`Asset`](../wiki/api.entities.Asset.Asset)\>\>
+
+Retrieve a list of all Assets which were held at one point by this Identity
+
+**`Note`**
+
+ uses the middlewareV2
+
+**`Note`**
+
+ supports pagination
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `opts` | `Object` |
+| `opts.order?` | `AssetHoldersOrderBy` |
+| `opts.size?` | `BigNumber` |
+| `opts.start?` | `BigNumber` |
+
+#### Returns
+
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`Asset`](../wiki/api.entities.Asset.Asset)\>\>
 
 ___
 
@@ -266,10 +279,6 @@ Retrieve all Instructions where this Identity is a participant,
 
 `Promise`<[`GroupedInstructions`](../wiki/types.GroupedInstructions)\>
 
-#### Defined in
-
-[api/entities/Identity/index.ts:474](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L474)
-
 ___
 
 ### getPendingDistributions
@@ -278,17 +287,17 @@ ___
 
 Retrieve every Dividend Distribution for which this Identity is eligible and hasn't been paid
 
-**`note`** uses the middleware
+**`Note`**
 
-**`note`** this query can be potentially **SLOW** depending on which Assets this Identity has held
+ uses the middleware
+
+**`Note`**
+
+ this query can be potentially **SLOW** depending on which Assets this Identity has held
 
 #### Returns
 
 `Promise`<[`DistributionWithDetails`](../wiki/types.DistributionWithDetails)[]\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:633](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L633)
 
 ___
 
@@ -298,15 +307,13 @@ ___
 
 Retrieve all pending Instructions involving this Identity
 
-**`deprecated`** in favor of `getInstructions`
+**`Deprecated`**
+
+ in favor of `getInstructions`
 
 #### Returns
 
 `Promise`<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[]\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:543](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L543)
 
 ___
 
@@ -316,15 +323,13 @@ ___
 
 Retrieve the primary Account associated with the Identity
 
-**`note`** can be subscribed to
+**`Note`**
+
+ can be subscribed to
 
 #### Returns
 
 `Promise`<[`PermissionedAccount`](../wiki/types.PermissionedAccount)\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:269](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L269)
 
 ▸ **getPrimaryAccount**(`callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
@@ -338,10 +343,6 @@ Retrieve the primary Account associated with the Identity
 
 `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
-#### Defined in
-
-[api/entities/Identity/index.ts:270](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L270)
-
 ___
 
 ### getScopeId
@@ -351,7 +352,9 @@ ___
 Retrieve the Scope ID associated to this Identity's Investor Uniqueness Claim for a specific Asset, or null
   if there is none
 
-**`note`** more on Investor Uniqueness [here](https://developers.polymesh.network/introduction/identity#polymesh-unique-identity-system-puis) and
+**`Note`**
+
+ more on Investor Uniqueness [here](https://developers.polymesh.network/introduction/identity#polymesh-unique-identity-system-puis) and
   [here](https://developers.polymesh.network/polymesh-docs/primitives/confidential-identity)
 
 #### Parameters
@@ -365,29 +368,31 @@ Retrieve the Scope ID associated to this Identity's Investor Uniqueness Claim fo
 
 `Promise`<``null`` \| `string`\>
 
-#### Defined in
-
-[api/entities/Identity/index.ts:452](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L452)
-
 ___
 
 ### getSecondaryAccounts
 
-▸ **getSecondaryAccounts**(): `Promise`<[`PermissionedAccount`](../wiki/types.PermissionedAccount)[]\>
+▸ **getSecondaryAccounts**(`paginationOpts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`PermissionedAccount`](../wiki/types.PermissionedAccount)\>\>
 
 Get the list of secondary Accounts related to the Identity
 
-**`note`** can be subscribed to
+**`Note`**
 
-**`note`** This method currently lacks pagination and may be slow for identities with many thousands of keys
+ supports pagination
+
+**`Note`**
+
+ can be subscribed to
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `paginationOpts?` | [`PaginationOptions`](../wiki/types.PaginationOptions) |
 
 #### Returns
 
-`Promise`<[`PermissionedAccount`](../wiki/types.PermissionedAccount)[]\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:688](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L688)
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`PermissionedAccount`](../wiki/types.PermissionedAccount)\>\>
 
 ▸ **getSecondaryAccounts**(`callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
@@ -401,9 +406,18 @@ Get the list of secondary Accounts related to the Identity
 
 `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
-#### Defined in
+▸ **getSecondaryAccounts**(`paginationOpts`, `callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
-[api/entities/Identity/index.ts:689](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L689)
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `paginationOpts` | [`PaginationOptions`](../wiki/types.PaginationOptions) |
+| `callback` | [`SubCallback`](../wiki/types#subcallback)<[`PermissionedAccount`](../wiki/types.PermissionedAccount)[]\> |
+
+#### Returns
+
+`Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 ___
 
@@ -413,15 +427,29 @@ ___
 
 Get the list of Assets for which this Identity is a trusted claim issuer
 
-**`note`** uses the middleware
+**`Note`**
+
+ uses the middleware
 
 #### Returns
 
 `Promise`<[`Asset`](../wiki/api.entities.Asset.Asset)[]\>
 
-#### Defined in
+___
 
-[api/entities/Identity/index.ts:399](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L399)
+### getTrustingAssetsV2
+
+▸ **getTrustingAssetsV2**(): `Promise`<[`Asset`](../wiki/api.entities.Asset.Asset)[]\>
+
+Get the list of Assets for which this Identity is a trusted claim issuer
+
+**`Note`**
+
+ uses the middlewareV2
+
+#### Returns
+
+`Promise`<[`Asset`](../wiki/api.entities.Asset.Asset)[]\>
 
 ___
 
@@ -431,15 +459,13 @@ ___
 
 Retrieve all Venues created by this Identity
 
-**`note`** can be subscribed to
+**`Note`**
+
+ can be subscribed to
 
 #### Returns
 
 `Promise`<[`Venue`](../wiki/api.entities.Venue.Venue)[]\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:416](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L416)
 
 ▸ **getVenues**(`callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
@@ -452,10 +478,6 @@ Retrieve all Venues created by this Identity
 #### Returns
 
 `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:417](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L417)
 
 ___
 
@@ -475,10 +497,6 @@ Check whether this Identity possesses the specified Role
 
 `Promise`<`boolean`\>
 
-#### Defined in
-
-[api/entities/Identity/index.ts:120](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L120)
-
 ___
 
 ### hasRoles
@@ -487,7 +505,9 @@ ___
 
 Check whether this Identity possesses all specified roles
 
-**`deprecated`** in favor of `checkRoles`
+**`Deprecated`**
+
+ in favor of `checkRoles`
 
 #### Parameters
 
@@ -498,10 +518,6 @@ Check whether this Identity possesses all specified roles
 #### Returns
 
 `Promise`<`boolean`\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:388](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L388)
 
 ___
 
@@ -515,10 +531,6 @@ Check whether this Identity has a valid CDD claim
 
 `Promise`<`boolean`\>
 
-#### Defined in
-
-[api/entities/Identity/index.ts:217](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L217)
-
 ___
 
 ### isCddProvider
@@ -530,10 +542,6 @@ Check whether this Identity is a CDD provider
 #### Returns
 
 `Promise`<`boolean`\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:250](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L250)
 
 ___
 
@@ -557,10 +565,6 @@ Determine whether this Entity is the same as another one
 
 [Entity](../wiki/api.entities.Entity.Entity).[isEqual](../wiki/api.entities.Entity.Entity#isequal)
 
-#### Defined in
-
-[api/entities/Entity.ts:61](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Entity.ts#L61)
-
 ___
 
 ### isGcMember
@@ -572,10 +576,6 @@ Check whether this Identity is Governance Committee member
 #### Returns
 
 `Promise`<`boolean`\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:233](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L233)
 
 ___
 
@@ -592,10 +592,6 @@ Return the Identity's DID
 #### Overrides
 
 [Entity](../wiki/api.entities.Entity.Entity).[toHuman](../wiki/api.entities.Entity.Entity#tohuman)
-
-#### Defined in
-
-[api/entities/Identity/index.ts:776](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Identity/index.ts#L776)
 
 ___
 
@@ -625,10 +621,6 @@ Generate the Entity's UUID from its identifying properties
 
 [Entity](../wiki/api.entities.Entity.Entity).[generateUuid](../wiki/api.entities.Entity.Entity#generateuuid)
 
-#### Defined in
-
-[api/entities/Entity.ts:14](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Entity.ts#L14)
-
 ___
 
 ### unserialize
@@ -656,7 +648,3 @@ Unserialize a UUID into its Unique Identifiers
 #### Inherited from
 
 [Entity](../wiki/api.entities.Entity.Entity).[unserialize](../wiki/api.entities.Entity.Entity#unserialize)
-
-#### Defined in
-
-[api/entities/Entity.ts:23](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Entity.ts#L23)

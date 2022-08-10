@@ -5,12 +5,19 @@
 ### References
 
 - [AddAssetRequirementParams](../wiki/types#addassetrequirementparams)
+- [AddAssetStatParams](../wiki/types#addassetstatparams)
+- [AddClaimCountStatParams](../wiki/types#addclaimcountstatparams)
+- [AddClaimCountTransferRestrictionParams](../wiki/types#addclaimcounttransferrestrictionparams)
+- [AddClaimPercentageStatParams](../wiki/types#addclaimpercentagestatparams)
+- [AddClaimPercentageTransferRestrictionParams](../wiki/types#addclaimpercentagetransferrestrictionparams)
 - [AddClaimsParams](../wiki/types#addclaimsparams)
+- [AddCountStatParams](../wiki/types#addcountstatparams)
 - [AddCountTransferRestrictionParams](../wiki/types#addcounttransferrestrictionparams)
 - [AddInstructionParams](../wiki/types#addinstructionparams)
 - [AddInstructionWithVenueIdParams](../wiki/types#addinstructionwithvenueidparams)
 - [AddInstructionsParams](../wiki/types#addinstructionsparams)
 - [AddInvestorUniquenessClaimParams](../wiki/types#addinvestoruniquenessclaimparams)
+- [AddPercentageStatParams](../wiki/types#addpercentagestatparams)
 - [AddPercentageTransferRestrictionParams](../wiki/types#addpercentagetransferrestrictionparams)
 - [AddRestrictionParams](../wiki/types#addrestrictionparams)
 - [AffirmInstructionParams](../wiki/types#affirminstructionparams)
@@ -30,7 +37,9 @@
 - [CheckpointScheduleParams](../wiki/types#checkpointscheduleparams)
 - [CheckpointTx](../wiki/types#checkpointtx)
 - [ClaimClassicTickerParams](../wiki/types#claimclassictickerparams)
+- [ClaimCountTransferRestrictionInput](../wiki/types#claimcounttransferrestrictioninput)
 - [ClaimOperation](../wiki/types#claimoperation)
+- [ClaimPercentageTransferRestrictionInput](../wiki/types#claimpercentagetransferrestrictioninput)
 - [CommitteeMembershipTx](../wiki/types#committeemembershiptx)
 - [ComplianceManagerTx](../wiki/types#compliancemanagertx)
 - [ConfigureDividendDistributionParams](../wiki/types#configuredividenddistributionparams)
@@ -56,7 +65,7 @@
 - [DividendDistributionParams](../wiki/types#dividenddistributionparams)
 - [EditClaimsParams](../wiki/types#editclaimsparams)
 - [ExternalAgentsTx](../wiki/types#externalagentstx)
-- [GetReturnType](../wiki/types#getreturntype)
+- [GetTransferRestrictionReturnType](../wiki/types#gettransferrestrictionreturntype)
 - [GrandpaTx](../wiki/types#grandpatx)
 - [HistoricSettlement](../wiki/types#historicsettlement)
 - [IdentityBalance](../wiki/types#identitybalance)
@@ -115,9 +124,14 @@
 - [RegisterIdentityParams](../wiki/types#registeridentityparams)
 - [RelayerTx](../wiki/types#relayertx)
 - [RemoveAssetRequirementParams](../wiki/types#removeassetrequirementparams)
+- [RemoveAssetStatParams](../wiki/types#removeassetstatparams)
+- [RemoveBalanceStatParams](../wiki/types#removebalancestatparams)
 - [RemoveCheckpointScheduleParams](../wiki/types#removecheckpointscheduleparams)
 - [RemoveCorporateActionParams](../wiki/types#removecorporateactionparams)
+- [RemoveCountStatParams](../wiki/types#removecountstatparams)
 - [RemoveExternalAgentParams](../wiki/types#removeexternalagentparams)
+- [RemoveScopedBalanceParams](../wiki/types#removescopedbalanceparams)
+- [RemoveScopedCountParams](../wiki/types#removescopedcountparams)
 - [RemoveSecondaryAccountsParams](../wiki/types#removesecondaryaccountsparams)
 - [RenamePortfolioParams](../wiki/types#renameportfolioparams)
 - [ReserveTickerParams](../wiki/types#reservetickerparams)
@@ -130,6 +144,9 @@
 - [SetAllowanceParams](../wiki/types#setallowanceparams)
 - [SetAssetDocumentsParams](../wiki/types#setassetdocumentsparams)
 - [SetAssetRequirementsParams](../wiki/types#setassetrequirementsparams)
+- [SetAssetStatParams](../wiki/types#setassetstatparams)
+- [SetClaimCountTransferRestrictionsParams](../wiki/types#setclaimcounttransferrestrictionsparams)
+- [SetClaimPercentageTransferRestrictionsParams](../wiki/types#setclaimpercentagetransferrestrictionsparams)
 - [SetCountTransferRestrictionsParams](../wiki/types#setcounttransferrestrictionsparams)
 - [SetCustodianParams](../wiki/types#setcustodianparams)
 - [SetGroupPermissionsParams](../wiki/types#setgrouppermissionsparams)
@@ -139,6 +156,7 @@
 - [SettlementLeg](../wiki/types#settlementleg)
 - [SettlementTx](../wiki/types#settlementtx)
 - [StakingTx](../wiki/types#stakingtx)
+- [StatType](../wiki/types#stattype)
 - [StatisticsTx](../wiki/types#statisticstx)
 - [StoTx](../wiki/types#stotx)
 - [SubsidizeAccountParams](../wiki/types#subsidizeaccountparams)
@@ -159,9 +177,7 @@
 - [TransferAssetOwnershipParams](../wiki/types#transferassetownershipparams)
 - [TransferBreakdown](../wiki/types#transferbreakdown)
 - [TransferPolyxParams](../wiki/types#transferpolyxparams)
-- [TransferRestriction](../wiki/types#transferrestriction)
 - [TransferRestrictionResult](../wiki/types#transferrestrictionresult)
-- [TransferRestrictionType](../wiki/types#transferrestrictiontype)
 - [TransferTickerOwnershipParams](../wiki/types#transfertickerownershipparams)
 - [TreasuryTx](../wiki/types#treasurytx)
 - [TxGroupParams](../wiki/types#txgroupparams)
@@ -200,6 +216,7 @@
 - [TransactionQueueStatus](../wiki/types.TransactionQueueStatus)
 - [TransactionStatus](../wiki/types.TransactionStatus)
 - [TransferError](../wiki/types.TransferError)
+- [TransferRestrictionType](../wiki/types.TransferRestrictionType)
 - [TransferStatus](../wiki/types.TransferStatus)
 - [TxGroup](../wiki/types.TxGroup)
 
@@ -207,6 +224,7 @@
 
 - [AccreditedClaim](../wiki/types.AccreditedClaim)
 - [ActiveTransferRestrictions](../wiki/types.ActiveTransferRestrictions)
+- [AddCountStatInput](../wiki/types.AddCountStatInput)
 - [AffiliateClaim](../wiki/types.AffiliateClaim)
 - [ArrayTransactionArgument](../wiki/types.ArrayTransactionArgument)
 - [AssetDocument](../wiki/types.AssetDocument)
@@ -220,7 +238,11 @@
 - [CheckPermissionsResult](../wiki/types.CheckPermissionsResult)
 - [CheckRolesResult](../wiki/types.CheckRolesResult)
 - [CheckpointWithData](../wiki/types.CheckpointWithData)
+- [ClaimCountRestrictionValue](../wiki/types.ClaimCountRestrictionValue)
+- [ClaimCountTransferRestriction](../wiki/types.ClaimCountTransferRestriction)
 - [ClaimData](../wiki/types.ClaimData)
+- [ClaimPercentageRestrictionValue](../wiki/types.ClaimPercentageRestrictionValue)
+- [ClaimPercentageTransferRestriction](../wiki/types.ClaimPercentageTransferRestriction)
 - [ClaimScope](../wiki/types.ClaimScope)
 - [ClaimTarget](../wiki/types.ClaimTarget)
 - [ComplexTransactionArgument](../wiki/types.ComplexTransactionArgument)
@@ -280,6 +302,10 @@
 - [SimpleEnumTransactionArgument](../wiki/types.SimpleEnumTransactionArgument)
 - [SimplePermissions](../wiki/types.SimplePermissions)
 - [SingleClaimCondition](../wiki/types.SingleClaimCondition)
+- [StatAccreditedClaimInput](../wiki/types.StatAccreditedClaimInput)
+- [StatAffiliateClaimInput](../wiki/types.StatAffiliateClaimInput)
+- [StatClaimIssuer](../wiki/types.StatClaimIssuer)
+- [StatJurisdictionClaimInput](../wiki/types.StatJurisdictionClaimInput)
 - [ThirdPartyFees](../wiki/types.ThirdPartyFees)
 - [TickerOwnerRole](../wiki/types.TickerOwnerRole)
 - [TransactionPermissions](../wiki/types.TransactionPermissions)
@@ -293,6 +319,7 @@
 - [Authorization](../wiki/types#authorization)
 - [BecomeAgentAuthorizationData](../wiki/types#becomeagentauthorizationdata)
 - [Claim](../wiki/types#claim)
+- [ClaimCountStatInput](../wiki/types#claimcountstatinput)
 - [Condition](../wiki/types#condition)
 - [GenericAuthorizationData](../wiki/types#genericauthorizationdata)
 - [GroupPermissions](../wiki/types#grouppermissions)
@@ -301,6 +328,8 @@
 - [InputCorporateActionTargets](../wiki/types#inputcorporateactiontargets)
 - [InputCorporateActionTaxWithholdings](../wiki/types#inputcorporateactiontaxwithholdings)
 - [InputRequirement](../wiki/types#inputrequirement)
+- [InputStatClaim](../wiki/types#inputstatclaim)
+- [InputStatType](../wiki/types#inputstattype)
 - [InputTrustedClaimIssuer](../wiki/types#inputtrustedclaimissuer)
 - [JoinIdentityAuthorizationData](../wiki/types#joinidentityauthorizationdata)
 - [NextKey](../wiki/types#nextkey)
@@ -313,9 +342,11 @@
 - [RotatePrimaryKeyToSecondaryData](../wiki/types#rotateprimarykeytosecondarydata)
 - [ScopedClaim](../wiki/types#scopedclaim)
 - [Signer](../wiki/types#signer)
+- [StatClaimType](../wiki/types#statclaimtype)
 - [SubCallback](../wiki/types#subcallback)
 - [TransactionArgument](../wiki/types#transactionargument)
 - [TransactionOrderByInput](../wiki/types#transactionorderbyinput)
+- [TransferRestriction](../wiki/types#transferrestriction)
 - [UnscopedClaim](../wiki/types#unscopedclaim)
 - [UnsubCallback](../wiki/types#unsubcallback)
 
@@ -327,9 +358,45 @@ Re-exports [AddAssetRequirementParams](../wiki/api.procedures.types.AddAssetRequ
 
 ___
 
+### AddAssetStatParams
+
+Re-exports [AddAssetStatParams](../wiki/api.procedures.types#addassetstatparams)
+
+___
+
+### AddClaimCountStatParams
+
+Re-exports [AddClaimCountStatParams](../wiki/api.procedures.types#addclaimcountstatparams)
+
+___
+
+### AddClaimCountTransferRestrictionParams
+
+Re-exports [AddClaimCountTransferRestrictionParams](../wiki/api.procedures.types#addclaimcounttransferrestrictionparams)
+
+___
+
+### AddClaimPercentageStatParams
+
+Re-exports [AddClaimPercentageStatParams](../wiki/api.procedures.types#addclaimpercentagestatparams)
+
+___
+
+### AddClaimPercentageTransferRestrictionParams
+
+Re-exports [AddClaimPercentageTransferRestrictionParams](../wiki/api.procedures.types#addclaimpercentagetransferrestrictionparams)
+
+___
+
 ### AddClaimsParams
 
 Re-exports [AddClaimsParams](../wiki/api.procedures.types.AddClaimsParams)
+
+___
+
+### AddCountStatParams
+
+Re-exports [AddCountStatParams](../wiki/api.procedures.types#addcountstatparams)
 
 ___
 
@@ -360,6 +427,12 @@ ___
 ### AddInvestorUniquenessClaimParams
 
 Re-exports [AddInvestorUniquenessClaimParams](../wiki/api.procedures.types.AddInvestorUniquenessClaimParams)
+
+___
+
+### AddPercentageStatParams
+
+Re-exports [AddPercentageStatParams](../wiki/api.procedures.types#addpercentagestatparams)
 
 ___
 
@@ -477,9 +550,21 @@ Re-exports [ClaimClassicTickerParams](../wiki/api.procedures.types.ClaimClassicT
 
 ___
 
+### ClaimCountTransferRestrictionInput
+
+Re-exports [ClaimCountTransferRestrictionInput](../wiki/api.procedures.types.ClaimCountTransferRestrictionInput)
+
+___
+
 ### ClaimOperation
 
 Re-exports [ClaimOperation](../wiki/api.procedures.types.ClaimOperation)
+
+___
+
+### ClaimPercentageTransferRestrictionInput
+
+Re-exports [ClaimPercentageTransferRestrictionInput](../wiki/api.procedures.types.ClaimPercentageTransferRestrictionInput)
 
 ___
 
@@ -633,9 +718,9 @@ Re-exports [ExternalAgentsTx](../wiki/generated.types.ExternalAgentsTx)
 
 ___
 
-### GetReturnType
+### GetTransferRestrictionReturnType
 
-Re-exports [GetReturnType](../wiki/api.procedures.types#getreturntype)
+Re-exports [GetTransferRestrictionReturnType](../wiki/api.procedures.types#gettransferrestrictionreturntype)
 
 ___
 
@@ -987,6 +1072,18 @@ Re-exports [RemoveAssetRequirementParams](../wiki/api.procedures.types.RemoveAss
 
 ___
 
+### RemoveAssetStatParams
+
+Re-exports [RemoveAssetStatParams](../wiki/api.procedures.types#removeassetstatparams)
+
+___
+
+### RemoveBalanceStatParams
+
+Re-exports [RemoveBalanceStatParams](../wiki/api.procedures.types#removebalancestatparams)
+
+___
+
 ### RemoveCheckpointScheduleParams
 
 Re-exports [RemoveCheckpointScheduleParams](../wiki/api.procedures.types.RemoveCheckpointScheduleParams)
@@ -999,9 +1096,27 @@ Re-exports [RemoveCorporateActionParams](../wiki/api.procedures.types.RemoveCorp
 
 ___
 
+### RemoveCountStatParams
+
+Re-exports [RemoveCountStatParams](../wiki/api.procedures.types#removecountstatparams)
+
+___
+
 ### RemoveExternalAgentParams
 
 Re-exports [RemoveExternalAgentParams](../wiki/api.procedures.types.RemoveExternalAgentParams)
+
+___
+
+### RemoveScopedBalanceParams
+
+Re-exports [RemoveScopedBalanceParams](../wiki/api.procedures.types#removescopedbalanceparams)
+
+___
+
+### RemoveScopedCountParams
+
+Re-exports [RemoveScopedCountParams](../wiki/api.procedures.types#removescopedcountparams)
 
 ___
 
@@ -1077,6 +1192,24 @@ Re-exports [SetAssetRequirementsParams](../wiki/api.procedures.types.SetAssetReq
 
 ___
 
+### SetAssetStatParams
+
+Re-exports [SetAssetStatParams](../wiki/api.procedures.types#setassetstatparams)
+
+___
+
+### SetClaimCountTransferRestrictionsParams
+
+Re-exports [SetClaimCountTransferRestrictionsParams](../wiki/api.procedures.types.SetClaimCountTransferRestrictionsParams)
+
+___
+
+### SetClaimPercentageTransferRestrictionsParams
+
+Re-exports [SetClaimPercentageTransferRestrictionsParams](../wiki/api.procedures.types.SetClaimPercentageTransferRestrictionsParams)
+
+___
+
 ### SetCountTransferRestrictionsParams
 
 Re-exports [SetCountTransferRestrictionsParams](../wiki/api.procedures.types.SetCountTransferRestrictionsParams)
@@ -1128,6 +1261,12 @@ ___
 ### StakingTx
 
 Re-exports [StakingTx](../wiki/generated.types.StakingTx)
+
+___
+
+### StatType
+
+Re-exports [StatType](../wiki/api.procedures.types.StatType)
 
 ___
 
@@ -1251,21 +1390,9 @@ Re-exports [TransferPolyxParams](../wiki/api.procedures.types.TransferPolyxParam
 
 ___
 
-### TransferRestriction
-
-Re-exports [TransferRestriction](../wiki/api.procedures.types.TransferRestriction)
-
-___
-
 ### TransferRestrictionResult
 
 Re-exports [TransferRestrictionResult](../wiki/api.entities.Asset.types.TransferRestrictionResult)
-
-___
-
-### TransferRestrictionType
-
-Re-exports [TransferRestrictionType](../wiki/api.procedures.types.TransferRestrictionType)
 
 ___
 
@@ -1341,7 +1468,7 @@ Re-exports [WaivePermissionsParams](../wiki/api.procedures.types.WaivePermission
 
 #### Defined in
 
-[types/index.ts:685](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L685)
+[types/index.ts:717](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L717)
 
 ___
 
@@ -1358,7 +1485,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1065](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1065)
+[types/index.ts:1097](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1097)
 
 ___
 
@@ -1370,7 +1497,7 @@ Authorization request data corresponding to type
 
 #### Defined in
 
-[types/index.ts:1085](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1085)
+[types/index.ts:1117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1117)
 
 ___
 
@@ -1387,7 +1514,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1060](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1060)
+[types/index.ts:1092](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1092)
 
 ___
 
@@ -1397,7 +1524,17 @@ ___
 
 #### Defined in
 
-[types/index.ts:310](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L310)
+[types/index.ts:311](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L311)
+
+___
+
+### ClaimCountStatInput
+
+Ƭ **ClaimCountStatInput**: { `claimType`: [`Accredited`](../wiki/types.ClaimType#accredited) ; `issuer`: [`Identity`](../wiki/api.entities.Identity.Identity) ; `value`: { `accredited`: `BigNumber` ; `nonAccredited`: `BigNumber`  }  } \| { `claimType`: [`Affiliate`](../wiki/types.ClaimType#affiliate) ; `issuer`: [`Identity`](../wiki/api.entities.Identity.Identity) ; `value`: { `affiliate`: `BigNumber` ; `nonAffiliate`: `BigNumber`  }  } \| { `claimType`: [`Jurisdiction`](../wiki/types.ClaimType#jurisdiction) ; `issuer`: [`Identity`](../wiki/api.entities.Identity.Identity) ; `value`: { `count`: `BigNumber` ; `countryCode`: [`CountryCode`](../wiki/generated.types.CountryCode)  }[]  }
+
+#### Defined in
+
+[types/index.ts:1382](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1382)
 
 ___
 
@@ -1407,7 +1544,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:423](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L423)
+[types/index.ts:455](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L455)
 
 ___
 
@@ -1424,7 +1561,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1070](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1070)
+[types/index.ts:1102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1102)
 
 ___
 
@@ -1436,7 +1573,7 @@ Asset permissions shared by agents in a group
 
 #### Defined in
 
-[types/index.ts:948](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L948)
+[types/index.ts:980](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L980)
 
 ___
 
@@ -1446,7 +1583,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:431](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L431)
+[types/index.ts:463](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L463)
 
 ___
 
@@ -1456,7 +1593,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:394](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L394)
+[types/index.ts:426](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L426)
 
 ___
 
@@ -1468,7 +1605,7 @@ Targets of a corporate action in a flexible structure for input purposes
 
 #### Defined in
 
-[types/index.ts:1391](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1391)
+[types/index.ts:1521](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1521)
 
 ___
 
@@ -1480,7 +1617,7 @@ Per-Identity tax withholdings of a corporate action in a flexible structure for 
 
 #### Defined in
 
-[types/index.ts:1401](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1401)
+[types/index.ts:1531](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1531)
 
 ___
 
@@ -1490,7 +1627,27 @@ ___
 
 #### Defined in
 
-[types/index.ts:457](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L457)
+[types/index.ts:489](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L489)
+
+___
+
+### InputStatClaim
+
+Ƭ **InputStatClaim**: [`StatJurisdictionClaimInput`](../wiki/types.StatJurisdictionClaimInput) \| [`StatAccreditedClaimInput`](../wiki/types.StatAccreditedClaimInput) \| [`StatAffiliateClaimInput`](../wiki/types.StatAffiliateClaimInput)
+
+#### Defined in
+
+[types/index.ts:338](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L338)
+
+___
+
+### InputStatType
+
+Ƭ **InputStatType**: { `type`: [`Count`](../wiki/api.procedures.types.StatType#count) \| [`Percentage`](../wiki/api.procedures.types.StatType#percentage)  } \| { `claimIssuer`: [`StatClaimIssuer`](../wiki/types.StatClaimIssuer) ; `type`: [`ScopedCount`](../wiki/api.procedures.types.StatType#scopedcount) \| [`ScopedPercentage`](../wiki/api.procedures.types.StatType#scopedpercentage)  }
+
+#### Defined in
+
+[types/index.ts:343](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L343)
 
 ___
 
@@ -1500,7 +1657,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:370](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L370)
+[types/index.ts:402](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L402)
 
 ___
 
@@ -1517,7 +1674,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1050](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1050)
+[types/index.ts:1082](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1082)
 
 ___
 
@@ -1527,7 +1684,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:692](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L692)
+[types/index.ts:724](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L724)
 
 ___
 
@@ -1539,11 +1696,13 @@ Permissions to grant to a Signer over an Identity
 
 [Permissions](../wiki/types.Permissions)
 
-**`note`** TxGroups in the `transactionGroups` array will be transformed into their corresponding `TxTag`s
+**`Note`**
+
+ TxGroups in the `transactionGroups` array will be transformed into their corresponding `TxTag`s
 
 #### Defined in
 
-[types/index.ts:1183](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1183)
+[types/index.ts:1215](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1215)
 
 ___
 
@@ -1560,7 +1719,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1055](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1055)
+[types/index.ts:1087](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1087)
 
 ___
 
@@ -1570,7 +1729,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1169](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1169)
+[types/index.ts:1201](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1201)
 
 ___
 
@@ -1582,7 +1741,7 @@ URI|mnemonic|hex representation of a private key
 
 #### Defined in
 
-[types/index.ts:1377](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1377)
+[types/index.ts:1507](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1507)
 
 ___
 
@@ -1592,7 +1751,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:128](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L128)
+[types/index.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L129)
 
 ___
 
@@ -1608,7 +1767,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1041](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1041)
+[types/index.ts:1073](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1073)
 
 ___
 
@@ -1625,7 +1784,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1045](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1045)
+[types/index.ts:1077](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1077)
 
 ___
 
@@ -1635,7 +1794,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:297](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L297)
+[types/index.ts:298](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L298)
 
 ___
 
@@ -1645,7 +1804,17 @@ ___
 
 #### Defined in
 
-[types/index.ts:1151](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1151)
+[types/index.ts:1183](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1183)
+
+___
+
+### StatClaimType
+
+Ƭ **StatClaimType**: [`Accredited`](../wiki/types.ClaimType#accredited) \| [`Affiliate`](../wiki/types.ClaimType#affiliate) \| [`Jurisdiction`](../wiki/types.ClaimType#jurisdiction)
+
+#### Defined in
+
+[types/index.ts:321](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L321)
 
 ___
 
@@ -1675,7 +1844,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:654](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L654)
+[types/index.ts:686](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L686)
 
 ___
 
@@ -1685,7 +1854,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1140](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1140)
+[types/index.ts:1172](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1172)
 
 ___
 
@@ -1702,7 +1871,17 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:1713](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/middleware/types.ts#L1713)
+[middleware/types.ts:1713](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/middleware/types.ts#L1713)
+
+___
+
+### TransferRestriction
+
+Ƭ **TransferRestriction**: { `type`: [`Count`](../wiki/types.TransferRestrictionType#count) ; `value`: `BigNumber`  } \| { `type`: [`Percentage`](../wiki/types.TransferRestrictionType#percentage) ; `value`: `BigNumber`  } \| { `type`: [`ClaimCount`](../wiki/types.TransferRestrictionType#claimcount) ; `value`: [`ClaimCountRestrictionValue`](../wiki/types.ClaimCountRestrictionValue)  } \| { `type`: [`ClaimPercentage`](../wiki/types.TransferRestrictionType#claimpercentage) ; `value`: [`ClaimPercentageRestrictionValue`](../wiki/types.ClaimPercentageRestrictionValue)  }
+
+#### Defined in
+
+[types/index.ts:1344](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1344)
 
 ___
 
@@ -1712,7 +1891,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:308](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L308)
+[types/index.ts:309](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L309)
 
 ___
 
@@ -1730,4 +1909,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:656](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L656)
+[types/index.ts:688](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L688)

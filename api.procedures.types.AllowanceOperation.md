@@ -14,28 +14,28 @@
 
 ### Decrease
 
-• **Decrease**
+• **Decrease** = ``"Decrease"``
 
 #### Defined in
 
-[api/procedures/types.ts:667](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L667)
+[api/procedures/types.ts:815](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L815)
 
 ___
 
 ### Increase
 
-• **Increase**
+• **Increase** = ``"Increase"``
 
 #### Defined in
 
-[api/procedures/types.ts:666](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L666)
+[api/procedures/types.ts:814](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L814)
 
 ___
 
 ### Set
 
-• **Set**
+• **Set** = ``"Set"``
 
 #### Defined in
 
-[api/procedures/types.ts:665](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L665)
+[api/procedures/types.ts:813](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L813)

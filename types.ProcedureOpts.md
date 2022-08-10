@@ -18,4 +18,4 @@ Account or address of a signing key to replace the current one (for this procedu
 
 #### Defined in
 
-[types/index.ts:1313](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1313)
+[types/index.ts:1443](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1443)

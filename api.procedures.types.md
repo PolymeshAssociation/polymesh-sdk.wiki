@@ -7,6 +7,7 @@
 - [AllowanceOperation](../wiki/api.procedures.types.AllowanceOperation)
 - [ClaimOperation](../wiki/api.procedures.types.ClaimOperation)
 - [InstructionAffirmationOperation](../wiki/api.procedures.types.InstructionAffirmationOperation)
+- [StatType](../wiki/api.procedures.types.StatType)
 - [TransferRestrictionType](../wiki/api.procedures.types.TransferRestrictionType)
 
 ### Interfaces
@@ -20,6 +21,8 @@
 - [AffirmInstructionParams](../wiki/api.procedures.types.AffirmInstructionParams)
 - [AssetBase](../wiki/api.procedures.types.AssetBase)
 - [ClaimClassicTickerParams](../wiki/api.procedures.types.ClaimClassicTickerParams)
+- [ClaimCountTransferRestrictionInput](../wiki/api.procedures.types.ClaimCountTransferRestrictionInput)
+- [ClaimPercentageTransferRestrictionInput](../wiki/api.procedures.types.ClaimPercentageTransferRestrictionInput)
 - [ConfigureDividendDistributionParams](../wiki/api.procedures.types.ConfigureDividendDistributionParams)
 - [ControllerTransferParams](../wiki/api.procedures.types.ControllerTransferParams)
 - [CountTransferRestrictionInput](../wiki/api.procedures.types.CountTransferRestrictionInput)
@@ -60,6 +63,8 @@
 - [SetAllowanceParams](../wiki/api.procedures.types.SetAllowanceParams)
 - [SetAssetDocumentsParams](../wiki/api.procedures.types.SetAssetDocumentsParams)
 - [SetAssetRequirementsParams](../wiki/api.procedures.types.SetAssetRequirementsParams)
+- [SetClaimCountTransferRestrictionsParams](../wiki/api.procedures.types.SetClaimCountTransferRestrictionsParams)
+- [SetClaimPercentageTransferRestrictionsParams](../wiki/api.procedures.types.SetClaimPercentageTransferRestrictionsParams)
 - [SetCountTransferRestrictionsParams](../wiki/api.procedures.types.SetCountTransferRestrictionsParams)
 - [SetCustodianParams](../wiki/api.procedures.types.SetCustodianParams)
 - [SetGroupPermissionsParams](../wiki/api.procedures.types.SetGroupPermissionsParams)
@@ -76,19 +81,92 @@
 
 ### Type Aliases
 
+- [AddAssetStatParams](../wiki/api.procedures.types#addassetstatparams)
+- [AddClaimCountStatParams](../wiki/api.procedures.types#addclaimcountstatparams)
+- [AddClaimCountTransferRestrictionParams](../wiki/api.procedures.types#addclaimcounttransferrestrictionparams)
+- [AddClaimPercentageStatParams](../wiki/api.procedures.types#addclaimpercentagestatparams)
+- [AddClaimPercentageTransferRestrictionParams](../wiki/api.procedures.types#addclaimpercentagetransferrestrictionparams)
+- [AddCountStatParams](../wiki/api.procedures.types#addcountstatparams)
 - [AddCountTransferRestrictionParams](../wiki/api.procedures.types#addcounttransferrestrictionparams)
+- [AddPercentageStatParams](../wiki/api.procedures.types#addpercentagestatparams)
 - [AddPercentageTransferRestrictionParams](../wiki/api.procedures.types#addpercentagetransferrestrictionparams)
 - [AddRestrictionParams](../wiki/api.procedures.types#addrestrictionparams)
-- [GetReturnType](../wiki/api.procedures.types#getreturntype)
+- [GetTransferRestrictionReturnType](../wiki/api.procedures.types#gettransferrestrictionreturntype)
 - [ModifyAssetParams](../wiki/api.procedures.types#modifyassetparams)
 - [ModifyCaDefaultConfigParams](../wiki/api.procedures.types#modifycadefaultconfigparams)
 - [ModifyClaimsParams](../wiki/api.procedures.types#modifyclaimsparams)
 - [ModifyComplianceRequirementParams](../wiki/api.procedures.types#modifycompliancerequirementparams)
 - [ModifyOfferingTimesParams](../wiki/api.procedures.types#modifyofferingtimesparams)
 - [ModifyVenueParams](../wiki/api.procedures.types#modifyvenueparams)
+- [RemoveAssetStatParams](../wiki/api.procedures.types#removeassetstatparams)
+- [RemoveBalanceStatParams](../wiki/api.procedures.types#removebalancestatparams)
+- [RemoveCountStatParams](../wiki/api.procedures.types#removecountstatparams)
+- [RemoveScopedBalanceParams](../wiki/api.procedures.types#removescopedbalanceparams)
+- [RemoveScopedCountParams](../wiki/api.procedures.types#removescopedcountparams)
+- [SetAssetStatParams](../wiki/api.procedures.types#setassetstatparams)
 - [SetRestrictionsParams](../wiki/api.procedures.types#setrestrictionsparams)
 
 ## Type Aliases
+
+### AddAssetStatParams
+
+Ƭ **AddAssetStatParams**: { `ticker`: `string`  } & [`AddCountStatParams`](../wiki/api.procedures.types#addcountstatparams) \| [`AddPercentageStatParams`](../wiki/api.procedures.types#addpercentagestatparams) \| [`AddClaimCountStatParams`](../wiki/api.procedures.types#addclaimcountstatparams) \| [`AddClaimPercentageStatParams`](../wiki/api.procedures.types#addclaimpercentagestatparams)
+
+#### Defined in
+
+[api/procedures/types.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L105)
+
+___
+
+### AddClaimCountStatParams
+
+Ƭ **AddClaimCountStatParams**: [`ClaimCountStatInput`](../wiki/types#claimcountstatinput) & { `type`: [`ScopedCount`](../wiki/api.procedures.types.StatType#scopedcount)  }
+
+#### Defined in
+
+[api/procedures/types.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L97)
+
+___
+
+### AddClaimCountTransferRestrictionParams
+
+Ƭ **AddClaimCountTransferRestrictionParams**: [`ClaimCountTransferRestrictionInput`](../wiki/api.procedures.types.ClaimCountTransferRestrictionInput) & { `type`: [`ClaimCount`](../wiki/api.procedures.types.TransferRestrictionType#claimcount)  }
+
+#### Defined in
+
+[api/procedures/types.ts:215](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L215)
+
+___
+
+### AddClaimPercentageStatParams
+
+Ƭ **AddClaimPercentageStatParams**: [`StatClaimIssuer`](../wiki/types.StatClaimIssuer) & { `type`: [`ScopedPercentage`](../wiki/api.procedures.types.StatType#scopedpercentage)  }
+
+#### Defined in
+
+[api/procedures/types.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L101)
+
+___
+
+### AddClaimPercentageTransferRestrictionParams
+
+Ƭ **AddClaimPercentageTransferRestrictionParams**: [`ClaimPercentageTransferRestrictionInput`](../wiki/api.procedures.types.ClaimPercentageTransferRestrictionInput) & { `type`: [`ClaimPercentage`](../wiki/api.procedures.types.TransferRestrictionType#claimpercentage)  }
+
+#### Defined in
+
+[api/procedures/types.ts:219](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L219)
+
+___
+
+### AddCountStatParams
+
+Ƭ **AddCountStatParams**: [`AddCountStatInput`](../wiki/types.AddCountStatInput) & { `type`: [`Count`](../wiki/api.procedures.types.StatType#count)  }
+
+#### Defined in
+
+[api/procedures/types.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L89)
+
+___
 
 ### AddCountTransferRestrictionParams
 
@@ -96,7 +174,23 @@
 
 #### Defined in
 
-[api/procedures/types.ts:92](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L92)
+[api/procedures/types.ts:207](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L207)
+
+___
+
+### AddPercentageStatParams
+
+Ƭ **AddPercentageStatParams**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `type` | [`Percentage`](../wiki/api.procedures.types.StatType#percentage) |
+
+#### Defined in
+
+[api/procedures/types.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L93)
 
 ___
 
@@ -106,13 +200,13 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:96](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L96)
+[api/procedures/types.ts:211](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L211)
 
 ___
 
 ### AddRestrictionParams
 
-Ƭ **AddRestrictionParams**<`T`\>: `Omit`<`T` extends [`Count`](../wiki/api.procedures.types.TransferRestrictionType#count) ? [`AddCountTransferRestrictionParams`](../wiki/api.procedures.types#addcounttransferrestrictionparams) : [`AddPercentageTransferRestrictionParams`](../wiki/api.procedures.types#addpercentagetransferrestrictionparams), ``"type"``\>
+Ƭ **AddRestrictionParams**<`T`\>: `Omit`<`T` extends [`Count`](../wiki/api.procedures.types.TransferRestrictionType#count) ? [`AddCountTransferRestrictionParams`](../wiki/api.procedures.types#addcounttransferrestrictionparams) : `T` extends [`Percentage`](../wiki/api.procedures.types.TransferRestrictionType#percentage) ? [`AddPercentageTransferRestrictionParams`](../wiki/api.procedures.types#addpercentagetransferrestrictionparams) : `T` extends [`ClaimCount`](../wiki/api.procedures.types.TransferRestrictionType#claimcount) ? [`AddClaimCountTransferRestrictionParams`](../wiki/api.procedures.types#addclaimcounttransferrestrictionparams) : [`AddClaimPercentageTransferRestrictionParams`](../wiki/api.procedures.types#addclaimpercentagetransferrestrictionparams), ``"type"``\>
 
 #### Type parameters
 
@@ -122,13 +216,13 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:43](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L43)
+[api/procedures/types.ts:50](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L50)
 
 ___
 
-### GetReturnType
+### GetTransferRestrictionReturnType
 
-Ƭ **GetReturnType**<`T`\>: [`ActiveTransferRestrictions`](../wiki/types.ActiveTransferRestrictions)<`T` extends [`Count`](../wiki/api.procedures.types.TransferRestrictionType#count) ? [`CountTransferRestriction`](../wiki/types.CountTransferRestriction) : [`PercentageTransferRestriction`](../wiki/types.PercentageTransferRestriction)\>
+Ƭ **GetTransferRestrictionReturnType**<`T`\>: [`ActiveTransferRestrictions`](../wiki/types.ActiveTransferRestrictions)<`T` extends [`Count`](../wiki/api.procedures.types.TransferRestrictionType#count) ? [`CountTransferRestriction`](../wiki/types.CountTransferRestriction) : `T` extends [`Percentage`](../wiki/api.procedures.types.TransferRestrictionType#percentage) ? [`PercentageTransferRestriction`](../wiki/types.PercentageTransferRestriction) : `T` extends [`ClaimCount`](../wiki/api.procedures.types.TransferRestrictionType#claimcount) ? [`ClaimCountTransferRestriction`](../wiki/types.ClaimCountTransferRestriction) : [`ClaimPercentageTransferRestriction`](../wiki/types.ClaimPercentageTransferRestriction)\>
 
 #### Type parameters
 
@@ -138,7 +232,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:57](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L57)
+[api/procedures/types.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L72)
 
 ___
 
@@ -148,7 +242,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:336](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L336)
+[api/procedures/types.ts:484](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L484)
 
 ___
 
@@ -158,7 +252,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:471](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L471)
+[api/procedures/types.ts:619](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L619)
 
 ___
 
@@ -168,7 +262,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:231](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L231)
+[api/procedures/types.ts:379](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L379)
 
 ___
 
@@ -185,7 +279,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:420](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L420)
+[api/procedures/types.ts:568](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L568)
 
 ___
 
@@ -195,7 +289,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:694](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L694)
+[api/procedures/types.ts:842](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L842)
 
 ___
 
@@ -205,13 +299,75 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:642](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L642)
+[api/procedures/types.ts:790](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L790)
 
 ___
 
-### SetRestrictionsParams
+### RemoveAssetStatParams
 
-Ƭ **SetRestrictionsParams**<`T`\>: `Omit`<`T` extends [`Count`](../wiki/api.procedures.types.TransferRestrictionType#count) ? [`SetCountTransferRestrictionsParams`](../wiki/api.procedures.types.SetCountTransferRestrictionsParams) : [`SetPercentageTransferRestrictionsParams`](../wiki/api.procedures.types.SetPercentageTransferRestrictionsParams), ``"type"``\>
+Ƭ **RemoveAssetStatParams**: { `ticker`: `string`  } & [`RemoveCountStatParams`](../wiki/api.procedures.types#removecountstatparams) \| [`RemoveBalanceStatParams`](../wiki/api.procedures.types#removebalancestatparams) \| [`RemoveScopedCountParams`](../wiki/api.procedures.types#removescopedcountparams) \| [`RemoveScopedBalanceParams`](../wiki/api.procedures.types#removescopedbalanceparams)
+
+#### Defined in
+
+[api/procedures/types.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L82)
+
+___
+
+### RemoveBalanceStatParams
+
+Ƭ **RemoveBalanceStatParams**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `type` | [`Percentage`](../wiki/api.procedures.types.StatType#percentage) |
+
+#### Defined in
+
+[api/procedures/types.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L116)
+
+___
+
+### RemoveCountStatParams
+
+Ƭ **RemoveCountStatParams**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `type` | [`Count`](../wiki/api.procedures.types.StatType#count) |
+
+#### Defined in
+
+[api/procedures/types.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L112)
+
+___
+
+### RemoveScopedBalanceParams
+
+Ƭ **RemoveScopedBalanceParams**: [`StatClaimIssuer`](../wiki/types.StatClaimIssuer) & { `type`: [`ScopedPercentage`](../wiki/api.procedures.types.StatType#scopedpercentage)  }
+
+#### Defined in
+
+[api/procedures/types.ts:124](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L124)
+
+___
+
+### RemoveScopedCountParams
+
+Ƭ **RemoveScopedCountParams**: [`StatClaimIssuer`](../wiki/types.StatClaimIssuer) & { `type`: [`ScopedCount`](../wiki/api.procedures.types.StatType#scopedcount)  }
+
+#### Defined in
+
+[api/procedures/types.ts:120](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L120)
+
+___
+
+### SetAssetStatParams
+
+Ƭ **SetAssetStatParams**<`T`\>: `Omit`<`T` extends [`Count`](../wiki/api.procedures.types.TransferRestrictionType#count) ? [`AddCountStatParams`](../wiki/api.procedures.types#addcountstatparams) : `T` extends [`Percentage`](../wiki/api.procedures.types.TransferRestrictionType#percentage) ? [`AddPercentageStatParams`](../wiki/api.procedures.types#addpercentagestatparams) : `T` extends [`ClaimCount`](../wiki/api.procedures.types.TransferRestrictionType#claimcount) ? [`AddClaimCountStatParams`](../wiki/api.procedures.types#addclaimcountstatparams) : [`AddClaimPercentageStatParams`](../wiki/api.procedures.types#addclaimpercentagestatparams), ``"type"``\>
 
 #### Type parameters
 
@@ -221,4 +377,20 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:50](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/procedures/types.ts#L50)
+[api/procedures/types.ts:128](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L128)
+
+___
+
+### SetRestrictionsParams
+
+Ƭ **SetRestrictionsParams**<`T`\>: `Omit`<`T` extends [`Count`](../wiki/api.procedures.types.TransferRestrictionType#count) ? [`SetCountTransferRestrictionsParams`](../wiki/api.procedures.types.SetCountTransferRestrictionsParams) : `T` extends [`Percentage`](../wiki/api.procedures.types.TransferRestrictionType#percentage) ? [`SetPercentageTransferRestrictionsParams`](../wiki/api.procedures.types.SetPercentageTransferRestrictionsParams) : `T` extends [`ClaimCount`](../wiki/api.procedures.types.TransferRestrictionType#claimcount) ? [`SetClaimCountTransferRestrictionsParams`](../wiki/api.procedures.types.SetClaimCountTransferRestrictionsParams) : [`SetClaimPercentageTransferRestrictionsParams`](../wiki/api.procedures.types.SetClaimPercentageTransferRestrictionsParams), ``"type"``\>
+
+#### Type parameters
+
+| Name |
+| :------ |
+| `T` |
+
+#### Defined in
+
+[api/procedures/types.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/procedures/types.ts#L61)

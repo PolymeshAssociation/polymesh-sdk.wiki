@@ -34,208 +34,208 @@ ERC1400 compliant transfer status
 
 ### BlockedTransaction
 
-• **BlockedTransaction**
+• **BlockedTransaction** = ``"BlockedTransaction"``
 
 #### Defined in
 
-[types/index.ts:571](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L571)
+[types/index.ts:603](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L603)
 
 ___
 
 ### ComplianceFailure
 
-• **ComplianceFailure**
+• **ComplianceFailure** = ``"ComplianceFailure"``
 
 #### Defined in
 
-[types/index.ts:567](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L567)
+[types/index.ts:599](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L599)
 
 ___
 
 ### CustodianError
 
-• **CustodianError**
+• **CustodianError** = ``"CustodianError"``
 
 #### Defined in
 
-[types/index.ts:574](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L574)
+[types/index.ts:606](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L606)
 
 ___
 
 ### Failure
 
-• **Failure**
+• **Failure** = ``"Failure"``
 
 #### Defined in
 
-[types/index.ts:556](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L556)
+[types/index.ts:588](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L588)
 
 ___
 
 ### FundsLimitReached
 
-• **FundsLimitReached**
+• **FundsLimitReached** = ``"FundsLimitReached"``
 
 #### Defined in
 
-[types/index.ts:572](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L572)
+[types/index.ts:604](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L604)
 
 ___
 
 ### FundsLocked
 
-• **FundsLocked**
+• **FundsLocked** = ``"FundsLocked"``
 
 #### Defined in
 
-[types/index.ts:561](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L561)
+[types/index.ts:593](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L593)
 
 ___
 
 ### InsufficientAllowance
 
-• **InsufficientAllowance**
+• **InsufficientAllowance** = ``"InsufficientAllowance"``
 
 #### Defined in
 
-[types/index.ts:559](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L559)
+[types/index.ts:591](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L591)
 
 ___
 
 ### InsufficientBalance
 
-• **InsufficientBalance**
+• **InsufficientBalance** = ``"InsufficientBalance"``
 
 #### Defined in
 
-[types/index.ts:558](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L558)
+[types/index.ts:590](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L590)
 
 ___
 
 ### InvalidGranularity
 
-• **InvalidGranularity**
+• **InvalidGranularity** = ``"InvalidGranularity"``
 
 #### Defined in
 
-[types/index.ts:569](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L569)
+[types/index.ts:601](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L601)
 
 ___
 
 ### InvalidOperator
 
-• **InvalidOperator**
+• **InvalidOperator** = ``"InvalidOperator"``
 
 #### Defined in
 
-[types/index.ts:564](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L564)
+[types/index.ts:596](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L596)
 
 ___
 
 ### InvalidReceiverAddress
 
-• **InvalidReceiverAddress**
+• **InvalidReceiverAddress** = ``"InvalidReceiverAddress"``
 
 #### Defined in
 
-[types/index.ts:563](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L563)
+[types/index.ts:595](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L595)
 
 ___
 
 ### InvalidReceiverIdentity
 
-• **InvalidReceiverIdentity**
+• **InvalidReceiverIdentity** = ``"InvalidReceiverIdentity"``
 
 #### Defined in
 
-[types/index.ts:566](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L566)
+[types/index.ts:598](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L598)
 
 ___
 
 ### InvalidSenderAddress
 
-• **InvalidSenderAddress**
+• **InvalidSenderAddress** = ``"InvalidSenderAddress"``
 
 #### Defined in
 
-[types/index.ts:562](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L562)
+[types/index.ts:594](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L594)
 
 ___
 
 ### InvalidSenderIdentity
 
-• **InvalidSenderIdentity**
+• **InvalidSenderIdentity** = ``"InvalidSenderIdentity"``
 
 #### Defined in
 
-[types/index.ts:565](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L565)
+[types/index.ts:597](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L597)
 
 ___
 
 ### PortfolioFailure
 
-• **PortfolioFailure**
+• **PortfolioFailure** = ``"PortfolioFailure"``
 
 #### Defined in
 
-[types/index.ts:573](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L573)
+[types/index.ts:605](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L605)
 
 ___
 
 ### ScopeClaimMissing
 
-• **ScopeClaimMissing**
+• **ScopeClaimMissing** = ``"ScopeClaimMissing"``
 
 #### Defined in
 
-[types/index.ts:575](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L575)
+[types/index.ts:607](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L607)
 
 ___
 
 ### SmartExtensionFailure
 
-• **SmartExtensionFailure**
+• **SmartExtensionFailure** = ``"SmartExtensionFailure"``
 
 #### Defined in
 
-[types/index.ts:568](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L568)
+[types/index.ts:600](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L600)
 
 ___
 
 ### Success
 
-• **Success**
+• **Success** = ``"Success"``
 
 #### Defined in
 
-[types/index.ts:557](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L557)
+[types/index.ts:589](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L589)
 
 ___
 
 ### TransferRestrictionFailure
 
-• **TransferRestrictionFailure**
+• **TransferRestrictionFailure** = ``"TransferRestrictionFailure"``
 
 #### Defined in
 
-[types/index.ts:576](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L576)
+[types/index.ts:608](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L608)
 
 ___
 
 ### TransfersHalted
 
-• **TransfersHalted**
+• **TransfersHalted** = ``"TransfersHalted"``
 
 #### Defined in
 
-[types/index.ts:560](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L560)
+[types/index.ts:592](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L592)
 
 ___
 
 ### VolumeLimitReached
 
-• **VolumeLimitReached**
+• **VolumeLimitReached** = ``"VolumeLimitReached"``
 
 #### Defined in
 
-[types/index.ts:570](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L570)
+[types/index.ts:602](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L602)

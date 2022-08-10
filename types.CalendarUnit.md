@@ -18,68 +18,68 @@
 
 ### Day
 
-• **Day**
+• **Day** = ``"day"``
 
 #### Defined in
 
-[types/index.ts:1273](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1273)
+[types/index.ts:1403](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1403)
 
 ___
 
 ### Hour
 
-• **Hour**
+• **Hour** = ``"hour"``
 
 #### Defined in
 
-[types/index.ts:1272](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1272)
+[types/index.ts:1402](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1402)
 
 ___
 
 ### Minute
 
-• **Minute**
+• **Minute** = ``"minute"``
 
 #### Defined in
 
-[types/index.ts:1271](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1271)
+[types/index.ts:1401](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1401)
 
 ___
 
 ### Month
 
-• **Month**
+• **Month** = ``"month"``
 
 #### Defined in
 
-[types/index.ts:1275](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1275)
+[types/index.ts:1405](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1405)
 
 ___
 
 ### Second
 
-• **Second**
+• **Second** = ``"second"``
 
 #### Defined in
 
-[types/index.ts:1270](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1270)
+[types/index.ts:1400](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1400)
 
 ___
 
 ### Week
 
-• **Week**
+• **Week** = ``"week"``
 
 #### Defined in
 
-[types/index.ts:1274](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1274)
+[types/index.ts:1404](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1404)
 
 ___
 
 ### Year
 
-• **Year**
+• **Year** = ``"year"``
 
 #### Defined in
 
-[types/index.ts:1276](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1276)
+[types/index.ts:1406](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1406)

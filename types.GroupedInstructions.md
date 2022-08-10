@@ -20,7 +20,7 @@ Instructions that have already been affirmed by the Identity
 
 #### Defined in
 
-[types/index.ts:1339](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1339)
+[types/index.ts:1469](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1469)
 
 ___
 
@@ -34,7 +34,7 @@ Instructions that failed in their execution (can be rescheduled).
 
 #### Defined in
 
-[types/index.ts:1349](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1349)
+[types/index.ts:1479](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1479)
 
 ___
 
@@ -46,4 +46,4 @@ Instructions that still need to be affirmed/rejected by the Identity
 
 #### Defined in
 
-[types/index.ts:1343](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1343)
+[types/index.ts:1473](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1473)

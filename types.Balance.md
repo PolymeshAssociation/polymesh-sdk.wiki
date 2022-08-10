@@ -26,7 +26,7 @@ balance available for transferring and paying fees
 
 #### Defined in
 
-[types/index.ts:674](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L674)
+[types/index.ts:706](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L706)
 
 ___
 
@@ -38,7 +38,7 @@ unavailable balance, either bonded for staking or locked for some other purpose
 
 #### Defined in
 
-[types/index.ts:678](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L678)
+[types/index.ts:710](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L710)
 
 ___
 
@@ -50,4 +50,4 @@ free + locked
 
 #### Defined in
 
-[types/index.ts:682](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L682)
+[types/index.ts:714](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L714)

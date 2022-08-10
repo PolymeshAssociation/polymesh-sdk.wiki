@@ -15,32 +15,32 @@
 
 ### ExceptMeta
 
-• **ExceptMeta**
+• **ExceptMeta** = ``"ExceptMeta"``
 
 not authorized:
   - externalAgents
 
 #### Defined in
 
-[types/index.ts:1023](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1023)
+[types/index.ts:1055](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1055)
 
 ___
 
 ### Full
 
-• **Full**
+• **Full** = ``"Full"``
 
 all transactions authorized
 
 #### Defined in
 
-[types/index.ts:1018](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1018)
+[types/index.ts:1050](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1050)
 
 ___
 
 ### PolymeshV1Caa
 
-• **PolymeshV1Caa**
+• **PolymeshV1Caa** = ``"PolymeshV1Caa"``
 
 authorized:
   - corporateAction
@@ -49,13 +49,13 @@ authorized:
 
 #### Defined in
 
-[types/index.ts:1030](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1030)
+[types/index.ts:1062](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1062)
 
 ___
 
 ### PolymeshV1Pia
 
-• **PolymeshV1Pia**
+• **PolymeshV1Pia** = ``"PolymeshV1Pia"``
 
 authorized:
   - asset.issue
@@ -65,4 +65,4 @@ authorized:
 
 #### Defined in
 
-[types/index.ts:1038](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1038)
+[types/index.ts:1070](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1070)

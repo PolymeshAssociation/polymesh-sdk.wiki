@@ -15,44 +15,44 @@
 
 ### Distribution
 
-• **Distribution**
+• **Distribution** = ``"Distribution"``
 
 Primary issuance
 
 #### Defined in
 
-[api/entities/Venue/types.ts:11](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Venue/types.ts#L11)
+[api/entities/Venue/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/Venue/types.ts#L11)
 
 ___
 
 ### Exchange
 
-• **Exchange**
+• **Exchange** = ``"Exchange"``
 
 #### Defined in
 
-[api/entities/Venue/types.ts:16](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Venue/types.ts#L16)
+[api/entities/Venue/types.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/Venue/types.ts#L16)
 
 ___
 
 ### Other
 
-• **Other**
+• **Other** = ``"Other"``
 
 Default type
 
 #### Defined in
 
-[api/entities/Venue/types.ts:7](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Venue/types.ts#L7)
+[api/entities/Venue/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/Venue/types.ts#L7)
 
 ___
 
 ### Sto
 
-• **Sto**
+• **Sto** = ``"Sto"``
 
 Offering/Fundraise
 
 #### Defined in
 
-[api/entities/Venue/types.ts:15](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Venue/types.ts#L15)
+[api/entities/Venue/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/Venue/types.ts#L15)

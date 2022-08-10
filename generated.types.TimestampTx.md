@@ -12,8 +12,8 @@
 
 ### Set
 
-• **Set**
+• **Set** = ``"timestamp.set"``
 
 #### Defined in
 
-[generated/types.ts:276](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/generated/types.ts#L276)
+[generated/types.ts:276](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/generated/types.ts#L276)

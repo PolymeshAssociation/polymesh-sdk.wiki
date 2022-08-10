@@ -13,18 +13,18 @@
 
 ### Account
 
-• **Account**
+• **Account** = ``"Account"``
 
 #### Defined in
 
-[types/index.ts:788](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L788)
+[types/index.ts:820](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L820)
 
 ___
 
 ### Identity
 
-• **Identity**
+• **Identity** = ``"Identity"``
 
 #### Defined in
 
-[types/index.ts:787](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L787)
+[types/index.ts:819](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L819)

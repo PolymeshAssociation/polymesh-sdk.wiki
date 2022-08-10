@@ -6,9 +6,11 @@
 
 - [ArgsType](../wiki/types.utils#argstype)
 - [Ensured](../wiki/types.utils#ensured)
+- [EnsuredV2](../wiki/types.utils#ensuredv2)
 - [HumanReadableType](../wiki/types.utils#humanreadabletype)
 - [Modify](../wiki/types.utils#modify)
-- [Mutable](../wiki/types.utils#mutable)
+- [PaginatedQueryArgs](../wiki/types.utils#paginatedqueryargs)
+- [QueryArgs](../wiki/types.utils#queryargs)
 - [WithRequired](../wiki/types.utils#withrequired)
 
 ## Type Aliases
@@ -27,7 +29,7 @@ Less strict version of Parameters<T>
 
 #### Defined in
 
-[types/utils/index.ts:26](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/utils/index.ts#L26)
+[types/utils/index.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/utils/index.ts#L30)
 
 ___
 
@@ -46,7 +48,24 @@ Pick a single property from T and ensure it is defined
 
 #### Defined in
 
-[types/utils/index.ts:74](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/utils/index.ts#L74)
+[types/utils/index.ts:78](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/utils/index.ts#L78)
+
+___
+
+### EnsuredV2
+
+Ƭ **EnsuredV2**<`T`, `K`\>: `Required`<`Pick`<`T`, `K`\>\> & { [SubKey in K]: NonNullable<T[SubKey]\> }
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | `T` |
+| `K` | extends keyof `T` |
+
+#### Defined in
+
+[types/utils/index.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/utils/index.ts#L80)
 
 ___
 
@@ -65,7 +84,7 @@ Recursively traverse a type and transform its Entity properties into their
 
 #### Defined in
 
-[types/utils/index.ts:32](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/utils/index.ts#L32)
+[types/utils/index.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/utils/index.ts#L36)
 
 ___
 
@@ -84,23 +103,40 @@ Override T with the properties of R
 
 #### Defined in
 
-[types/utils/index.ts:63](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/utils/index.ts#L63)
+[types/utils/index.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/utils/index.ts#L67)
 
 ___
 
-### Mutable
+### PaginatedQueryArgs
 
-Ƭ **Mutable**<`Immutable`\>: { -readonly [K in keyof Immutable]: Immutable[K] }
+Ƭ **PaginatedQueryArgs**<`T`\>: `T` & { `size?`: `number` ; `start?`: `number`  }
 
 #### Type parameters
 
 | Name |
 | :------ |
-| `Immutable` |
+| `T` |
 
 #### Defined in
 
-[types/utils/index.ts:7](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/utils/index.ts#L7)
+[types/utils/index.ts:84](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/utils/index.ts#L84)
+
+___
+
+### QueryArgs
+
+Ƭ **QueryArgs**<`T`, `K`\>: { [P in K]?: T[P] }
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | `T` |
+| `K` | extends keyof `T` |
+
+#### Defined in
+
+[types/utils/index.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/utils/index.ts#L89)
 
 ___
 
@@ -119,4 +155,4 @@ Ensure a specific property of T is defined
 
 #### Defined in
 
-[types/utils/index.ts:69](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/utils/index.ts#L69)
+[types/utils/index.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/utils/index.ts#L73)

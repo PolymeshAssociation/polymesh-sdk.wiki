@@ -17,58 +17,58 @@
 
 ### IsAbsent
 
-• **IsAbsent**
+• **IsAbsent** = ``"IsAbsent"``
 
 #### Defined in
 
-[types/index.ts:379](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L379)
+[types/index.ts:411](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L411)
 
 ___
 
 ### IsAnyOf
 
-• **IsAnyOf**
+• **IsAnyOf** = ``"IsAnyOf"``
 
 #### Defined in
 
-[types/index.ts:380](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L380)
+[types/index.ts:412](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L412)
 
 ___
 
 ### IsExternalAgent
 
-• **IsExternalAgent**
+• **IsExternalAgent** = ``"IsExternalAgent"``
 
 #### Defined in
 
-[types/index.ts:382](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L382)
+[types/index.ts:414](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L414)
 
 ___
 
 ### IsIdentity
 
-• **IsIdentity**
+• **IsIdentity** = ``"IsIdentity"``
 
 #### Defined in
 
-[types/index.ts:383](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L383)
+[types/index.ts:415](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L415)
 
 ___
 
 ### IsNoneOf
 
-• **IsNoneOf**
+• **IsNoneOf** = ``"IsNoneOf"``
 
 #### Defined in
 
-[types/index.ts:381](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L381)
+[types/index.ts:413](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L413)
 
 ___
 
 ### IsPresent
 
-• **IsPresent**
+• **IsPresent** = ``"IsPresent"``
 
 #### Defined in
 
-[types/index.ts:378](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L378)
+[types/index.ts:410](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L410)

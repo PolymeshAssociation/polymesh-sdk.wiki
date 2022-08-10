@@ -17,58 +17,58 @@
 
 ### CddProvider
 
-• **CddProvider**
+• **CddProvider** = ``"CddProvider"``
 
 #### Defined in
 
-[types/index.ts:91](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L91)
+[types/index.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L92)
 
 ___
 
 ### CorporateActionsAgent
 
-• **CorporateActionsAgent**
+• **CorporateActionsAgent** = ``"CorporateActionsAgent"``
 
 #### Defined in
 
-[types/index.ts:94](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L94)
+[types/index.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L95)
 
 ___
 
 ### Identity
 
-• **Identity**
+• **Identity** = ``"Identity"``
 
 #### Defined in
 
-[types/index.ts:96](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L96)
+[types/index.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L97)
 
 ___
 
 ### PortfolioCustodian
 
-• **PortfolioCustodian**
+• **PortfolioCustodian** = ``"PortfolioCustodian"``
 
 #### Defined in
 
-[types/index.ts:93](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L93)
+[types/index.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L94)
 
 ___
 
 ### TickerOwner
 
-• **TickerOwner**
+• **TickerOwner** = ``"TickerOwner"``
 
 #### Defined in
 
-[types/index.ts:90](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L90)
+[types/index.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L91)
 
 ___
 
 ### VenueOwner
 
-• **VenueOwner**
+• **VenueOwner** = ``"VenueOwner"``
 
 #### Defined in
 
-[types/index.ts:92](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L92)
+[types/index.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L93)

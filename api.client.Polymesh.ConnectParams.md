@@ -7,6 +7,7 @@
 ### Properties
 
 - [middleware](../wiki/api.client.Polymesh.ConnectParams#middleware)
+- [middlewareV2](../wiki/api.client.Polymesh.ConnectParams#middlewarev2)
 - [nodeUrl](../wiki/api.client.Polymesh.ConnectParams#nodeurl)
 - [signingManager](../wiki/api.client.Polymesh.ConnectParams#signingmanager)
 
@@ -18,7 +19,17 @@
 
 #### Defined in
 
-[api/client/Polymesh.ts:27](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/client/Polymesh.ts#L27)
+[api/client/Polymesh.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/client/Polymesh.ts#L27)
+
+___
+
+### middlewareV2
+
+• `Optional` **middlewareV2**: [`MiddlewareConfig`](../wiki/types.MiddlewareConfig)
+
+#### Defined in
+
+[api/client/Polymesh.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/client/Polymesh.ts#L28)
 
 ___
 
@@ -28,7 +39,7 @@ ___
 
 #### Defined in
 
-[api/client/Polymesh.ts:25](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/client/Polymesh.ts#L25)
+[api/client/Polymesh.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/client/Polymesh.ts#L25)
 
 ___
 
@@ -38,4 +49,4 @@ ___
 
 #### Defined in
 
-[api/client/Polymesh.ts:26](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/client/Polymesh.ts#L26)
+[api/client/Polymesh.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/client/Polymesh.ts#L26)

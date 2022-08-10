@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:76](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/DividendDistribution/index.ts#L76)
+[api/entities/DividendDistribution/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/DividendDistribution/index.ts#L85)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:79](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/DividendDistribution/index.ts#L79)
+[api/entities/DividendDistribution/index.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/DividendDistribution/index.ts#L88)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:78](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/DividendDistribution/index.ts#L78)
+[api/entities/DividendDistribution/index.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/DividendDistribution/index.ts#L87)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:75](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/DividendDistribution/index.ts#L75)
+[api/entities/DividendDistribution/index.ts:84](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/DividendDistribution/index.ts#L84)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:80](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/DividendDistribution/index.ts#L80)
+[api/entities/DividendDistribution/index.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/DividendDistribution/index.ts#L89)
 
 ___
 
@@ -71,4 +71,4 @@ ___
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:77](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/DividendDistribution/index.ts#L77)
+[api/entities/DividendDistribution/index.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/DividendDistribution/index.ts#L86)

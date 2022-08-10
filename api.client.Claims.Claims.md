@@ -14,9 +14,12 @@ Handles all Claims related functionality
 - [getCddClaims](../wiki/api.client.Claims.Claims#getcddclaims)
 - [getClaimScopes](../wiki/api.client.Claims.Claims#getclaimscopes)
 - [getIdentitiesWithClaims](../wiki/api.client.Claims.Claims#getidentitieswithclaims)
+- [getIdentitiesWithClaimsV2](../wiki/api.client.Claims.Claims#getidentitieswithclaimsv2)
 - [getInvestorUniquenessClaims](../wiki/api.client.Claims.Claims#getinvestoruniquenessclaims)
 - [getIssuedClaims](../wiki/api.client.Claims.Claims#getissuedclaims)
+- [getIssuedClaimsV2](../wiki/api.client.Claims.Claims#getissuedclaimsv2)
 - [getTargetingClaims](../wiki/api.client.Claims.Claims#gettargetingclaims)
+- [getTargetingClaimsV2](../wiki/api.client.Claims.Claims#gettargetingclaimsv2)
 - [revokeClaims](../wiki/api.client.Claims.Claims#revokeclaims)
 
 ## Methods
@@ -27,10 +30,14 @@ Handles all Claims related functionality
 
 Add claims to Identities
 
-**`note`** required roles:
+**`Note`**
+
+ required roles:
   - Customer Due Diligence Provider: if there is at least one CDD claim in the arguments
 
-**`note`** this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [addClaims.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [addClaims.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
@@ -44,10 +51,6 @@ Add claims to Identities
 
 `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
 
-#### Defined in
-
-[api/client/Claims.ts:121](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/client/Claims.ts#L121)
-
 ___
 
 ### addInvestorUniquenessClaim
@@ -56,7 +59,9 @@ ___
 
 Add an Investor Uniqueness Claim to the signing Identity
 
-**`note`** this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [addInvestorUniquenessClaim.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [addInvestorUniquenessClaim.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
@@ -70,10 +75,6 @@ Add an Investor Uniqueness Claim to the signing Identity
 
 `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
 
-#### Defined in
-
-[api/client/Claims.ts:108](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/client/Claims.ts#L108)
-
 ___
 
 ### editClaims
@@ -82,10 +83,14 @@ ___
 
 Edit claims associated to Identities (only the expiry date can be modified)
 
-**`note`** required roles:
+**`Note`**
+
+ required roles:
   - Customer Due Diligence Provider: if there is at least one CDD claim in the arguments
 
-**`note`** this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [editClaims.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [editClaims.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
@@ -98,10 +103,6 @@ Edit claims associated to Identities (only the expiry date can be modified)
 #### Returns
 
 `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
-
-#### Defined in
-
-[api/client/Claims.ts:134](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/client/Claims.ts#L134)
 
 ___
 
@@ -123,10 +124,6 @@ Retrieve the list of CDD claims for a target Identity
 
 `Promise`<[`ClaimData`](../wiki/types.ClaimData)<[`CddClaim`](../wiki/types.CddClaim)\>[]\>
 
-#### Defined in
-
-[api/client/Claims.ts:305](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/client/Claims.ts#L305)
-
 ___
 
 ### getClaimScopes
@@ -147,10 +144,6 @@ Retrieve all scopes in which claims have been made for the target Identity.
 
 `Promise`<[`ClaimScope`](../wiki/types.ClaimScope)[]\>
 
-#### Defined in
-
-[api/client/Claims.ts:255](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/client/Claims.ts#L255)
-
 ___
 
 ### getIdentitiesWithClaims
@@ -159,9 +152,13 @@ ___
 
 Retrieve a list of Identities with claims associated to them. Can be filtered using parameters
 
-**`note`** supports pagination
+**`Note`**
 
-**`note`** uses the middleware
+ supports pagination
+
+**`Note`**
+
+ uses the middleware
 
 #### Parameters
 
@@ -173,16 +170,45 @@ Retrieve a list of Identities with claims associated to them. Can be filtered us
 | `opts.scope?` | [`Scope`](../wiki/types.Scope) | scope of the claims to fetch. Defaults to any scope |
 | `opts.size?` | `BigNumber` | page size |
 | `opts.start?` | `BigNumber` | page offset |
-| `opts.targets?` | (`string` \| [`Identity`](../wiki/api.entities.Identity.Identity))[] | Identities (or Identity IDs) for which to fetch claims (targets). Defaults to all targets |
+| `opts.targets?` | (`string` \| [`Identity`](../wiki/api.entities.Identity.Identity))[] | Identities (or Identity IDs) for which to fetch targeting claims. Defaults to all targets |
 | `opts.trustedClaimIssuers?` | (`string` \| [`Identity`](../wiki/api.entities.Identity.Identity))[] | Identity IDs of claim issuers. Defaults to all claim issuers |
 
 #### Returns
 
 `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`IdentityWithClaims`](../wiki/types.IdentityWithClaims)\>\>
 
-#### Defined in
+___
 
-[api/client/Claims.ts:195](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/client/Claims.ts#L195)
+### getIdentitiesWithClaimsV2
+
+▸ **getIdentitiesWithClaimsV2**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`IdentityWithClaims`](../wiki/types.IdentityWithClaims)\>\>
+
+Retrieve a list of Identities with claims associated to them. Can be filtered using parameters
+
+**`Note`**
+
+ supports pagination
+
+**`Note`**
+
+ uses the middleware V2
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `opts` | `Object` | - |
+| `opts.claimTypes?` | ([`Accredited`](../wiki/types.ClaimType#accredited) \| [`Affiliate`](../wiki/types.ClaimType#affiliate) \| [`BuyLockup`](../wiki/types.ClaimType#buylockup) \| [`SellLockup`](../wiki/types.ClaimType#selllockup) \| [`CustomerDueDiligence`](../wiki/types.ClaimType#customerduediligence) \| [`KnowYourCustomer`](../wiki/types.ClaimType#knowyourcustomer) \| [`Jurisdiction`](../wiki/types.ClaimType#jurisdiction) \| [`Exempted`](../wiki/types.ClaimType#exempted) \| [`Blocked`](../wiki/types.ClaimType#blocked) \| [`InvestorUniqueness`](../wiki/types.ClaimType#investoruniqueness) \| [`NoType`](../wiki/types.ClaimType#notype) \| [`NoData`](../wiki/types.ClaimType#nodata))[] | types of the claims to fetch. Defaults to any type |
+| `opts.includeExpired?` | `boolean` | whether to include expired claims. Defaults to true |
+| `opts.scope?` | [`Scope`](../wiki/types.Scope) | scope of the claims to fetch. Defaults to any scope |
+| `opts.size?` | `BigNumber` | page size |
+| `opts.start?` | `BigNumber` | page offset |
+| `opts.targets?` | (`string` \| [`Identity`](../wiki/api.entities.Identity.Identity))[] | Identities (or Identity IDs) for which to fetch targeting claims. Defaults to all targets |
+| `opts.trustedClaimIssuers?` | (`string` \| [`Identity`](../wiki/api.entities.Identity.Identity))[] | Identity IDs of claim issuers. Defaults to all claim issuers |
+
+#### Returns
+
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`IdentityWithClaims`](../wiki/types.IdentityWithClaims)\>\>
 
 ___
 
@@ -204,10 +230,6 @@ Retrieve the list of InvestorUniqueness claims for a target Identity
 
 `Promise`<[`ClaimData`](../wiki/types.ClaimData)<[`InvestorUniquenessClaim`](../wiki/types.InvestorUniquenessClaim)\>[]\>
 
-#### Defined in
-
-[api/client/Claims.ts:329](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/client/Claims.ts#L329)
-
 ___
 
 ### getIssuedClaims
@@ -216,9 +238,13 @@ ___
 
 Retrieve all claims issued by an Identity
 
-**`note`** supports pagination
+**`Note`**
 
-**`note`** uses the middleware
+ supports pagination
+
+**`Note`**
+
+ uses the middleware
 
 #### Parameters
 
@@ -234,9 +260,35 @@ Retrieve all claims issued by an Identity
 
 `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`ClaimData`](../wiki/types.ClaimData)<[`Claim`](../wiki/types#claim)\>\>\>
 
-#### Defined in
+___
 
-[api/client/Claims.ts:160](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/client/Claims.ts#L160)
+### getIssuedClaimsV2
+
+▸ **getIssuedClaimsV2**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`ClaimData`](../wiki/types.ClaimData)<[`Claim`](../wiki/types#claim)\>\>\>
+
+Retrieve all claims issued by an Identity
+
+**`Note`**
+
+ supports pagination
+
+**`Note`**
+
+ uses the middlewareV2
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `opts` | `Object` | - |
+| `opts.includeExpired?` | `boolean` | whether to include expired claims. Defaults to true |
+| `opts.size?` | `BigNumber` | - |
+| `opts.start?` | `BigNumber` | - |
+| `opts.target?` | `string` \| [`Identity`](../wiki/api.entities.Identity.Identity) | Identity (optional, defaults to the signing Identity) |
+
+#### Returns
+
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`ClaimData`](../wiki/types.ClaimData)<[`Claim`](../wiki/types#claim)\>\>\>
 
 ___
 
@@ -246,9 +298,13 @@ ___
 
 Retrieve all claims issued about an Identity, grouped by claim issuer
 
-**`note`** supports pagination
+**`Note`**
 
-**`note`** uses the middleware (optional)
+ supports pagination
+
+**`Note`**
+
+ uses the middleware (optional)
 
 #### Parameters
 
@@ -266,9 +322,37 @@ Retrieve all claims issued about an Identity, grouped by claim issuer
 
 `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`IdentityWithClaims`](../wiki/types.IdentityWithClaims)\>\>
 
-#### Defined in
+___
 
-[api/client/Claims.ts:356](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/client/Claims.ts#L356)
+### getTargetingClaimsV2
+
+▸ **getTargetingClaimsV2**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`IdentityWithClaims`](../wiki/types.IdentityWithClaims)\>\>
+
+Retrieve all claims issued about an Identity, grouped by claim issuer
+
+**`Note`**
+
+ supports pagination
+
+**`Note`**
+
+ uses the middlewareV2 (optional)
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `opts` | `Object` | - |
+| `opts.includeExpired?` | `boolean` | whether to include expired claims. Defaults to true |
+| `opts.scope?` | [`Scope`](../wiki/types.Scope) | - |
+| `opts.size?` | `BigNumber` | - |
+| `opts.start?` | `BigNumber` | - |
+| `opts.target?` | `string` \| [`Identity`](../wiki/api.entities.Identity.Identity) | Identity for which to fetch targeting claims (optional, defaults to the signing Identity) |
+| `opts.trustedClaimIssuers?` | (`string` \| [`Identity`](../wiki/api.entities.Identity.Identity))[] | - |
+
+#### Returns
+
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`IdentityWithClaims`](../wiki/types.IdentityWithClaims)\>\>
 
 ___
 
@@ -278,10 +362,14 @@ ___
 
 Revoke claims from Identities
 
-**`note`** required roles:
+**`Note`**
+
+ required roles:
   - Customer Due Diligence Provider: if there is at least one CDD claim in the arguments
 
-**`note`** this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [revokeClaims.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [revokeClaims.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
@@ -294,7 +382,3 @@ Revoke claims from Identities
 #### Returns
 
 `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
-
-#### Defined in
-
-[api/client/Claims.ts:147](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/client/Claims.ts#L147)

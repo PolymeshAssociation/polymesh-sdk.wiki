@@ -6,7 +6,7 @@
 
 | Name | Type |
 | :------ | :------ |
-| `Restriction` | extends [`CountTransferRestriction`](../wiki/types.CountTransferRestriction) \| [`PercentageTransferRestriction`](../wiki/types.PercentageTransferRestriction) |
+| `Restriction` | extends [`CountTransferRestriction`](../wiki/types.CountTransferRestriction) \| [`PercentageTransferRestriction`](../wiki/types.PercentageTransferRestriction) \| [`ClaimCountTransferRestriction`](../wiki/types.ClaimCountTransferRestriction) \| [`ClaimPercentageTransferRestriction`](../wiki/types.ClaimPercentageTransferRestriction) |
 
 ## Table of contents
 
@@ -25,7 +25,7 @@ amount of restrictions that can be added before reaching the shared limit
 
 #### Defined in
 
-[types/index.ts:1266](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1266)
+[types/index.ts:1334](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1334)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:1262](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1262)
+[types/index.ts:1330](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1330)

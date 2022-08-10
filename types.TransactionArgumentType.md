@@ -25,138 +25,138 @@
 
 ### Address
 
-• **Address**
+• **Address** = ``"Address"``
 
 #### Defined in
 
-[types/index.ts:1096](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1096)
+[types/index.ts:1128](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1128)
 
 ___
 
 ### Array
 
-• **Array**
+• **Array** = ``"Array"``
 
 #### Defined in
 
-[types/index.ts:1102](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1102)
+[types/index.ts:1134](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1134)
 
 ___
 
 ### Balance
 
-• **Balance**
+• **Balance** = ``"Balance"``
 
 #### Defined in
 
-[types/index.ts:1100](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1100)
+[types/index.ts:1132](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1132)
 
 ___
 
 ### Boolean
 
-• **Boolean**
+• **Boolean** = ``"Boolean"``
 
 #### Defined in
 
-[types/index.ts:1098](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1098)
+[types/index.ts:1130](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1130)
 
 ___
 
 ### Date
 
-• **Date**
+• **Date** = ``"Date"``
 
 #### Defined in
 
-[types/index.ts:1101](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1101)
+[types/index.ts:1133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1133)
 
 ___
 
 ### Did
 
-• **Did**
+• **Did** = ``"Did"``
 
 #### Defined in
 
-[types/index.ts:1095](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1095)
+[types/index.ts:1127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1127)
 
 ___
 
 ### Null
 
-• **Null**
+• **Null** = ``"Null"``
 
 #### Defined in
 
-[types/index.ts:1108](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1108)
+[types/index.ts:1140](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1140)
 
 ___
 
 ### Number
 
-• **Number**
+• **Number** = ``"Number"``
 
 #### Defined in
 
-[types/index.ts:1099](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1099)
+[types/index.ts:1131](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1131)
 
 ___
 
 ### Object
 
-• **Object**
+• **Object** = ``"Object"``
 
 #### Defined in
 
-[types/index.ts:1106](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1106)
+[types/index.ts:1138](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1138)
 
 ___
 
 ### RichEnum
 
-• **RichEnum**
+• **RichEnum** = ``"RichEnum"``
 
 #### Defined in
 
-[types/index.ts:1105](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1105)
+[types/index.ts:1137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1137)
 
 ___
 
 ### SimpleEnum
 
-• **SimpleEnum**
+• **SimpleEnum** = ``"SimpleEnum"``
 
 #### Defined in
 
-[types/index.ts:1104](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1104)
+[types/index.ts:1136](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1136)
 
 ___
 
 ### Text
 
-• **Text**
+• **Text** = ``"Text"``
 
 #### Defined in
 
-[types/index.ts:1097](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1097)
+[types/index.ts:1129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1129)
 
 ___
 
 ### Tuple
 
-• **Tuple**
+• **Tuple** = ``"Tuple"``
 
 #### Defined in
 
-[types/index.ts:1103](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1103)
+[types/index.ts:1135](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1135)
 
 ___
 
 ### Unknown
 
-• **Unknown**
+• **Unknown** = ``"Unknown"``
 
 #### Defined in
 
-[types/index.ts:1107](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1107)
+[types/index.ts:1139](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1139)

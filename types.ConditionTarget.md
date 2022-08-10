@@ -14,28 +14,28 @@
 
 ### Both
 
-• **Both**
+• **Both** = ``"Both"``
 
 #### Defined in
 
-[types/index.ts:200](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L200)
+[types/index.ts:201](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L201)
 
 ___
 
 ### Receiver
 
-• **Receiver**
+• **Receiver** = ``"Receiver"``
 
 #### Defined in
 
-[types/index.ts:199](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L199)
+[types/index.ts:200](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L200)
 
 ___
 
 ### Sender
 
-• **Sender**
+• **Sender** = ``"Sender"``
 
 #### Defined in
 
-[types/index.ts:198](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L198)
+[types/index.ts:199](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L199)

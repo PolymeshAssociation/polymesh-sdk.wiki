@@ -14,10 +14,32 @@ Handles all Asset Transfer Restrictions related functionality
 
 ### Properties
 
+- [claimCount](../wiki/api.entities.Asset.TransferRestrictions.TransferRestrictions#claimcount)
+- [claimPercentage](../wiki/api.entities.Asset.TransferRestrictions.TransferRestrictions#claimpercentage)
 - [count](../wiki/api.entities.Asset.TransferRestrictions.TransferRestrictions#count)
 - [percentage](../wiki/api.entities.Asset.TransferRestrictions.TransferRestrictions#percentage)
 
 ## Properties
+
+### claimCount
+
+• **claimCount**: [`ClaimCount`](../wiki/api.entities.Asset.TransferRestrictions.ClaimCount.ClaimCount)
+
+#### Defined in
+
+[api/entities/Asset/TransferRestrictions/index.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/Asset/TransferRestrictions/index.ts#L14)
+
+___
+
+### claimPercentage
+
+• **claimPercentage**: [`ClaimPercentage`](../wiki/api.entities.Asset.TransferRestrictions.ClaimPercentage.ClaimPercentage)
+
+#### Defined in
+
+[api/entities/Asset/TransferRestrictions/index.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/Asset/TransferRestrictions/index.ts#L15)
+
+___
 
 ### count
 
@@ -25,7 +47,7 @@ Handles all Asset Transfer Restrictions related functionality
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/index.ts:10](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Asset/TransferRestrictions/index.ts#L10)
+[api/entities/Asset/TransferRestrictions/index.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/Asset/TransferRestrictions/index.ts#L12)
 
 ___
 
@@ -35,4 +57,4 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/index.ts:11](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/api/entities/Asset/TransferRestrictions/index.ts#L11)
+[api/entities/Asset/TransferRestrictions/index.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/Asset/TransferRestrictions/index.ts#L13)

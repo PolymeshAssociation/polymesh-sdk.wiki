@@ -27,33 +27,33 @@
 
 `Promise`<`TransactionQueue`<`ProcedureReturnValue`, `ReturnValue`, `unknown`[][]\>\>
 
-#### Defined in
-
-[types/index.ts:1321](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1321)
-
 ## Table of contents
 
-### Methods
+### Properties
 
 - [checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
 
-## Methods
+## Properties
 
 ### checkAuthorization
 
-▸ **checkAuthorization**(`args`, `opts?`): `Promise`<[`ProcedureAuthorizationStatus`](../wiki/types.ProcedureAuthorizationStatus)\>
+• **checkAuthorization**: (`args`: `MethodArgs`, `opts?`: [`ProcedureOpts`](../wiki/types.ProcedureOpts)) => `Promise`<[`ProcedureAuthorizationStatus`](../wiki/types.ProcedureAuthorizationStatus)\>
 
-#### Parameters
+#### Type declaration
+
+▸ (`args`, `opts?`): `Promise`<[`ProcedureAuthorizationStatus`](../wiki/types.ProcedureAuthorizationStatus)\>
+
+##### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `args` | `MethodArgs` |
 | `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
-#### Returns
+##### Returns
 
 `Promise`<[`ProcedureAuthorizationStatus`](../wiki/types.ProcedureAuthorizationStatus)\>
 
 #### Defined in
 
-[types/index.ts:1324](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L1324)
+[types/index.ts:1454](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L1454)

@@ -19,7 +19,7 @@ All Permission Groups of a specific Asset, separated by `known` and `custom`
 
 #### Defined in
 
-[types/index.ts:955](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L955)
+[types/index.ts:987](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L987)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:954](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L954)
+[types/index.ts:986](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L986)

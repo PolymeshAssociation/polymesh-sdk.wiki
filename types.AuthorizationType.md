@@ -23,98 +23,98 @@ Type of Authorization Request
 
 ### AddMultiSigSigner
 
-• **AddMultiSigSigner**
+• **AddMultiSigSigner** = ``"AddMultiSigSigner"``
 
 #### Defined in
 
-[types/index.ts:188](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L188)
+[types/index.ts:189](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L189)
 
 ___
 
 ### AddRelayerPayingKey
 
-• **AddRelayerPayingKey**
+• **AddRelayerPayingKey** = ``"AddRelayerPayingKey"``
 
 #### Defined in
 
-[types/index.ts:193](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L193)
+[types/index.ts:194](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L194)
 
 ___
 
 ### AttestPrimaryKeyRotation
 
-• **AttestPrimaryKeyRotation**
+• **AttestPrimaryKeyRotation** = ``"AttestPrimaryKeyRotation"``
 
 #### Defined in
 
-[types/index.ts:185](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L185)
+[types/index.ts:186](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L186)
 
 ___
 
 ### BecomeAgent
 
-• **BecomeAgent**
+• **BecomeAgent** = ``"BecomeAgent"``
 
 #### Defined in
 
-[types/index.ts:192](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L192)
+[types/index.ts:193](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L193)
 
 ___
 
 ### JoinIdentity
 
-• **JoinIdentity**
+• **JoinIdentity** = ``"JoinIdentity"``
 
 #### Defined in
 
-[types/index.ts:190](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L190)
+[types/index.ts:191](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L191)
 
 ___
 
 ### PortfolioCustody
 
-• **PortfolioCustody**
+• **PortfolioCustody** = ``"PortfolioCustody"``
 
 #### Defined in
 
-[types/index.ts:191](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L191)
+[types/index.ts:192](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L192)
 
 ___
 
 ### RotatePrimaryKey
 
-• **RotatePrimaryKey**
+• **RotatePrimaryKey** = ``"RotatePrimaryKey"``
 
 #### Defined in
 
-[types/index.ts:186](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L186)
+[types/index.ts:187](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L187)
 
 ___
 
 ### RotatePrimaryKeyToSecondary
 
-• **RotatePrimaryKeyToSecondary**
+• **RotatePrimaryKeyToSecondary** = ``"RotatePrimaryKeyToSecondary"``
 
 #### Defined in
 
-[types/index.ts:194](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L194)
+[types/index.ts:195](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L195)
 
 ___
 
 ### TransferAssetOwnership
 
-• **TransferAssetOwnership**
+• **TransferAssetOwnership** = ``"TransferAssetOwnership"``
 
 #### Defined in
 
-[types/index.ts:189](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L189)
+[types/index.ts:190](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L190)
 
 ___
 
 ### TransferTicker
 
-• **TransferTicker**
+• **TransferTicker** = ``"TransferTicker"``
 
 #### Defined in
 
-[types/index.ts:187](https://github.com/PolymathNetwork/polymesh-sdk/blob/299ce247/src/types/index.ts#L187)
+[types/index.ts:188](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L188)
