@@ -23,7 +23,7 @@ the paying Account is paying for a specific transaction because of
 
 #### Defined in
 
-[types/index.ts:761](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L761)
+[types/index.ts:761](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L761)
 
 ___
 
@@ -35,4 +35,4 @@ the paying Account is currently subsidizing the caller
 
 #### Defined in
 
-[types/index.ts:755](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L755)
+[types/index.ts:755](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L755)

@@ -20,4 +20,4 @@ ticker of the Asset
 
 #### Defined in
 
-[api/entities/Asset/index.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/api/entities/Asset/index.ts#L83)
+[api/entities/Asset/index.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/api/entities/Asset/index.ts#L83)

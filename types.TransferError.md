@@ -33,7 +33,7 @@ occurs if the sender Identity does not have enough balance to cover the amount
 
 #### Defined in
 
-[types/index.ts:653](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L653)
+[types/index.ts:653](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L653)
 
 ___
 
@@ -47,7 +47,7 @@ occurs if the sender Portfolio does not have enough balance to cover the amount
 
 #### Defined in
 
-[types/index.ts:677](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L677)
+[types/index.ts:677](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L677)
 
 ___
 
@@ -61,7 +61,7 @@ occurs if attempting to transfer decimal amounts of a non-divisible token
 
 #### Defined in
 
-[types/index.ts:622](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L622)
+[types/index.ts:622](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L622)
 
 ___
 
@@ -75,7 +75,7 @@ occurs if the receiver Identity doesn't have a valid CDD claim
 
 #### Defined in
 
-[types/index.ts:634](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L634)
+[types/index.ts:634](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L634)
 
 ___
 
@@ -89,7 +89,7 @@ occurs if the receiver Portfolio doesn't exist
 
 #### Defined in
 
-[types/index.ts:671](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L671)
+[types/index.ts:671](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L671)
 
 ___
 
@@ -103,7 +103,7 @@ occurs if the receiver Identity doesn't have a valid CDD claim
 
 #### Defined in
 
-[types/index.ts:640](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L640)
+[types/index.ts:640](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L640)
 
 ___
 
@@ -117,7 +117,7 @@ occurs if the sender Portfolio doesn't exist
 
 #### Defined in
 
-[types/index.ts:665](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L665)
+[types/index.ts:665](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L665)
 
 ___
 
@@ -132,7 +132,7 @@ occurs if one of the participants doesn't have a valid Investor Uniqueness Claim
 
 #### Defined in
 
-[types/index.ts:647](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L647)
+[types/index.ts:647](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L647)
 
 ___
 
@@ -146,7 +146,7 @@ occurs if the origin and destination Identities are the same
 
 #### Defined in
 
-[types/index.ts:628](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L628)
+[types/index.ts:628](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L628)
 
 ___
 
@@ -160,4 +160,4 @@ occurs if the Asset's transfers are frozen
 
 #### Defined in
 
-[types/index.ts:659](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/types/index.ts#L659)
+[types/index.ts:659](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L659)

@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[middleware/types.ts:1602](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/middleware/types.ts#L1602)
+[middleware/types.ts:1602](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/middleware/types.ts#L1602)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:1601](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/middleware/types.ts#L1601)
+[middleware/types.ts:1601](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/middleware/types.ts#L1601)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:1603](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1e5a3751/src/middleware/types.ts#L1603)
+[middleware/types.ts:1603](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/middleware/types.ts#L1603)
