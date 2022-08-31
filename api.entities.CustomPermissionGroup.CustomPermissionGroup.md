@@ -42,7 +42,7 @@ Asset for which this group specifies permissions
 
 #### Defined in
 
-[api/entities/PermissionGroup.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/entities/PermissionGroup.ts#L19)
+[api/entities/PermissionGroup.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fb227f03/src/api/entities/PermissionGroup.ts#L19)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[api/entities/CustomPermissionGroup.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/entities/CustomPermissionGroup.ts#L40)
+[api/entities/CustomPermissionGroup.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fb227f03/src/api/entities/CustomPermissionGroup.ts#L40)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fb227f03/src/api/entities/Entity.ts#L46)
 
 ## Methods
 

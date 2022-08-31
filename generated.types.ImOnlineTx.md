@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[generated/types.ts:483](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/generated/types.ts#L483)
+[generated/types.ts:483](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fb227f03/src/generated/types.ts#L483)

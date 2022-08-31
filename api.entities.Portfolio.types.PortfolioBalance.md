@@ -25,7 +25,7 @@
 
 #### Defined in
 
-[api/entities/Portfolio/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/entities/Portfolio/types.ts#L11)
+[api/entities/Portfolio/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fb227f03/src/api/entities/Portfolio/types.ts#L11)
 
 ___
 
@@ -41,7 +41,7 @@ balance available for transferring and paying fees
 
 #### Defined in
 
-[types/index.ts:706](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/types/index.ts#L706)
+[types/index.ts:706](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fb227f03/src/types/index.ts#L706)
 
 ___
 
@@ -57,7 +57,7 @@ unavailable balance, either bonded for staking or locked for some other purpose
 
 #### Defined in
 
-[types/index.ts:710](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/types/index.ts#L710)
+[types/index.ts:710](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fb227f03/src/types/index.ts#L710)
 
 ___
 
@@ -73,4 +73,4 @@ free + locked
 
 #### Defined in
 
-[types/index.ts:714](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/types/index.ts#L714)
+[types/index.ts:714](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fb227f03/src/types/index.ts#L714)
