@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[api/entities/NumberedPortfolio.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fb227f03/src/api/entities/NumberedPortfolio.ts#L22)
+[api/entities/NumberedPortfolio.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b0dc9bf8/src/api/entities/NumberedPortfolio.ts#L22)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[api/entities/NumberedPortfolio.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fb227f03/src/api/entities/NumberedPortfolio.ts#L23)
+[api/entities/NumberedPortfolio.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b0dc9bf8/src/api/entities/NumberedPortfolio.ts#L23)

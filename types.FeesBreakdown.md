@@ -26,7 +26,7 @@ free balance of the caller Account
 
 #### Defined in
 
-[types/index.ts:814](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fb227f03/src/types/index.ts#L814)
+[types/index.ts:814](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b0dc9bf8/src/types/index.ts#L814)
 
 ___
 
@@ -38,7 +38,7 @@ fees that must be paid by the caller Account
 
 #### Defined in
 
-[types/index.ts:810](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fb227f03/src/types/index.ts#L810)
+[types/index.ts:810](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b0dc9bf8/src/types/index.ts#L810)
 
 ___
 
@@ -51,4 +51,4 @@ fees that will be paid by third parties. Each element in the array represents
 
 #### Defined in
 
-[types/index.ts:806](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fb227f03/src/types/index.ts#L806)
+[types/index.ts:806](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b0dc9bf8/src/types/index.ts#L806)
