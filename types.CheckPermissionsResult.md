@@ -30,7 +30,7 @@ optional message explaining the reason for failure in special cases
 
 #### Defined in
 
-[types/index.ts:1043](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L1043)
+[types/index.ts:1043](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/types/index.ts#L1043)
 
 ___
 
@@ -42,7 +42,7 @@ required permissions which the signer *DOESN'T* have. Only present if `result` i
 
 #### Defined in
 
-[types/index.ts:1035](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L1035)
+[types/index.ts:1035](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/types/index.ts#L1035)
 
 ___
 
@@ -54,4 +54,4 @@ whether the signer complies with the required permissions or not
 
 #### Defined in
 
-[types/index.ts:1039](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L1039)
+[types/index.ts:1039](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/types/index.ts#L1039)

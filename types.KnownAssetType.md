@@ -25,7 +25,7 @@
 
 #### Defined in
 
-[types/index.ts:139](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L139)
+[types/index.ts:139](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/types/index.ts#L139)
 
 ___
 
@@ -35,7 +35,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:145](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L145)
+[types/index.ts:145](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/types/index.ts#L145)
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L137)
+[types/index.ts:137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/types/index.ts#L137)
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:138](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L138)
+[types/index.ts:138](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/types/index.ts#L138)
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:140](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L140)
+[types/index.ts:140](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/types/index.ts#L140)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:142](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L142)
+[types/index.ts:142](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/types/index.ts#L142)
 
 ___
 
@@ -85,7 +85,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L141)
+[types/index.ts:141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/types/index.ts#L141)
 
 ___
 
@@ -95,7 +95,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:143](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L143)
+[types/index.ts:143](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/types/index.ts#L143)
 
 ___
 
@@ -105,7 +105,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:146](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L146)
+[types/index.ts:146](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/types/index.ts#L146)
 
 ___
 
@@ -115,4 +115,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:144](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/types/index.ts#L144)
+[types/index.ts:144](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/types/index.ts#L144)

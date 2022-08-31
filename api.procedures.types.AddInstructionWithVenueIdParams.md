@@ -32,7 +32,7 @@ block at which the Instruction will be executed automatically (optional, the Ins
 
 #### Defined in
 
-[api/procedures/types.ts:439](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/api/procedures/types.ts#L439)
+[api/procedures/types.ts:439](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/procedures/types.ts#L439)
 
 ___
 
@@ -48,7 +48,7 @@ array of Asset movements (amount, from, to, asset)
 
 #### Defined in
 
-[api/procedures/types.ts:422](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/api/procedures/types.ts#L422)
+[api/procedures/types.ts:422](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/procedures/types.ts#L422)
 
 ___
 
@@ -64,7 +64,7 @@ date at which the trade was agreed upon (optional, for off chain trades)
 
 #### Defined in
 
-[api/procedures/types.ts:431](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/api/procedures/types.ts#L431)
+[api/procedures/types.ts:431](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/procedures/types.ts#L431)
 
 ___
 
@@ -80,7 +80,7 @@ date at which the trade was executed (optional, for off chain trades)
 
 #### Defined in
 
-[api/procedures/types.ts:435](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/api/procedures/types.ts#L435)
+[api/procedures/types.ts:435](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/procedures/types.ts#L435)
 
 ___
 
@@ -90,4 +90,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:450](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/api/procedures/types.ts#L450)
+[api/procedures/types.ts:450](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/procedures/types.ts#L450)

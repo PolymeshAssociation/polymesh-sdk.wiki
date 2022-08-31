@@ -44,7 +44,7 @@ internal identifier for the Request (used to accept/reject/cancel)
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/api/entities/AuthorizationRequest.ts#L99)
+[api/entities/AuthorizationRequest.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/entities/AuthorizationRequest.ts#L99)
 
 ___
 
@@ -69,7 +69,7 @@ Authorization Request data corresponding to type of Authorization
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/api/entities/AuthorizationRequest.ts#L88)
+[api/entities/AuthorizationRequest.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/entities/AuthorizationRequest.ts#L88)
 
 ___
 
@@ -82,7 +82,7 @@ date at which the Authorization Request expires and can no longer be accepted.
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/api/entities/AuthorizationRequest.ts#L94)
+[api/entities/AuthorizationRequest.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/entities/AuthorizationRequest.ts#L94)
 
 ___
 
@@ -94,7 +94,7 @@ Identity that emitted the request
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/api/entities/AuthorizationRequest.ts#L70)
+[api/entities/AuthorizationRequest.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/entities/AuthorizationRequest.ts#L70)
 
 ___
 
@@ -106,7 +106,7 @@ Identity or Account to which the request was emitted
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/api/entities/AuthorizationRequest.ts#L65)
+[api/entities/AuthorizationRequest.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/entities/AuthorizationRequest.ts#L65)
 
 ___
 
@@ -120,7 +120,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/entities/Entity.ts#L46)
 
 ## Methods
 

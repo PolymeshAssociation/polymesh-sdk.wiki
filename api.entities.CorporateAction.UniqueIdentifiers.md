@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/api/entities/CorporateAction.ts#L17)
+[api/entities/CorporateAction.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/entities/CorporateAction.ts#L17)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/api/entities/CorporateAction.ts#L18)
+[api/entities/CorporateAction.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/entities/CorporateAction.ts#L18)

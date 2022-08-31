@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[api/entities/Offering/index.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/api/entities/Offering/index.ts#L37)
+[api/entities/Offering/index.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/entities/Offering/index.ts#L37)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[api/entities/Offering/index.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/api/entities/Offering/index.ts#L38)
+[api/entities/Offering/index.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/entities/Offering/index.ts#L38)

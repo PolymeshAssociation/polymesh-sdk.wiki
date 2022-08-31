@@ -41,7 +41,7 @@ Account whose transactions are being paid for
 
 #### Defined in
 
-[api/entities/Subsidy/index.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/api/entities/Subsidy/index.ts#L55)
+[api/entities/Subsidy/index.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/entities/Subsidy/index.ts#L55)
 
 ___
 
@@ -53,7 +53,7 @@ Account that is paying for the transactions
 
 #### Defined in
 
-[api/entities/Subsidy/index.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/api/entities/Subsidy/index.ts#L59)
+[api/entities/Subsidy/index.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/entities/Subsidy/index.ts#L59)
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4433971f/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cd74e71e/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
