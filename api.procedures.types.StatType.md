@@ -23,7 +23,7 @@ Keeps a count of the total number of investors
 
 #### Defined in
 
-[api/procedures/types.ts:146](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b0dc9bf8/src/api/procedures/types.ts#L146)
+[api/procedures/types.ts:146](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/api/procedures/types.ts#L146)
 
 ___
 
@@ -35,7 +35,7 @@ Keeps track of the amount of supply investors hold
 
 #### Defined in
 
-[api/procedures/types.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b0dc9bf8/src/api/procedures/types.ts#L150)
+[api/procedures/types.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/api/procedures/types.ts#L150)
 
 ___
 
@@ -47,7 +47,7 @@ Keeps a count of the total number of investors who have a certain claim
 
 #### Defined in
 
-[api/procedures/types.ts:154](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b0dc9bf8/src/api/procedures/types.ts#L154)
+[api/procedures/types.ts:154](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/api/procedures/types.ts#L154)
 
 ___
 
@@ -59,4 +59,4 @@ Keeps track of the amount of supply held between investors who have a certain cl
 
 #### Defined in
 
-[api/procedures/types.ts:158](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b0dc9bf8/src/api/procedures/types.ts#L158)
+[api/procedures/types.ts:158](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/api/procedures/types.ts#L158)

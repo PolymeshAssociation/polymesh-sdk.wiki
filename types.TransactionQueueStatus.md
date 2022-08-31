@@ -23,7 +23,7 @@ failed due to a revert or never entered a block
 
 #### Defined in
 
-[types/index.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b0dc9bf8/src/types/index.ts#L80)
+[types/index.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/types/index.ts#L80)
 
 ___
 
@@ -35,7 +35,7 @@ the queue is prepped to run
 
 #### Defined in
 
-[types/index.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b0dc9bf8/src/types/index.ts#L70)
+[types/index.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/types/index.ts#L70)
 
 ___
 
@@ -47,7 +47,7 @@ transactions in the queue are being executed
 
 #### Defined in
 
-[types/index.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b0dc9bf8/src/types/index.ts#L74)
+[types/index.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/types/index.ts#L74)
 
 ___
 
@@ -60,4 +60,4 @@ might still have failed
 
 #### Defined in
 
-[types/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b0dc9bf8/src/types/index.ts#L85)
+[types/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/types/index.ts#L85)
