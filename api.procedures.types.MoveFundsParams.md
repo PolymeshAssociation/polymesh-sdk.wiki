@@ -19,7 +19,7 @@ list of Assets (and the corresponding token amounts) that will be moved
 
 #### Defined in
 
-[api/procedures/types.ts:934](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/api/procedures/types.ts#L934)
+[api/procedures/types.ts:934](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/procedures/types.ts#L934)
 
 ___
 
@@ -31,4 +31,4 @@ portfolio (or portfolio ID) that will receive the funds. Optional, if no value i
 
 #### Defined in
 
-[api/procedures/types.ts:930](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/api/procedures/types.ts#L930)
+[api/procedures/types.ts:930](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/procedures/types.ts#L930)

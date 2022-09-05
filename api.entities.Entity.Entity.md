@@ -66,7 +66,7 @@ Represents an object or resource in the Polymesh Ecosystem with its own set of p
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/Entity.ts#L46)
 
 ## Methods
 

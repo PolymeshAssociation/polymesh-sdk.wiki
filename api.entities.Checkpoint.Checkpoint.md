@@ -41,7 +41,7 @@ Asset whose balances are being recorded in this Checkpoint
 
 #### Defined in
 
-[api/entities/Checkpoint.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/api/entities/Checkpoint.ts#L51)
+[api/entities/Checkpoint.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/Checkpoint.ts#L51)
 
 ___
 
@@ -53,7 +53,7 @@ Checkpoint identifier number
 
 #### Defined in
 
-[api/entities/Checkpoint.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/api/entities/Checkpoint.ts#L46)
+[api/entities/Checkpoint.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/Checkpoint.ts#L46)
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/Entity.ts#L46)
 
 ## Methods
 

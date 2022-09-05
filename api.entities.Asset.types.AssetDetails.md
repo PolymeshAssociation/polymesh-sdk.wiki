@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[api/entities/Asset/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/api/entities/Asset/types.ts#L7)
+[api/entities/Asset/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/Asset/types.ts#L7)
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/api/entities/Asset/types.ts#L16)
+[api/entities/Asset/types.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/Asset/types.ts#L16)
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/api/entities/Asset/types.ts#L8)
+[api/entities/Asset/types.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/Asset/types.ts#L8)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/api/entities/Asset/types.ts#L9)
+[api/entities/Asset/types.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/Asset/types.ts#L9)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/api/entities/Asset/types.ts#L10)
+[api/entities/Asset/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/Asset/types.ts#L10)
 
 ___
 
@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/api/entities/Asset/types.ts#L15)
+[api/entities/Asset/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/Asset/types.ts#L15)
 
 ___
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/api/entities/Asset/types.ts#L17)
+[api/entities/Asset/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/Asset/types.ts#L17)
 
 ___
 
@@ -97,4 +97,4 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/adedbc3d/src/api/entities/Asset/types.ts#L11)
+[api/entities/Asset/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/Asset/types.ts#L11)
