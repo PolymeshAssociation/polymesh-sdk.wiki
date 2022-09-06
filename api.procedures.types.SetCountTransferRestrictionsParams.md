@@ -19,7 +19,7 @@ array of Count Transfer Restrictions with their corresponding exemptions (if app
 
 #### Defined in
 
-[api/procedures/types.ts:228](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/procedures/types.ts#L228)
+[api/procedures/types.ts:228](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/procedures/types.ts#L228)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:229](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/procedures/types.ts#L229)
+[api/procedures/types.ts:229](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/procedures/types.ts#L229)

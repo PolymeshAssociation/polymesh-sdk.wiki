@@ -45,7 +45,7 @@ are non accredited, or ensure all holders are of a certain nationality
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/ClaimCount.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/Asset/TransferRestrictions/ClaimCount.ts#L31)
+[api/entities/Asset/TransferRestrictions/ClaimCount.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/ClaimCount.ts#L31)
 
 ___
 
@@ -66,7 +66,7 @@ involving the Asset, disabling unused stats will reduce gas fees for investors
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/ClaimCount.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/Asset/TransferRestrictions/ClaimCount.ts#L74)
+[api/entities/Asset/TransferRestrictions/ClaimCount.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/ClaimCount.ts#L74)
 
 ___
 
@@ -94,7 +94,7 @@ versions of the chain may expose a new extrinsic to avoid this issue
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/ClaimCount.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/Asset/TransferRestrictions/ClaimCount.ts#L66)
+[api/entities/Asset/TransferRestrictions/ClaimCount.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/ClaimCount.ts#L66)
 
 ___
 
@@ -124,7 +124,7 @@ Retrieve all active Claim Count Transfer Restrictions
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/ClaimCount.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/Asset/TransferRestrictions/ClaimCount.ts#L83)
+[api/entities/Asset/TransferRestrictions/ClaimCount.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/ClaimCount.ts#L83)
 
 ___
 
@@ -144,7 +144,7 @@ Removes all Claim Count Transfer Restrictions from this Asset
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/ClaimCount.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/Asset/TransferRestrictions/ClaimCount.ts#L51)
+[api/entities/Asset/TransferRestrictions/ClaimCount.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/ClaimCount.ts#L51)
 
 ___
 
@@ -164,4 +164,4 @@ Sets all Claim Count Transfer Restrictions on this Asset
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/ClaimCount.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/Asset/TransferRestrictions/ClaimCount.ts#L41)
+[api/entities/Asset/TransferRestrictions/ClaimCount.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/ClaimCount.ts#L41)

@@ -49,7 +49,7 @@ Asset affected by this Corporate Action
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/CorporateActionBase/index.ts#L81)
+[api/entities/CorporateActionBase/index.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/CorporateActionBase/index.ts#L81)
 
 ___
 
@@ -65,7 +65,7 @@ date at which the Corporate Action was created
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/CorporateActionBase/index.ts#L86)
+[api/entities/CorporateActionBase/index.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/CorporateActionBase/index.ts#L86)
 
 ___
 
@@ -81,7 +81,7 @@ default percentage (0-100) of tax withholding for this Corporate Action
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/CorporateActionBase/index.ts#L102)
+[api/entities/CorporateActionBase/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/CorporateActionBase/index.ts#L102)
 
 ___
 
@@ -97,7 +97,7 @@ brief text description of the Corporate Action
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/CorporateActionBase/index.ts#L91)
+[api/entities/CorporateActionBase/index.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/CorporateActionBase/index.ts#L91)
 
 ___
 
@@ -113,7 +113,7 @@ internal Corporate Action ID
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/CorporateActionBase/index.ts#L76)
+[api/entities/CorporateActionBase/index.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/CorporateActionBase/index.ts#L76)
 
 ___
 
@@ -130,7 +130,7 @@ Asset Holder Identities related to this Corporate action. If the treatment is `E
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/CorporateActionBase/index.ts#L97)
+[api/entities/CorporateActionBase/index.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/CorporateActionBase/index.ts#L97)
 
 ___
 
@@ -147,7 +147,7 @@ percentage (0-100) of tax withholding per Identity. Any Identity not present
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/CorporateActionBase/index.ts#L108)
+[api/entities/CorporateActionBase/index.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/CorporateActionBase/index.ts#L108)
 
 ___
 
@@ -161,7 +161,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Entity.ts#L46)
 
 ## Methods
 

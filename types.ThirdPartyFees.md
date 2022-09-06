@@ -34,7 +34,7 @@ Account that pays for the transaction
 
 #### Defined in
 
-[types/index.ts:773](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/types/index.ts#L773)
+[types/index.ts:773](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L773)
 
 ___
 
@@ -50,7 +50,7 @@ total amount that will be paid for
 
 #### Defined in
 
-[types/index.ts:777](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/types/index.ts#L777)
+[types/index.ts:777](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L777)
 
 ___
 
@@ -62,7 +62,7 @@ free balance of the third party Account
 
 #### Defined in
 
-[types/index.ts:791](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/types/index.ts#L791)
+[types/index.ts:791](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L791)
 
 ___
 
@@ -74,7 +74,7 @@ fees that will be paid by the third party Account
 
 #### Defined in
 
-[types/index.ts:787](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/types/index.ts#L787)
+[types/index.ts:787](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L787)
 
 ___
 
@@ -88,4 +88,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:769](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/types/index.ts#L769)
+[types/index.ts:769](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L769)

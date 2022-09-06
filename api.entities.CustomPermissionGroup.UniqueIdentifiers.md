@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[api/entities/CustomPermissionGroup.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/CustomPermissionGroup.ts#L22)
+[api/entities/CustomPermissionGroup.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/CustomPermissionGroup.ts#L22)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[api/entities/CustomPermissionGroup.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e7aa866f/src/api/entities/CustomPermissionGroup.ts#L23)
+[api/entities/CustomPermissionGroup.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/CustomPermissionGroup.ts#L23)
