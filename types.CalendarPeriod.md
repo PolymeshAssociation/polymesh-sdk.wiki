@@ -2,7 +2,7 @@
 
 [types](../wiki/types).CalendarPeriod
 
-Represents a period of time measured in a specific unit (i.e. 20 days)
+Represents a period of time measured in a specific unit (e.g. 20 days)
 
 ## Table of contents
 
@@ -19,7 +19,7 @@ Represents a period of time measured in a specific unit (i.e. 20 days)
 
 #### Defined in
 
-[types/index.ts:1414](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L1414)
+[types/index.ts:1391](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1391)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:1413](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L1413)
+[types/index.ts:1390](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1390)

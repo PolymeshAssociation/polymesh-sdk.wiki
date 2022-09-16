@@ -10,6 +10,8 @@ Represents an Account in the Polymesh blockchain. Accounts can hold POLYX, contr
 
   ↳ **`Account`**
 
+  ↳↳ [`MultiSig`](../wiki/api.entities.MultiSig.MultiSig)
+
 ## Table of contents
 
 ### Properties
@@ -24,7 +26,9 @@ Represents an Account in the Polymesh blockchain. Accounts can hold POLYX, contr
 - [checkPermissions](../wiki/api.entities.Account.Account#checkpermissions)
 - [exists](../wiki/api.entities.Account.Account#exists)
 - [getBalance](../wiki/api.entities.Account.Account#getbalance)
+- [getCurrentNonce](../wiki/api.entities.Account.Account#getcurrentnonce)
 - [getIdentity](../wiki/api.entities.Account.Account#getidentity)
+- [getMultiSig](../wiki/api.entities.Account.Account#getmultisig)
 - [getPermissions](../wiki/api.entities.Account.Account#getpermissions)
 - [getSubsidy](../wiki/api.entities.Account.Account#getsubsidy)
 - [getTransactionHistory](../wiki/api.entities.Account.Account#gettransactionhistory)
@@ -46,7 +50,7 @@ Polymesh-specific address of the Account. Serves as an identifier
 
 #### Defined in
 
-[api/entities/Account.ts:261](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Account.ts#L261)
+[api/entities/Account.ts:269](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Account.ts#L269)
 
 ___
 
@@ -56,7 +60,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account.ts:270](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Account.ts#L270)
+[api/entities/Account.ts:278](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Account.ts#L278)
 
 ___
 
@@ -69,7 +73,7 @@ Substrate chains, while the address depends on the chain as well.
 
 #### Defined in
 
-[api/entities/Account.ts:267](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Account.ts#L267)
+[api/entities/Account.ts:275](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Account.ts#L275)
 
 ___
 
@@ -83,7 +87,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -151,6 +155,18 @@ Get the free/locked POLYX balance of the Account
 
 ___
 
+### getCurrentNonce
+
+▸ **getCurrentNonce**(): `Promise`<`BigNumber`\>
+
+Retrieve the current nonce for this Account
+
+#### Returns
+
+`Promise`<`BigNumber`\>
+
+___
+
 ### getIdentity
 
 ▸ **getIdentity**(): `Promise`<``null`` \| [`Identity`](../wiki/api.entities.Identity.Identity)\>
@@ -160,6 +176,18 @@ Retrieve the Identity associated to this Account (null if there is none)
 #### Returns
 
 `Promise`<``null`` \| [`Identity`](../wiki/api.entities.Identity.Identity)\>
+
+___
+
+### getMultiSig
+
+▸ **getMultiSig**(): `Promise`<``null`` \| [`MultiSig`](../wiki/api.entities.MultiSig.MultiSig)\>
+
+Fetch the MultiSig this Account is part of. If this Account is not a signer on any MultiSig, return null
+
+#### Returns
+
+`Promise`<``null`` \| [`MultiSig`](../wiki/api.entities.MultiSig.MultiSig)\>
 
 ___
 

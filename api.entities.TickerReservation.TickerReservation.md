@@ -41,7 +41,7 @@ reserved ticker
 
 #### Defined in
 
-[api/entities/TickerReservation/index.ts:56](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/TickerReservation/index.ts#L56)
+[api/entities/TickerReservation/index.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/TickerReservation/index.ts#L55)
 
 ___
 
@@ -55,13 +55,13 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
 ### createAsset
 
-▸ **createAsset**(`args`, `opts?`): `Promise`<`TransactionQueue`<[`Asset`](../wiki/api.entities.Asset.Asset), [`Asset`](../wiki/api.entities.Asset.Asset), `unknown`[][]\>\>
+▸ **createAsset**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Asset`](../wiki/api.entities.Asset.Asset), [`Asset`](../wiki/api.entities.Asset.Asset)\>\>
 
 Create an Asset using the reserved ticker
 
@@ -84,7 +84,7 @@ Create an Asset using the reserved ticker
 
 #### Returns
 
-`Promise`<`TransactionQueue`<[`Asset`](../wiki/api.entities.Asset.Asset), [`Asset`](../wiki/api.entities.Asset.Asset), `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Asset`](../wiki/api.entities.Asset.Asset), [`Asset`](../wiki/api.entities.Asset.Asset)\>\>
 
 ___
 
@@ -134,7 +134,7 @@ ___
 
 ### extend
 
-▸ **extend**(`opts?`): `Promise`<`TransactionQueue`<[`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation), [`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation), `unknown`[][]\>\>
+▸ **extend**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation), [`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation)\>\>
 
 Extend the Reservation time period of the ticker for 60 days from now
 to later use it in the creation of an Asset.
@@ -157,7 +157,7 @@ to later use it in the creation of an Asset.
 
 #### Returns
 
-`Promise`<`TransactionQueue`<[`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation), [`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation), `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation), [`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation)\>\>
 
 ___
 
@@ -201,7 +201,7 @@ ___
 
 ### transferOwnership
 
-▸ **transferOwnership**(`args`, `opts?`): `Promise`<`TransactionQueue`<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), `unknown`[][]\>\>
+▸ **transferOwnership**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
 
 Transfer ownership of the Ticker Reservation to another Identity. This generates an authorization request that must be accepted
   by the target
@@ -231,7 +231,7 @@ Transfer ownership of the Ticker Reservation to another Identity. This generates
 
 #### Returns
 
-`Promise`<`TransactionQueue`<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
 
 ___
 

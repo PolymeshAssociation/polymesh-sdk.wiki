@@ -18,4 +18,4 @@ schedule (or ID) of the schedule to be removed
 
 #### Defined in
 
-[api/procedures/types.ts:556](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/procedures/types.ts#L556)
+[api/procedures/types.ts:538](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/procedures/types.ts#L538)

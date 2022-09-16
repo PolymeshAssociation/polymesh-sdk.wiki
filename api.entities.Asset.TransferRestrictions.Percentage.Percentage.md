@@ -40,7 +40,7 @@ a single investor can acquire without an exemption
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/Percentage.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/Percentage.ts#L28)
+[api/entities/Asset/TransferRestrictions/Percentage.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Asset/TransferRestrictions/Percentage.ts#L28)
 
 ___
 
@@ -61,7 +61,7 @@ involving the Asset, disabling unused stats will reduce gas fees for investors w
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/Percentage.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/Percentage.ts#L62)
+[api/entities/Asset/TransferRestrictions/Percentage.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Asset/TransferRestrictions/Percentage.ts#L65)
 
 ___
 
@@ -78,7 +78,7 @@ that limit the total ownership of the Assets' supply
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/Percentage.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/Percentage.ts#L54)
+[api/entities/Asset/TransferRestrictions/Percentage.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Asset/TransferRestrictions/Percentage.ts#L57)
 
 ___
 
@@ -108,7 +108,7 @@ Retrieve all active Percentage Transfer Restrictions
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/Percentage.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/Percentage.ts#L71)
+[api/entities/Asset/TransferRestrictions/Percentage.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Asset/TransferRestrictions/Percentage.ts#L74)
 
 ___
 
@@ -128,7 +128,7 @@ Removes all Percentage Transfer Restrictions from this Asset
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/Percentage.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/Percentage.ts#L48)
+[api/entities/Asset/TransferRestrictions/Percentage.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Asset/TransferRestrictions/Percentage.ts#L51)
 
 ___
 
@@ -140,6 +140,11 @@ Sets all Percentage Transfer Restrictions on this Asset
 
 **`Note`**
 
+ this method sets exempted Identities for restrictions as well. If an Identity is currently exempted from a Percentage Transfer Restriction
+but not passed into this call then it will be removed
+
+**`Note`**
+
  the result is the total amount of restrictions after the procedure has run
 
 #### Overrides
@@ -148,4 +153,4 @@ Sets all Percentage Transfer Restrictions on this Asset
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/Percentage.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/Percentage.ts#L38)
+[api/entities/Asset/TransferRestrictions/Percentage.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Asset/TransferRestrictions/Percentage.ts#L41)

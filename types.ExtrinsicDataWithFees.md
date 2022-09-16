@@ -38,7 +38,7 @@ public key of the signer. Unsigned transactions have no signer, in which case th
 
 #### Defined in
 
-[types/index.ts:364](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L364)
+[types/index.ts:346](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L346)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:358](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L358)
+[types/index.ts:340](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L340)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:359](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L359)
+[types/index.ts:341](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L341)
 
 ___
 
@@ -80,7 +80,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:373](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L373)
+[types/index.ts:355](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L355)
 
 ___
 
@@ -94,7 +94,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:360](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L360)
+[types/index.ts:342](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L342)
 
 ___
 
@@ -104,7 +104,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:377](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L377)
+[types/index.ts:359](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L359)
 
 ___
 
@@ -120,7 +120,7 @@ nonce of the transaction. Null for unsigned transactions where address is null
 
 #### Defined in
 
-[types/index.ts:368](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L368)
+[types/index.ts:350](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L350)
 
 ___
 
@@ -134,7 +134,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:370](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L370)
+[types/index.ts:352](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L352)
 
 ___
 
@@ -148,7 +148,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:372](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L372)
+[types/index.ts:354](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L354)
 
 ___
 
@@ -162,7 +162,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:371](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L371)
+[types/index.ts:353](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L353)
 
 ___
 
@@ -176,4 +176,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:369](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L369)
+[types/index.ts:351](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L351)

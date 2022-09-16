@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[api/procedures/types.ts:346](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/procedures/types.ts#L346)
+[api/procedures/types.ts:328](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/procedures/types.ts#L328)
 
 ___
 
@@ -29,4 +29,4 @@ ticker symbol to reserve
 
 #### Defined in
 
-[api/procedures/types.ts:345](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/procedures/types.ts#L345)
+[api/procedures/types.ts:327](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/procedures/types.ts#L327)

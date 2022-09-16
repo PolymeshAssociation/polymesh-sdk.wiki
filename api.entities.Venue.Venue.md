@@ -41,7 +41,7 @@ identifier number of the Venue
 
 #### Defined in
 
-[api/entities/Venue/index.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Venue/index.ts#L62)
+[api/entities/Venue/index.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Venue/index.ts#L61)
 
 ___
 
@@ -55,13 +55,13 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
 ### addInstruction
 
-▸ **addInstruction**(`args`, `opts?`): `Promise`<`TransactionQueue`<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[], [`Instruction`](../wiki/api.entities.Instruction.Instruction), `unknown`[][]\>\>
+▸ **addInstruction**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[], [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
 
 Creates a settlement Instruction in this Venue
 
@@ -84,13 +84,13 @@ Creates a settlement Instruction in this Venue
 
 #### Returns
 
-`Promise`<`TransactionQueue`<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[], [`Instruction`](../wiki/api.entities.Instruction.Instruction), `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[], [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
 
 ___
 
 ### addInstructions
 
-▸ **addInstructions**(`args`, `opts?`): `Promise`<`TransactionQueue`<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[], [`Instruction`](../wiki/api.entities.Instruction.Instruction)[], `unknown`[][]\>\>
+▸ **addInstructions**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[], [`Instruction`](../wiki/api.entities.Instruction.Instruction)[]\>\>
 
 Creates a batch of settlement Instructions in this Venue
 
@@ -113,7 +113,7 @@ Creates a batch of settlement Instructions in this Venue
 
 #### Returns
 
-`Promise`<`TransactionQueue`<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[], [`Instruction`](../wiki/api.entities.Instruction.Instruction)[], `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[], [`Instruction`](../wiki/api.entities.Instruction.Instruction)[]\>\>
 
 ___
 
@@ -197,7 +197,7 @@ ___
 
 ### modify
 
-▸ **modify**(`args`, `opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **modify**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Modify description and type
 
@@ -220,7 +220,7 @@ Modify description and type
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 

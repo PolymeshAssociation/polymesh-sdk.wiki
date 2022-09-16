@@ -25,7 +25,7 @@ see https://github.com/paritytech/substrate/blob/master/primitives/transaction-p
 
 #### Defined in
 
-[types/index.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L63)
+[types/index.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L67)
 
 ___
 
@@ -33,11 +33,11 @@ ___
 
 • **Failed** = ``"Failed"``
 
-the transaction's execution failed due to a revert
+the transaction's execution failed due to a an on-chain validation error, insufficient balance for fees, or other such reasons
 
 #### Defined in
 
-[types/index.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L58)
+[types/index.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L62)
 
 ___
 
@@ -49,7 +49,7 @@ the transaction is prepped to run
 
 #### Defined in
 
-[types/index.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L38)
+[types/index.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L42)
 
 ___
 
@@ -61,7 +61,7 @@ the transaction was rejected by the signer
 
 #### Defined in
 
-[types/index.ts:50](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L50)
+[types/index.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L54)
 
 ___
 
@@ -73,7 +73,7 @@ the transaction is being executed
 
 #### Defined in
 
-[types/index.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L46)
+[types/index.ts:50](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L50)
 
 ___
 
@@ -85,7 +85,7 @@ the transaction was run successfully
 
 #### Defined in
 
-[types/index.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L54)
+[types/index.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L58)
 
 ___
 
@@ -97,4 +97,4 @@ the transaction is waiting for the user's signature
 
 #### Defined in
 
-[types/index.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L42)
+[types/index.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L46)

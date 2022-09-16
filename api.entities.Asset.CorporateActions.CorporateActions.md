@@ -33,7 +33,7 @@ Handles all Asset Corporate Actions related functionality
 
 #### Defined in
 
-[api/entities/Asset/CorporateActions/index.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/CorporateActions/index.ts#L38)
+[api/entities/Asset/CorporateActions/index.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Asset/CorporateActions/index.ts#L37)
 
 ## Methods
 
@@ -69,7 +69,7 @@ ___
 
 ### remove
 
-▸ **remove**(`args`, `opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **remove**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Remove a Corporate Action
 
@@ -87,13 +87,13 @@ Remove a Corporate Action
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
 ### removeAgent
 
-▸ **removeAgent**(`opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **removeAgent**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Remove the Corporate Actions Agent of the Asset
 
@@ -118,13 +118,13 @@ Remove the Corporate Actions Agent of the Asset
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
 ### setAgent
 
-▸ **setAgent**(`args`, `opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **setAgent**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Assign a new Corporate Actions Agent for the Asset
 
@@ -152,13 +152,13 @@ Assign a new Corporate Actions Agent for the Asset
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
 ### setDefaultConfig
 
-▸ **setDefaultConfig**(`args`, `opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **setDefaultConfig**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Assign default config values(targets, global tax withholding percentage and per-Identity tax withholding percentages)
 
@@ -182,4 +182,4 @@ Assign default config values(targets, global tax withholding percentage and per-
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>

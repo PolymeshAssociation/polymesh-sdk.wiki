@@ -26,7 +26,7 @@ Handles all Claims related functionality
 
 ### addClaims
 
-▸ **addClaims**(`args`, `opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **addClaims**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Add claims to Identities
 
@@ -49,13 +49,13 @@ Add claims to Identities
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
 ### addInvestorUniquenessClaim
 
-▸ **addInvestorUniquenessClaim**(`args`, `opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **addInvestorUniquenessClaim**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Add an Investor Uniqueness Claim to the signing Identity
 
@@ -73,13 +73,13 @@ Add an Investor Uniqueness Claim to the signing Identity
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
 ### editClaims
 
-▸ **editClaims**(`args`, `opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **editClaims**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Edit claims associated to Identities (only the expiry date can be modified)
 
@@ -102,7 +102,7 @@ Edit claims associated to Identities (only the expiry date can be modified)
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
@@ -358,7 +358,7 @@ ___
 
 ### revokeClaims
 
-▸ **revokeClaims**(`args`, `opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **revokeClaims**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Revoke claims from Identities
 
@@ -381,4 +381,4 @@ Revoke claims from Identities
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>

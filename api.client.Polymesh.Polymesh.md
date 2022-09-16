@@ -23,6 +23,7 @@ Main entry point of the Polymesh SDK
 
 ### Methods
 
+- [createTransactionBatch](../wiki/api.client.Polymesh.Polymesh#createtransactionbatch)
 - [disconnect](../wiki/api.client.Polymesh.Polymesh#disconnect)
 - [getSigningIdentity](../wiki/api.client.Polymesh.Polymesh#getsigningidentity)
 - [onConnectionError](../wiki/api.client.Polymesh.Polymesh#onconnectionerror)
@@ -41,7 +42,7 @@ A set of methods for managing a Polymesh Identity's Accounts and their permissio
 
 #### Defined in
 
-[api/client/Polymesh.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/client/Polymesh.ts#L91)
+[api/client/Polymesh.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/client/Polymesh.ts#L97)
 
 ___
 
@@ -53,7 +54,7 @@ A set of methods for interacting with Assets
 
 #### Defined in
 
-[api/client/Polymesh.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/client/Polymesh.ts#L99)
+[api/client/Polymesh.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/client/Polymesh.ts#L105)
 
 ___
 
@@ -65,7 +66,7 @@ A set of methods to deal with Claims
 
 #### Defined in
 
-[api/client/Polymesh.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/client/Polymesh.ts#L79)
+[api/client/Polymesh.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/client/Polymesh.ts#L85)
 
 ___
 
@@ -77,7 +78,7 @@ A set of methods for interacting with Polymesh Identities.
 
 #### Defined in
 
-[api/client/Polymesh.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/client/Polymesh.ts#L95)
+[api/client/Polymesh.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/client/Polymesh.ts#L101)
 
 ___
 
@@ -89,7 +90,7 @@ A set of methods to interact with the Polymesh network. This includes transferri
 
 #### Defined in
 
-[api/client/Polymesh.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/client/Polymesh.ts#L83)
+[api/client/Polymesh.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/client/Polymesh.ts#L89)
 
 ___
 
@@ -101,7 +102,7 @@ A set of methods for exchanging Assets
 
 #### Defined in
 
-[api/client/Polymesh.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/client/Polymesh.ts#L87)
+[api/client/Polymesh.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/client/Polymesh.ts#L93)
 
 ## Accessors
 
@@ -141,6 +142,76 @@ signing address (to manually submit transactions with the polkadot API)
 
 ## Methods
 
+### createTransactionBatch
+
+▸ **createTransactionBatch**<`ReturnValues`\>(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`ReturnValues`, `ReturnValues`\>\>
+
+Create a batch transaction from a list of separate transactions. The list can contain batch transactions as well.
+  The result of running this transaction will be an array of the results of each transaction in the list, in the same order.
+  Transactions with no return value will produce `undefined` in the resulting array
+
+**`Example`**
+
+ Batching 3 ticker reservation transactions
+
+```typescript
+const tx1 = await sdk.assets.reserveTicker({ ticker: 'FOO' });
+const tx2 = await sdk.assets.reserveTicker({ ticker: 'BAR' });
+const tx3 = await sdk.assets.reserveTicker({ ticker: 'BAZ' });
+
+const batch = sdk.createTransactionBatch({ transactions: [tx1, tx2, tx3] as const });
+
+const [res1, res2, res3] = await batch.run();
+```
+
+**`Example`**
+
+ Specifying the signer account for the whole batch
+
+```typescript
+const batch = sdk.createTransactionBatch({ transactions: [tx1, tx2, tx3] as const }, { signingAccount: 'someAddress' });
+
+const [res1, res2, res3] = await batch.run();
+```
+
+**`Note`**
+
+ it is mandatory to use the `as const` type assertion when passing in the transaction array to the method in order to get the correct types
+  for the results of running the batch
+
+**`Note`**
+
+ if a signing Account is not specified, the default one will be used (the one returned by `sdk.accountManagement.getSigningAccount()`)
+
+**`Note`**
+
+ all fees in the resulting batch must be paid by the calling Account, regardless of any exceptions that would normally be made for
+  the individual transactions (such as subsidies or accepting invitations to join an Identity)
+
+**`Note`**
+
+ this method is of type [CreateTransactionBatchProcedureMethod](../wiki/types.CreateTransactionBatchProcedureMethod), which means you can call [createTransactionBatch.checkAuthorization](../wiki/types.CreateTransactionBatchProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `ReturnValues` | extends readonly `unknown`[] |
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `args` | [`CreateTransactionBatchParams`](../wiki/api.procedures.types.CreateTransactionBatchParams)<`ReturnValues`\> |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+
+#### Returns
+
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`ReturnValues`, `ReturnValues`\>\>
+
+___
+
 ### disconnect
 
 ▸ **disconnect**(): `Promise`<`void`\>
@@ -177,7 +248,7 @@ ___
 
 ### onConnectionError
 
-▸ **onConnectionError**(`callback`): () => `void`
+▸ **onConnectionError**(`callback`): [`UnsubCallback`](../wiki/types#unsubcallback)
 
 Handle connection errors
 
@@ -189,17 +260,7 @@ Handle connection errors
 
 #### Returns
 
-`fn`
-
-an unsubscribe callback
-
-▸ (): `void`
-
-Handle connection errors
-
-##### Returns
-
-`void`
+[`UnsubCallback`](../wiki/types#unsubcallback)
 
 an unsubscribe callback
 
@@ -207,7 +268,7 @@ ___
 
 ### onDisconnect
 
-▸ **onDisconnect**(`callback`): () => `void`
+▸ **onDisconnect**(`callback`): [`UnsubCallback`](../wiki/types#unsubcallback)
 
 Handle disconnection
 
@@ -219,17 +280,7 @@ Handle disconnection
 
 #### Returns
 
-`fn`
-
-an unsubscribe callback
-
-▸ (): `void`
-
-Handle disconnection
-
-##### Returns
-
-`void`
+[`UnsubCallback`](../wiki/types#unsubcallback)
 
 an unsubscribe callback
 

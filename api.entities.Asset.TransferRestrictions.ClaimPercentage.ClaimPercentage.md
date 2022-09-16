@@ -41,7 +41,7 @@ at least 50% of the supply.
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/ClaimPercentage.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/ClaimPercentage.ts#L31)
+[api/entities/Asset/TransferRestrictions/ClaimPercentage.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Asset/TransferRestrictions/ClaimPercentage.ts#L31)
 
 ___
 
@@ -62,7 +62,7 @@ involving the Asset, disabling unused stats will reduce gas fees for investors
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/ClaimPercentage.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/ClaimPercentage.ts#L65)
+[api/entities/Asset/TransferRestrictions/ClaimPercentage.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Asset/TransferRestrictions/ClaimPercentage.ts#L68)
 
 ___
 
@@ -79,7 +79,7 @@ that limit the total ownership the Asset's supply
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/ClaimPercentage.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/ClaimPercentage.ts#L57)
+[api/entities/Asset/TransferRestrictions/ClaimPercentage.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Asset/TransferRestrictions/ClaimPercentage.ts#L60)
 
 ___
 
@@ -109,7 +109,7 @@ Retrieve all active Claim Percentage Transfer Restrictions
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/ClaimPercentage.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/ClaimPercentage.ts#L74)
+[api/entities/Asset/TransferRestrictions/ClaimPercentage.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Asset/TransferRestrictions/ClaimPercentage.ts#L77)
 
 ___
 
@@ -129,7 +129,7 @@ Removes all Claim Percentage Transfer Restrictions from this Asset
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/ClaimPercentage.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/ClaimPercentage.ts#L51)
+[api/entities/Asset/TransferRestrictions/ClaimPercentage.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Asset/TransferRestrictions/ClaimPercentage.ts#L54)
 
 ___
 
@@ -141,6 +141,11 @@ Sets all Claim Percentage Transfer Restrictions on this Asset
 
 **`Note`**
 
+ this method sets exempted Identities for restrictions as well. If an Identity is currently exempted from a Claim Percentage Transfer Restriction
+but not passed into this call then it will be removed
+
+**`Note`**
+
  the result is the total amount of restrictions after the procedure has run
 
 #### Overrides
@@ -149,4 +154,4 @@ Sets all Claim Percentage Transfer Restrictions on this Asset
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/ClaimPercentage.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/ClaimPercentage.ts#L41)
+[api/entities/Asset/TransferRestrictions/ClaimPercentage.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Asset/TransferRestrictions/ClaimPercentage.ts#L44)

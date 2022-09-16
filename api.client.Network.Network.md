@@ -141,7 +141,7 @@ ___
 
 ▸ **getLatestBlock**(): `Promise`<`BigNumber`\>
 
-Retrieve the number of the latest block in the chain
+Retrieve the number of the latest finalized block in the chain
 
 #### Returns
 
@@ -172,7 +172,7 @@ Retrieve the protocol fees associated with running specific transactions
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `args` | `Object` | - |
-| `args.tags` | [`TxTag`](../wiki/generated.types#txtag)[] | list of transaction tags (i.e. [TxTags.asset.CreateAsset, TxTags.asset.RegisterTicker] or ["asset.createAsset", "asset.registerTicker"]) |
+| `args.tags` | [`TxTag`](../wiki/generated.types#txtag)[] | list of transaction tags (e.g. [TxTags.asset.CreateAsset, TxTags.asset.RegisterTicker] or ["asset.createAsset", "asset.registerTicker"]) |
 
 #### Returns
 
@@ -282,7 +282,7 @@ ___
 
 ▸ **getVersion**(): `Promise`<`string`\>
 
-Fetch the current network version (i.e. 3.1.0)
+Fetch the current network version (e.g. 3.1.0)
 
 #### Returns
 
@@ -292,7 +292,7 @@ ___
 
 ### transferPolyx
 
-▸ **transferPolyx**(`args`, `opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **transferPolyx**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Transfer an amount of POLYX to a specified Account
 
@@ -310,4 +310,4 @@ Transfer an amount of POLYX to a specified Account
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>

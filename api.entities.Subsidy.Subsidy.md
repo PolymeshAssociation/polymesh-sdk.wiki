@@ -41,7 +41,7 @@ Account whose transactions are being paid for
 
 #### Defined in
 
-[api/entities/Subsidy/index.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Subsidy/index.ts#L55)
+[api/entities/Subsidy/index.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Subsidy/index.ts#L54)
 
 ___
 
@@ -53,7 +53,7 @@ Account that is paying for the transactions
 
 #### Defined in
 
-[api/entities/Subsidy/index.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Subsidy/index.ts#L59)
+[api/entities/Subsidy/index.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Subsidy/index.ts#L58)
 
 ___
 
@@ -67,13 +67,13 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
 ### decreaseAllowance
 
-▸ **decreaseAllowance**(`args`, `opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **decreaseAllowance**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Decrease allowance for this Subsidy relationship
 
@@ -99,7 +99,7 @@ Decrease allowance for this Subsidy relationship
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
@@ -137,7 +137,7 @@ ___
 
 ### increaseAllowance
 
-▸ **increaseAllowance**(`args`, `opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **increaseAllowance**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Increase allowance for this Subsidy relationship
 
@@ -159,7 +159,7 @@ Increase allowance for this Subsidy relationship
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
@@ -187,7 +187,7 @@ ___
 
 ### quit
 
-▸ **quit**(`opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **quit**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Terminate this Subsidy relationship. The beneficiary Account will be forced to pay for their own transactions
 
@@ -208,13 +208,13 @@ Terminate this Subsidy relationship. The beneficiary Account will be forced to p
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
 ### setAllowance
 
-▸ **setAllowance**(`args`, `opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **setAllowance**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Set allowance for this Subsidy relationship
 
@@ -240,7 +240,7 @@ Set allowance for this Subsidy relationship
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 

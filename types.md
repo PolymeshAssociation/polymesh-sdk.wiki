@@ -58,6 +58,8 @@
 - [CreateAssetWithTickerParams](../wiki/types#createassetwithtickerparams)
 - [CreateCheckpointScheduleParams](../wiki/types#createcheckpointscheduleparams)
 - [CreateGroupParams](../wiki/types#creategroupparams)
+- [CreateMultiSigParams](../wiki/types#createmultisigparams)
+- [CreateTransactionBatchParams](../wiki/types#createtransactionbatchparams)
 - [CreateVenueParams](../wiki/types#createvenueparams)
 - [DecreaseAllowanceParams](../wiki/types#decreaseallowanceparams)
 - [DistributionParticipant](../wiki/types#distributionparticipant)
@@ -98,12 +100,15 @@
 - [ModifyComplianceRequirementParams](../wiki/types#modifycompliancerequirementparams)
 - [ModifyCorporateActionsAgentParams](../wiki/types#modifycorporateactionsagentparams)
 - [ModifyInstructionAffirmationParams](../wiki/types#modifyinstructionaffirmationparams)
+- [ModifyMultiSigParams](../wiki/types#modifymultisigparams)
 - [ModifyOfferingTimesParams](../wiki/types#modifyofferingtimesparams)
 - [ModifyPrimaryIssuanceAgentParams](../wiki/types#modifyprimaryissuanceagentparams)
 - [ModifySignerPermissionsParams](../wiki/types#modifysignerpermissionsparams)
 - [ModifyVenueParams](../wiki/types#modifyvenueparams)
 - [ModuleName](../wiki/types#modulename)
 - [MoveFundsParams](../wiki/types#movefundsparams)
+- [MultiSigDetails](../wiki/types#multisigdetails)
+- [MultiSigProposalDetails](../wiki/types#multisigproposaldetails)
 - [MultiSigTx](../wiki/types#multisigtx)
 - [OfferingBalanceStatus](../wiki/types#offeringbalancestatus)
 - [OfferingDetails](../wiki/types#offeringdetails)
@@ -116,9 +121,13 @@
 - [PipsTx](../wiki/types#pipstx)
 - [PolymeshCommitteeTx](../wiki/types#polymeshcommitteetx)
 - [PolymeshContractsTx](../wiki/types#polymeshcontractstx)
+- [PolymeshError](../wiki/types#polymesherror)
+- [PolymeshTransaction](../wiki/types#polymeshtransaction)
+- [PolymeshTransactionBatch](../wiki/types#polymeshtransactionbatch)
 - [PortfolioBalance](../wiki/types#portfoliobalance)
 - [PortfolioTx](../wiki/types#portfoliotx)
 - [PreimageTx](../wiki/types#preimagetx)
+- [ProposalStatus](../wiki/types#proposalstatus)
 - [ProtocolFeeTx](../wiki/types#protocolfeetx)
 - [RedeemTokensParams](../wiki/types#redeemtokensparams)
 - [RegisterIdentityParams](../wiki/types#registeridentityparams)
@@ -156,7 +165,6 @@
 - [SettlementLeg](../wiki/types#settlementleg)
 - [SettlementTx](../wiki/types#settlementtx)
 - [StakingTx](../wiki/types#stakingtx)
-- [StatType](../wiki/types#stattype)
 - [StatisticsTx](../wiki/types#statisticstx)
 - [StoTx](../wiki/types#stotx)
 - [SubsidizeAccountParams](../wiki/types#subsidizeaccountparams)
@@ -213,7 +221,6 @@
 - [SignerType](../wiki/types.SignerType)
 - [TransactionArgumentType](../wiki/types.TransactionArgumentType)
 - [TransactionOrderFields](../wiki/types.TransactionOrderFields)
-- [TransactionQueueStatus](../wiki/types.TransactionQueueStatus)
 - [TransactionStatus](../wiki/types.TransactionStatus)
 - [TransferError](../wiki/types.TransferError)
 - [TransferRestrictionType](../wiki/types.TransferRestrictionType)
@@ -251,6 +258,7 @@
 - [ConditionBase](../wiki/types.ConditionBase)
 - [ConditionCompliance](../wiki/types.ConditionCompliance)
 - [CountTransferRestriction](../wiki/types.CountTransferRestriction)
+- [CreateTransactionBatchProcedureMethod](../wiki/types.CreateTransactionBatchProcedureMethod)
 - [DistributionPayment](../wiki/types.DistributionPayment)
 - [DistributionWithDetails](../wiki/types.DistributionWithDetails)
 - [EventIdentifier](../wiki/types.EventIdentifier)
@@ -259,7 +267,6 @@
 - [ExtrinsicData](../wiki/types.ExtrinsicData)
 - [ExtrinsicDataWithFees](../wiki/types.ExtrinsicDataWithFees)
 - [Fees](../wiki/types.Fees)
-- [FeesBreakdown](../wiki/types.FeesBreakdown)
 - [GroupedInstructions](../wiki/types.GroupedInstructions)
 - [HistoricAgentOperation](../wiki/types.HistoricAgentOperation)
 - [IdentityCondition](../wiki/types.IdentityCondition)
@@ -277,7 +284,7 @@
 - [NoTypeClaim](../wiki/types.NoTypeClaim)
 - [OfferingWithDetails](../wiki/types.OfferingWithDetails)
 - [PaginationOptions](../wiki/types.PaginationOptions)
-- [PayingAccount](../wiki/types.PayingAccount)
+- [PayingAccountFees](../wiki/types.PayingAccountFees)
 - [PercentageTransferRestriction](../wiki/types.PercentageTransferRestriction)
 - [PermissionGroups](../wiki/types.PermissionGroups)
 - [PermissionedAccount](../wiki/types.PermissionedAccount)
@@ -306,10 +313,10 @@
 - [StatAffiliateClaimInput](../wiki/types.StatAffiliateClaimInput)
 - [StatClaimIssuer](../wiki/types.StatClaimIssuer)
 - [StatJurisdictionClaimInput](../wiki/types.StatJurisdictionClaimInput)
-- [ThirdPartyFees](../wiki/types.ThirdPartyFees)
 - [TickerOwnerRole](../wiki/types.TickerOwnerRole)
 - [TransactionPermissions](../wiki/types.TransactionPermissions)
 - [TrustedClaimIssuer](../wiki/types.TrustedClaimIssuer)
+- [TxData](../wiki/types.TxData)
 - [VenueOwnerRole](../wiki/types.VenueOwnerRole)
 
 ### Type Aliases
@@ -322,6 +329,7 @@
 - [ClaimCountStatInput](../wiki/types#claimcountstatinput)
 - [Condition](../wiki/types#condition)
 - [GenericAuthorizationData](../wiki/types#genericauthorizationdata)
+- [GenericPolymeshTransaction](../wiki/types#genericpolymeshtransaction)
 - [GroupPermissions](../wiki/types#grouppermissions)
 - [InputCondition](../wiki/types#inputcondition)
 - [InputConditionBase](../wiki/types#inputconditionbase)
@@ -332,7 +340,9 @@
 - [InputStatType](../wiki/types#inputstattype)
 - [InputTrustedClaimIssuer](../wiki/types#inputtrustedclaimissuer)
 - [JoinIdentityAuthorizationData](../wiki/types#joinidentityauthorizationdata)
+- [MapTxData](../wiki/types#maptxdata)
 - [NextKey](../wiki/types#nextkey)
+- [PayingAccount](../wiki/types#payingaccount)
 - [PermissionsLike](../wiki/types#permissionslike)
 - [PortfolioCustodyAuthorizationData](../wiki/types#portfoliocustodyauthorizationdata)
 - [PortfolioLike](../wiki/types#portfoliolike)
@@ -345,6 +355,7 @@
 - [StatClaimType](../wiki/types#statclaimtype)
 - [SubCallback](../wiki/types#subcallback)
 - [TransactionArgument](../wiki/types#transactionargument)
+- [TransactionArray](../wiki/types#transactionarray)
 - [TransactionOrderByInput](../wiki/types#transactionorderbyinput)
 - [TransferRestriction](../wiki/types#transferrestriction)
 - [UnscopedClaim](../wiki/types#unscopedclaim)
@@ -676,6 +687,18 @@ Re-exports [CreateGroupParams](../wiki/api.procedures.types.CreateGroupParams)
 
 ___
 
+### CreateMultiSigParams
+
+Re-exports [CreateMultiSigParams](../wiki/api.procedures.types.CreateMultiSigParams)
+
+___
+
+### CreateTransactionBatchParams
+
+Re-exports [CreateTransactionBatchParams](../wiki/api.procedures.types.CreateTransactionBatchParams)
+
+___
+
 ### CreateVenueParams
 
 Re-exports [CreateVenueParams](../wiki/api.procedures.types.CreateVenueParams)
@@ -916,6 +939,12 @@ Re-exports [ModifyInstructionAffirmationParams](../wiki/api.procedures.types.Mod
 
 ___
 
+### ModifyMultiSigParams
+
+Re-exports [ModifyMultiSigParams](../wiki/api.procedures.types.ModifyMultiSigParams)
+
+___
+
 ### ModifyOfferingTimesParams
 
 Re-exports [ModifyOfferingTimesParams](../wiki/api.procedures.types#modifyofferingtimesparams)
@@ -949,6 +978,18 @@ ___
 ### MoveFundsParams
 
 Re-exports [MoveFundsParams](../wiki/api.procedures.types.MoveFundsParams)
+
+___
+
+### MultiSigDetails
+
+Re-exports [MultiSigDetails](../wiki/api.entities.MultiSig.types.MultiSigDetails)
+
+___
+
+### MultiSigProposalDetails
+
+Re-exports [MultiSigProposalDetails](../wiki/api.entities.MultiSigProposal.types.MultiSigProposalDetails)
 
 ___
 
@@ -1024,6 +1065,24 @@ Re-exports [PolymeshContractsTx](../wiki/generated.types.PolymeshContractsTx)
 
 ___
 
+### PolymeshError
+
+Re-exports [PolymeshError](../wiki/base.types#polymesherror)
+
+___
+
+### PolymeshTransaction
+
+Re-exports [PolymeshTransaction](../wiki/base.types#polymeshtransaction)
+
+___
+
+### PolymeshTransactionBatch
+
+Re-exports [PolymeshTransactionBatch](../wiki/base.types#polymeshtransactionbatch)
+
+___
+
 ### PortfolioBalance
 
 Re-exports [PortfolioBalance](../wiki/api.entities.Portfolio.types.PortfolioBalance)
@@ -1039,6 +1098,12 @@ ___
 ### PreimageTx
 
 Re-exports [PreimageTx](../wiki/generated.types.PreimageTx)
+
+___
+
+### ProposalStatus
+
+Re-exports [ProposalStatus](../wiki/api.entities.MultiSigProposal.types.ProposalStatus)
 
 ___
 
@@ -1264,12 +1329,6 @@ Re-exports [StakingTx](../wiki/generated.types.StakingTx)
 
 ___
 
-### StatType
-
-Re-exports [StatType](../wiki/api.procedures.types.StatType)
-
-___
-
 ### StatisticsTx
 
 Re-exports [StatisticsTx](../wiki/generated.types.StatisticsTx)
@@ -1468,7 +1527,7 @@ Re-exports [WaivePermissionsParams](../wiki/api.procedures.types.WaivePermission
 
 #### Defined in
 
-[types/index.ts:717](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L717)
+[types/index.ts:699](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L699)
 
 ___
 
@@ -1485,7 +1544,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1097](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L1097)
+[types/index.ts:1074](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1074)
 
 ___
 
@@ -1497,7 +1556,7 @@ Authorization request data corresponding to type
 
 #### Defined in
 
-[types/index.ts:1117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L1117)
+[types/index.ts:1094](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1094)
 
 ___
 
@@ -1514,7 +1573,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1092](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L1092)
+[types/index.ts:1069](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1069)
 
 ___
 
@@ -1524,7 +1583,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:311](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L311)
+[types/index.ts:293](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L293)
 
 ___
 
@@ -1534,7 +1593,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1382](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L1382)
+[types/index.ts:1359](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1359)
 
 ___
 
@@ -1544,7 +1603,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:455](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L455)
+[types/index.ts:437](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L437)
 
 ___
 
@@ -1561,7 +1620,24 @@ ___
 
 #### Defined in
 
-[types/index.ts:1102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L1102)
+[types/index.ts:1079](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1079)
+
+___
+
+### GenericPolymeshTransaction
+
+Ƭ **GenericPolymeshTransaction**<`ProcedureReturnValue`, `ReturnValue`\>: [`PolymeshTransaction`](../wiki/base.PolymeshTransaction.PolymeshTransaction)<`ProcedureReturnValue`, `ReturnValue`\> \| [`PolymeshTransactionBatch`](../wiki/base.PolymeshTransactionBatch.PolymeshTransactionBatch)<`ProcedureReturnValue`, `ReturnValue`\>
+
+#### Type parameters
+
+| Name |
+| :------ |
+| `ProcedureReturnValue` |
+| `ReturnValue` |
+
+#### Defined in
+
+[types/index.ts:1535](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1535)
 
 ___
 
@@ -1573,7 +1649,7 @@ Asset permissions shared by agents in a group
 
 #### Defined in
 
-[types/index.ts:980](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L980)
+[types/index.ts:957](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L957)
 
 ___
 
@@ -1583,7 +1659,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:463](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L463)
+[types/index.ts:445](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L445)
 
 ___
 
@@ -1593,7 +1669,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:426](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L426)
+[types/index.ts:408](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L408)
 
 ___
 
@@ -1605,7 +1681,7 @@ Targets of a corporate action in a flexible structure for input purposes
 
 #### Defined in
 
-[types/index.ts:1521](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L1521)
+[types/index.ts:1518](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1518)
 
 ___
 
@@ -1617,7 +1693,7 @@ Per-Identity tax withholdings of a corporate action in a flexible structure for 
 
 #### Defined in
 
-[types/index.ts:1531](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L1531)
+[types/index.ts:1528](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1528)
 
 ___
 
@@ -1627,7 +1703,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:489](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L489)
+[types/index.ts:471](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L471)
 
 ___
 
@@ -1637,17 +1713,17 @@ ___
 
 #### Defined in
 
-[types/index.ts:338](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L338)
+[types/index.ts:320](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L320)
 
 ___
 
 ### InputStatType
 
-Ƭ **InputStatType**: { `type`: [`Count`](../wiki/api.procedures.types.StatType#count) \| [`Percentage`](../wiki/api.procedures.types.StatType#percentage)  } \| { `claimIssuer`: [`StatClaimIssuer`](../wiki/types.StatClaimIssuer) ; `type`: [`ScopedCount`](../wiki/api.procedures.types.StatType#scopedcount) \| [`ScopedPercentage`](../wiki/api.procedures.types.StatType#scopedpercentage)  }
+Ƭ **InputStatType**: { `type`: `StatType.Count` \| `StatType.Balance`  } \| { `claimIssuer`: [`StatClaimIssuer`](../wiki/types.StatClaimIssuer) ; `type`: `StatType.ScopedCount` \| `StatType.ScopedBalance`  }
 
 #### Defined in
 
-[types/index.ts:343](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L343)
+[types/index.ts:325](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L325)
 
 ___
 
@@ -1657,7 +1733,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:402](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L402)
+[types/index.ts:384](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L384)
 
 ___
 
@@ -1674,7 +1750,25 @@ ___
 
 #### Defined in
 
-[types/index.ts:1082](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L1082)
+[types/index.ts:1059](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1059)
+
+___
+
+### MapTxData
+
+Ƭ **MapTxData**<`ArgsArray`\>: { [K in keyof ArgsArray]: ArgsArray[K] extends unknown[] ? TxData<ArgsArray[K]\> : never }
+
+Apply the [TxData](../wiki/types.TxData) type to all args in an array
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `ArgsArray` | extends `unknown`[][] |
+
+#### Defined in
+
+[types/index.ts:1562](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1562)
 
 ___
 
@@ -1684,7 +1778,19 @@ ___
 
 #### Defined in
 
-[types/index.ts:724](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L724)
+[types/index.ts:706](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L706)
+
+___
+
+### PayingAccount
+
+Ƭ **PayingAccount**: { `account`: [`Account`](../wiki/api.entities.Account.Account) ; `allowance`: `BigNumber` ; `type`: [`Subsidy`](../wiki/types.PayingAccountType#subsidy)  } \| { `account`: [`Account`](../wiki/api.entities.Account.Account) ; `type`: [`Caller`](../wiki/types.PayingAccountType#caller) \| [`Other`](../wiki/types.PayingAccountType#other)  }
+
+Data representing the Account responsible for paying fees for a transaction
+
+#### Defined in
+
+[types/index.ts:757](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L757)
 
 ___
 
@@ -1702,7 +1808,7 @@ Permissions to grant to a Signer over an Identity
 
 #### Defined in
 
-[types/index.ts:1215](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L1215)
+[types/index.ts:1192](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1192)
 
 ___
 
@@ -1719,7 +1825,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1087](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L1087)
+[types/index.ts:1064](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1064)
 
 ___
 
@@ -1729,7 +1835,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1201](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L1201)
+[types/index.ts:1178](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1178)
 
 ___
 
@@ -1741,7 +1847,7 @@ URI|mnemonic|hex representation of a private key
 
 #### Defined in
 
-[types/index.ts:1507](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L1507)
+[types/index.ts:1504](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1504)
 
 ___
 
@@ -1751,7 +1857,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L129)
+[types/index.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L111)
 
 ___
 
@@ -1767,7 +1873,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1073](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L1073)
+[types/index.ts:1050](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1050)
 
 ___
 
@@ -1784,7 +1890,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1077](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L1077)
+[types/index.ts:1054](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1054)
 
 ___
 
@@ -1794,7 +1900,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:298](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L298)
+[types/index.ts:280](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L280)
 
 ___
 
@@ -1804,7 +1910,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1183](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L1183)
+[types/index.ts:1160](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1160)
 
 ___
 
@@ -1814,7 +1920,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:321](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L321)
+[types/index.ts:303](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L303)
 
 ___
 
@@ -1844,7 +1950,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:686](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L686)
+[types/index.ts:668](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L668)
 
 ___
 
@@ -1854,7 +1960,23 @@ ___
 
 #### Defined in
 
-[types/index.ts:1172](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L1172)
+[types/index.ts:1149](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1149)
+
+___
+
+### TransactionArray
+
+Ƭ **TransactionArray**<`ReturnValues`\>: { [K in keyof ReturnValues]: GenericPolymeshTransaction<any, ReturnValues[K]\> }
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `ReturnValues` | extends readonly [...unknown[]] |
+
+#### Defined in
+
+[types/index.ts:1539](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1539)
 
 ___
 
@@ -1871,7 +1993,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:1713](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/middleware/types.ts#L1713)
+[middleware/types.ts:1753](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/middleware/types.ts#L1753)
 
 ___
 
@@ -1881,7 +2003,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1344](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L1344)
+[types/index.ts:1321](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L1321)
 
 ___
 
@@ -1891,7 +2013,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:309](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L309)
+[types/index.ts:291](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L291)
 
 ___
 
@@ -1909,4 +2031,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:688](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L688)
+[types/index.ts:670](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L670)

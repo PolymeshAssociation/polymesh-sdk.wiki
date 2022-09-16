@@ -31,6 +31,8 @@ Represents an object or resource in the Polymesh Ecosystem with its own set of p
 
   ↳ [`Instruction`](../wiki/api.entities.Instruction.Instruction)
 
+  ↳ [`MultiSigProposal`](../wiki/api.entities.MultiSigProposal.MultiSigProposal)
+
   ↳ [`Offering`](../wiki/api.entities.Offering.Offering)
 
   ↳ [`PermissionGroup`](../wiki/api.entities.PermissionGroup.PermissionGroup)
@@ -66,7 +68,7 @@ Represents an object or resource in the Polymesh Ecosystem with its own set of p
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Entity.ts#L46)
 
 ## Methods
 

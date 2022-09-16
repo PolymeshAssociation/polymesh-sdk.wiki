@@ -65,7 +65,7 @@ Asset affected by this Corporate Action
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/CorporateActionBase/index.ts#L81)
+[api/entities/CorporateActionBase/index.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/CorporateActionBase/index.ts#L80)
 
 ___
 
@@ -77,7 +77,7 @@ ticker of the currency in which dividends are being distributed
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/DividendDistribution/index.ts#L109)
+[api/entities/DividendDistribution/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/DividendDistribution/index.ts#L109)
 
 ___
 
@@ -93,7 +93,7 @@ date at which the Corporate Action was created
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/CorporateActionBase/index.ts#L86)
+[api/entities/CorporateActionBase/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/CorporateActionBase/index.ts#L85)
 
 ___
 
@@ -109,7 +109,7 @@ default percentage (0-100) of tax withholding for this Corporate Action
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/CorporateActionBase/index.ts#L102)
+[api/entities/CorporateActionBase/index.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/CorporateActionBase/index.ts#L101)
 
 ___
 
@@ -125,7 +125,7 @@ brief text description of the Corporate Action
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/CorporateActionBase/index.ts#L91)
+[api/entities/CorporateActionBase/index.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/CorporateActionBase/index.ts#L90)
 
 ___
 
@@ -137,7 +137,7 @@ date after which dividends can no longer be paid/reclaimed. A null value means t
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:125](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/DividendDistribution/index.ts#L125)
+[api/entities/DividendDistribution/index.ts:125](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/DividendDistribution/index.ts#L125)
 
 ___
 
@@ -153,7 +153,7 @@ internal Corporate Action ID
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/CorporateActionBase/index.ts#L76)
+[api/entities/CorporateActionBase/index.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/CorporateActionBase/index.ts#L75)
 
 ___
 
@@ -166,7 +166,7 @@ maximum amount of `currency` to be distributed. Distributions are "first come, f
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:120](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/DividendDistribution/index.ts#L120)
+[api/entities/DividendDistribution/index.ts:120](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/DividendDistribution/index.ts#L120)
 
 ___
 
@@ -178,7 +178,7 @@ Portfolio from which the dividends will be distributed
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/DividendDistribution/index.ts#L104)
+[api/entities/DividendDistribution/index.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/DividendDistribution/index.ts#L104)
 
 ___
 
@@ -190,7 +190,7 @@ date starting from which dividends can be paid/reclaimed
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:130](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/DividendDistribution/index.ts#L130)
+[api/entities/DividendDistribution/index.ts:130](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/DividendDistribution/index.ts#L130)
 
 ___
 
@@ -202,7 +202,7 @@ amount of `currency` to pay for each share held by the Asset Holders
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/DividendDistribution/index.ts#L114)
+[api/entities/DividendDistribution/index.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/DividendDistribution/index.ts#L114)
 
 ___
 
@@ -219,7 +219,7 @@ Asset Holder Identities related to this Corporate action. If the treatment is `E
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/CorporateActionBase/index.ts#L97)
+[api/entities/CorporateActionBase/index.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/CorporateActionBase/index.ts#L96)
 
 ___
 
@@ -236,7 +236,7 @@ percentage (0-100) of tax withholding per Identity. Any Identity not present
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/CorporateActionBase/index.ts#L108)
+[api/entities/CorporateActionBase/index.ts:107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/CorporateActionBase/index.ts#L107)
 
 ___
 
@@ -250,7 +250,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -273,7 +273,7 @@ ___
 
 ### claim
 
-▸ **claim**(`opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **claim**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Claim the Dividends corresponding to the signing Identity
 
@@ -294,7 +294,7 @@ Claim the Dividends corresponding to the signing Identity
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
@@ -485,7 +485,7 @@ ___
 
 ### linkDocuments
 
-▸ **linkDocuments**(`args`, `opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **linkDocuments**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Link a list of documents to this corporate action
 
@@ -507,7 +507,7 @@ Link a list of documents to this corporate action
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 #### Inherited from
 
@@ -517,7 +517,7 @@ ___
 
 ### modifyCheckpoint
 
-▸ **modifyCheckpoint**(`args`, `opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **modifyCheckpoint**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Modify the Distribution's Checkpoint
 
@@ -535,7 +535,7 @@ Modify the Distribution's Checkpoint
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 #### Overrides
 
@@ -545,7 +545,7 @@ ___
 
 ### pay
 
-▸ **pay**(`args`, `opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **pay**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Transfer the corresponding share of the dividends to a list of Identities
 
@@ -571,13 +571,13 @@ Transfer the corresponding share of the dividends to a list of Identities
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
 ### reclaimFunds
 
-▸ **reclaimFunds**(`opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **reclaimFunds**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Reclaim any remaining funds back to the origin Portfolio. This can only be done after the Distribution has expired
 
@@ -603,7 +603,7 @@ Reclaim any remaining funds back to the origin Portfolio. This can only be done 
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 

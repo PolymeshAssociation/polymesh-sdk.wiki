@@ -64,7 +64,7 @@ ___
 
 ### launch
 
-▸ **launch**(`args`, `opts?`): `Promise`<`TransactionQueue`<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering), `unknown`[][]\>\>
+▸ **launch**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering)\>\>
 
 Launch an Asset Offering
 
@@ -88,4 +88,4 @@ Launch an Asset Offering
 
 #### Returns
 
-`Promise`<`TransactionQueue`<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering), `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering)\>\>

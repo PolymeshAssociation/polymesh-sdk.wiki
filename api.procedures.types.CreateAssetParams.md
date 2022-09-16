@@ -28,13 +28,13 @@
 
 • **assetType**: `string`
 
-type of security that the Asset represents (i.e. Equity, Debt, Commodity, etc). Common values are included in the
+type of security that the Asset represents (e.g. Equity, Debt, Commodity). Common values are included in the
   [KnownAssetType](../wiki/types.KnownAssetType) enum, but custom values can be used as well. Custom values must be registered on-chain the first time
   they're used, requiring an additional transaction. They aren't tied to a specific Asset
 
 #### Defined in
 
-[api/procedures/types.ts:306](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/procedures/types.ts#L306)
+[api/procedures/types.ts:288](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/procedures/types.ts#L288)
 
 ___
 
@@ -44,7 +44,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:315](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/procedures/types.ts#L315)
+[api/procedures/types.ts:297](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/procedures/types.ts#L297)
 
 ___
 
@@ -52,11 +52,11 @@ ___
 
 • `Optional` **fundingRound**: `string`
 
-(optional) funding round in which the Asset currently is (Series A, Series B, etc)
+(optional) funding round in which the Asset currently is (e.g. Series A, Series B)
 
 #### Defined in
 
-[api/procedures/types.ts:314](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/procedures/types.ts#L314)
+[api/procedures/types.ts:296](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/procedures/types.ts#L296)
 
 ___
 
@@ -77,7 +77,7 @@ the appropriate namespace
 
 #### Defined in
 
-[api/procedures/types.ts:334](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/procedures/types.ts#L334)
+[api/procedures/types.ts:316](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/procedures/types.ts#L316)
 
 ___
 
@@ -89,7 +89,7 @@ amount of Asset tokens that will be minted on creation (optional, default doesn'
 
 #### Defined in
 
-[api/procedures/types.ts:296](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/procedures/types.ts#L296)
+[api/procedures/types.ts:278](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/procedures/types.ts#L278)
 
 ___
 
@@ -101,7 +101,7 @@ whether a single Asset token can be divided into decimal parts
 
 #### Defined in
 
-[api/procedures/types.ts:300](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/procedures/types.ts#L300)
+[api/procedures/types.ts:282](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/procedures/types.ts#L282)
 
 ___
 
@@ -111,7 +111,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:292](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/procedures/types.ts#L292)
+[api/procedures/types.ts:274](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/procedures/types.ts#L274)
 
 ___
 
@@ -124,7 +124,7 @@ whether this asset requires investors to have a Investor Uniqueness Claim in ord
 
 #### Defined in
 
-[api/procedures/types.ts:320](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/procedures/types.ts#L320)
+[api/procedures/types.ts:302](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/procedures/types.ts#L302)
 
 ___
 
@@ -132,8 +132,8 @@ ___
 
 • `Optional` **securityIdentifiers**: [`SecurityIdentifier`](../wiki/types.SecurityIdentifier)[]
 
-array of domestic or international alphanumeric security identifiers for the Asset (ISIN, CUSIP, FIGI, etc)
+array of domestic or international alphanumeric security identifiers for the Asset (e.g. ISIN, CUSIP, FIGI)
 
 #### Defined in
 
-[api/procedures/types.ts:310](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/procedures/types.ts#L310)
+[api/procedures/types.ts:292](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/procedures/types.ts#L292)

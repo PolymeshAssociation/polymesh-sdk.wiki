@@ -42,7 +42,7 @@ passed, different regulations may apply. Count Transfer Restriction can ensure s
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/Count.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/Count.ts#L38)
+[api/entities/Asset/TransferRestrictions/Count.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Asset/TransferRestrictions/Count.ts#L38)
 
 ___
 
@@ -63,7 +63,7 @@ involving the Asset, disabling unused stats will reduce gas fees for investors w
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/Count.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/Count.ts#L79)
+[api/entities/Asset/TransferRestrictions/Count.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Asset/TransferRestrictions/Count.ts#L82)
 
 ___
 
@@ -89,7 +89,7 @@ versions of the chain may expose a new extrinsic to avoid this issue
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/Count.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/Count.ts#L71)
+[api/entities/Asset/TransferRestrictions/Count.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Asset/TransferRestrictions/Count.ts#L74)
 
 ___
 
@@ -122,7 +122,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/Count.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/Count.ts#L90)
+[api/entities/Asset/TransferRestrictions/Count.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Asset/TransferRestrictions/Count.ts#L93)
 
 ___
 
@@ -148,7 +148,7 @@ creation and try again if a race occurred. Future versions of the chain should i
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/Count.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/Count.ts#L99)
+[api/entities/Asset/TransferRestrictions/Count.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Asset/TransferRestrictions/Count.ts#L102)
 
 ___
 
@@ -168,7 +168,7 @@ Removes all Count Transfer Restrictions from this Asset
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/Count.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/Count.ts#L58)
+[api/entities/Asset/TransferRestrictions/Count.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Asset/TransferRestrictions/Count.ts#L61)
 
 ___
 
@@ -180,6 +180,11 @@ Sets all Count Transfer Restrictions on this Asset
 
 **`Note`**
 
+ this method sets exempted Identities for restrictions as well. If an Identity is currently exempted from a Count Transfer Restriction
+but not passed into this call then it will be removed
+
+**`Note`**
+
  the result is the total amount of restrictions after the procedure has run
 
 #### Overrides
@@ -188,4 +193,4 @@ Sets all Count Transfer Restrictions on this Asset
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/Count.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Asset/TransferRestrictions/Count.ts#L48)
+[api/entities/Asset/TransferRestrictions/Count.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Asset/TransferRestrictions/Count.ts#L51)

@@ -18,4 +18,4 @@ Properties that uniquely identify a TickerReservation
 
 #### Defined in
 
-[api/entities/TickerReservation/index.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/TickerReservation/index.ts#L34)
+[api/entities/TickerReservation/index.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/TickerReservation/index.ts#L33)

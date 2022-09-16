@@ -65,6 +65,10 @@
   - [Instruction](../wiki/api.entities.Instruction)
     - [Types](../wiki/api.entities.Instruction.types)
   - [Known Permission Group](../wiki/api.entities.KnownPermissionGroup)
+  - [Multi Sig](../wiki/api.entities.MultiSig)
+    - [Types](../wiki/api.entities.MultiSig.types)
+  - [Multi Sig Proposal](../wiki/api.entities.MultiSigProposal)
+    - [Types](../wiki/api.entities.MultiSigProposal.types)
   - [Numbered Portfolio](../wiki/api.entities.NumberedPortfolio)
   - [Offering](../wiki/api.entities.Offering)
     - [Types](../wiki/api.entities.Offering.types)
@@ -85,6 +89,17 @@
   </summary>
 
   - [Types](../wiki/api.procedures.types)
+
+</details><details>
+  <summary>
+    <b>Base</b>
+  </summary>
+
+  - [Polymesh Error](../wiki/base.PolymeshError)
+  - [Polymesh Transaction](../wiki/base.PolymeshTransaction)
+  - [Polymesh Transaction Base](../wiki/base.PolymeshTransactionBase)
+  - [Polymesh Transaction Batch](../wiki/base.PolymeshTransactionBatch)
+  - [Types](../wiki/base.types)
 
 </details><details>
   <summary>

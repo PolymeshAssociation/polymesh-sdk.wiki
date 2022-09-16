@@ -39,7 +39,7 @@ Base class for managing Transfer Restrictions
 
 ### addRestriction
 
-▸ **addRestriction**(`args`, `opts?`): `Promise`<`TransactionQueue`<`BigNumber`, `BigNumber`, `unknown`[][]\>\>
+▸ **addRestriction**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`BigNumber`, `BigNumber`\>\>
 
 Add a Transfer Restriction of the corresponding type to this Asset
 
@@ -61,13 +61,13 @@ Add a Transfer Restriction of the corresponding type to this Asset
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`BigNumber`, `BigNumber`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`BigNumber`, `BigNumber`\>\>
 
 ___
 
 ### disableStat
 
-▸ **disableStat**(`args`, `opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **disableStat**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Removes an Asset statistic
 
@@ -89,13 +89,13 @@ Removes an Asset statistic
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
 ### enableStat
 
-▸ **enableStat**(`args`, `opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **enableStat**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Enables statistic of the corresponding type for this Asset, which are required for restrictions to be created
 
@@ -113,7 +113,7 @@ Enables statistic of the corresponding type for this Asset, which are required f
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
@@ -137,7 +137,7 @@ ___
 
 ### removeRestrictions
 
-▸ **removeRestrictions**(`opts?`): `Promise`<`TransactionQueue`<`BigNumber`, `BigNumber`, `unknown`[][]\>\>
+▸ **removeRestrictions**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`BigNumber`, `BigNumber`\>\>
 
 Removes all Transfer Restrictions of the corresponding type from this Asset
 
@@ -158,13 +158,13 @@ Removes all Transfer Restrictions of the corresponding type from this Asset
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`BigNumber`, `BigNumber`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`BigNumber`, `BigNumber`\>\>
 
 ___
 
 ### setRestrictions
 
-▸ **setRestrictions**(`args`, `opts?`): `Promise`<`TransactionQueue`<`BigNumber`, `BigNumber`, `unknown`[][]\>\>
+▸ **setRestrictions**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`BigNumber`, `BigNumber`\>\>
 
 Sets all Transfer Restrictions of the corresponding type on this Asset
 
@@ -186,4 +186,4 @@ Sets all Transfer Restrictions of the corresponding type on this Asset
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`BigNumber`, `BigNumber`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`BigNumber`, `BigNumber`\>\>

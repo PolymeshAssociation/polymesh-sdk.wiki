@@ -44,7 +44,7 @@ Asset being offered
 
 #### Defined in
 
-[api/entities/Offering/index.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Offering/index.ts#L68)
+[api/entities/Offering/index.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Offering/index.ts#L67)
 
 ___
 
@@ -56,7 +56,7 @@ identifier number of the Offering
 
 #### Defined in
 
-[api/entities/Offering/index.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Offering/index.ts#L63)
+[api/entities/Offering/index.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Offering/index.ts#L62)
 
 ___
 
@@ -70,13 +70,13 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
 ### close
 
-▸ **close**(`opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **close**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Close the Offering
 
@@ -93,7 +93,7 @@ Close the Offering
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
@@ -143,7 +143,7 @@ ___
 
 ### freeze
 
-▸ **freeze**(`opts?`): `Promise`<`TransactionQueue`<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering), `unknown`[][]\>\>
+▸ **freeze**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering)\>\>
 
 Freeze the Offering
 
@@ -160,7 +160,7 @@ Freeze the Offering
 
 #### Returns
 
-`Promise`<`TransactionQueue`<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering), `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering)\>\>
 
 ___
 
@@ -222,7 +222,7 @@ ___
 
 ### invest
 
-▸ **invest**(`args`, `opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **invest**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Invest in the Offering
 
@@ -246,7 +246,7 @@ Invest in the Offering
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
@@ -274,7 +274,7 @@ ___
 
 ### modifyTimes
 
-▸ **modifyTimes**(`args`, `opts?`): `Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+▸ **modifyTimes**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Modify the start/end time of the Offering
 
@@ -299,7 +299,7 @@ Modify the start/end time of the Offering
 
 #### Returns
 
-`Promise`<`TransactionQueue`<`void`, `void`, `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
@@ -321,7 +321,7 @@ ___
 
 ### unfreeze
 
-▸ **unfreeze**(`opts?`): `Promise`<`TransactionQueue`<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering), `unknown`[][]\>\>
+▸ **unfreeze**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering)\>\>
 
 Unfreeze the Offering
 
@@ -338,7 +338,7 @@ Unfreeze the Offering
 
 #### Returns
 
-`Promise`<`TransactionQueue`<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering), `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering)\>\>
 
 ___
 

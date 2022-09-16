@@ -3,7 +3,7 @@
 [types](../wiki/types).Permissions
 
 Permissions a Secondary Key has over the Identity. A null value means the key has
-  all permissions of that type (i.e. if `assets` is null, the key has permissions over all
+  all permissions of that type (e.g. if `assets` is null, the key has permissions over all
   of the Identity's Assets)
 
 ## Table of contents
@@ -25,7 +25,7 @@ Assets over which this key has permissions
 
 #### Defined in
 
-[types/index.ts:960](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L960)
+[types/index.ts:937](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L937)
 
 ___
 
@@ -35,7 +35,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:974](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L974)
+[types/index.ts:951](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L951)
 
 ___
 
@@ -51,7 +51,7 @@ NOTE: If transactions is null, ignore this value
 
 #### Defined in
 
-[types/index.ts:972](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L972)
+[types/index.ts:949](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L949)
 
 ___
 
@@ -63,4 +63,4 @@ Transactions this key can execute
 
 #### Defined in
 
-[types/index.ts:964](https://github.com/PolymeshAssociation/polymesh-sdk/blob/59e3e12a/src/types/index.ts#L964)
+[types/index.ts:941](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L941)

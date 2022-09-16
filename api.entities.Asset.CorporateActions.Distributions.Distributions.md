@@ -22,7 +22,7 @@ Handles all Asset Distributions related functionality
 
 ### configureDividendDistribution
 
-▸ **configureDividendDistribution**(`args`, `opts?`): `Promise`<`TransactionQueue`<[`DividendDistribution`](../wiki/api.entities.DividendDistribution.DividendDistribution), [`DividendDistribution`](../wiki/api.entities.DividendDistribution.DividendDistribution), `unknown`[][]\>\>
+▸ **configureDividendDistribution**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`DividendDistribution`](../wiki/api.entities.DividendDistribution.DividendDistribution), [`DividendDistribution`](../wiki/api.entities.DividendDistribution.DividendDistribution)\>\>
 
 Create a Dividend Distribution for a subset of the Asset Holders at a certain (existing or future) Checkpoint
 
@@ -45,7 +45,7 @@ Create a Dividend Distribution for a subset of the Asset Holders at a certain (e
 
 #### Returns
 
-`Promise`<`TransactionQueue`<[`DividendDistribution`](../wiki/api.entities.DividendDistribution.DividendDistribution), [`DividendDistribution`](../wiki/api.entities.DividendDistribution.DividendDistribution), `unknown`[][]\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`DividendDistribution`](../wiki/api.entities.DividendDistribution.DividendDistribution), [`DividendDistribution`](../wiki/api.entities.DividendDistribution.DividendDistribution)\>\>
 
 ___
 
