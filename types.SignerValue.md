@@ -19,7 +19,7 @@ whether the signer is an Account or Identity
 
 #### Defined in
 
-[types/index.ts:805](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L805)
+[types/index.ts:805](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/types/index.ts#L805)
 
 ___
 
@@ -31,4 +31,4 @@ address or DID (depending on whether the signer is an Account or Identity)
 
 #### Defined in
 
-[types/index.ts:809](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/types/index.ts#L809)
+[types/index.ts:809](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/types/index.ts#L809)

@@ -57,7 +57,7 @@ Represents an Identity in the Polymesh blockchain
 
 #### Defined in
 
-[api/entities/Identity/index.ts:106](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Identity/index.ts#L106)
+[api/entities/Identity/index.ts:106](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/api/entities/Identity/index.ts#L106)
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Identity/index.ts#L104)
+[api/entities/Identity/index.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/api/entities/Identity/index.ts#L104)
 
 ___
 
@@ -79,7 +79,7 @@ Identity ID as stored in the blockchain
 
 #### Defined in
 
-[api/entities/Identity/index.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Identity/index.ts#L101)
+[api/entities/Identity/index.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/api/entities/Identity/index.ts#L101)
 
 ___
 
@@ -89,7 +89,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Identity/index.ts#L105)
+[api/entities/Identity/index.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/api/entities/Identity/index.ts#L105)
 
 ___
 
@@ -103,7 +103,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/api/entities/Entity.ts#L46)
 
 ## Methods
 

@@ -57,7 +57,7 @@ hash of the block where this transaction resides (status: `Succeeded`, `Failed`)
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/base/PolymeshTransactionBase.ts#L89)
+[base/PolymeshTransactionBase.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/base/PolymeshTransactionBase.ts#L89)
 
 ___
 
@@ -73,7 +73,7 @@ number of the block where this transaction resides (status: `Succeeded`, `Failed
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/base/PolymeshTransactionBase.ts#L94)
+[base/PolymeshTransactionBase.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/base/PolymeshTransactionBase.ts#L94)
 
 ___
 
@@ -89,7 +89,7 @@ stores errors thrown while running the transaction (status: `Failed`, `Aborted`)
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/base/PolymeshTransactionBase.ts#L69)
+[base/PolymeshTransactionBase.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/base/PolymeshTransactionBase.ts#L69)
 
 ___
 
@@ -105,7 +105,7 @@ stores the transaction receipt (if successful)
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/base/PolymeshTransactionBase.ts#L74)
+[base/PolymeshTransactionBase.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/base/PolymeshTransactionBase.ts#L74)
 
 ___
 
@@ -121,7 +121,7 @@ current status of the transaction
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:64](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/base/PolymeshTransactionBase.ts#L64)
+[base/PolymeshTransactionBase.ts:64](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/base/PolymeshTransactionBase.ts#L64)
 
 ___
 
@@ -137,7 +137,7 @@ transaction hash (status: `Running`, `Succeeded`, `Failed`)
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/base/PolymeshTransactionBase.ts#L79)
+[base/PolymeshTransactionBase.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/base/PolymeshTransactionBase.ts#L79)
 
 ___
 
@@ -153,7 +153,7 @@ transaction index within its block (status: `Succeeded`, `Failed`)
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:84](https://github.com/PolymeshAssociation/polymesh-sdk/blob/339b7503/src/base/PolymeshTransactionBase.ts#L84)
+[base/PolymeshTransactionBase.ts:84](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/base/PolymeshTransactionBase.ts#L84)
 
 ## Accessors
 
