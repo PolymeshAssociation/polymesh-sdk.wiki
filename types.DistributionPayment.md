@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[types/index.ts:1409](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/types/index.ts#L1409)
+[types/index.ts:1409](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L1409)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1406](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/types/index.ts#L1406)
+[types/index.ts:1406](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L1406)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1405](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/types/index.ts#L1405)
+[types/index.ts:1405](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L1405)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1407](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/types/index.ts#L1407)
+[types/index.ts:1407](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L1407)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1408](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/types/index.ts#L1408)
+[types/index.ts:1408](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L1408)
 
 ___
 
@@ -73,4 +73,4 @@ percentage (0-100) of tax withholding for the `target` identity
 
 #### Defined in
 
-[types/index.ts:1413](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/types/index.ts#L1413)
+[types/index.ts:1413](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L1413)

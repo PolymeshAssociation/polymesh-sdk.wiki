@@ -19,7 +19,7 @@ used for conditions where no trusted claim issuers were specified
 
 #### Defined in
 
-[types/index.ts:468](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/types/index.ts#L468)
+[types/index.ts:468](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L468)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:464](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf6962f1/src/types/index.ts#L464)
+[types/index.ts:464](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L464)
