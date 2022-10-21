@@ -35,7 +35,7 @@ the data that is being fetched does not exist on-chain, or relies on non-existen
 
 #### Defined in
 
-[types/index.ts:528](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L528)
+[types/index.ts:528](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L528)
 
 ___
 
@@ -48,7 +48,7 @@ this type of error is thrown when attempting to delete/modify an entity which ha
 
 #### Defined in
 
-[types/index.ts:550](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L550)
+[types/index.ts:550](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L550)
 
 ___
 
@@ -60,7 +60,7 @@ error that should cause termination of the calling application
 
 #### Defined in
 
-[types/index.ts:510](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L510)
+[types/index.ts:510](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L510)
 
 ___
 
@@ -72,7 +72,7 @@ general purpose errors that don't fit well into the other categories
 
 #### Defined in
 
-[types/index.ts:563](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L563)
+[types/index.ts:563](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L563)
 
 ___
 
@@ -84,7 +84,7 @@ one or more parties involved in the transaction do not have enough balance to pe
 
 #### Defined in
 
-[types/index.ts:554](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L554)
+[types/index.ts:554](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L554)
 
 ___
 
@@ -97,7 +97,7 @@ the data that is being written to the chain would result in some limit being exc
 
 #### Defined in
 
-[types/index.ts:538](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L538)
+[types/index.ts:538](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L538)
 
 ___
 
@@ -109,7 +109,7 @@ errors encountered when interacting with the historic data middleware (GQL serve
 
 #### Defined in
 
-[types/index.ts:523](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L523)
+[types/index.ts:523](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L523)
 
 ___
 
@@ -122,7 +122,7 @@ the data that is being written to the chain is the same data that is already in 
 
 #### Defined in
 
-[types/index.ts:533](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L533)
+[types/index.ts:533](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L533)
 
 ___
 
@@ -134,7 +134,7 @@ user does not have the required roles/permissions to perform an operation
 
 #### Defined in
 
-[types/index.ts:519](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L519)
+[types/index.ts:519](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L519)
 
 ___
 
@@ -146,7 +146,7 @@ transaction removed from the tx pool
 
 #### Defined in
 
-[types/index.ts:496](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L496)
+[types/index.ts:496](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L496)
 
 ___
 
@@ -158,7 +158,7 @@ user rejected the transaction in their wallet
 
 #### Defined in
 
-[types/index.ts:500](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L500)
+[types/index.ts:500](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L500)
 
 ___
 
@@ -172,7 +172,7 @@ transaction failed due to an on-chain error. This is a business logic error,
 
 #### Defined in
 
-[types/index.ts:506](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L506)
+[types/index.ts:506](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L506)
 
 ___
 
@@ -185,7 +185,7 @@ errors that are the result of something unforeseen.
 
 #### Defined in
 
-[types/index.ts:559](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L559)
+[types/index.ts:559](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L559)
 
 ___
 
@@ -200,7 +200,7 @@ one or more base prerequisites for a transaction to be successful haven't been m
 
 #### Defined in
 
-[types/index.ts:545](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L545)
+[types/index.ts:545](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L545)
 
 ___
 
@@ -213,4 +213,4 @@ user input error. This means that one or more inputs passed by the user
 
 #### Defined in
 
-[types/index.ts:515](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L515)
+[types/index.ts:515](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L515)

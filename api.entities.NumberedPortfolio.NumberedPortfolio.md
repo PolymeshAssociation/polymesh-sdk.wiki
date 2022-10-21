@@ -49,7 +49,7 @@ Portfolio identifier number
 
 #### Defined in
 
-[api/entities/NumberedPortfolio.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/api/entities/NumberedPortfolio.ts#L42)
+[api/entities/NumberedPortfolio.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/entities/NumberedPortfolio.ts#L42)
 
 ___
 
@@ -65,7 +65,7 @@ Identity of the Portfolio's owner
 
 #### Defined in
 
-[api/entities/Portfolio/index.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/api/entities/Portfolio/index.ts#L82)
+[api/entities/Portfolio/index.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/entities/Portfolio/index.ts#L82)
 
 ___
 
@@ -79,7 +79,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/entities/Entity.ts#L46)
 
 ## Methods
 

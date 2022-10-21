@@ -41,7 +41,7 @@ reserved ticker
 
 #### Defined in
 
-[api/entities/TickerReservation/index.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/api/entities/TickerReservation/index.ts#L55)
+[api/entities/TickerReservation/index.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/entities/TickerReservation/index.ts#L55)
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/entities/Entity.ts#L46)
 
 ## Methods
 

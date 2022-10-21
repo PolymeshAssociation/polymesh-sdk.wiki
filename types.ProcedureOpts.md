@@ -25,7 +25,7 @@ An [Account](../wiki/api.entities.Account.Account) can directly fetch its curren
 
 #### Defined in
 
-[types/index.ts:1429](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L1429)
+[types/index.ts:1429](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L1429)
 
 ___
 
@@ -37,4 +37,4 @@ Account or address of a signing key to replace the current one (for this procedu
 
 #### Defined in
 
-[types/index.ts:1420](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/types/index.ts#L1420)
+[types/index.ts:1420](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L1420)

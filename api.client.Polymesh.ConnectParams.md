@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[api/client/Polymesh.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/api/client/Polymesh.ts#L33)
+[api/client/Polymesh.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/client/Polymesh.ts#L33)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[api/client/Polymesh.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/api/client/Polymesh.ts#L34)
+[api/client/Polymesh.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/client/Polymesh.ts#L34)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[api/client/Polymesh.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/api/client/Polymesh.ts#L31)
+[api/client/Polymesh.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/client/Polymesh.ts#L31)
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-[api/client/Polymesh.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/797ed133/src/api/client/Polymesh.ts#L32)
+[api/client/Polymesh.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/client/Polymesh.ts#L32)
