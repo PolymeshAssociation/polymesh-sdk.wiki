@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[api/entities/KnownPermissionGroup.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/entities/KnownPermissionGroup.ts#L13)
+[api/entities/KnownPermissionGroup.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/entities/KnownPermissionGroup.ts#L13)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[api/entities/KnownPermissionGroup.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/entities/KnownPermissionGroup.ts#L12)
+[api/entities/KnownPermissionGroup.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/entities/KnownPermissionGroup.ts#L12)

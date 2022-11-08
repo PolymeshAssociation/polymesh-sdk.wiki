@@ -81,7 +81,7 @@ ___
 
 ▸ **getAccount**(`args`): `Promise`<[`Account`](../wiki/api.entities.Account.Account) \| [`MultiSig`](../wiki/api.entities.MultiSig.MultiSig)\>
 
-Return an Account instance from an address. If the Account has multiSig signers, the returned value will be a api/entities/MultiSig/MultiSig!MultiSig instance
+Return an Account instance from an address. If the Account has multiSig signers, the returned value will be a [MultiSig](../wiki/api.entities.MultiSig.MultiSig) instance
 
 #### Parameters
 
@@ -298,7 +298,7 @@ Revoke all permissions of a list of secondary Accounts associated with the signi
 | Name | Type |
 | :------ | :------ |
 | `args` | `Object` |
-| `args.secondaryAccounts` | [`Account`](../wiki/api.entities.Account.Account)[] |
+| `args.secondaryAccounts` | (`string` \| [`Account`](../wiki/api.entities.Account.Account))[] |
 | `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns

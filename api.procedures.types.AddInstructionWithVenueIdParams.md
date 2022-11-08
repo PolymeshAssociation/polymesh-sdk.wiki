@@ -14,6 +14,7 @@
 
 - [endBlock](../wiki/api.procedures.types.AddInstructionWithVenueIdParams#endblock)
 - [legs](../wiki/api.procedures.types.AddInstructionWithVenueIdParams#legs)
+- [memo](../wiki/api.procedures.types.AddInstructionWithVenueIdParams#memo)
 - [tradeDate](../wiki/api.procedures.types.AddInstructionWithVenueIdParams#tradedate)
 - [valueDate](../wiki/api.procedures.types.AddInstructionWithVenueIdParams#valuedate)
 - [venueId](../wiki/api.procedures.types.AddInstructionWithVenueIdParams#venueid)
@@ -32,7 +33,7 @@ block at which the Instruction will be executed automatically (optional, the Ins
 
 #### Defined in
 
-[api/procedures/types.ts:421](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L421)
+[api/procedures/types.ts:424](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L424)
 
 ___
 
@@ -48,7 +49,23 @@ array of Asset movements (amount, from, to, asset)
 
 #### Defined in
 
-[api/procedures/types.ts:404](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L404)
+[api/procedures/types.ts:407](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L407)
+
+___
+
+### memo
+
+• `Optional` **memo**: `string`
+
+identifier string to help differentiate instructions
+
+#### Inherited from
+
+[AddInstructionParams](../wiki/api.procedures.types.AddInstructionParams).[memo](../wiki/api.procedures.types.AddInstructionParams#memo)
+
+#### Defined in
+
+[api/procedures/types.ts:428](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L428)
 
 ___
 
@@ -64,7 +81,7 @@ date at which the trade was agreed upon (optional, for off chain trades)
 
 #### Defined in
 
-[api/procedures/types.ts:413](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L413)
+[api/procedures/types.ts:416](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L416)
 
 ___
 
@@ -80,7 +97,7 @@ date at which the trade was executed (optional, for off chain trades)
 
 #### Defined in
 
-[api/procedures/types.ts:417](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L417)
+[api/procedures/types.ts:420](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L420)
 
 ___
 
@@ -90,4 +107,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:432](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L432)
+[api/procedures/types.ts:439](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L439)

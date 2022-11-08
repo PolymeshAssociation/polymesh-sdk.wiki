@@ -33,7 +33,7 @@ Handles all Asset Corporate Actions related functionality
 
 #### Defined in
 
-[api/entities/Asset/CorporateActions/index.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/entities/Asset/CorporateActions/index.ts#L37)
+[api/entities/Asset/CorporateActions/index.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/entities/Asset/CorporateActions/index.ts#L37)
 
 ## Methods
 

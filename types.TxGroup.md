@@ -32,7 +32,7 @@ Transaction Groups (for permissions purposes)
 
 #### Defined in
 
-[types/index.ts:840](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L840)
+[types/index.ts:858](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/types/index.ts#L858)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:833](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L833)
+[types/index.ts:851](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/types/index.ts#L851)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:861](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L861)
+[types/index.ts:881](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/types/index.ts#L881)
 
 ___
 
@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:869](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L869)
+[types/index.ts:889](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/types/index.ts#L889)
 
 ___
 
@@ -95,7 +95,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:879](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L879)
+[types/index.ts:899](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/types/index.ts#L899)
 
 ___
 
@@ -106,11 +106,13 @@ ___
 - TxTags.identity.AddInvestorUniquenessClaim
 - TxTags.settlement.CreateVenue
 - TxTags.settlement.AddInstruction
+- TxTags.settlement.AddInstructionWithMemo
 - TxTags.settlement.AddAndAffirmInstruction
+- TxTags.settlement.AddAndAffirmInstructionWithMemo
 
 #### Defined in
 
-[types/index.ts:847](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L847)
+[types/index.ts:867](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/types/index.ts#L867)
 
 ___
 
@@ -122,7 +124,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:851](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L851)
+[types/index.ts:871](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/types/index.ts#L871)
 
 ___
 
@@ -133,14 +135,16 @@ ___
 - TxTags.identity.AddInvestorUniquenessClaim
 - TxTags.portfolio.MovePortfolioFunds
 - TxTags.settlement.AddInstruction
+- TxTags.settlement.AddInstructionWithMemo
 - TxTags.settlement.AddAndAffirmInstruction
+- TxTags.settlement.AddAndAffirmInstructionWithMemo
 - TxTags.settlement.AffirmInstruction
 - TxTags.settlement.RejectInstruction
 - TxTags.settlement.CreateVenue
 
 #### Defined in
 
-[types/index.ts:825](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L825)
+[types/index.ts:843](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/types/index.ts#L843)
 
 ___
 
@@ -160,7 +164,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:891](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L891)
+[types/index.ts:911](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/types/index.ts#L911)
 
 ___
 
@@ -173,4 +177,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:856](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/types/index.ts#L856)
+[types/index.ts:876](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/types/index.ts#L876)

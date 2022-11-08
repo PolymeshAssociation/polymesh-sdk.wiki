@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[api/entities/Account.ts:249](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/entities/Account.ts#L249)
+[api/entities/Account.ts:249](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/entities/Account.ts#L249)

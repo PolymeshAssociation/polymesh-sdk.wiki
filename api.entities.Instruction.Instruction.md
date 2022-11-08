@@ -46,7 +46,7 @@ Identifier number of the venue
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/entities/Instruction/index.ts#L77)
+[api/entities/Instruction/index.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/entities/Instruction/index.ts#L79)
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/entities/Entity.ts#L46)
 
 ## Methods
 

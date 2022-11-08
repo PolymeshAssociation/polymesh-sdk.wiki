@@ -116,17 +116,17 @@
 
 #### Defined in
 
-[api/procedures/types.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L109)
+[api/procedures/types.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L109)
 
 ___
 
 ### AddClaimCountStatParams
 
-Ƭ **AddClaimCountStatParams**: [`ClaimCountStatInput`](../wiki/types#claimcountstatinput) & { `type`: `StatType.ScopedCount`  }
+Ƭ **AddClaimCountStatParams**: [`ClaimCountStatInput`](../wiki/types#claimcountstatinput) & { `type`: [`ScopedCount`](../wiki/types.StatType#scopedcount)  }
 
 #### Defined in
 
-[api/procedures/types.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L101)
+[api/procedures/types.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L101)
 
 ___
 
@@ -136,17 +136,17 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:197](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L197)
+[api/procedures/types.ts:197](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L197)
 
 ___
 
 ### AddClaimPercentageStatParams
 
-Ƭ **AddClaimPercentageStatParams**: [`StatClaimIssuer`](../wiki/types.StatClaimIssuer) & { `type`: `StatType.ScopedBalance`  }
+Ƭ **AddClaimPercentageStatParams**: [`StatClaimIssuer`](../wiki/types.StatClaimIssuer) & { `type`: [`ScopedBalance`](../wiki/types.StatType#scopedbalance)  }
 
 #### Defined in
 
-[api/procedures/types.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L105)
+[api/procedures/types.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L105)
 
 ___
 
@@ -156,17 +156,17 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:201](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L201)
+[api/procedures/types.ts:201](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L201)
 
 ___
 
 ### AddCountStatParams
 
-Ƭ **AddCountStatParams**: [`AddCountStatInput`](../wiki/types.AddCountStatInput) & { `type`: `StatType.Count`  }
+Ƭ **AddCountStatParams**: [`AddCountStatInput`](../wiki/types.AddCountStatInput) & { `type`: [`Count`](../wiki/types.StatType#count)  }
 
 #### Defined in
 
-[api/procedures/types.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L93)
+[api/procedures/types.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L93)
 
 ___
 
@@ -176,7 +176,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:189](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L189)
+[api/procedures/types.ts:189](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L189)
 
 ___
 
@@ -188,11 +188,11 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `type` | `StatType.Balance` |
+| `type` | [`Balance`](../wiki/types.StatType#balance) |
 
 #### Defined in
 
-[api/procedures/types.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L97)
+[api/procedures/types.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L97)
 
 ___
 
@@ -202,7 +202,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:193](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L193)
+[api/procedures/types.ts:193](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L193)
 
 ___
 
@@ -218,7 +218,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L54)
+[api/procedures/types.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L54)
 
 ___
 
@@ -234,7 +234,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L76)
+[api/procedures/types.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L76)
 
 ___
 
@@ -244,7 +244,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:466](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L466)
+[api/procedures/types.ts:473](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L473)
 
 ___
 
@@ -254,7 +254,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:601](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L601)
+[api/procedures/types.ts:612](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L612)
 
 ___
 
@@ -264,7 +264,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:361](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L361)
+[api/procedures/types.ts:364](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L364)
 
 ___
 
@@ -281,7 +281,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:550](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L550)
+[api/procedures/types.ts:561](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L561)
 
 ___
 
@@ -291,7 +291,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:824](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L824)
+[api/procedures/types.ts:835](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L835)
 
 ___
 
@@ -301,7 +301,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:772](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L772)
+[api/procedures/types.ts:783](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L783)
 
 ___
 
@@ -311,7 +311,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L86)
+[api/procedures/types.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L86)
 
 ___
 
@@ -323,11 +323,11 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `type` | `StatType.Balance` |
+| `type` | [`Balance`](../wiki/types.StatType#balance) |
 
 #### Defined in
 
-[api/procedures/types.ts:120](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L120)
+[api/procedures/types.ts:120](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L120)
 
 ___
 
@@ -339,31 +339,31 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `type` | `StatType.Count` |
+| `type` | [`Count`](../wiki/types.StatType#count) |
 
 #### Defined in
 
-[api/procedures/types.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L116)
+[api/procedures/types.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L116)
 
 ___
 
 ### RemoveScopedBalanceParams
 
-Ƭ **RemoveScopedBalanceParams**: [`StatClaimIssuer`](../wiki/types.StatClaimIssuer) & { `type`: `StatType.ScopedBalance`  }
+Ƭ **RemoveScopedBalanceParams**: [`StatClaimIssuer`](../wiki/types.StatClaimIssuer) & { `type`: [`ScopedBalance`](../wiki/types.StatType#scopedbalance)  }
 
 #### Defined in
 
-[api/procedures/types.ts:128](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L128)
+[api/procedures/types.ts:128](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L128)
 
 ___
 
 ### RemoveScopedCountParams
 
-Ƭ **RemoveScopedCountParams**: [`StatClaimIssuer`](../wiki/types.StatClaimIssuer) & { `type`: `StatType.ScopedCount`  }
+Ƭ **RemoveScopedCountParams**: [`StatClaimIssuer`](../wiki/types.StatClaimIssuer) & { `type`: [`ScopedCount`](../wiki/types.StatType#scopedcount)  }
 
 #### Defined in
 
-[api/procedures/types.ts:124](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L124)
+[api/procedures/types.ts:124](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L124)
 
 ___
 
@@ -379,7 +379,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:132](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L132)
+[api/procedures/types.ts:132](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L132)
 
 ___
 
@@ -395,4 +395,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/procedures/types.ts#L65)
+[api/procedures/types.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L65)

@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/16e8c2ca/src/api/entities/AuthorizationRequest.ts#L27)
+[api/entities/AuthorizationRequest.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/entities/AuthorizationRequest.ts#L27)
