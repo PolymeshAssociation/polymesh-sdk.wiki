@@ -19,7 +19,7 @@ date at which the authorization request to modify the primary issuance agent exp
 
 #### Defined in
 
-[api/procedures/types.ts:510](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L510)
+[api/procedures/types.ts:510](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3192c40b/src/api/procedures/types.ts#L510)
 
 ___
 
@@ -31,4 +31,4 @@ Identity to be set as primary issuance agent
 
 #### Defined in
 
-[api/procedures/types.ts:506](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L506)
+[api/procedures/types.ts:506](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3192c40b/src/api/procedures/types.ts#L506)

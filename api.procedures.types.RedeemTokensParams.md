@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[api/procedures/types.ts:514](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L514)
+[api/procedures/types.ts:514](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3192c40b/src/api/procedures/types.ts#L514)
 
 ___
 
@@ -29,4 +29,4 @@ portfolio (or portfolio ID) from which Assets will be redeemed (optional, defaul
 
 #### Defined in
 
-[api/procedures/types.ts:518](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cde63b8d/src/api/procedures/types.ts#L518)
+[api/procedures/types.ts:518](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3192c40b/src/api/procedures/types.ts#L518)
