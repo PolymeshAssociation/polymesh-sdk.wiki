@@ -75,7 +75,7 @@ Check whether the sender and receiver Identities in a transfer comply with all t
 
 **`Deprecated`**
 
- in favor of `settlements.canTransfer`
+ in favor of `settlements.canTransfer` (set amount to 0 to imitate this call)
 
 #### Parameters
 
