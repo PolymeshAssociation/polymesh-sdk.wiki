@@ -42,7 +42,7 @@ A set of methods for managing a Polymesh Identity's Accounts and their permissio
 
 #### Defined in
 
-[api/client/Polymesh.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/6f967fb1/src/api/client/Polymesh.ts#L97)
+[api/client/Polymesh.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/client/Polymesh.ts#L97)
 
 ___
 
@@ -54,7 +54,7 @@ A set of methods for interacting with Assets
 
 #### Defined in
 
-[api/client/Polymesh.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/6f967fb1/src/api/client/Polymesh.ts#L105)
+[api/client/Polymesh.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/client/Polymesh.ts#L105)
 
 ___
 
@@ -66,7 +66,7 @@ A set of methods to deal with Claims
 
 #### Defined in
 
-[api/client/Polymesh.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/6f967fb1/src/api/client/Polymesh.ts#L85)
+[api/client/Polymesh.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/client/Polymesh.ts#L85)
 
 ___
 
@@ -78,7 +78,7 @@ A set of methods for interacting with Polymesh Identities.
 
 #### Defined in
 
-[api/client/Polymesh.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/6f967fb1/src/api/client/Polymesh.ts#L101)
+[api/client/Polymesh.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/client/Polymesh.ts#L101)
 
 ___
 
@@ -90,7 +90,7 @@ A set of methods to interact with the Polymesh network. This includes transferri
 
 #### Defined in
 
-[api/client/Polymesh.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/6f967fb1/src/api/client/Polymesh.ts#L89)
+[api/client/Polymesh.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/client/Polymesh.ts#L89)
 
 ___
 
@@ -102,7 +102,7 @@ A set of methods for exchanging Assets
 
 #### Defined in
 
-[api/client/Polymesh.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/6f967fb1/src/api/client/Polymesh.ts#L93)
+[api/client/Polymesh.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/client/Polymesh.ts#L93)
 
 ## Accessors
 

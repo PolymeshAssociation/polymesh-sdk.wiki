@@ -22,7 +22,7 @@ whether the Account is frozen (i.e. can't perform any transactions)
 
 #### Defined in
 
-[types/index.ts:1258](https://github.com/PolymeshAssociation/polymesh-sdk/blob/6f967fb1/src/types/index.ts#L1258)
+[types/index.ts:1258](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/index.ts#L1258)
 
 ___
 
@@ -34,7 +34,7 @@ whether the Identity complies with all required Agent permissions
 
 #### Defined in
 
-[types/index.ts:1246](https://github.com/PolymeshAssociation/polymesh-sdk/blob/6f967fb1/src/types/index.ts#L1246)
+[types/index.ts:1246](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/index.ts#L1246)
 
 ___
 
@@ -47,7 +47,7 @@ true only if the Procedure requires an Identity but the signing Account
 
 #### Defined in
 
-[types/index.ts:1263](https://github.com/PolymeshAssociation/polymesh-sdk/blob/6f967fb1/src/types/index.ts#L1263)
+[types/index.ts:1263](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/index.ts#L1263)
 
 ___
 
@@ -59,7 +59,7 @@ whether the Identity complies with all required Roles
 
 #### Defined in
 
-[types/index.ts:1254](https://github.com/PolymeshAssociation/polymesh-sdk/blob/6f967fb1/src/types/index.ts#L1254)
+[types/index.ts:1254](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/index.ts#L1254)
 
 ___
 
@@ -71,4 +71,4 @@ whether the Account complies with all required Signer permissions
 
 #### Defined in
 
-[types/index.ts:1250](https://github.com/PolymeshAssociation/polymesh-sdk/blob/6f967fb1/src/types/index.ts#L1250)
+[types/index.ts:1250](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/index.ts#L1250)
