@@ -33,7 +33,7 @@ Whether the permissions are inclusive or exclusive
 
 #### Defined in
 
-[types/index.ts:932](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/index.ts#L932)
+[types/index.ts:932](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/types/index.ts#L932)
 
 ___
 
@@ -45,4 +45,4 @@ Values to be included/excluded
 
 #### Defined in
 
-[types/index.ts:928](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/index.ts#L928)
+[types/index.ts:928](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/types/index.ts#L928)

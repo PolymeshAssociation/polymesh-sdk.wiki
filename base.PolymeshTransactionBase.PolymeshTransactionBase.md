@@ -31,6 +31,11 @@ Wrapper class for a Polymesh Transaction
 - [txHash](../wiki/base.PolymeshTransactionBase.PolymeshTransactionBase#txhash)
 - [txIndex](../wiki/base.PolymeshTransactionBase.PolymeshTransactionBase#txindex)
 
+### Accessors
+
+- [isSuccess](../wiki/base.PolymeshTransactionBase.PolymeshTransactionBase#issuccess)
+- [result](../wiki/base.PolymeshTransactionBase.PolymeshTransactionBase#result)
+
 ### Methods
 
 - [getProtocolFees](../wiki/base.PolymeshTransactionBase.PolymeshTransactionBase#getprotocolfees)
@@ -50,7 +55,7 @@ hash of the block where this transaction resides (status: `Succeeded`, `Failed`)
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/base/PolymeshTransactionBase.ts#L89)
+[base/PolymeshTransactionBase.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/base/PolymeshTransactionBase.ts#L92)
 
 ___
 
@@ -62,7 +67,7 @@ number of the block where this transaction resides (status: `Succeeded`, `Failed
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/base/PolymeshTransactionBase.ts#L94)
+[base/PolymeshTransactionBase.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/base/PolymeshTransactionBase.ts#L97)
 
 ___
 
@@ -74,7 +79,7 @@ stores errors thrown while running the transaction (status: `Failed`, `Aborted`)
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/base/PolymeshTransactionBase.ts#L69)
+[base/PolymeshTransactionBase.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/base/PolymeshTransactionBase.ts#L72)
 
 ___
 
@@ -86,7 +91,7 @@ stores the transaction receipt (if successful)
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/base/PolymeshTransactionBase.ts#L74)
+[base/PolymeshTransactionBase.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/base/PolymeshTransactionBase.ts#L77)
 
 ___
 
@@ -98,7 +103,7 @@ current status of the transaction
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:64](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/base/PolymeshTransactionBase.ts#L64)
+[base/PolymeshTransactionBase.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/base/PolymeshTransactionBase.ts#L67)
 
 ___
 
@@ -110,7 +115,7 @@ transaction hash (status: `Running`, `Succeeded`, `Failed`)
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/base/PolymeshTransactionBase.ts#L79)
+[base/PolymeshTransactionBase.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/base/PolymeshTransactionBase.ts#L82)
 
 ___
 
@@ -122,7 +127,39 @@ transaction index within its block (status: `Succeeded`, `Failed`)
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:84](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/base/PolymeshTransactionBase.ts#L84)
+[base/PolymeshTransactionBase.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/base/PolymeshTransactionBase.ts#L87)
+
+## Accessors
+
+### isSuccess
+
+• `get` **isSuccess**(): `boolean`
+
+returns true if transaction has completed successfully
+
+#### Returns
+
+`boolean`
+
+___
+
+### result
+
+• `get` **result**(): `TransformedReturnValue`
+
+returns the transaction result - this is the same value as the Promise run returns
+
+**`Note`**
+
+ it is generally preferable to `await` the `Promise` returned by [transaction.run()](../wiki/base.PolymeshTransactionBase.PolymeshTransactionBase#run) instead of reading this property
+
+**`Throws`**
+
+ if the [transaction.isSuccess](../wiki/base.PolymeshTransactionBase.PolymeshTransactionBase#issuccess) property is false — be sure to check that before accessing!
+
+#### Returns
+
+`TransformedReturnValue`
 
 ## Methods
 

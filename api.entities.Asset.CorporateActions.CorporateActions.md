@@ -21,8 +21,6 @@ Handles all Asset Corporate Actions related functionality
 - [getAgents](../wiki/api.entities.Asset.CorporateActions.CorporateActions#getagents)
 - [getDefaultConfig](../wiki/api.entities.Asset.CorporateActions.CorporateActions#getdefaultconfig)
 - [remove](../wiki/api.entities.Asset.CorporateActions.CorporateActions#remove)
-- [removeAgent](../wiki/api.entities.Asset.CorporateActions.CorporateActions#removeagent)
-- [setAgent](../wiki/api.entities.Asset.CorporateActions.CorporateActions#setagent)
 - [setDefaultConfig](../wiki/api.entities.Asset.CorporateActions.CorporateActions#setdefaultconfig)
 
 ## Properties
@@ -33,7 +31,7 @@ Handles all Asset Corporate Actions related functionality
 
 #### Defined in
 
-[api/entities/Asset/CorporateActions/index.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Asset/CorporateActions/index.ts#L37)
+[api/entities/Asset/CorporateActions/index.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Asset/CorporateActions/index.ts#L26)
 
 ## Methods
 
@@ -83,71 +81,6 @@ Remove a Corporate Action
 | Name | Type |
 | :------ | :------ |
 | `args` | [`RemoveCorporateActionParams`](../wiki/api.procedures.types.RemoveCorporateActionParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
-
-#### Returns
-
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
-
-___
-
-### removeAgent
-
-▸ **removeAgent**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
-
-Remove the Corporate Actions Agent of the Asset
-
-**`Note`**
-
- this action will leave the Asset owner as the Corporate Actions Agent
-
-**`Deprecated`**
-
- 
-
-**`Note`**
-
- this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [removeAgent.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
-
-#### Returns
-
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
-
-___
-
-### setAgent
-
-▸ **setAgent**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
-
-Assign a new Corporate Actions Agent for the Asset
-
-**`Note`**
-
- this may create [Authorization Requests](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest) which have to be accepted by the `target` Identity.
-  An [Account](../wiki/api.entities.Account.Account) or [Identity](../wiki/api.entities.Identity.Identity) can fetch its pending Authorization Requests by calling [authorizations.getReceived](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getreceived).
-  Also, an Account or Identity can directly fetch the details of an Authorization Request by calling [authorizations.getOne](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getone)
-
-**`Deprecated`**
-
- in favor of `inviteAgent`
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [setAgent.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `args` | [`ModifyCorporateActionsAgentParams`](../wiki/api.procedures.types.ModifyCorporateActionsAgentParams) |
 | `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns

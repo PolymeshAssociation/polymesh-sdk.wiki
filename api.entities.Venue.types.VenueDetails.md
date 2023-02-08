@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[api/entities/Venue/types.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Venue/types.ts#L22)
+[api/entities/Venue/types.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Venue/types.ts#L26)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[api/entities/Venue/types.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Venue/types.ts#L21)
+[api/entities/Venue/types.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Venue/types.ts#L25)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[api/entities/Venue/types.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Venue/types.ts#L20)
+[api/entities/Venue/types.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Venue/types.ts#L24)

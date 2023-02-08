@@ -13,6 +13,7 @@ Handles all Asset related functionality
 - [get](../wiki/api.client.Assets.Assets#get)
 - [getAsset](../wiki/api.client.Assets.Assets#getasset)
 - [getAssets](../wiki/api.client.Assets.Assets#getassets)
+- [getGlobalMetadataKeys](../wiki/api.client.Assets.Assets#getglobalmetadatakeys)
 - [getTickerReservation](../wiki/api.client.Assets.Assets#gettickerreservation)
 - [getTickerReservations](../wiki/api.client.Assets.Assets#gettickerreservations)
 - [isTickerAvailable](../wiki/api.client.Assets.Assets#istickeravailable)
@@ -136,6 +137,18 @@ Retrieve all of the Assets owned by an Identity
 #### Returns
 
 `Promise`<[`Asset`](../wiki/api.entities.Asset.Asset)[]\>
+
+___
+
+### getGlobalMetadataKeys
+
+▸ **getGlobalMetadataKeys**(): `Promise`<[`GlobalMetadataKey`](../wiki/api.entities.MetadataEntry.types#globalmetadatakey)[]\>
+
+Retrieve all the Asset Global Metadata on chain. This includes metadata id, name and specs
+
+#### Returns
+
+`Promise`<[`GlobalMetadataKey`](../wiki/api.entities.MetadataEntry.types#globalmetadatakey)[]\>
 
 ___
 

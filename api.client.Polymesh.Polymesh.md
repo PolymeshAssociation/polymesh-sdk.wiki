@@ -18,6 +18,7 @@ Main entry point of the Polymesh SDK
 ### Accessors
 
 - [\_middlewareApi](../wiki/api.client.Polymesh.Polymesh#_middlewareapi)
+- [\_middlewareApiV2](../wiki/api.client.Polymesh.Polymesh#_middlewareapiv2)
 - [\_polkadotApi](../wiki/api.client.Polymesh.Polymesh#_polkadotapi)
 - [\_signingAddress](../wiki/api.client.Polymesh.Polymesh#_signingaddress)
 
@@ -42,7 +43,7 @@ A set of methods for managing a Polymesh Identity's Accounts and their permissio
 
 #### Defined in
 
-[api/client/Polymesh.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/client/Polymesh.ts#L97)
+[api/client/Polymesh.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/client/Polymesh.ts#L100)
 
 ___
 
@@ -54,7 +55,7 @@ A set of methods for interacting with Assets
 
 #### Defined in
 
-[api/client/Polymesh.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/client/Polymesh.ts#L105)
+[api/client/Polymesh.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/client/Polymesh.ts#L108)
 
 ___
 
@@ -66,7 +67,7 @@ A set of methods to deal with Claims
 
 #### Defined in
 
-[api/client/Polymesh.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/client/Polymesh.ts#L85)
+[api/client/Polymesh.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/client/Polymesh.ts#L88)
 
 ___
 
@@ -78,7 +79,7 @@ A set of methods for interacting with Polymesh Identities.
 
 #### Defined in
 
-[api/client/Polymesh.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/client/Polymesh.ts#L101)
+[api/client/Polymesh.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/client/Polymesh.ts#L104)
 
 ___
 
@@ -90,7 +91,7 @@ A set of methods to interact with the Polymesh network. This includes transferri
 
 #### Defined in
 
-[api/client/Polymesh.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/client/Polymesh.ts#L89)
+[api/client/Polymesh.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/client/Polymesh.ts#L92)
 
 ___
 
@@ -102,7 +103,7 @@ A set of methods for exchanging Assets
 
 #### Defined in
 
-[api/client/Polymesh.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/client/Polymesh.ts#L93)
+[api/client/Polymesh.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/client/Polymesh.ts#L96)
 
 ## Accessors
 
@@ -111,6 +112,18 @@ A set of methods for exchanging Assets
 • `get` **_middlewareApi**(): `default`<`NormalizedCacheObject`\>
 
 Middleware client
+
+#### Returns
+
+`default`<`NormalizedCacheObject`\>
+
+___
+
+### \_middlewareApiV2
+
+• `get` **_middlewareApiV2**(): `default`<`NormalizedCacheObject`\>
+
+MiddlewareV2 client
 
 #### Returns
 

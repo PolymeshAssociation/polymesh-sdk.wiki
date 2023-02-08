@@ -6,10 +6,25 @@
 
 ### Properties
 
+- [mortality](../wiki/types.ProcedureOpts#mortality)
 - [nonce](../wiki/types.ProcedureOpts#nonce)
 - [signingAccount](../wiki/types.ProcedureOpts#signingaccount)
 
 ## Properties
+
+### mortality
+
+• `Optional` **mortality**: [`MortalityProcedureOpt`](../wiki/types#mortalityprocedureopt)
+
+This option allows for transactions that never expire, aka "immortal". By default, a transaction is only valid for approximately 5 minutes (250 blocks) after its construction. Allows for transaction construction to be decoupled from its submission, such as requiring manual approval for the signing or providing "at least once" guarantees.
+
+More information can be found [here](https://wiki.polkadot.network/docs/build-protocol-info#transaction-mortality). Note the Polymesh chain will **never** reap Accounts, so the risk of a replay attack is mitigated.
+
+#### Defined in
+
+[types/index.ts:1456](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/types/index.ts#L1456)
+
+___
 
 ### nonce
 
@@ -25,7 +40,7 @@ An [Account](../wiki/api.entities.Account.Account) can directly fetch its curren
 
 #### Defined in
 
-[types/index.ts:1449](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/index.ts#L1449)
+[types/index.ts:1449](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/types/index.ts#L1449)
 
 ___
 
@@ -37,4 +52,4 @@ Account or address of a signing key to replace the current one (for this procedu
 
 #### Defined in
 
-[types/index.ts:1440](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/index.ts#L1440)
+[types/index.ts:1440](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/types/index.ts#L1440)

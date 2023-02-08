@@ -21,7 +21,6 @@ Handles all Asset Permissions (External Agents) related functionality on the Ide
 - [getGroup](../wiki/api.entities.Identity.AssetPermissions.AssetPermissions#getgroup)
 - [getOperationHistory](../wiki/api.entities.Identity.AssetPermissions.AssetPermissions#getoperationhistory)
 - [getOperationHistoryV2](../wiki/api.entities.Identity.AssetPermissions.AssetPermissions#getoperationhistoryv2)
-- [hasPermissions](../wiki/api.entities.Identity.AssetPermissions.AssetPermissions#haspermissions)
 - [setGroup](../wiki/api.entities.Identity.AssetPermissions.AssetPermissions#setgroup)
 - [waive](../wiki/api.entities.Identity.AssetPermissions.AssetPermissions#waive)
 
@@ -185,38 +184,14 @@ Retrieve all Events triggered by Operations this Identity has performed on a spe
 | :------ | :------ | :------ |
 | `opts` | `Object` | - |
 | `opts.asset` | `string` \| [`Asset`](../wiki/api.entities.Asset.Asset) | - |
-| `opts.eventId?` | `EventIdEnum` | filters results by event |
-| `opts.moduleId?` | `ModuleIdEnum` | filters results by module |
+| `opts.eventId?` | [`PublicEnum8F5A39C8Ee`](../wiki/types.PublicEnum8F5A39C8Ee) | filters results by event |
+| `opts.moduleId?` | [`PublicEnum7A0B4Cc03E`](../wiki/types.PublicEnum7A0B4Cc03E) | filters results by module |
 | `opts.size?` | `BigNumber` | page size |
 | `opts.start?` | `BigNumber` | page offset |
 
 #### Returns
 
 `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`EventIdentifier`](../wiki/types.EventIdentifier)\>\>
-
-___
-
-### hasPermissions
-
-▸ **hasPermissions**(`args`): `Promise`<`boolean`\>
-
-Check whether this Identity has specific transaction Permissions over an Asset
-
-**`Deprecated`**
-
- in favor of `checkPermissions`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `args` | `Object` |
-| `args.asset` | `string` \| [`Asset`](../wiki/api.entities.Asset.Asset) |
-| `args.transactions` | ``null`` \| [`TxTag`](../wiki/generated.types#txtag)[] |
-
-#### Returns
-
-`Promise`<`boolean`\>
 
 ___
 

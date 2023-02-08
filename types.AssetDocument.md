@@ -24,7 +24,7 @@ hex representation of the document (must be prefixed by "0x")
 
 #### Defined in
 
-[types/index.ts:158](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/index.ts#L158)
+[types/index.ts:158](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/types/index.ts#L158)
 
 ___
 
@@ -34,7 +34,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:160](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/index.ts#L160)
+[types/index.ts:160](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/types/index.ts#L160)
 
 ___
 
@@ -44,7 +44,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:153](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/index.ts#L153)
+[types/index.ts:153](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/types/index.ts#L153)
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:159](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/index.ts#L159)
+[types/index.ts:159](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/types/index.ts#L159)
 
 ___
 
@@ -64,4 +64,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:154](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/index.ts#L154)
+[types/index.ts:154](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/types/index.ts#L154)

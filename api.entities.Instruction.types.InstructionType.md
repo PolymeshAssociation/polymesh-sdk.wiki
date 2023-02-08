@@ -6,10 +6,21 @@
 
 ### Enumeration Members
 
+- [SettleManual](../wiki/api.entities.Instruction.types.InstructionType#settlemanual)
 - [SettleOnAffirmation](../wiki/api.entities.Instruction.types.InstructionType#settleonaffirmation)
 - [SettleOnBlock](../wiki/api.entities.Instruction.types.InstructionType#settleonblock)
 
 ## Enumeration Members
+
+### SettleManual
+
+• **SettleManual** = ``"SettleManual"``
+
+#### Defined in
+
+[api/entities/Instruction/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Instruction/types.ts#L15)
+
+___
 
 ### SettleOnAffirmation
 
@@ -17,7 +28,7 @@
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Instruction/types.ts#L13)
+[api/entities/Instruction/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Instruction/types.ts#L13)
 
 ___
 
@@ -27,4 +38,4 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Instruction/types.ts#L14)
+[api/entities/Instruction/types.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Instruction/types.ts#L14)

@@ -70,8 +70,8 @@ Retrieve a single event by any of its indexed arguments. Can be filtered using p
 | `opts.eventArg0?` | `string` | event parameter value to filter by in position 0 |
 | `opts.eventArg1?` | `string` | event parameter value to filter by in position 1 |
 | `opts.eventArg2?` | `string` | event parameter value to filter by in position 2 |
-| `opts.eventId` | `EventIdEnum` | type of the event to fetch |
-| `opts.moduleId` | `ModuleIdEnum` | type of the module to fetch |
+| `opts.eventId` | [`PublicEnum8F5A39C8Ee`](../wiki/types.PublicEnum8F5A39C8Ee) | type of the event to fetch |
+| `opts.moduleId` | [`PublicEnum7A0B4Cc03E`](../wiki/types.PublicEnum7A0B4Cc03E) | type of the module to fetch |
 
 #### Returns
 
@@ -126,8 +126,8 @@ Retrieve a list of events. Can be filtered using parameters
 | `opts.eventArg0?` | `string` | event parameter value to filter by in position 0 |
 | `opts.eventArg1?` | `string` | event parameter value to filter by in position 1 |
 | `opts.eventArg2?` | `string` | event parameter value to filter by in position 2 |
-| `opts.eventId` | `EventIdEnum` | type of the event to fetch |
-| `opts.moduleId` | `ModuleIdEnum` | type of the module to fetch |
+| `opts.eventId` | [`PublicEnum8F5A39C8Ee`](../wiki/types.PublicEnum8F5A39C8Ee) | type of the event to fetch |
+| `opts.moduleId` | [`PublicEnum7A0B4Cc03E`](../wiki/types.PublicEnum7A0B4Cc03E) | type of the module to fetch |
 | `opts.size?` | `BigNumber` | page size |
 | `opts.start?` | `BigNumber` | page offset |
 

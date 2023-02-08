@@ -19,6 +19,7 @@ Represents an Account in the Polymesh blockchain. Accounts can hold POLYX, contr
 - [address](../wiki/api.entities.Account.Account#address)
 - [authorizations](../wiki/api.entities.Account.Account#authorizations)
 - [key](../wiki/api.entities.Account.Account#key)
+- [subsidies](../wiki/api.entities.Account.Account#subsidies)
 - [uuid](../wiki/api.entities.Account.Account#uuid)
 
 ### Methods
@@ -33,7 +34,6 @@ Represents an Account in the Polymesh blockchain. Accounts can hold POLYX, contr
 - [getSubsidy](../wiki/api.entities.Account.Account#getsubsidy)
 - [getTransactionHistory](../wiki/api.entities.Account.Account#gettransactionhistory)
 - [getTransactionHistoryV2](../wiki/api.entities.Account.Account#gettransactionhistoryv2)
-- [hasPermissions](../wiki/api.entities.Account.Account#haspermissions)
 - [isEqual](../wiki/api.entities.Account.Account#isequal)
 - [isFrozen](../wiki/api.entities.Account.Account#isfrozen)
 - [toHuman](../wiki/api.entities.Account.Account#tohuman)
@@ -50,7 +50,7 @@ Polymesh-specific address of the Account. Serves as an identifier
 
 #### Defined in
 
-[api/entities/Account.ts:269](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Account.ts#L269)
+[api/entities/Account.ts:274](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Account.ts#L274)
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account.ts:278](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Account.ts#L278)
+[api/entities/Account.ts:283](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Account.ts#L283)
 
 ___
 
@@ -73,7 +73,17 @@ Substrate chains, while the address depends on the chain as well.
 
 #### Defined in
 
-[api/entities/Account.ts:275](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Account.ts#L275)
+[api/entities/Account.ts:280](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Account.ts#L280)
+
+___
+
+### subsidies
+
+• **subsidies**: [`Subsidies`](../wiki/api.entities.Subsidies.Subsidies)
+
+#### Defined in
+
+[api/entities/Account.ts:284](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Account.ts#L284)
 
 ___
 
@@ -87,7 +97,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -218,6 +228,10 @@ Get the subsidized balance of this Account and the subsidizer Account. If
 
  can be subscribed to
 
+**`Deprecated`**
+
+ in favour of [subsidies.getSubsidizer](../wiki/api.entities.Subsidies.Subsidies#getsubsidizer)
+
 #### Returns
 
 `Promise`<``null`` \| [`SubsidyWithAllowance`](../wiki/api.entities.Subsidy.types.SubsidyWithAllowance)\>
@@ -290,7 +304,7 @@ Retrieve a list of transactions signed by this Account. Can be filtered using pa
 | `filters` | `Object` | - |
 | `filters.blockHash?` | `string` | - |
 | `filters.blockNumber?` | `BigNumber` | - |
-| `filters.orderBy?` | `ExtrinsicsOrderBy` | - |
+| `filters.orderBy?` | [`ExtrinsicsOrderBy`](../wiki/types.ExtrinsicsOrderBy) | - |
 | `filters.size?` | `BigNumber` | page size |
 | `filters.start?` | `BigNumber` | page offset |
 | `filters.success?` | `boolean` | whether the transaction was successful or not |
@@ -299,28 +313,6 @@ Retrieve a list of transactions signed by this Account. Can be filtered using pa
 #### Returns
 
 `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`ExtrinsicData`](../wiki/types.ExtrinsicData)\>\>
-
-___
-
-### hasPermissions
-
-▸ **hasPermissions**(`permissions`): `Promise`<`boolean`\>
-
-Check if this Account possesses certain Permissions to act on behalf of its corresponding Identity
-
-**`Deprecated`**
-
- in favor of `checkPermissions`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `permissions` | [`SimplePermissions`](../wiki/types.SimplePermissions) |
-
-#### Returns
-
-`Promise`<`boolean`\>
 
 ___
 

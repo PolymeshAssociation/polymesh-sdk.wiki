@@ -19,7 +19,7 @@
 
 Ƭ **ArgsType**<`T`\>: `T` extends (...`args`: infer A) => `unknown` ? `A` : `never`
 
-Less strict version of Parameters<T>
+Less strict version of `Parameters<T>`
 
 #### Type parameters
 
@@ -29,7 +29,7 @@ Less strict version of Parameters<T>
 
 #### Defined in
 
-[types/utils/index.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/utils/index.ts#L30)
+[types/utils/index.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/types/utils/index.ts#L29)
 
 ___
 
@@ -48,7 +48,7 @@ Pick a single property from T and ensure it is defined
 
 #### Defined in
 
-[types/utils/index.ts:78](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/utils/index.ts#L78)
+[types/utils/index.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/types/utils/index.ts#L87)
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[types/utils/index.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/utils/index.ts#L80)
+[types/utils/index.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/types/utils/index.ts#L89)
 
 ___
 
@@ -84,7 +84,7 @@ Recursively traverse a type and transform its Entity properties into their
 
 #### Defined in
 
-[types/utils/index.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/utils/index.ts#L36)
+[types/utils/index.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/types/utils/index.ts#L35)
 
 ___
 
@@ -103,7 +103,7 @@ Override T with the properties of R
 
 #### Defined in
 
-[types/utils/index.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/utils/index.ts#L67)
+[types/utils/index.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/types/utils/index.ts#L76)
 
 ___
 
@@ -119,7 +119,7 @@ ___
 
 #### Defined in
 
-[types/utils/index.ts:84](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/utils/index.ts#L84)
+[types/utils/index.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/types/utils/index.ts#L93)
 
 ___
 
@@ -136,7 +136,7 @@ ___
 
 #### Defined in
 
-[types/utils/index.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/utils/index.ts#L89)
+[types/utils/index.ts:98](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/types/utils/index.ts#L98)
 
 ___
 
@@ -155,4 +155,4 @@ Ensure a specific property of T is defined
 
 #### Defined in
 
-[types/utils/index.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/types/utils/index.ts#L73)
+[types/utils/index.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/types/utils/index.ts#L82)

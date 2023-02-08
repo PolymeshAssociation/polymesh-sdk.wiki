@@ -21,6 +21,7 @@ Class used to manage all Asset functionality
 - [did](../wiki/api.entities.Asset.Asset#did)
 - [documents](../wiki/api.entities.Asset.Asset#documents)
 - [issuance](../wiki/api.entities.Asset.Asset#issuance)
+- [metadata](../wiki/api.entities.Asset.Asset#metadata)
 - [offerings](../wiki/api.entities.Asset.Asset#offerings)
 - [permissions](../wiki/api.entities.Asset.Asset#permissions)
 - [settlements](../wiki/api.entities.Asset.Asset#settlements)
@@ -44,9 +45,7 @@ Class used to manage all Asset functionality
 - [isEqual](../wiki/api.entities.Asset.Asset#isequal)
 - [isFrozen](../wiki/api.entities.Asset.Asset#isfrozen)
 - [modify](../wiki/api.entities.Asset.Asset#modify)
-- [modifyPrimaryIssuanceAgent](../wiki/api.entities.Asset.Asset#modifyprimaryissuanceagent)
 - [redeem](../wiki/api.entities.Asset.Asset#redeem)
-- [removePrimaryIssuanceAgent](../wiki/api.entities.Asset.Asset#removeprimaryissuanceagent)
 - [toHuman](../wiki/api.entities.Asset.Asset#tohuman)
 - [transferOwnership](../wiki/api.entities.Asset.Asset#transferownership)
 - [unfreeze](../wiki/api.entities.Asset.Asset#unfreeze)
@@ -61,7 +60,7 @@ Class used to manage all Asset functionality
 
 #### Defined in
 
-[api/entities/Asset/index.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Asset/index.ts#L112)
+[api/entities/Asset/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Asset/index.ts#L109)
 
 ___
 
@@ -71,7 +70,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Asset/index.ts#L117)
+[api/entities/Asset/index.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Asset/index.ts#L114)
 
 ___
 
@@ -81,7 +80,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Asset/index.ts#L114)
+[api/entities/Asset/index.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Asset/index.ts#L111)
 
 ___
 
@@ -91,7 +90,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Asset/index.ts#L118)
+[api/entities/Asset/index.ts:115](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Asset/index.ts#L115)
 
 ___
 
@@ -103,7 +102,7 @@ Identity ID of the Asset (used for Claims)
 
 #### Defined in
 
-[api/entities/Asset/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Asset/index.ts#L102)
+[api/entities/Asset/index.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Asset/index.ts#L99)
 
 ___
 
@@ -113,7 +112,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Asset/index.ts#L110)
+[api/entities/Asset/index.ts:107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Asset/index.ts#L107)
 
 ___
 
@@ -123,7 +122,17 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Asset/index.ts#L113)
+[api/entities/Asset/index.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Asset/index.ts#L110)
+
+___
+
+### metadata
+
+• **metadata**: [`Metadata`](../wiki/api.entities.Asset.Metadata.Metadata)
+
+#### Defined in
+
+[api/entities/Asset/index.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Asset/index.ts#L117)
 
 ___
 
@@ -133,7 +142,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Asset/index.ts#L116)
+[api/entities/Asset/index.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Asset/index.ts#L113)
 
 ___
 
@@ -143,7 +152,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Asset/index.ts#L119)
+[api/entities/Asset/index.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Asset/index.ts#L116)
 
 ___
 
@@ -153,7 +162,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Asset/index.ts#L111)
+[api/entities/Asset/index.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Asset/index.ts#L108)
 
 ___
 
@@ -165,7 +174,7 @@ ticker of the Asset
 
 #### Defined in
 
-[api/entities/Asset/index.ts:107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Asset/index.ts#L107)
+[api/entities/Asset/index.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Asset/index.ts#L104)
 
 ___
 
@@ -175,7 +184,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:115](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Asset/index.ts#L115)
+[api/entities/Asset/index.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Asset/index.ts#L112)
 
 ___
 
@@ -189,7 +198,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -516,40 +525,6 @@ Modify some properties of the Asset
 
 ___
 
-### modifyPrimaryIssuanceAgent
-
-▸ **modifyPrimaryIssuanceAgent**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
-
-Assign a new primary issuance agent for the Asset
-
-**`Note`**
-
- this will create an [Authorization Request](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest) which has to be accepted by the `target` Identity.
-  An [Account](../wiki/api.entities.Account.Account) or [Identity](../wiki/api.entities.Identity.Identity) can fetch its pending Authorization Requests by calling [authorizations.getReceived](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getreceived).
-  Also, an Account or Identity can directly fetch the details of an Authorization Request by calling [authorizations.getOne](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getone)
-
-**`Deprecated`**
-
- in favor of `inviteAgent`
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [modifyPrimaryIssuanceAgent.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `args` | [`ModifyPrimaryIssuanceAgentParams`](../wiki/api.procedures.types.ModifyPrimaryIssuanceAgentParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
-
-#### Returns
-
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
-
-___
-
 ### redeem
 
 ▸ **redeem**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
@@ -570,37 +545,6 @@ Redeem (burn) an amount of this Asset's tokens
 | Name | Type |
 | :------ | :------ |
 | `args` | [`RedeemTokensParams`](../wiki/api.procedures.types.RedeemTokensParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
-
-#### Returns
-
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
-
-___
-
-### removePrimaryIssuanceAgent
-
-▸ **removePrimaryIssuanceAgent**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
-
-Remove the primary issuance agent of the Asset
-
-**`Note`**
-
- if primary issuance agent is not set, Asset owner would be used by default
-
-**`Deprecated`**
-
- 
-
-**`Note`**
-
- this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [removePrimaryIssuanceAgent.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
 | `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns

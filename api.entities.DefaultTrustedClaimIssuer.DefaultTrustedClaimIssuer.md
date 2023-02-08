@@ -31,9 +31,9 @@ Represents a default trusted claim issuer for a specific Asset in the Polymesh b
 - [getAssetBalance](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getassetbalance)
 - [getHeldAssets](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getheldassets)
 - [getHeldAssetsV2](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getheldassetsv2)
+- [getHistoricalInstructions](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#gethistoricalinstructions)
 - [getInstructions](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getinstructions)
 - [getPendingDistributions](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getpendingdistributions)
-- [getPendingInstructions](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getpendinginstructions)
 - [getPrimaryAccount](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getprimaryaccount)
 - [getScopeId](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getscopeid)
 - [getSecondaryAccounts](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getsecondaryaccounts)
@@ -41,7 +41,6 @@ Represents a default trusted claim issuer for a specific Asset in the Polymesh b
 - [getTrustingAssetsV2](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#gettrustingassetsv2)
 - [getVenues](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getvenues)
 - [hasRole](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#hasrole)
-- [hasRoles](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#hasroles)
 - [hasValidCdd](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#hasvalidcdd)
 - [isCddProvider](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#iscddprovider)
 - [isEqual](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#isequal)
@@ -61,7 +60,7 @@ Asset for which this Identity is a Default Trusted Claim Issuer
 
 #### Defined in
 
-[api/entities/DefaultTrustedClaimIssuer.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/DefaultTrustedClaimIssuer.ts#L39)
+[api/entities/DefaultTrustedClaimIssuer.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/DefaultTrustedClaimIssuer.ts#L39)
 
 ___
 
@@ -75,7 +74,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:106](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Identity/index.ts#L106)
+[api/entities/Identity/index.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Identity/index.ts#L110)
 
 ___
 
@@ -89,7 +88,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Identity/index.ts#L104)
+[api/entities/Identity/index.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Identity/index.ts#L108)
 
 ___
 
@@ -105,7 +104,7 @@ Identity ID as stored in the blockchain
 
 #### Defined in
 
-[api/entities/Identity/index.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Identity/index.ts#L101)
+[api/entities/Identity/index.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Identity/index.ts#L105)
 
 ___
 
@@ -119,7 +118,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Identity/index.ts#L105)
+[api/entities/Identity/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Identity/index.ts#L109)
 
 ___
 
@@ -133,7 +132,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -352,7 +351,7 @@ Retrieve a list of all Assets which were held at one point by this Identity
 | Name | Type |
 | :------ | :------ |
 | `opts` | `Object` |
-| `opts.order?` | `AssetHoldersOrderBy` |
+| `opts.order?` | [`AssetHoldersOrderBy`](../wiki/types.AssetHoldersOrderBy) |
 | `opts.size?` | `BigNumber` |
 | `opts.start?` | `BigNumber` |
 
@@ -363,6 +362,26 @@ Retrieve a list of all Assets which were held at one point by this Identity
 #### Inherited from
 
 [Identity](../wiki/api.entities.Identity.Identity).[getHeldAssetsV2](../wiki/api.entities.Identity.Identity#getheldassetsv2)
+
+___
+
+### getHistoricalInstructions
+
+▸ **getHistoricalInstructions**(): `Promise`<[`HistoricInstruction`](../wiki/api.entities.Venue.types#historicinstruction)[]\>
+
+Retrieve all Instructions that have been associated with this Identity's DID
+
+**`Note`**
+
+ uses the middleware V2
+
+#### Returns
+
+`Promise`<[`HistoricInstruction`](../wiki/api.entities.Venue.types#historicinstruction)[]\>
+
+#### Inherited from
+
+[Identity](../wiki/api.entities.Identity.Identity).[getHistoricalInstructions](../wiki/api.entities.Identity.Identity#gethistoricalinstructions)
 
 ___
 
@@ -404,26 +423,6 @@ Retrieve every Dividend Distribution for which this Identity is eligible and has
 #### Inherited from
 
 [Identity](../wiki/api.entities.Identity.Identity).[getPendingDistributions](../wiki/api.entities.Identity.Identity#getpendingdistributions)
-
-___
-
-### getPendingInstructions
-
-▸ **getPendingInstructions**(): `Promise`<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[]\>
-
-Retrieve all pending Instructions involving this Identity
-
-**`Deprecated`**
-
- in favor of `getInstructions`
-
-#### Returns
-
-`Promise`<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[]\>
-
-#### Inherited from
-
-[Identity](../wiki/api.entities.Identity.Identity).[getPendingInstructions](../wiki/api.entities.Identity.Identity#getpendinginstructions)
 
 ___
 
@@ -650,32 +649,6 @@ Check whether this Identity possesses the specified Role
 #### Inherited from
 
 [Identity](../wiki/api.entities.Identity.Identity).[hasRole](../wiki/api.entities.Identity.Identity#hasrole)
-
-___
-
-### hasRoles
-
-▸ **hasRoles**(`roles`): `Promise`<`boolean`\>
-
-Check whether this Identity possesses all specified roles
-
-**`Deprecated`**
-
- in favor of `checkRoles`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `roles` | [`Role`](../wiki/types#role)[] |
-
-#### Returns
-
-`Promise`<`boolean`\>
-
-#### Inherited from
-
-[Identity](../wiki/api.entities.Identity.Identity).[hasRoles](../wiki/api.entities.Identity.Identity#hasroles)
 
 ___
 

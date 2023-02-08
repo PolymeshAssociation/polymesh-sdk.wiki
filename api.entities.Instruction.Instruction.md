@@ -21,6 +21,7 @@ Represents a settlement Instruction to be executed on a certain Venue
 
 - [affirm](../wiki/api.entities.Instruction.Instruction#affirm)
 - [details](../wiki/api.entities.Instruction.Instruction#details)
+- [executeManually](../wiki/api.entities.Instruction.Instruction#executemanually)
 - [exists](../wiki/api.entities.Instruction.Instruction#exists)
 - [getAffirmations](../wiki/api.entities.Instruction.Instruction#getaffirmations)
 - [getLegs](../wiki/api.entities.Instruction.Instruction#getlegs)
@@ -29,6 +30,7 @@ Represents a settlement Instruction to be executed on a certain Venue
 - [isEqual](../wiki/api.entities.Instruction.Instruction#isequal)
 - [isExecuted](../wiki/api.entities.Instruction.Instruction#isexecuted)
 - [isPending](../wiki/api.entities.Instruction.Instruction#ispending)
+- [onStatusChange](../wiki/api.entities.Instruction.Instruction#onstatuschange)
 - [reject](../wiki/api.entities.Instruction.Instruction#reject)
 - [reschedule](../wiki/api.entities.Instruction.Instruction#reschedule)
 - [toHuman](../wiki/api.entities.Instruction.Instruction#tohuman)
@@ -46,7 +48,7 @@ Identifier number of the venue
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Instruction/index.ts#L79)
+[api/entities/Instruction/index.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Instruction/index.ts#L82)
 
 ___
 
@@ -60,7 +62,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -96,6 +98,29 @@ Retrieve information specific to this Instruction
 #### Returns
 
 `Promise`<[`InstructionDetails`](../wiki/api.entities.Instruction.types#instructiondetails)\>
+
+___
+
+### executeManually
+
+▸ **executeManually**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
+
+Executes an Instruction of type `SettleManual`
+
+**`Note`**
+
+ this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [executeManually.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+
+#### Returns
+
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
 
 ___
 
@@ -235,6 +260,33 @@ Retrieve whether the Instruction is still pending on chain
 #### Returns
 
 `Promise`<`boolean`\>
+
+___
+
+### onStatusChange
+
+▸ **onStatusChange**(`callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
+
+Retrieve current status of the Instruction. This can be subscribed to know if instruction fails
+
+**`Note`**
+
+ can be subscribed to
+
+**`Note`**
+
+ current status as `Executed` means that the Instruction has been executed/rejected and pruned from
+  the chain.
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `callback` | [`SubCallback`](../wiki/types#subcallback)<[`InstructionStatus`](../wiki/api.entities.Instruction.types.InstructionStatus)\> |
+
+#### Returns
+
+`Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 ___
 

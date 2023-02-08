@@ -18,4 +18,4 @@ Properties that uniquely identify an Identity
 
 #### Defined in
 
-[api/entities/Identity/index.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Identity/index.ts#L81)
+[api/entities/Identity/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Identity/index.ts#L85)

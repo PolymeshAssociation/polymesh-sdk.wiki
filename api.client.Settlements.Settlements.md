@@ -31,7 +31,7 @@ Create an Instruction to exchange Assets
 
 | Name | Type |
 | :------ | :------ |
-| `args` | [`AddInstructionWithVenueIdParams`](../wiki/api.procedures.types.AddInstructionWithVenueIdParams) |
+| `args` | [`AddInstructionWithVenueIdParams`](../wiki/api.procedures.types#addinstructionwithvenueidparams) |
 | `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns

@@ -16,7 +16,6 @@ Handles all Asset Compliance Requirements related functionality
 
 - [add](../wiki/api.entities.Asset.Compliance.Requirements.Requirements#add)
 - [arePaused](../wiki/api.entities.Asset.Compliance.Requirements.Requirements#arepaused)
-- [checkSettle](../wiki/api.entities.Asset.Compliance.Requirements.Requirements#checksettle)
 - [get](../wiki/api.entities.Asset.Compliance.Requirements.Requirements#get)
 - [modify](../wiki/api.entities.Asset.Compliance.Requirements.Requirements#modify)
 - [pause](../wiki/api.entities.Asset.Compliance.Requirements.Requirements#pause)
@@ -60,34 +59,6 @@ Check whether Asset compliance requirements are paused or not
 #### Returns
 
 `Promise`<`boolean`\>
-
-___
-
-### checkSettle
-
-▸ **checkSettle**(`args`): `Promise`<[`Compliance`](../wiki/types.Compliance)\>
-
-Check whether the sender and receiver Identities in a transfer comply with all the requirements of this Asset
-
-**`Note`**
-
- this does not take balances into account
-
-**`Deprecated`**
-
- in favor of `settlements.canTransfer` (set amount to 0 to imitate this call)
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `args` | `Object` | - |
-| `args.from?` | `string` \| [`Identity`](../wiki/api.entities.Identity.Identity) | sender Identity (optional, defaults to the signing Identity) |
-| `args.to` | `string` \| [`Identity`](../wiki/api.entities.Identity.Identity) | receiver Identity |
-
-#### Returns
-
-`Promise`<[`Compliance`](../wiki/types.Compliance)\>
 
 ___
 

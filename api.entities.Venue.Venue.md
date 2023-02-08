@@ -23,8 +23,8 @@ Represents a Venue through which settlements are handled
 - [addInstructions](../wiki/api.entities.Venue.Venue#addinstructions)
 - [details](../wiki/api.entities.Venue.Venue#details)
 - [exists](../wiki/api.entities.Venue.Venue#exists)
+- [getHistoricalInstructions](../wiki/api.entities.Venue.Venue#gethistoricalinstructions)
 - [getInstructions](../wiki/api.entities.Venue.Venue#getinstructions)
-- [getPendingInstructions](../wiki/api.entities.Venue.Venue#getpendinginstructions)
 - [isEqual](../wiki/api.entities.Venue.Venue#isequal)
 - [modify](../wiki/api.entities.Venue.Venue#modify)
 - [toHuman](../wiki/api.entities.Venue.Venue#tohuman)
@@ -41,7 +41,7 @@ identifier number of the Venue
 
 #### Defined in
 
-[api/entities/Venue/index.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Venue/index.ts#L61)
+[api/entities/Venue/index.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Venue/index.ts#L66)
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -79,7 +79,7 @@ Creates a settlement Instruction in this Venue
 
 | Name | Type |
 | :------ | :------ |
-| `args` | [`AddInstructionParams`](../wiki/api.procedures.types.AddInstructionParams) |
+| `args` | [`AddInstructionParams`](../wiki/api.procedures.types#addinstructionparams) |
 | `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns
@@ -145,6 +145,34 @@ Determine whether this Venue exists on chain
 
 ___
 
+### getHistoricalInstructions
+
+▸ **getHistoricalInstructions**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`HistoricInstruction`](../wiki/api.entities.Venue.types#historicinstruction)\>\>
+
+Retrieve all Instructions that have been associated with this Venue instance
+
+**`Note`**
+
+ uses the middleware V2
+
+**`Note`**
+
+ supports pagination
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `opts` | `Object` | - |
+| `opts.size?` | `BigNumber` | page size |
+| `opts.start?` | `BigNumber` | page offset |
+
+#### Returns
+
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`HistoricInstruction`](../wiki/api.entities.Venue.types#historicinstruction)\>\>
+
+___
+
 ### getInstructions
 
 ▸ **getInstructions**(): `Promise`<`Pick`<[`GroupedInstructions`](../wiki/types.GroupedInstructions), ``"pending"`` \| ``"failed"``\>\>
@@ -154,22 +182,6 @@ Retrieve all pending and failed Instructions in this Venue
 #### Returns
 
 `Promise`<`Pick`<[`GroupedInstructions`](../wiki/types.GroupedInstructions), ``"pending"`` \| ``"failed"``\>\>
-
-___
-
-### getPendingInstructions
-
-▸ **getPendingInstructions**(): `Promise`<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[]\>
-
-Retrieve all pending Instructions in this Venue
-
-**`Deprecated`**
-
- in favor of `getInstructions`
-
-#### Returns
-
-`Promise`<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[]\>
 
 ___
 

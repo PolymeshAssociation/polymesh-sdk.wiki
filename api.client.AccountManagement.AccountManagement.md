@@ -14,6 +14,7 @@ Handles functionality related to Account Management
 - [getAccountBalance](../wiki/api.client.AccountManagement.AccountManagement#getaccountbalance)
 - [getSigningAccount](../wiki/api.client.AccountManagement.AccountManagement#getsigningaccount)
 - [getSigningAccounts](../wiki/api.client.AccountManagement.AccountManagement#getsigningaccounts)
+- [getSubsidy](../wiki/api.client.AccountManagement.AccountManagement#getsubsidy)
 - [inviteAccount](../wiki/api.client.AccountManagement.AccountManagement#inviteaccount)
 - [leaveIdentity](../wiki/api.client.AccountManagement.AccountManagement#leaveidentity)
 - [modifyPermissions](../wiki/api.client.AccountManagement.AccountManagement#modifypermissions)
@@ -170,6 +171,26 @@ Return a list that contains all the signing Accounts associated to the SDK insta
 #### Returns
 
 `Promise`<[`Account`](../wiki/api.entities.Account.Account)[]\>
+
+___
+
+### getSubsidy
+
+▸ **getSubsidy**(`args`): [`Subsidy`](../wiki/api.entities.Subsidy.Subsidy)
+
+Return an Subsidy instance for a pair of beneficiary and subsidizer Account
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `args` | `Object` |
+| `args.beneficiary` | `string` \| [`Account`](../wiki/api.entities.Account.Account) |
+| `args.subsidizer` | `string` \| [`Account`](../wiki/api.entities.Account.Account) |
+
+#### Returns
+
+[`Subsidy`](../wiki/api.entities.Subsidy.Subsidy)
 
 ___
 

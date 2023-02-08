@@ -17,9 +17,13 @@
 
 • `Optional` **middleware**: [`MiddlewareConfig`](../wiki/types.MiddlewareConfig)
 
+**`Deprecated`**
+
+ in favour of middlewareV2
+
 #### Defined in
 
-[api/client/Polymesh.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/client/Polymesh.ts#L33)
+[api/client/Polymesh.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/client/Polymesh.ts#L36)
 
 ___
 
@@ -29,7 +33,7 @@ ___
 
 #### Defined in
 
-[api/client/Polymesh.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/client/Polymesh.ts#L34)
+[api/client/Polymesh.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/client/Polymesh.ts#L37)
 
 ___
 
@@ -39,7 +43,7 @@ ___
 
 #### Defined in
 
-[api/client/Polymesh.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/client/Polymesh.ts#L31)
+[api/client/Polymesh.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/client/Polymesh.ts#L31)
 
 ___
 
@@ -49,4 +53,4 @@ ___
 
 #### Defined in
 
-[api/client/Polymesh.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/client/Polymesh.ts#L32)
+[api/client/Polymesh.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/client/Polymesh.ts#L32)

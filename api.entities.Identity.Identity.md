@@ -30,9 +30,9 @@ Represents an Identity in the Polymesh blockchain
 - [getAssetBalance](../wiki/api.entities.Identity.Identity#getassetbalance)
 - [getHeldAssets](../wiki/api.entities.Identity.Identity#getheldassets)
 - [getHeldAssetsV2](../wiki/api.entities.Identity.Identity#getheldassetsv2)
+- [getHistoricalInstructions](../wiki/api.entities.Identity.Identity#gethistoricalinstructions)
 - [getInstructions](../wiki/api.entities.Identity.Identity#getinstructions)
 - [getPendingDistributions](../wiki/api.entities.Identity.Identity#getpendingdistributions)
-- [getPendingInstructions](../wiki/api.entities.Identity.Identity#getpendinginstructions)
 - [getPrimaryAccount](../wiki/api.entities.Identity.Identity#getprimaryaccount)
 - [getScopeId](../wiki/api.entities.Identity.Identity#getscopeid)
 - [getSecondaryAccounts](../wiki/api.entities.Identity.Identity#getsecondaryaccounts)
@@ -40,7 +40,6 @@ Represents an Identity in the Polymesh blockchain
 - [getTrustingAssetsV2](../wiki/api.entities.Identity.Identity#gettrustingassetsv2)
 - [getVenues](../wiki/api.entities.Identity.Identity#getvenues)
 - [hasRole](../wiki/api.entities.Identity.Identity#hasrole)
-- [hasRoles](../wiki/api.entities.Identity.Identity#hasroles)
 - [hasValidCdd](../wiki/api.entities.Identity.Identity#hasvalidcdd)
 - [isCddProvider](../wiki/api.entities.Identity.Identity#iscddprovider)
 - [isEqual](../wiki/api.entities.Identity.Identity#isequal)
@@ -57,7 +56,7 @@ Represents an Identity in the Polymesh blockchain
 
 #### Defined in
 
-[api/entities/Identity/index.ts:106](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Identity/index.ts#L106)
+[api/entities/Identity/index.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Identity/index.ts#L110)
 
 ___
 
@@ -67,7 +66,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Identity/index.ts#L104)
+[api/entities/Identity/index.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Identity/index.ts#L108)
 
 ___
 
@@ -79,7 +78,7 @@ Identity ID as stored in the blockchain
 
 #### Defined in
 
-[api/entities/Identity/index.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Identity/index.ts#L101)
+[api/entities/Identity/index.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Identity/index.ts#L105)
 
 ___
 
@@ -89,7 +88,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Identity/index.ts#L105)
+[api/entities/Identity/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Identity/index.ts#L109)
 
 ___
 
@@ -103,7 +102,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -258,13 +257,29 @@ Retrieve a list of all Assets which were held at one point by this Identity
 | Name | Type |
 | :------ | :------ |
 | `opts` | `Object` |
-| `opts.order?` | `AssetHoldersOrderBy` |
+| `opts.order?` | [`AssetHoldersOrderBy`](../wiki/types.AssetHoldersOrderBy) |
 | `opts.size?` | `BigNumber` |
 | `opts.start?` | `BigNumber` |
 
 #### Returns
 
 `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`Asset`](../wiki/api.entities.Asset.Asset)\>\>
+
+___
+
+### getHistoricalInstructions
+
+▸ **getHistoricalInstructions**(): `Promise`<[`HistoricInstruction`](../wiki/api.entities.Venue.types#historicinstruction)[]\>
+
+Retrieve all Instructions that have been associated with this Identity's DID
+
+**`Note`**
+
+ uses the middleware V2
+
+#### Returns
+
+`Promise`<[`HistoricInstruction`](../wiki/api.entities.Venue.types#historicinstruction)[]\>
 
 ___
 
@@ -298,22 +313,6 @@ Retrieve every Dividend Distribution for which this Identity is eligible and has
 #### Returns
 
 `Promise`<[`DistributionWithDetails`](../wiki/types.DistributionWithDetails)[]\>
-
-___
-
-### getPendingInstructions
-
-▸ **getPendingInstructions**(): `Promise`<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[]\>
-
-Retrieve all pending Instructions involving this Identity
-
-**`Deprecated`**
-
- in favor of `getInstructions`
-
-#### Returns
-
-`Promise`<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[]\>
 
 ___
 
@@ -492,28 +491,6 @@ Check whether this Identity possesses the specified Role
 | Name | Type |
 | :------ | :------ |
 | `role` | [`Role`](../wiki/types#role) |
-
-#### Returns
-
-`Promise`<`boolean`\>
-
-___
-
-### hasRoles
-
-▸ **hasRoles**(`roles`): `Promise`<`boolean`\>
-
-Check whether this Identity possesses all specified roles
-
-**`Deprecated`**
-
- in favor of `checkRoles`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `roles` | [`Role`](../wiki/types#role)[] |
 
 #### Returns
 

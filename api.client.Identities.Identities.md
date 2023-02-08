@@ -112,11 +112,11 @@ ___
 
 ▸ **registerIdentity**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Identity`](../wiki/api.entities.Identity.Identity), [`Identity`](../wiki/api.entities.Identity.Identity)\>\>
 
-Register an Identity
+Register an Identity, possibly with a CDD claim
 
 **`Note`**
 
- must be a CDD provider
+ the transaction signer must be a CDD provider
 
 **`Note`**
 

@@ -11,7 +11,6 @@
 - [isDivisible](../wiki/api.entities.Asset.types.AssetDetails#isdivisible)
 - [name](../wiki/api.entities.Asset.types.AssetDetails#name)
 - [owner](../wiki/api.entities.Asset.types.AssetDetails#owner)
-- [primaryIssuanceAgents](../wiki/api.entities.Asset.types.AssetDetails#primaryissuanceagents)
 - [requiresInvestorUniqueness](../wiki/api.entities.Asset.types.AssetDetails#requiresinvestoruniqueness)
 - [totalSupply](../wiki/api.entities.Asset.types.AssetDetails#totalsupply)
 
@@ -23,7 +22,7 @@
 
 #### Defined in
 
-[api/entities/Asset/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Asset/types.ts#L7)
+[api/entities/Asset/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Asset/types.ts#L7)
 
 ___
 
@@ -33,7 +32,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Asset/types.ts#L16)
+[api/entities/Asset/types.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Asset/types.ts#L12)
 
 ___
 
@@ -43,7 +42,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Asset/types.ts#L8)
+[api/entities/Asset/types.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Asset/types.ts#L8)
 
 ___
 
@@ -53,7 +52,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Asset/types.ts#L9)
+[api/entities/Asset/types.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Asset/types.ts#L9)
 
 ___
 
@@ -63,21 +62,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Asset/types.ts#L10)
-
-___
-
-### primaryIssuanceAgents
-
-• **primaryIssuanceAgents**: [`Identity`](../wiki/api.entities.Identity.Identity)[]
-
-**`Deprecated`**
-
- 
-
-#### Defined in
-
-[api/entities/Asset/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Asset/types.ts#L15)
+[api/entities/Asset/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Asset/types.ts#L10)
 
 ___
 
@@ -87,7 +72,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Asset/types.ts#L17)
+[api/entities/Asset/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Asset/types.ts#L13)
 
 ___
 
@@ -97,4 +82,4 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/46129005/src/api/entities/Asset/types.ts#L11)
+[api/entities/Asset/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/api/entities/Asset/types.ts#L11)
