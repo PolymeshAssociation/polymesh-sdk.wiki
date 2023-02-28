@@ -19,7 +19,7 @@ Represents a period of time measured in a specific unit (e.g. 20 days)
 
 #### Defined in
 
-[types/index.ts:1411](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/types/index.ts#L1411)
+[types/index.ts:1411](https://github.com/PolymeshAssociation/polymesh-sdk/blob/69ba2347/src/types/index.ts#L1411)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:1410](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5a778578/src/types/index.ts#L1410)
+[types/index.ts:1410](https://github.com/PolymeshAssociation/polymesh-sdk/blob/69ba2347/src/types/index.ts#L1410)
