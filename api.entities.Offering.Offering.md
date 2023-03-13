@@ -44,7 +44,7 @@ Asset being offered
 
 #### Defined in
 
-[api/entities/Offering/index.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/69ba2347/src/api/entities/Offering/index.ts#L67)
+[api/entities/Offering/index.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/api/entities/Offering/index.ts#L67)
 
 ___
 
@@ -56,7 +56,7 @@ identifier number of the Offering
 
 #### Defined in
 
-[api/entities/Offering/index.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/69ba2347/src/api/entities/Offering/index.ts#L62)
+[api/entities/Offering/index.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/api/entities/Offering/index.ts#L62)
 
 ___
 
@@ -70,7 +70,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/69ba2347/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
