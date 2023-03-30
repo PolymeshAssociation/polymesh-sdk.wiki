@@ -27,7 +27,7 @@ arguments with which the transaction will be called
 
 #### Defined in
 
-[types/index.ts:1606](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1606)
+[types/index.ts:1606](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1606)
 
 ___
 
@@ -39,4 +39,4 @@ transaction string identifier
 
 #### Defined in
 
-[types/index.ts:1602](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1602)
+[types/index.ts:1602](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1602)

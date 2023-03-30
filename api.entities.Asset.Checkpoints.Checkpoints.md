@@ -30,7 +30,7 @@ Handles all Asset Checkpoints related functionality
 
 #### Defined in
 
-[api/entities/Asset/Checkpoints/index.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/api/entities/Asset/Checkpoints/index.ts#L29)
+[api/entities/Asset/Checkpoints/index.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/api/entities/Asset/Checkpoints/index.ts#L29)
 
 ## Methods
 

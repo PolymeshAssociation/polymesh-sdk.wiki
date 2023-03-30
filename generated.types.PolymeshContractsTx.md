@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[generated/types.ts:705](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/generated/types.ts#L705)
+[generated/types.ts:715](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/generated/types.ts#L715)
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:707](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/generated/types.ts#L707)
+[generated/types.ts:717](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/generated/types.ts#L717)
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:706](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/generated/types.ts#L706)
+[generated/types.ts:716](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/generated/types.ts#L716)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:710](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/generated/types.ts#L710)
+[generated/types.ts:720](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/generated/types.ts#L720)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:711](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/generated/types.ts#L711)
+[generated/types.ts:721](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/generated/types.ts#L721)
 
 ___
 
@@ -73,7 +73,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:709](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/generated/types.ts#L709)
+[generated/types.ts:719](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/generated/types.ts#L719)
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:712](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/generated/types.ts#L712)
+[generated/types.ts:722](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/generated/types.ts#L722)
 
 ___
 
@@ -93,4 +93,4 @@ ___
 
 #### Defined in
 
-[generated/types.ts:708](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/generated/types.ts#L708)
+[generated/types.ts:718](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/generated/types.ts#L718)

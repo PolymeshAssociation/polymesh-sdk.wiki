@@ -8,7 +8,6 @@ Handles all Asset related functionality
 
 ### Methods
 
-- [claimClassicTicker](../wiki/api.client.Assets.Assets#claimclassicticker)
 - [createAsset](../wiki/api.client.Assets.Assets#createasset)
 - [get](../wiki/api.client.Assets.Assets#get)
 - [getAsset](../wiki/api.client.Assets.Assets#getasset)
@@ -20,32 +19,6 @@ Handles all Asset related functionality
 - [reserveTicker](../wiki/api.client.Assets.Assets#reserveticker)
 
 ## Methods
-
-### claimClassicTicker
-
-▸ **claimClassicTicker**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation), [`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation)\>\>
-
-Claim a ticker symbol that was reserved in Polymath Classic (Ethereum). The Ethereum Account
-  that owns the ticker must sign a special message that contains the DID of the Identity that will own the ticker
-  in Polymesh, and provide the signed data to this call
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [claimClassicTicker.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `args` | [`ClaimClassicTickerParams`](../wiki/api.procedures.types.ClaimClassicTickerParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
-
-#### Returns
-
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation), [`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation)\>\>
-
-___
 
 ### createAsset
 

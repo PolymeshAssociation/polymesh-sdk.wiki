@@ -16,6 +16,7 @@ Handles functionality related to Account Management
 - [getSigningAccounts](../wiki/api.client.AccountManagement.AccountManagement#getsigningaccounts)
 - [getSubsidy](../wiki/api.client.AccountManagement.AccountManagement#getsubsidy)
 - [inviteAccount](../wiki/api.client.AccountManagement.AccountManagement#inviteaccount)
+- [isValidAddress](../wiki/api.client.AccountManagement.AccountManagement#isvalidaddress)
 - [leaveIdentity](../wiki/api.client.AccountManagement.AccountManagement#leaveidentity)
 - [modifyPermissions](../wiki/api.client.AccountManagement.AccountManagement#modifypermissions)
 - [removeSecondaryAccounts](../wiki/api.client.AccountManagement.AccountManagement#removesecondaryaccounts)
@@ -221,6 +222,25 @@ Send an invitation to an Account to join the signing Identity as a secondary Acc
 #### Returns
 
 `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+
+___
+
+### isValidAddress
+
+▸ **isValidAddress**(`args`): `boolean`
+
+Returns `true`
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `args` | `Object` | - |
+| `args.address` | `string` | is a valid ss58 address for the connected network |
+
+#### Returns
+
+`boolean`
 
 ___
 

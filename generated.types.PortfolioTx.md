@@ -10,6 +10,7 @@
 - [CreatePortfolio](../wiki/generated.types.PortfolioTx#createportfolio)
 - [DeletePortfolio](../wiki/generated.types.PortfolioTx#deleteportfolio)
 - [MovePortfolioFunds](../wiki/generated.types.PortfolioTx#moveportfoliofunds)
+- [MovePortfolioFundsV2](../wiki/generated.types.PortfolioTx#moveportfoliofundsv2)
 - [QuitPortfolioCustody](../wiki/generated.types.PortfolioTx#quitportfoliocustody)
 - [RenamePortfolio](../wiki/generated.types.PortfolioTx#renameportfolio)
 
@@ -21,7 +22,7 @@
 
 #### Defined in
 
-[generated/types.ts:599](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/generated/types.ts#L599)
+[generated/types.ts:601](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/generated/types.ts#L601)
 
 ___
 
@@ -31,7 +32,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:594](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/generated/types.ts#L594)
+[generated/types.ts:596](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/generated/types.ts#L596)
 
 ___
 
@@ -41,7 +42,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:595](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/generated/types.ts#L595)
+[generated/types.ts:597](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/generated/types.ts#L597)
 
 ___
 
@@ -51,7 +52,17 @@ ___
 
 #### Defined in
 
-[generated/types.ts:596](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/generated/types.ts#L596)
+[generated/types.ts:598](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/generated/types.ts#L598)
+
+___
+
+### MovePortfolioFundsV2
+
+• **MovePortfolioFundsV2** = ``"portfolio.movePortfolioFundsV2"``
+
+#### Defined in
+
+[generated/types.ts:602](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/generated/types.ts#L602)
 
 ___
 
@@ -61,7 +72,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:598](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/generated/types.ts#L598)
+[generated/types.ts:600](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/generated/types.ts#L600)
 
 ___
 
@@ -71,4 +82,4 @@ ___
 
 #### Defined in
 
-[generated/types.ts:597](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/generated/types.ts#L597)
+[generated/types.ts:599](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/generated/types.ts#L599)

@@ -19,7 +19,6 @@
 - [initialSupply](../wiki/api.procedures.types.CreateAssetParams#initialsupply)
 - [isDivisible](../wiki/api.procedures.types.CreateAssetParams#isdivisible)
 - [name](../wiki/api.procedures.types.CreateAssetParams#name)
-- [requireInvestorUniqueness](../wiki/api.procedures.types.CreateAssetParams#requireinvestoruniqueness)
 - [securityIdentifiers](../wiki/api.procedures.types.CreateAssetParams#securityidentifiers)
 
 ## Properties
@@ -34,7 +33,7 @@ type of security that the Asset represents (e.g. Equity, Debt, Commodity). Commo
 
 #### Defined in
 
-[api/procedures/types.ts:293](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/api/procedures/types.ts#L293)
+[api/procedures/types.ts:280](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/api/procedures/types.ts#L280)
 
 ___
 
@@ -44,7 +43,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:302](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/api/procedures/types.ts#L302)
+[api/procedures/types.ts:289](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/api/procedures/types.ts#L289)
 
 ___
 
@@ -56,7 +55,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:301](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/api/procedures/types.ts#L301)
+[api/procedures/types.ts:288](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/api/procedures/types.ts#L288)
 
 ___
 
@@ -77,7 +76,7 @@ the appropriate namespace
 
 #### Defined in
 
-[api/procedures/types.ts:321](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/api/procedures/types.ts#L321)
+[api/procedures/types.ts:303](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/api/procedures/types.ts#L303)
 
 ___
 
@@ -89,7 +88,7 @@ amount of Asset tokens that will be minted on creation (optional, default doesn'
 
 #### Defined in
 
-[api/procedures/types.ts:283](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/api/procedures/types.ts#L283)
+[api/procedures/types.ts:270](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/api/procedures/types.ts#L270)
 
 ___
 
@@ -101,7 +100,7 @@ whether a single Asset token can be divided into decimal parts
 
 #### Defined in
 
-[api/procedures/types.ts:287](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/api/procedures/types.ts#L287)
+[api/procedures/types.ts:274](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/api/procedures/types.ts#L274)
 
 ___
 
@@ -111,20 +110,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:279](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/api/procedures/types.ts#L279)
-
-___
-
-### requireInvestorUniqueness
-
-• **requireInvestorUniqueness**: `boolean`
-
-whether this asset requires investors to have a Investor Uniqueness Claim in order
-  to hold it. More information about Investor Uniqueness and PUIS [here](https://developers.polymesh.live/introduction/identity#polymesh-unique-identity-system-puis)
-
-#### Defined in
-
-[api/procedures/types.ts:307](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/api/procedures/types.ts#L307)
+[api/procedures/types.ts:266](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/api/procedures/types.ts#L266)
 
 ___
 
@@ -136,4 +122,4 @@ array of domestic or international alphanumeric security identifiers for the Ass
 
 #### Defined in
 
-[api/procedures/types.ts:297](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/api/procedures/types.ts#L297)
+[api/procedures/types.ts:284](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/api/procedures/types.ts#L284)

@@ -36,7 +36,6 @@
 - [CddServiceProvidersTx](../wiki/types#cddserviceproviderstx)
 - [CheckpointScheduleParams](../wiki/types#checkpointscheduleparams)
 - [CheckpointTx](../wiki/types#checkpointtx)
-- [ClaimClassicTickerParams](../wiki/types#claimclassictickerparams)
 - [ClaimCountTransferRestrictionInput](../wiki/types#claimcounttransferrestrictioninput)
 - [ClaimOperation](../wiki/types#claimoperation)
 - [ClaimPercentageTransferRestrictionInput](../wiki/types#claimpercentagetransferrestrictioninput)
@@ -120,6 +119,7 @@
 - [MultiSigDetails](../wiki/types#multisigdetails)
 - [MultiSigProposalDetails](../wiki/types#multisigproposaldetails)
 - [MultiSigTx](../wiki/types#multisigtx)
+- [NftTx](../wiki/types#nfttx)
 - [OfferingBalanceStatus](../wiki/types#offeringbalancestatus)
 - [OfferingDetails](../wiki/types#offeringdetails)
 - [OfferingSaleStatus](../wiki/types#offeringsalestatus)
@@ -243,6 +243,7 @@
 - [SignerType](../wiki/types.SignerType)
 - [StatOpTypeEnum](../wiki/types.StatOpTypeEnum)
 - [StatType](../wiki/types.StatType)
+- [StoStatus](../wiki/types.StoStatus)
 - [TransactionArgumentType](../wiki/types.TransactionArgumentType)
 - [TransactionOrderFields](../wiki/types.TransactionOrderFields)
 - [TransactionStatus](../wiki/types.TransactionStatus)
@@ -585,12 +586,6 @@ ___
 ### CheckpointTx
 
 Re-exports [CheckpointTx](../wiki/generated.types.CheckpointTx)
-
-___
-
-### ClaimClassicTickerParams
-
-Re-exports [ClaimClassicTickerParams](../wiki/api.procedures.types.ClaimClassicTickerParams)
 
 ___
 
@@ -1089,6 +1084,12 @@ ___
 ### MultiSigTx
 
 Re-exports [MultiSigTx](../wiki/generated.types.MultiSigTx)
+
+___
+
+### NftTx
+
+Re-exports [NftTx](../wiki/generated.types.NftTx)
 
 ___
 
@@ -1632,7 +1633,7 @@ Re-exports [WaivePermissionsParams](../wiki/api.procedures.types.WaivePermission
 
 #### Defined in
 
-[types/index.ts:715](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L715)
+[types/index.ts:715](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L715)
 
 ___
 
@@ -1649,7 +1650,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1094](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1094)
+[types/index.ts:1094](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1094)
 
 ___
 
@@ -1661,7 +1662,7 @@ Authorization request data corresponding to type
 
 #### Defined in
 
-[types/index.ts:1114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1114)
+[types/index.ts:1114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1114)
 
 ___
 
@@ -1678,7 +1679,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1089](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1089)
+[types/index.ts:1089](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1089)
 
 ___
 
@@ -1688,7 +1689,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:292](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L292)
+[types/index.ts:292](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L292)
 
 ___
 
@@ -1698,7 +1699,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1379](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1379)
+[types/index.ts:1379](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1379)
 
 ___
 
@@ -1708,7 +1709,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:453](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L453)
+[types/index.ts:453](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L453)
 
 ___
 
@@ -1725,7 +1726,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1099](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1099)
+[types/index.ts:1099](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1099)
 
 ___
 
@@ -1742,7 +1743,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1585](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1585)
+[types/index.ts:1585](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1585)
 
 ___
 
@@ -1754,7 +1755,7 @@ Asset permissions shared by agents in a group
 
 #### Defined in
 
-[types/index.ts:977](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L977)
+[types/index.ts:977](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L977)
 
 ___
 
@@ -1764,7 +1765,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:461](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L461)
+[types/index.ts:461](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L461)
 
 ___
 
@@ -1774,7 +1775,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:424](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L424)
+[types/index.ts:424](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L424)
 
 ___
 
@@ -1786,7 +1787,7 @@ Targets of a corporate action in a flexible structure for input purposes
 
 #### Defined in
 
-[types/index.ts:1568](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1568)
+[types/index.ts:1568](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1568)
 
 ___
 
@@ -1798,7 +1799,7 @@ Per-Identity tax withholdings of a corporate action in a flexible structure for 
 
 #### Defined in
 
-[types/index.ts:1578](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1578)
+[types/index.ts:1578](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1578)
 
 ___
 
@@ -1808,7 +1809,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:487](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L487)
+[types/index.ts:487](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L487)
 
 ___
 
@@ -1818,7 +1819,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:319](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L319)
+[types/index.ts:319](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L319)
 
 ___
 
@@ -1828,7 +1829,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:324](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L324)
+[types/index.ts:324](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L324)
 
 ___
 
@@ -1838,7 +1839,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:400](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L400)
+[types/index.ts:400](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L400)
 
 ___
 
@@ -1855,7 +1856,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1079](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1079)
+[types/index.ts:1079](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1079)
 
 ___
 
@@ -1873,7 +1874,7 @@ Apply the [TxData](../wiki/types.TxData) type to all args in an array
 
 #### Defined in
 
-[types/index.ts:1612](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1612)
+[types/index.ts:1612](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1612)
 
 ___
 
@@ -1883,7 +1884,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1480](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1480)
+[types/index.ts:1480](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1480)
 
 ___
 
@@ -1893,7 +1894,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:722](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L722)
+[types/index.ts:722](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L722)
 
 ___
 
@@ -1905,7 +1906,7 @@ Data representing the Account responsible for paying fees for a transaction
 
 #### Defined in
 
-[types/index.ts:773](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L773)
+[types/index.ts:773](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L773)
 
 ___
 
@@ -1923,7 +1924,7 @@ Permissions to grant to a Signer over an Identity
 
 #### Defined in
 
-[types/index.ts:1212](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1212)
+[types/index.ts:1212](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1212)
 
 ___
 
@@ -1940,7 +1941,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1084](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1084)
+[types/index.ts:1084](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1084)
 
 ___
 
@@ -1950,7 +1951,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1198](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1198)
+[types/index.ts:1198](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1198)
 
 ___
 
@@ -1962,7 +1963,7 @@ URI|mnemonic|hex representation of a private key
 
 #### Defined in
 
-[types/index.ts:1554](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1554)
+[types/index.ts:1554](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1554)
 
 ___
 
@@ -1972,7 +1973,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L110)
+[types/index.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L110)
 
 ___
 
@@ -1988,7 +1989,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1070](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1070)
+[types/index.ts:1070](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1070)
 
 ___
 
@@ -2005,7 +2006,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1074](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1074)
+[types/index.ts:1074](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1074)
 
 ___
 
@@ -2015,7 +2016,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:279](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L279)
+[types/index.ts:279](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L279)
 
 ___
 
@@ -2025,7 +2026,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1180](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1180)
+[types/index.ts:1180](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1180)
 
 ___
 
@@ -2035,7 +2036,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:302](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L302)
+[types/index.ts:302](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L302)
 
 ___
 
@@ -2065,7 +2066,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:684](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L684)
+[types/index.ts:684](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L684)
 
 ___
 
@@ -2075,7 +2076,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1169](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1169)
+[types/index.ts:1169](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1169)
 
 ___
 
@@ -2091,7 +2092,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1589](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1589)
+[types/index.ts:1589](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1589)
 
 ___
 
@@ -2108,7 +2109,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:1753](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/middleware/types.ts#L1753)
+[middleware/types.ts:1753](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/middleware/types.ts#L1753)
 
 ___
 
@@ -2118,7 +2119,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1341](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L1341)
+[types/index.ts:1341](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L1341)
 
 ___
 
@@ -2128,7 +2129,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:290](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L290)
+[types/index.ts:290](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L290)
 
 ___
 
@@ -2146,7 +2147,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:686](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/types/index.ts#L686)
+[types/index.ts:686](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L686)
 
 ## Variables
 
@@ -2156,4 +2157,4 @@ ___
 
 #### Defined in
 
-[middleware/enumsV2.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/31fdce23/src/middleware/enumsV2.ts#L16)
+[middleware/enumsV2.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/middleware/enumsV2.ts#L17)
