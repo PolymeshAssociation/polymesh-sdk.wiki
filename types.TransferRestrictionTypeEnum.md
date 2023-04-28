@@ -2,7 +2,10 @@
 
 [types](../wiki/types).TransferRestrictionTypeEnum
 
-\n@enumName TransferRestrictionTypeEnum
+**`Enum Name`**
+
+ TransferRestrictionTypeEnum
+ Represents all possible transfer restriction types
 
 ## Table of contents
 
@@ -19,7 +22,7 @@
 
 #### Defined in
 
-[middleware/typesV2.ts:26569](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/middleware/typesV2.ts#L26569)
+[middleware/typesV2.ts:27637](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/middleware/typesV2.ts#L27637)
 
 ___
 
@@ -29,4 +32,4 @@ ___
 
 #### Defined in
 
-[middleware/typesV2.ts:26570](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/middleware/typesV2.ts#L26570)
+[middleware/typesV2.ts:27638](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/middleware/typesV2.ts#L27638)

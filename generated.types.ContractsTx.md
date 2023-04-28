@@ -7,9 +7,13 @@
 ### Enumeration Members
 
 - [Call](../wiki/generated.types.ContractsTx#call)
+- [CallOldWeight](../wiki/generated.types.ContractsTx#calloldweight)
 - [Instantiate](../wiki/generated.types.ContractsTx#instantiate)
+- [InstantiateOldWeight](../wiki/generated.types.ContractsTx#instantiateoldweight)
 - [InstantiateWithCode](../wiki/generated.types.ContractsTx#instantiatewithcode)
+- [InstantiateWithCodeOldWeight](../wiki/generated.types.ContractsTx#instantiatewithcodeoldweight)
 - [RemoveCode](../wiki/generated.types.ContractsTx#removecode)
+- [SetCode](../wiki/generated.types.ContractsTx#setcode)
 - [UploadCode](../wiki/generated.types.ContractsTx#uploadcode)
 
 ## Enumeration Members
@@ -20,7 +24,17 @@
 
 #### Defined in
 
-[generated/types.ts:733](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/generated/types.ts#L733)
+[generated/types.ts:735](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/generated/types.ts#L735)
+
+___
+
+### CallOldWeight
+
+• **CallOldWeight** = ``"contracts.callOldWeight"``
+
+#### Defined in
+
+[generated/types.ts:740](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/generated/types.ts#L740)
 
 ___
 
@@ -30,7 +44,17 @@ ___
 
 #### Defined in
 
-[generated/types.ts:735](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/generated/types.ts#L735)
+[generated/types.ts:737](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/generated/types.ts#L737)
+
+___
+
+### InstantiateOldWeight
+
+• **InstantiateOldWeight** = ``"contracts.instantiateOldWeight"``
+
+#### Defined in
+
+[generated/types.ts:742](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/generated/types.ts#L742)
 
 ___
 
@@ -40,7 +64,17 @@ ___
 
 #### Defined in
 
-[generated/types.ts:734](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/generated/types.ts#L734)
+[generated/types.ts:736](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/generated/types.ts#L736)
+
+___
+
+### InstantiateWithCodeOldWeight
+
+• **InstantiateWithCodeOldWeight** = ``"contracts.instantiateWithCodeOldWeight"``
+
+#### Defined in
+
+[generated/types.ts:741](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/generated/types.ts#L741)
 
 ___
 
@@ -50,7 +84,17 @@ ___
 
 #### Defined in
 
-[generated/types.ts:737](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/generated/types.ts#L737)
+[generated/types.ts:739](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/generated/types.ts#L739)
+
+___
+
+### SetCode
+
+• **SetCode** = ``"contracts.setCode"``
+
+#### Defined in
+
+[generated/types.ts:743](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/generated/types.ts#L743)
 
 ___
 
@@ -60,4 +104,4 @@ ___
 
 #### Defined in
 
-[generated/types.ts:736](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/generated/types.ts#L736)
+[generated/types.ts:738](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/generated/types.ts#L738)

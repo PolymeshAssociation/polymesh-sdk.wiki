@@ -31,7 +31,7 @@ Transactions to be exempted from inclusion/exclusion. This allows more granulari
 
 #### Defined in
 
-[types/index.ts:945](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L945)
+[types/index.ts:948](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/types/index.ts#L948)
 
 ___
 
@@ -47,7 +47,7 @@ Whether the permissions are inclusive or exclusive
 
 #### Defined in
 
-[types/index.ts:932](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L932)
+[types/index.ts:935](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/types/index.ts#L935)
 
 ___
 
@@ -63,4 +63,4 @@ Values to be included/excluded
 
 #### Defined in
 
-[types/index.ts:928](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L928)
+[types/index.ts:931](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/types/index.ts#L931)

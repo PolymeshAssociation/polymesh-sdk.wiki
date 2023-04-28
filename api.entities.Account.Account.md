@@ -6,11 +6,11 @@ Represents an Account in the Polymesh blockchain. Accounts can hold POLYX, contr
 
 ## Hierarchy
 
-- [`Entity`](../wiki/api.entities.Entity.Entity)<[`UniqueIdentifiers`](../wiki/api.entities.Account.UniqueIdentifiers), `string`\>
+- [`Entity`](../wiki/api.entities.Entity.Entity)<`UniqueIdentifiers`, `string`\>
 
   ↳ **`Account`**
 
-  ↳↳ [`MultiSig`](../wiki/api.entities.MultiSig.MultiSig)
+  ↳↳ [`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig)
 
 ## Table of contents
 
@@ -34,6 +34,7 @@ Represents an Account in the Polymesh blockchain. Accounts can hold POLYX, contr
 - [getSubsidy](../wiki/api.entities.Account.Account#getsubsidy)
 - [getTransactionHistory](../wiki/api.entities.Account.Account#gettransactionhistory)
 - [getTransactionHistoryV2](../wiki/api.entities.Account.Account#gettransactionhistoryv2)
+- [getTypeInfo](../wiki/api.entities.Account.Account#gettypeinfo)
 - [isEqual](../wiki/api.entities.Account.Account#isequal)
 - [isFrozen](../wiki/api.entities.Account.Account#isfrozen)
 - [toHuman](../wiki/api.entities.Account.Account#tohuman)
@@ -50,7 +51,7 @@ Polymesh-specific address of the Account. Serves as an identifier
 
 #### Defined in
 
-[api/entities/Account.ts:274](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/api/entities/Account.ts#L274)
+[api/entities/Account/index.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/api/entities/Account/index.ts#L81)
 
 ___
 
@@ -60,7 +61,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account.ts:283](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/api/entities/Account.ts#L283)
+[api/entities/Account/index.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/api/entities/Account/index.ts#L90)
 
 ___
 
@@ -73,7 +74,7 @@ Substrate chains, while the address depends on the chain as well.
 
 #### Defined in
 
-[api/entities/Account.ts:280](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/api/entities/Account.ts#L280)
+[api/entities/Account/index.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/api/entities/Account/index.ts#L87)
 
 ___
 
@@ -83,7 +84,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account.ts:284](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/api/entities/Account.ts#L284)
+[api/entities/Account/index.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/api/entities/Account/index.ts#L91)
 
 ___
 
@@ -97,7 +98,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -191,13 +192,13 @@ ___
 
 ### getMultiSig
 
-▸ **getMultiSig**(): `Promise`<``null`` \| [`MultiSig`](../wiki/api.entities.MultiSig.MultiSig)\>
+▸ **getMultiSig**(): `Promise`<``null`` \| [`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig)\>
 
 Fetch the MultiSig this Account is part of. If this Account is not a signer on any MultiSig, return null
 
 #### Returns
 
-`Promise`<``null`` \| [`MultiSig`](../wiki/api.entities.MultiSig.MultiSig)\>
+`Promise`<``null`` \| [`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig)\>
 
 ___
 
@@ -313,6 +314,18 @@ Retrieve a list of transactions signed by this Account. Can be filtered using pa
 #### Returns
 
 `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`ExtrinsicData`](../wiki/types.ExtrinsicData)\>\>
+
+___
+
+### getTypeInfo
+
+▸ **getTypeInfo**(): `Promise`<[`AccountTypeInfo`](../wiki/api.entities.Account.types.AccountTypeInfo)\>
+
+Retrieve the type of Account, and its relation to an Identity, if applicable
+
+#### Returns
+
+`Promise`<[`AccountTypeInfo`](../wiki/api.entities.Account.types.AccountTypeInfo)\>
 
 ___
 

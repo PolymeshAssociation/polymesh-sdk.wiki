@@ -19,4 +19,4 @@ array of array of conditions. For a transfer to be successful, it must comply wi
 
 #### Defined in
 
-[api/procedures/types.ts:595](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/api/procedures/types.ts#L595)
+[api/procedures/types.ts:595](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/api/procedures/types.ts#L595)

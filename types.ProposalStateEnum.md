@@ -2,7 +2,10 @@
 
 [types](../wiki/types).ProposalStateEnum
 
-\n@enumName ProposalStateEnum
+**`Enum Name`**
+
+ ProposalStateEnum
+ Represents all possible Proposal statuses
 
 ## Table of contents
 
@@ -24,7 +27,7 @@
 
 #### Defined in
 
-[middleware/typesV2.ts:26007](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/middleware/typesV2.ts#L26007)
+[middleware/typesV2.ts:27056](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/middleware/typesV2.ts#L27056)
 
 ___
 
@@ -34,7 +37,7 @@ ___
 
 #### Defined in
 
-[middleware/typesV2.ts:26008](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/middleware/typesV2.ts#L26008)
+[middleware/typesV2.ts:27057](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/middleware/typesV2.ts#L27057)
 
 ___
 
@@ -44,7 +47,7 @@ ___
 
 #### Defined in
 
-[middleware/typesV2.ts:26009](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/middleware/typesV2.ts#L26009)
+[middleware/typesV2.ts:27058](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/middleware/typesV2.ts#L27058)
 
 ___
 
@@ -54,7 +57,7 @@ ___
 
 #### Defined in
 
-[middleware/typesV2.ts:26010](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/middleware/typesV2.ts#L26010)
+[middleware/typesV2.ts:27059](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/middleware/typesV2.ts#L27059)
 
 ___
 
@@ -64,7 +67,7 @@ ___
 
 #### Defined in
 
-[middleware/typesV2.ts:26011](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/middleware/typesV2.ts#L26011)
+[middleware/typesV2.ts:27060](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/middleware/typesV2.ts#L27060)
 
 ___
 
@@ -74,7 +77,7 @@ ___
 
 #### Defined in
 
-[middleware/typesV2.ts:26012](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/middleware/typesV2.ts#L26012)
+[middleware/typesV2.ts:27061](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/middleware/typesV2.ts#L27061)
 
 ___
 
@@ -84,4 +87,4 @@ ___
 
 #### Defined in
 
-[middleware/typesV2.ts:26013](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/middleware/typesV2.ts#L26013)
+[middleware/typesV2.ts:27062](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/middleware/typesV2.ts#L27062)

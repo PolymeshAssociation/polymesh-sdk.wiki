@@ -22,9 +22,13 @@
 
 • `Optional` **count**: `BigNumber`
 
+**`Note`**
+
+ methods will have `count` defined when middleware is configured, but be undefined otherwise. This happens when the chain node is queried directly
+
 #### Defined in
 
-[types/index.ts:727](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L727)
+[types/index.ts:730](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/types/index.ts#L730)
 
 ___
 
@@ -34,7 +38,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:725](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L725)
+[types/index.ts:725](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/types/index.ts#L725)
 
 ___
 
@@ -44,4 +48,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:726](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L726)
+[types/index.ts:726](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/types/index.ts#L726)

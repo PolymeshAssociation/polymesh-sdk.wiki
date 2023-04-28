@@ -28,7 +28,7 @@ Handles functionality related to Account Management
 
 ### createMultiSigAccount
 
-▸ **createMultiSigAccount**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`MultiSig`](../wiki/api.entities.MultiSig.MultiSig), [`MultiSig`](../wiki/api.entities.MultiSig.MultiSig)\>\>
+▸ **createMultiSigAccount**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig), [`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig)\>\>
 
 Create a MultiSig Account
 
@@ -52,7 +52,7 @@ Create a MultiSig Account
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`MultiSig`](../wiki/api.entities.MultiSig.MultiSig), [`MultiSig`](../wiki/api.entities.MultiSig.MultiSig)\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig), [`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig)\>\>
 
 ___
 
@@ -81,9 +81,9 @@ ___
 
 ### getAccount
 
-▸ **getAccount**(`args`): `Promise`<[`Account`](../wiki/api.entities.Account.Account) \| [`MultiSig`](../wiki/api.entities.MultiSig.MultiSig)\>
+▸ **getAccount**(`args`): `Promise`<[`Account`](../wiki/api.entities.Account.Account) \| [`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig)\>
 
-Return an Account instance from an address. If the Account has multiSig signers, the returned value will be a [MultiSig](../wiki/api.entities.MultiSig.MultiSig) instance
+Return an Account instance from an address. If the Account has multiSig signers, the returned value will be a api/entities/MultiSig!MultiSig instance
 
 #### Parameters
 
@@ -94,7 +94,7 @@ Return an Account instance from an address. If the Account has multiSig signers,
 
 #### Returns
 
-`Promise`<[`Account`](../wiki/api.entities.Account.Account) \| [`MultiSig`](../wiki/api.entities.MultiSig.MultiSig)\>
+`Promise`<[`Account`](../wiki/api.entities.Account.Account) \| [`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig)\>
 
 ___
 

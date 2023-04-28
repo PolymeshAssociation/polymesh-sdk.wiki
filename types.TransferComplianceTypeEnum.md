@@ -2,7 +2,10 @@
 
 [types](../wiki/types).TransferComplianceTypeEnum
 
-\n@enumName TransferComplianceTypeEnum
+**`Enum Name`**
+
+ TransferComplianceTypeEnum
+ Represents all possible transfer restriction rules that can be enabled
 
 ## Table of contents
 
@@ -21,7 +24,7 @@
 
 #### Defined in
 
-[middleware/typesV2.ts:26535](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/middleware/typesV2.ts#L26535)
+[middleware/typesV2.ts:27601](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/middleware/typesV2.ts#L27601)
 
 ___
 
@@ -31,7 +34,7 @@ ___
 
 #### Defined in
 
-[middleware/typesV2.ts:26536](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/middleware/typesV2.ts#L26536)
+[middleware/typesV2.ts:27602](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/middleware/typesV2.ts#L27602)
 
 ___
 
@@ -41,7 +44,7 @@ ___
 
 #### Defined in
 
-[middleware/typesV2.ts:26537](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/middleware/typesV2.ts#L26537)
+[middleware/typesV2.ts:27603](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/middleware/typesV2.ts#L27603)
 
 ___
 
@@ -51,4 +54,4 @@ ___
 
 #### Defined in
 
-[middleware/typesV2.ts:26538](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/middleware/typesV2.ts#L26538)
+[middleware/typesV2.ts:27604](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/middleware/typesV2.ts#L27604)

@@ -2,7 +2,10 @@
 
 [types](../wiki/types).StatOpTypeEnum
 
-\n@enumName StatOpTypeEnum
+**`Enum Name`**
+
+ StatOpTypeEnum
+ Represents all known stat types
 
 ## Table of contents
 
@@ -19,7 +22,7 @@
 
 #### Defined in
 
-[middleware/typesV2.ts:25551](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/middleware/typesV2.ts#L25551)
+[middleware/typesV2.ts:26591](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/middleware/typesV2.ts#L26591)
 
 ___
 
@@ -29,4 +32,4 @@ ___
 
 #### Defined in
 
-[middleware/typesV2.ts:25552](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/middleware/typesV2.ts#L25552)
+[middleware/typesV2.ts:26592](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/middleware/typesV2.ts#L26592)

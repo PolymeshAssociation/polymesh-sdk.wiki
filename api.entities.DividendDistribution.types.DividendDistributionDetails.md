@@ -19,7 +19,7 @@ whether the unclaimed funds have been reclaimed
 
 #### Defined in
 
-[api/entities/DividendDistribution/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/api/entities/DividendDistribution/types.ts#L10)
+[api/entities/DividendDistribution/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/api/entities/DividendDistribution/types.ts#L10)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[api/entities/DividendDistribution/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/api/entities/DividendDistribution/types.ts#L6)
+[api/entities/DividendDistribution/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/api/entities/DividendDistribution/types.ts#L6)

@@ -25,7 +25,7 @@ Assets over which this key has permissions
 
 #### Defined in
 
-[types/index.ts:957](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L957)
+[types/index.ts:960](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/types/index.ts#L960)
 
 ___
 
@@ -35,7 +35,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:971](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L971)
+[types/index.ts:974](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/types/index.ts#L974)
 
 ___
 
@@ -51,7 +51,7 @@ NOTE: If transactions is null, ignore this value
 
 #### Defined in
 
-[types/index.ts:969](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L969)
+[types/index.ts:972](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/types/index.ts#L972)
 
 ___
 
@@ -63,4 +63,4 @@ Transactions this key can execute
 
 #### Defined in
 
-[types/index.ts:961](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L961)
+[types/index.ts:964](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/types/index.ts#L964)

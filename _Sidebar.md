@@ -22,6 +22,10 @@
   </summary>
 
   - [Account](../wiki/api.entities.Account)
+    - [Multi Sig](../wiki/api.entities.Account.MultiSig)
+      - [Types](../wiki/api.entities.Account.MultiSig.types)
+    - [Helpers](../wiki/api.entities.Account.helpers)
+    - [Types](../wiki/api.entities.Account.types)
   - [Asset](../wiki/api.entities.Asset)
     - [Asset Holders](../wiki/api.entities.Asset.AssetHolders)
     - [Checkpoints](../wiki/api.entities.Asset.Checkpoints)
@@ -68,8 +72,6 @@
   - [Known Permission Group](../wiki/api.entities.KnownPermissionGroup)
   - [Metadata Entry](../wiki/api.entities.MetadataEntry)
     - [Types](../wiki/api.entities.MetadataEntry.types)
-  - [Multi Sig](../wiki/api.entities.MultiSig)
-    - [Types](../wiki/api.entities.MultiSig.types)
   - [Multi Sig Proposal](../wiki/api.entities.MultiSigProposal)
     - [Types](../wiki/api.entities.MultiSigProposal.types)
   - [Numbered Portfolio](../wiki/api.entities.NumberedPortfolio)

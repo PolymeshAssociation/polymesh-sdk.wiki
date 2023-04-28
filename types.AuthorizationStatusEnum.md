@@ -2,7 +2,10 @@
 
 [types](../wiki/types).AuthorizationStatusEnum
 
-\n@enumName AuthorizationStatusEnum
+**`Enum Name`**
+
+ AuthorizationStatusEnum
+ Represents all possible authorization statuses
 
 ## Table of contents
 
@@ -21,7 +24,7 @@
 
 #### Defined in
 
-[middleware/typesV2.ts:26601](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/middleware/typesV2.ts#L26601)
+[middleware/typesV2.ts:27671](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/middleware/typesV2.ts#L27671)
 
 ___
 
@@ -31,7 +34,7 @@ ___
 
 #### Defined in
 
-[middleware/typesV2.ts:26602](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/middleware/typesV2.ts#L26602)
+[middleware/typesV2.ts:27672](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/middleware/typesV2.ts#L27672)
 
 ___
 
@@ -41,7 +44,7 @@ ___
 
 #### Defined in
 
-[middleware/typesV2.ts:26603](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/middleware/typesV2.ts#L26603)
+[middleware/typesV2.ts:27673](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/middleware/typesV2.ts#L27673)
 
 ___
 
@@ -51,4 +54,4 @@ ___
 
 #### Defined in
 
-[middleware/typesV2.ts:26604](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/middleware/typesV2.ts#L26604)
+[middleware/typesV2.ts:27674](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/middleware/typesV2.ts#L27674)

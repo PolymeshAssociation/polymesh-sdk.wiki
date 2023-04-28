@@ -5,7 +5,3 @@
 ### Classes
 
 - [Account](../wiki/api.entities.Account.Account)
-
-### Interfaces
-
-- [UniqueIdentifiers](../wiki/api.entities.Account.UniqueIdentifiers)

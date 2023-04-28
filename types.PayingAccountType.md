@@ -22,7 +22,7 @@ the caller Account is responsible of paying the fees
 
 #### Defined in
 
-[types/index.ts:767](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L767)
+[types/index.ts:770](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/types/index.ts#L770)
 
 ___
 
@@ -36,7 +36,7 @@ the paying Account is paying for a specific transaction because of
 
 #### Defined in
 
-[types/index.ts:763](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L763)
+[types/index.ts:766](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/types/index.ts#L766)
 
 ___
 
@@ -48,4 +48,4 @@ the paying Account is currently subsidizing the caller
 
 #### Defined in
 
-[types/index.ts:757](https://github.com/PolymeshAssociation/polymesh-sdk/blob/91c2d2d8/src/types/index.ts#L757)
+[types/index.ts:760](https://github.com/PolymeshAssociation/polymesh-sdk/blob/012f1745/src/types/index.ts#L760)
