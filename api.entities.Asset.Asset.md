@@ -41,11 +41,13 @@ Class used to manage all Asset functionality
 - [getIdentifiers](../wiki/api.entities.Asset.Asset#getidentifiers)
 - [getOperationHistory](../wiki/api.entities.Asset.Asset#getoperationhistory)
 - [getOperationHistoryV2](../wiki/api.entities.Asset.Asset#getoperationhistoryv2)
+- [getTransactionHistory](../wiki/api.entities.Asset.Asset#gettransactionhistory)
 - [investorCount](../wiki/api.entities.Asset.Asset#investorcount)
 - [isEqual](../wiki/api.entities.Asset.Asset#isequal)
 - [isFrozen](../wiki/api.entities.Asset.Asset#isfrozen)
 - [modify](../wiki/api.entities.Asset.Asset#modify)
 - [redeem](../wiki/api.entities.Asset.Asset#redeem)
+- [setVenueFiltering](../wiki/api.entities.Asset.Asset#setvenuefiltering)
 - [toHuman](../wiki/api.entities.Asset.Asset#tohuman)
 - [transferOwnership](../wiki/api.entities.Asset.Asset#transferownership)
 - [unfreeze](../wiki/api.entities.Asset.Asset#unfreeze)
@@ -60,7 +62,7 @@ Class used to manage all Asset functionality
 
 #### Defined in
 
-[api/entities/Asset/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Asset/index.ts#L109)
+[api/entities/Asset/index.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Asset/index.ts#L118)
 
 ___
 
@@ -70,7 +72,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Asset/index.ts#L114)
+[api/entities/Asset/index.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Asset/index.ts#L123)
 
 ___
 
@@ -80,7 +82,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Asset/index.ts#L111)
+[api/entities/Asset/index.ts:120](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Asset/index.ts#L120)
 
 ___
 
@@ -90,7 +92,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:115](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Asset/index.ts#L115)
+[api/entities/Asset/index.ts:124](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Asset/index.ts#L124)
 
 ___
 
@@ -102,7 +104,7 @@ Identity ID of the Asset (used for Claims)
 
 #### Defined in
 
-[api/entities/Asset/index.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Asset/index.ts#L99)
+[api/entities/Asset/index.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Asset/index.ts#L108)
 
 ___
 
@@ -112,7 +114,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Asset/index.ts#L107)
+[api/entities/Asset/index.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Asset/index.ts#L116)
 
 ___
 
@@ -122,7 +124,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Asset/index.ts#L110)
+[api/entities/Asset/index.ts:119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Asset/index.ts#L119)
 
 ___
 
@@ -132,7 +134,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Asset/index.ts#L117)
+[api/entities/Asset/index.ts:126](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Asset/index.ts#L126)
 
 ___
 
@@ -142,7 +144,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Asset/index.ts#L113)
+[api/entities/Asset/index.ts:122](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Asset/index.ts#L122)
 
 ___
 
@@ -152,7 +154,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Asset/index.ts#L116)
+[api/entities/Asset/index.ts:125](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Asset/index.ts#L125)
 
 ___
 
@@ -162,7 +164,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Asset/index.ts#L108)
+[api/entities/Asset/index.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Asset/index.ts#L117)
 
 ___
 
@@ -174,7 +176,7 @@ ticker of the Asset
 
 #### Defined in
 
-[api/entities/Asset/index.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Asset/index.ts#L104)
+[api/entities/Asset/index.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Asset/index.ts#L113)
 
 ___
 
@@ -184,7 +186,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Asset/index.ts#L112)
+[api/entities/Asset/index.ts:121](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Asset/index.ts#L121)
 
 ___
 
@@ -198,7 +200,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -429,6 +431,30 @@ Retrieve this Asset's Operation History
 
 ___
 
+### getTransactionHistory
+
+▸ **getTransactionHistory**(`opts`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`HistoricAssetTransaction`](../wiki/api.entities.Asset.types.HistoricAssetTransaction)\>\>
+
+Retrieve this Asset's transaction History
+
+**`Note`**
+
+ uses the middlewareV2
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `opts` | `Object` |
+| `opts.size?` | `BigNumber` |
+| `opts.start?` | `BigNumber` |
+
+#### Returns
+
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`HistoricAssetTransaction`](../wiki/api.entities.Asset.types.HistoricAssetTransaction)\>\>
+
+___
+
 ### investorCount
 
 ▸ **investorCount**(): `Promise`<`BigNumber`\>
@@ -545,6 +571,30 @@ Redeem (burn) an amount of this Asset's tokens
 | Name | Type |
 | :------ | :------ |
 | `args` | [`RedeemTokensParams`](../wiki/api.procedures.types.RedeemTokensParams) |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+
+#### Returns
+
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+
+___
+
+### setVenueFiltering
+
+▸ **setVenueFiltering**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+
+Enable/disable venue filtering for this Asset and/or set allowed/disallowed venues
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [setVenueFiltering.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `args` | [`SetVenueFilteringParams`](../wiki/api.procedures.types#setvenuefilteringparams) |
 | `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns

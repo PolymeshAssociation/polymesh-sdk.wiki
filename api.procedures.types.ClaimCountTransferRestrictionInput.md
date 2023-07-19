@@ -26,7 +26,7 @@
 
 #### Defined in
 
-[api/procedures/types.ts:182](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L182)
+[api/procedures/types.ts:183](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L183)
 
 ___
 
@@ -42,7 +42,7 @@ TransferRestrictionInputBase.exemptedIdentities
 
 #### Defined in
 
-[api/procedures/types.ts:161](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L161)
+[api/procedures/types.ts:162](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L162)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L181)
+[api/procedures/types.ts:182](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L182)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:180](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L180)
+[api/procedures/types.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L181)
 
 ___
 
@@ -72,4 +72,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:179](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L179)
+[api/procedures/types.ts:180](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L180)

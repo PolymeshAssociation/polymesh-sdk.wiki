@@ -13,6 +13,8 @@ Handles all Network related functionality, including querying for historical eve
 - [getEventsByIndexedArgs](../wiki/api.client.Network.Network#geteventsbyindexedargs)
 - [getEventsByIndexedArgsV2](../wiki/api.client.Network.Network#geteventsbyindexedargsv2)
 - [getLatestBlock](../wiki/api.client.Network.Network#getlatestblock)
+- [getMiddlewareLag](../wiki/api.client.Network.Network#getmiddlewarelag)
+- [getMiddlewareMetadata](../wiki/api.client.Network.Network#getmiddlewaremetadata)
 - [getNetworkProperties](../wiki/api.client.Network.Network#getnetworkproperties)
 - [getProtocolFees](../wiki/api.client.Network.Network#getprotocolfees)
 - [getSs58Format](../wiki/api.client.Network.Network#getss58format)
@@ -146,6 +148,41 @@ Retrieve the number of the latest finalized block in the chain
 #### Returns
 
 `Promise`<`BigNumber`\>
+
+___
+
+### getMiddlewareLag
+
+▸ **getMiddlewareLag**(): `Promise`<`BigNumber`\>
+
+Get the number of blocks the middleware needs to process to be synced with chain.
+The lag can be around somewhere upto 15 blocks, but this can increase if the block size being processed by the Middleware is too large.
+If the lag is too large, its recommended to check the indexer health to make sure the Middleware is processing the blocks.
+
+**`Note`**
+
+ uses the middleware V2
+
+#### Returns
+
+`Promise`<`BigNumber`\>
+
+___
+
+### getMiddlewareMetadata
+
+▸ **getMiddlewareMetadata**(): `Promise`<``null`` \| [`MiddlewareMetadata`](../wiki/types.MiddlewareMetadata)\>
+
+Retrieve middleware metadata.
+Returns null if middleware V2 is disabled
+
+**`Note`**
+
+ uses the middleware V2
+
+#### Returns
+
+`Promise`<``null`` \| [`MiddlewareMetadata`](../wiki/types.MiddlewareMetadata)\>
 
 ___
 

@@ -84,6 +84,7 @@
 - [base/PolymeshTransactionBase](../wiki/base.PolymeshTransactionBase)
 - [base/PolymeshTransactionBatch](../wiki/base.PolymeshTransactionBatch)
 - [base/types](../wiki/base.types)
+- [base/utils](../wiki/base.utils)
 - [generated/types](../wiki/generated.types)
 - [types](../wiki/types)
 - [types/utils](../wiki/types.utils)

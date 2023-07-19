@@ -65,7 +65,7 @@ Asset affected by this Corporate Action
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/CorporateActionBase/index.ts#L80)
+[api/entities/CorporateActionBase/index.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/CorporateActionBase/index.ts#L80)
 
 ___
 
@@ -77,7 +77,7 @@ ticker of the currency in which dividends are being distributed
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/DividendDistribution/index.ts#L102)
+[api/entities/DividendDistribution/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/DividendDistribution/index.ts#L102)
 
 ___
 
@@ -93,7 +93,7 @@ date at which the Corporate Action was created
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/CorporateActionBase/index.ts#L85)
+[api/entities/CorporateActionBase/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/CorporateActionBase/index.ts#L85)
 
 ___
 
@@ -109,7 +109,7 @@ default percentage (0-100) of tax withholding for this Corporate Action
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/CorporateActionBase/index.ts#L101)
+[api/entities/CorporateActionBase/index.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/CorporateActionBase/index.ts#L101)
 
 ___
 
@@ -125,7 +125,7 @@ brief text description of the Corporate Action
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/CorporateActionBase/index.ts#L90)
+[api/entities/CorporateActionBase/index.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/CorporateActionBase/index.ts#L90)
 
 ___
 
@@ -137,7 +137,7 @@ date after which dividends can no longer be paid/reclaimed. A null value means t
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/DividendDistribution/index.ts#L118)
+[api/entities/DividendDistribution/index.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/DividendDistribution/index.ts#L118)
 
 ___
 
@@ -153,7 +153,7 @@ internal Corporate Action ID
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/CorporateActionBase/index.ts#L75)
+[api/entities/CorporateActionBase/index.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/CorporateActionBase/index.ts#L75)
 
 ___
 
@@ -166,7 +166,7 @@ maximum amount of `currency` to be distributed. Distributions are "first come, f
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/DividendDistribution/index.ts#L113)
+[api/entities/DividendDistribution/index.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/DividendDistribution/index.ts#L113)
 
 ___
 
@@ -178,7 +178,7 @@ Portfolio from which the dividends will be distributed
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/DividendDistribution/index.ts#L97)
+[api/entities/DividendDistribution/index.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/DividendDistribution/index.ts#L97)
 
 ___
 
@@ -190,7 +190,7 @@ date starting from which dividends can be paid/reclaimed
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/DividendDistribution/index.ts#L123)
+[api/entities/DividendDistribution/index.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/DividendDistribution/index.ts#L123)
 
 ___
 
@@ -202,7 +202,7 @@ amount of `currency` to pay for each share held by the Asset Holders
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/DividendDistribution/index.ts#L107)
+[api/entities/DividendDistribution/index.ts:107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/DividendDistribution/index.ts#L107)
 
 ___
 
@@ -219,7 +219,7 @@ Asset Holder Identities related to this Corporate action. If the treatment is `E
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/CorporateActionBase/index.ts#L96)
+[api/entities/CorporateActionBase/index.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/CorporateActionBase/index.ts#L96)
 
 ___
 
@@ -236,7 +236,7 @@ percentage (0-100) of tax withholding per Identity. Any Identity not present
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/CorporateActionBase/index.ts#L107)
+[api/entities/CorporateActionBase/index.ts:107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/CorporateActionBase/index.ts#L107)
 
 ___
 
@@ -250,7 +250,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Entity.ts#L46)
 
 ## Methods
 

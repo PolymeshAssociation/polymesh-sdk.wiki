@@ -12,6 +12,7 @@
 
 - [AgentWithGroup](../wiki/api.entities.Asset.types.AgentWithGroup)
 - [AssetDetails](../wiki/api.entities.Asset.types.AssetDetails)
+- [HistoricAssetTransaction](../wiki/api.entities.Asset.types.HistoricAssetTransaction)
 - [IdentityBalance](../wiki/api.entities.Asset.types.IdentityBalance)
 - [TransferBreakdown](../wiki/api.entities.Asset.types.TransferBreakdown)
 - [TransferRestrictionResult](../wiki/api.entities.Asset.types.TransferRestrictionResult)

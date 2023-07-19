@@ -106,6 +106,7 @@
   - [Polymesh Transaction Base](../wiki/base.PolymeshTransactionBase)
   - [Polymesh Transaction Batch](../wiki/base.PolymeshTransactionBatch)
   - [Types](../wiki/base.types)
+  - [Utils](../wiki/base.utils)
 
 </details><details>
   <summary>

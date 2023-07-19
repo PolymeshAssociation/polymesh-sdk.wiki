@@ -32,6 +32,7 @@ Represents an Identity in the Polymesh blockchain
 - [getHeldAssetsV2](../wiki/api.entities.Identity.Identity#getheldassetsv2)
 - [getHistoricalInstructions](../wiki/api.entities.Identity.Identity#gethistoricalinstructions)
 - [getInstructions](../wiki/api.entities.Identity.Identity#getinstructions)
+- [getInvolvedInstructions](../wiki/api.entities.Identity.Identity#getinvolvedinstructions)
 - [getPendingDistributions](../wiki/api.entities.Identity.Identity#getpendingdistributions)
 - [getPrimaryAccount](../wiki/api.entities.Identity.Identity#getprimaryaccount)
 - [getScopeId](../wiki/api.entities.Identity.Identity#getscopeid)
@@ -56,7 +57,7 @@ Represents an Identity in the Polymesh blockchain
 
 #### Defined in
 
-[api/entities/Identity/index.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Identity/index.ts#L110)
+[api/entities/Identity/index.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Identity/index.ts#L114)
 
 ___
 
@@ -66,7 +67,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Identity/index.ts#L108)
+[api/entities/Identity/index.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Identity/index.ts#L112)
 
 ___
 
@@ -78,7 +79,7 @@ Identity ID as stored in the blockchain
 
 #### Defined in
 
-[api/entities/Identity/index.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Identity/index.ts#L105)
+[api/entities/Identity/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Identity/index.ts#L109)
 
 ___
 
@@ -88,7 +89,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Identity/index.ts#L109)
+[api/entities/Identity/index.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Identity/index.ts#L113)
 
 ___
 
@@ -102,7 +103,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -287,12 +288,25 @@ ___
 
 ▸ **getInstructions**(): `Promise`<[`GroupedInstructions`](../wiki/types.GroupedInstructions)\>
 
-Retrieve all Instructions where this Identity is a participant,
+Retrieve all Instructions where this Identity is a custodian of one or more portfolios in the legs,
   grouped by status
 
 #### Returns
 
 `Promise`<[`GroupedInstructions`](../wiki/types.GroupedInstructions)\>
+
+___
+
+### getInvolvedInstructions
+
+▸ **getInvolvedInstructions**(): `Promise`<[`GroupedInvolvedInstructions`](../wiki/types.GroupedInvolvedInstructions)\>
+
+Retrieve all Instructions where this Identity is a participant (owner/custodian),
+  grouped by the role of the Identity and Instruction status
+
+#### Returns
+
+`Promise`<[`GroupedInvolvedInstructions`](../wiki/types.GroupedInvolvedInstructions)\>
 
 ___
 

@@ -33,6 +33,7 @@ Represents a default trusted claim issuer for a specific Asset in the Polymesh b
 - [getHeldAssetsV2](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getheldassetsv2)
 - [getHistoricalInstructions](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#gethistoricalinstructions)
 - [getInstructions](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getinstructions)
+- [getInvolvedInstructions](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getinvolvedinstructions)
 - [getPendingDistributions](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getpendingdistributions)
 - [getPrimaryAccount](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getprimaryaccount)
 - [getScopeId](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getscopeid)
@@ -60,7 +61,7 @@ Asset for which this Identity is a Default Trusted Claim Issuer
 
 #### Defined in
 
-[api/entities/DefaultTrustedClaimIssuer.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/DefaultTrustedClaimIssuer.ts#L39)
+[api/entities/DefaultTrustedClaimIssuer.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/DefaultTrustedClaimIssuer.ts#L39)
 
 ___
 
@@ -74,7 +75,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Identity/index.ts#L110)
+[api/entities/Identity/index.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Identity/index.ts#L114)
 
 ___
 
@@ -88,7 +89,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Identity/index.ts#L108)
+[api/entities/Identity/index.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Identity/index.ts#L112)
 
 ___
 
@@ -104,7 +105,7 @@ Identity ID as stored in the blockchain
 
 #### Defined in
 
-[api/entities/Identity/index.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Identity/index.ts#L105)
+[api/entities/Identity/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Identity/index.ts#L109)
 
 ___
 
@@ -118,7 +119,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Identity/index.ts#L109)
+[api/entities/Identity/index.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Identity/index.ts#L113)
 
 ___
 
@@ -132,7 +133,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -389,7 +390,7 @@ ___
 
 ▸ **getInstructions**(): `Promise`<[`GroupedInstructions`](../wiki/types.GroupedInstructions)\>
 
-Retrieve all Instructions where this Identity is a participant,
+Retrieve all Instructions where this Identity is a custodian of one or more portfolios in the legs,
   grouped by status
 
 #### Returns
@@ -399,6 +400,23 @@ Retrieve all Instructions where this Identity is a participant,
 #### Inherited from
 
 [Identity](../wiki/api.entities.Identity.Identity).[getInstructions](../wiki/api.entities.Identity.Identity#getinstructions)
+
+___
+
+### getInvolvedInstructions
+
+▸ **getInvolvedInstructions**(): `Promise`<[`GroupedInvolvedInstructions`](../wiki/types.GroupedInvolvedInstructions)\>
+
+Retrieve all Instructions where this Identity is a participant (owner/custodian),
+  grouped by the role of the Identity and Instruction status
+
+#### Returns
+
+`Promise`<[`GroupedInvolvedInstructions`](../wiki/types.GroupedInvolvedInstructions)\>
+
+#### Inherited from
+
+[Identity](../wiki/api.entities.Identity.Identity).[getInvolvedInstructions](../wiki/api.entities.Identity.Identity#getinvolvedinstructions)
 
 ___
 

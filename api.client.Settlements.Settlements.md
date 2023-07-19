@@ -55,7 +55,7 @@ Affirm an Instruction (authorize)
 
 | Name | Type |
 | :------ | :------ |
-| `args` | [`AffirmInstructionParams`](../wiki/api.procedures.types.AffirmInstructionParams) |
+| `args` | [`InstructionIdParams`](../wiki/api.procedures.types.InstructionIdParams) |
 | `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns

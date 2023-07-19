@@ -8,6 +8,7 @@ Handles functionality related to Account Management
 
 ### Methods
 
+- [acceptPrimaryKey](../wiki/api.client.AccountManagement.AccountManagement#acceptprimarykey)
 - [createMultiSigAccount](../wiki/api.client.AccountManagement.AccountManagement#createmultisigaccount)
 - [freezeSecondaryAccounts](../wiki/api.client.AccountManagement.AccountManagement#freezesecondaryaccounts)
 - [getAccount](../wiki/api.client.AccountManagement.AccountManagement#getaccount)
@@ -25,6 +26,37 @@ Handles functionality related to Account Management
 - [unfreezeSecondaryAccounts](../wiki/api.client.AccountManagement.AccountManagement#unfreezesecondaryaccounts)
 
 ## Methods
+
+### acceptPrimaryKey
+
+▸ **acceptPrimaryKey**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+
+Accepts the authorization to become the new primary key of the issuing identity.
+
+If a CDD service provider approved this change (or this is not required), primary key of the Identity is updated.
+
+**`Note`**
+
+ The caller (new primary key) must be either a secondary key of the issuing identity, or
+unlinked to any identity.
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [acceptPrimaryKey.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `args` | [`AcceptPrimaryKeyRotationParams`](../wiki/api.procedures.types.AcceptPrimaryKeyRotationParams) |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+
+#### Returns
+
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+
+___
 
 ### createMultiSigAccount
 

@@ -24,7 +24,7 @@ The cadence with which to make Checkpoints.
 
 #### Defined in
 
-[api/procedures/types.ts:550](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L550)
+[api/procedures/types.ts:617](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L617)
 
 ___
 
@@ -36,7 +36,7 @@ The number of snapshots to take. A null value indicates snapshots should be made
 
 #### Defined in
 
-[api/procedures/types.ts:554](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L554)
+[api/procedures/types.ts:621](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L621)
 
 ___
 
@@ -48,4 +48,4 @@ The date from which to begin creating snapshots. A null value indicates immediat
 
 #### Defined in
 
-[api/procedures/types.ts:545](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L545)
+[api/procedures/types.ts:612](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L612)

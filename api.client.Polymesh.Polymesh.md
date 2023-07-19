@@ -43,7 +43,7 @@ A set of methods for managing a Polymesh Identity's Accounts and their permissio
 
 #### Defined in
 
-[api/client/Polymesh.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/client/Polymesh.ts#L100)
+[api/client/Polymesh.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/client/Polymesh.ts#L108)
 
 ___
 
@@ -55,7 +55,7 @@ A set of methods for interacting with Assets
 
 #### Defined in
 
-[api/client/Polymesh.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/client/Polymesh.ts#L108)
+[api/client/Polymesh.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/client/Polymesh.ts#L116)
 
 ___
 
@@ -67,7 +67,7 @@ A set of methods to deal with Claims
 
 #### Defined in
 
-[api/client/Polymesh.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/client/Polymesh.ts#L88)
+[api/client/Polymesh.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/client/Polymesh.ts#L96)
 
 ___
 
@@ -79,7 +79,7 @@ A set of methods for interacting with Polymesh Identities.
 
 #### Defined in
 
-[api/client/Polymesh.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/client/Polymesh.ts#L104)
+[api/client/Polymesh.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/client/Polymesh.ts#L112)
 
 ___
 
@@ -91,7 +91,7 @@ A set of methods to interact with the Polymesh network. This includes transferri
 
 #### Defined in
 
-[api/client/Polymesh.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/client/Polymesh.ts#L92)
+[api/client/Polymesh.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/client/Polymesh.ts#L100)
 
 ___
 
@@ -103,31 +103,31 @@ A set of methods for exchanging Assets
 
 #### Defined in
 
-[api/client/Polymesh.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/client/Polymesh.ts#L96)
+[api/client/Polymesh.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/client/Polymesh.ts#L104)
 
 ## Accessors
 
 ### \_middlewareApi
 
-• `get` **_middlewareApi**(): `default`<`NormalizedCacheObject`\>
+• `get` **_middlewareApi**(): `ApolloClient`<`NormalizedCacheObject`\>
 
 Middleware client
 
 #### Returns
 
-`default`<`NormalizedCacheObject`\>
+`ApolloClient`<`NormalizedCacheObject`\>
 
 ___
 
 ### \_middlewareApiV2
 
-• `get` **_middlewareApiV2**(): `default`<`NormalizedCacheObject`\>
+• `get` **_middlewareApiV2**(): `ApolloClient`<`NormalizedCacheObject`\>
 
 MiddlewareV2 client
 
 #### Returns
 
-`default`<`NormalizedCacheObject`\>
+`ApolloClient`<`NormalizedCacheObject`\>
 
 ___
 
@@ -325,13 +325,17 @@ ___
 
 ▸ **setSigningManager**(`signingManager`): `Promise`<`void`\>
 
-Set the SDK's Signing Manager to the provided one
+Set the SDK's Signing Manager to the provided one.
+
+**`Note`**
+
+ Pass `null` to unset the current signing manager
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `signingManager` | `SigningManager` |
+| `signingManager` | ``null`` \| `SigningManager` |
 
 #### Returns
 

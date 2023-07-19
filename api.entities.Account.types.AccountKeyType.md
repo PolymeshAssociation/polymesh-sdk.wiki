@@ -22,7 +22,7 @@ Account is a MultiSig. (i.e. multiple signatures are required to authorize trans
 
 #### Defined in
 
-[api/entities/Account/types.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Account/types.ts#L21)
+[api/entities/Account/types.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Account/types.ts#L21)
 
 ___
 
@@ -34,7 +34,7 @@ Account is a standard type (e.g. corresponds to the public key of a sr25519 pair
 
 #### Defined in
 
-[api/entities/Account/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Account/types.ts#L17)
+[api/entities/Account/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Account/types.ts#L17)
 
 ___
 
@@ -46,4 +46,4 @@ Account represents a smart contract
 
 #### Defined in
 
-[api/entities/Account/types.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/entities/Account/types.ts#L25)
+[api/entities/Account/types.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Account/types.ts#L25)

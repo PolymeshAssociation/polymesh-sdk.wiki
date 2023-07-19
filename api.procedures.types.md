@@ -11,12 +11,13 @@
 
 ### Interfaces
 
+- [AcceptPrimaryKeyRotationParams](../wiki/api.procedures.types.AcceptPrimaryKeyRotationParams)
 - [AddAssetRequirementParams](../wiki/api.procedures.types.AddAssetRequirementParams)
 - [AddClaimsParams](../wiki/api.procedures.types.AddClaimsParams)
 - [AddInstructionsParams](../wiki/api.procedures.types.AddInstructionsParams)
 - [AddInvestorUniquenessClaimParams](../wiki/api.procedures.types.AddInvestorUniquenessClaimParams)
-- [AffirmInstructionParams](../wiki/api.procedures.types.AffirmInstructionParams)
 - [AssetBase](../wiki/api.procedures.types.AssetBase)
+- [AttestPrimaryKeyRotationParams](../wiki/api.procedures.types.AttestPrimaryKeyRotationParams)
 - [ClaimCountTransferRestrictionInput](../wiki/api.procedures.types.ClaimCountTransferRestrictionInput)
 - [ClaimPercentageTransferRestrictionInput](../wiki/api.procedures.types.ClaimPercentageTransferRestrictionInput)
 - [ConfigureDividendDistributionParams](../wiki/api.procedures.types.ConfigureDividendDistributionParams)
@@ -31,8 +32,8 @@
 - [CreateVenueParams](../wiki/api.procedures.types.CreateVenueParams)
 - [DecreaseAllowanceParams](../wiki/api.procedures.types.DecreaseAllowanceParams)
 - [EditClaimsParams](../wiki/api.procedures.types.EditClaimsParams)
-- [ExecuteManualInstructionParams](../wiki/api.procedures.types.ExecuteManualInstructionParams)
 - [IncreaseAllowanceParams](../wiki/api.procedures.types.IncreaseAllowanceParams)
+- [InstructionIdParams](../wiki/api.procedures.types.InstructionIdParams)
 - [InvestInOfferingParams](../wiki/api.procedures.types.InvestInOfferingParams)
 - [InviteAccountParams](../wiki/api.procedures.types.InviteAccountParams)
 - [InviteExternalAgentParams](../wiki/api.procedures.types.InviteExternalAgentParams)
@@ -42,7 +43,6 @@
 - [ModifyAssetTrustedClaimIssuersRemoveParams](../wiki/api.procedures.types.ModifyAssetTrustedClaimIssuersRemoveParams)
 - [ModifyCaCheckpointParams](../wiki/api.procedures.types.ModifyCaCheckpointParams)
 - [ModifyCorporateActionsAgentParams](../wiki/api.procedures.types.ModifyCorporateActionsAgentParams)
-- [ModifyInstructionAffirmationParams](../wiki/api.procedures.types.ModifyInstructionAffirmationParams)
 - [ModifyMultiSigParams](../wiki/api.procedures.types.ModifyMultiSigParams)
 - [ModifyPrimaryIssuanceAgentParams](../wiki/api.procedures.types.ModifyPrimaryIssuanceAgentParams)
 - [ModifySignerPermissionsParams](../wiki/api.procedures.types.ModifySignerPermissionsParams)
@@ -59,6 +59,7 @@
 - [RenamePortfolioParams](../wiki/api.procedures.types.RenamePortfolioParams)
 - [ReserveTickerParams](../wiki/api.procedures.types.ReserveTickerParams)
 - [RevokeClaimsParams](../wiki/api.procedures.types.RevokeClaimsParams)
+- [RotatePrimaryKeyParams](../wiki/api.procedures.types.RotatePrimaryKeyParams)
 - [ScopeClaimProof](../wiki/api.procedures.types.ScopeClaimProof)
 - [SetAllowanceParams](../wiki/api.procedures.types.SetAllowanceParams)
 - [SetAssetDocumentsParams](../wiki/api.procedures.types.SetAssetDocumentsParams)
@@ -93,14 +94,18 @@
 - [AddPercentageStatParams](../wiki/api.procedures.types#addpercentagestatparams)
 - [AddPercentageTransferRestrictionParams](../wiki/api.procedures.types#addpercentagetransferrestrictionparams)
 - [AddRestrictionParams](../wiki/api.procedures.types#addrestrictionparams)
+- [AffirmOrWithdrawInstructionParams](../wiki/api.procedures.types#affirmorwithdrawinstructionparams)
+- [ExecuteManualInstructionParams](../wiki/api.procedures.types#executemanualinstructionparams)
 - [GetTransferRestrictionReturnType](../wiki/api.procedures.types#gettransferrestrictionreturntype)
 - [ModifyAssetParams](../wiki/api.procedures.types#modifyassetparams)
 - [ModifyCaDefaultConfigParams](../wiki/api.procedures.types#modifycadefaultconfigparams)
 - [ModifyClaimsParams](../wiki/api.procedures.types#modifyclaimsparams)
 - [ModifyComplianceRequirementParams](../wiki/api.procedures.types#modifycompliancerequirementparams)
+- [ModifyInstructionAffirmationParams](../wiki/api.procedures.types#modifyinstructionaffirmationparams)
 - [ModifyOfferingTimesParams](../wiki/api.procedures.types#modifyofferingtimesparams)
 - [ModifyVenueParams](../wiki/api.procedures.types#modifyvenueparams)
 - [RegisterMetadataParams](../wiki/api.procedures.types#registermetadataparams)
+- [RejectInstructionParams](../wiki/api.procedures.types#rejectinstructionparams)
 - [RemoveAssetStatParams](../wiki/api.procedures.types#removeassetstatparams)
 - [RemoveBalanceStatParams](../wiki/api.procedures.types#removebalancestatparams)
 - [RemoveCountStatParams](../wiki/api.procedures.types#removecountstatparams)
@@ -109,6 +114,7 @@
 - [SetAssetStatParams](../wiki/api.procedures.types#setassetstatparams)
 - [SetMetadataParams](../wiki/api.procedures.types#setmetadataparams)
 - [SetRestrictionsParams](../wiki/api.procedures.types#setrestrictionsparams)
+- [SetVenueFilteringParams](../wiki/api.procedures.types#setvenuefilteringparams)
 
 ## Type Aliases
 
@@ -118,7 +124,7 @@
 
 #### Defined in
 
-[api/procedures/types.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L111)
+[api/procedures/types.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L112)
 
 ___
 
@@ -128,7 +134,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L103)
+[api/procedures/types.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L104)
 
 ___
 
@@ -138,7 +144,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:199](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L199)
+[api/procedures/types.ts:200](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L200)
 
 ___
 
@@ -148,7 +154,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L107)
+[api/procedures/types.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L108)
 
 ___
 
@@ -158,7 +164,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:203](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L203)
+[api/procedures/types.ts:204](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L204)
 
 ___
 
@@ -168,7 +174,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L95)
+[api/procedures/types.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L96)
 
 ___
 
@@ -178,7 +184,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:191](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L191)
+[api/procedures/types.ts:192](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L192)
 
 ___
 
@@ -188,7 +194,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:402](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L402)
+[api/procedures/types.ts:443](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L443)
 
 ___
 
@@ -198,7 +204,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:446](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L446)
+[api/procedures/types.ts:487](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L487)
 
 ___
 
@@ -214,7 +220,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L99)
+[api/procedures/types.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L100)
 
 ___
 
@@ -224,7 +230,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:195](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L195)
+[api/procedures/types.ts:196](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L196)
 
 ___
 
@@ -240,7 +246,33 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:56](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L56)
+[api/procedures/types.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L57)
+
+___
+
+### AffirmOrWithdrawInstructionParams
+
+Ƭ **AffirmOrWithdrawInstructionParams**: `Object`
+
+#### Type declaration
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `portfolios?` | [`PortfolioLike`](../wiki/types#portfoliolike)[] | (optional) Portfolios that the signer controls and wants to affirm the instruction or withdraw affirmation  **`Note`**   if empty, all the legs containing any custodied Portfolios of the signer will be affirmed/affirmation will be withdrawn, based on the operation. |
+
+#### Defined in
+
+[api/procedures/types.ts:508](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L508)
+
+___
+
+### ExecuteManualInstructionParams
+
+Ƭ **ExecuteManualInstructionParams**: [`InstructionIdParams`](../wiki/api.procedures.types.InstructionIdParams) & { `skipAffirmationCheck?`: `boolean`  }
+
+#### Defined in
+
+[api/procedures/types.ts:529](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L529)
 
 ___
 
@@ -256,7 +288,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:78](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L78)
+[api/procedures/types.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L79)
 
 ___
 
@@ -266,7 +298,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:485](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L485)
+[api/procedures/types.ts:552](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L552)
 
 ___
 
@@ -276,7 +308,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:624](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L624)
+[api/procedures/types.ts:691](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L691)
 
 ___
 
@@ -286,7 +318,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:348](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L348)
+[api/procedures/types.ts:360](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L360)
 
 ___
 
@@ -303,7 +335,17 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:573](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L573)
+[api/procedures/types.ts:640](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L640)
+
+___
+
+### ModifyInstructionAffirmationParams
+
+Ƭ **ModifyInstructionAffirmationParams**: [`InstructionIdParams`](../wiki/api.procedures.types.InstructionIdParams) & { `operation`: [`Affirm`](../wiki/api.procedures.types.InstructionAffirmationOperation#affirm) \| [`Withdraw`](../wiki/api.procedures.types.InstructionAffirmationOperation#withdraw)  } & [`AffirmOrWithdrawInstructionParams`](../wiki/api.procedures.types#affirmorwithdrawinstructionparams) \| { `operation`: [`Reject`](../wiki/api.procedures.types.InstructionAffirmationOperation#reject)  } & [`RejectInstructionParams`](../wiki/api.procedures.types#rejectinstructionparams)
+
+#### Defined in
+
+[api/procedures/types.ts:517](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L517)
 
 ___
 
@@ -313,7 +355,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:847](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L847)
+[api/procedures/types.ts:914](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L914)
 
 ___
 
@@ -323,7 +365,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:795](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L795)
+[api/procedures/types.ts:862](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L862)
 
 ___
 
@@ -333,7 +375,23 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:966](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L966)
+[api/procedures/types.ts:1033](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L1033)
+
+___
+
+### RejectInstructionParams
+
+Ƭ **RejectInstructionParams**: `Object`
+
+#### Type declaration
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `portfolio?` | [`PortfolioLike`](../wiki/types#portfoliolike) | (optional) Portfolio that the signer controls and wants to reject the instruction |
+
+#### Defined in
+
+[api/procedures/types.ts:501](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L501)
 
 ___
 
@@ -343,7 +401,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L88)
+[api/procedures/types.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L89)
 
 ___
 
@@ -359,7 +417,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:122](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L122)
+[api/procedures/types.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L123)
 
 ___
 
@@ -375,7 +433,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L118)
+[api/procedures/types.ts:119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L119)
 
 ___
 
@@ -385,7 +443,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:130](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L130)
+[api/procedures/types.ts:131](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L131)
 
 ___
 
@@ -395,7 +453,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:126](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L126)
+[api/procedures/types.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L127)
 
 ___
 
@@ -411,7 +469,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:134](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L134)
+[api/procedures/types.ts:135](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L135)
 
 ___
 
@@ -421,7 +479,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:962](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L962)
+[api/procedures/types.ts:1029](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L1029)
 
 ___
 
@@ -437,4 +495,22 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L67)
+[api/procedures/types.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L68)
+
+___
+
+### SetVenueFilteringParams
+
+Ƭ **SetVenueFilteringParams**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `allowedVenues?` | `BigNumber`[] |
+| `disallowedVenues?` | `BigNumber`[] |
+| `enabled?` | `boolean` |
+
+#### Defined in
+
+[api/procedures/types.ts:1045](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L1045)
