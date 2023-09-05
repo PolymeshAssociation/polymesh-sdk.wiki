@@ -13,6 +13,7 @@
 - [ApproveAsIdentity](../wiki/generated.types.MultiSigTx#approveasidentity)
 - [ApproveAsKey](../wiki/generated.types.MultiSigTx#approveaskey)
 - [ChangeSigsRequired](../wiki/generated.types.MultiSigTx#changesigsrequired)
+- [ChangeSigsRequiredViaCreator](../wiki/generated.types.MultiSigTx#changesigsrequiredviacreator)
 - [CreateMultisig](../wiki/generated.types.MultiSigTx#createmultisig)
 - [CreateOrApproveProposalAsIdentity](../wiki/generated.types.MultiSigTx#createorapproveproposalasidentity)
 - [CreateOrApproveProposalAsKey](../wiki/generated.types.MultiSigTx#createorapproveproposalaskey)
@@ -24,6 +25,7 @@
 - [MakeMultisigSigner](../wiki/generated.types.MultiSigTx#makemultisigsigner)
 - [RejectAsIdentity](../wiki/generated.types.MultiSigTx#rejectasidentity)
 - [RejectAsKey](../wiki/generated.types.MultiSigTx#rejectaskey)
+- [RemoveCreatorControls](../wiki/generated.types.MultiSigTx#removecreatorcontrols)
 - [RemoveMultisigSigner](../wiki/generated.types.MultiSigTx#removemultisigsigner)
 - [RemoveMultisigSignersViaCreator](../wiki/generated.types.MultiSigTx#removemultisigsignersviacreator)
 
@@ -35,7 +37,7 @@
 
 #### Defined in
 
-[generated/types.ts:406](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L406)
+[generated/types.ts:409](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L409)
 
 ___
 
@@ -45,7 +47,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:407](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L407)
+[generated/types.ts:410](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L410)
 
 ___
 
@@ -55,7 +57,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:408](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L408)
+[generated/types.ts:411](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L411)
 
 ___
 
@@ -65,7 +67,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:410](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L410)
+[generated/types.ts:413](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L413)
 
 ___
 
@@ -75,7 +77,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:402](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L402)
+[generated/types.ts:405](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L405)
 
 ___
 
@@ -85,7 +87,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:403](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L403)
+[generated/types.ts:406](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L406)
 
 ___
 
@@ -95,7 +97,17 @@ ___
 
 #### Defined in
 
-[generated/types.ts:412](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L412)
+[generated/types.ts:415](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L415)
+
+___
+
+### ChangeSigsRequiredViaCreator
+
+• **ChangeSigsRequiredViaCreator** = ``"multiSig.changeSigsRequiredViaCreator"``
+
+#### Defined in
+
+[generated/types.ts:420](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L420)
 
 ___
 
@@ -105,7 +117,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:397](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L397)
+[generated/types.ts:400](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L400)
 
 ___
 
@@ -115,7 +127,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:398](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L398)
+[generated/types.ts:401](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L401)
 
 ___
 
@@ -125,7 +137,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:399](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L399)
+[generated/types.ts:402](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L402)
 
 ___
 
@@ -135,7 +147,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:400](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L400)
+[generated/types.ts:403](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L403)
 
 ___
 
@@ -145,7 +157,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:401](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L401)
+[generated/types.ts:404](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L404)
 
 ___
 
@@ -155,7 +167,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:415](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L415)
+[generated/types.ts:418](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L418)
 
 ___
 
@@ -165,7 +177,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:414](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L414)
+[generated/types.ts:417](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L417)
 
 ___
 
@@ -175,7 +187,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:416](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L416)
+[generated/types.ts:419](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L419)
 
 ___
 
@@ -185,7 +197,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:413](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L413)
+[generated/types.ts:416](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L416)
 
 ___
 
@@ -195,7 +207,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:404](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L404)
+[generated/types.ts:407](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L407)
 
 ___
 
@@ -205,7 +217,17 @@ ___
 
 #### Defined in
 
-[generated/types.ts:405](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L405)
+[generated/types.ts:408](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L408)
+
+___
+
+### RemoveCreatorControls
+
+• **RemoveCreatorControls** = ``"multiSig.removeCreatorControls"``
+
+#### Defined in
+
+[generated/types.ts:421](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L421)
 
 ___
 
@@ -215,7 +237,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:409](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L409)
+[generated/types.ts:412](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L412)
 
 ___
 
@@ -225,4 +247,4 @@ ___
 
 #### Defined in
 
-[generated/types.ts:411](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L411)
+[generated/types.ts:414](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L414)

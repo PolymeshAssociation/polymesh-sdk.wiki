@@ -20,7 +20,7 @@ regular network fee
 
 #### Defined in
 
-[types/index.ts:769](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/types/index.ts#L769)
+[types/index.ts:767](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/types/index.ts#L767)
 
 ___
 
@@ -32,7 +32,7 @@ bonus fee charged by certain transactions
 
 #### Defined in
 
-[types/index.ts:765](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/types/index.ts#L765)
+[types/index.ts:763](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/types/index.ts#L763)
 
 ___
 
@@ -44,4 +44,4 @@ sum of the protocol and gas fees
 
 #### Defined in
 
-[types/index.ts:773](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/types/index.ts#L773)
+[types/index.ts:771](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/types/index.ts#L771)

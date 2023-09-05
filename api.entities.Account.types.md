@@ -10,4 +10,5 @@
 ### Interfaces
 
 - [AccountTypeInfo](../wiki/api.entities.Account.types.AccountTypeInfo)
+- [HistoricPolyxTransaction](../wiki/api.entities.Account.types.HistoricPolyxTransaction)
 - [MultiSigDetails](../wiki/api.entities.Account.types.MultiSigDetails)

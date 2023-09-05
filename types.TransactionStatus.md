@@ -25,7 +25,7 @@ see https://github.com/paritytech/substrate/blob/master/primitives/transaction-p
 
 #### Defined in
 
-[types/index.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/types/index.ts#L88)
+[types/index.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/types/index.ts#L77)
 
 ___
 
@@ -37,7 +37,7 @@ the transaction's execution failed due to a an on-chain validation error, insuff
 
 #### Defined in
 
-[types/index.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/types/index.ts#L83)
+[types/index.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/types/index.ts#L72)
 
 ___
 
@@ -49,7 +49,7 @@ the transaction is prepped to run
 
 #### Defined in
 
-[types/index.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/types/index.ts#L63)
+[types/index.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/types/index.ts#L52)
 
 ___
 
@@ -61,7 +61,7 @@ the transaction was rejected by the signer
 
 #### Defined in
 
-[types/index.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/types/index.ts#L75)
+[types/index.ts:64](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/types/index.ts#L64)
 
 ___
 
@@ -73,7 +73,7 @@ the transaction is being executed
 
 #### Defined in
 
-[types/index.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/types/index.ts#L71)
+[types/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/types/index.ts#L60)
 
 ___
 
@@ -85,7 +85,7 @@ the transaction was run successfully
 
 #### Defined in
 
-[types/index.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/types/index.ts#L79)
+[types/index.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/types/index.ts#L68)
 
 ___
 
@@ -97,4 +97,4 @@ the transaction is waiting for the user's signature
 
 #### Defined in
 
-[types/index.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/types/index.ts#L67)
+[types/index.ts:56](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/types/index.ts#L56)

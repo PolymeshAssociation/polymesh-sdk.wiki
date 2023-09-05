@@ -29,16 +29,13 @@ Represents an Identity in the Polymesh blockchain
 - [exists](../wiki/api.entities.Identity.Identity#exists)
 - [getAssetBalance](../wiki/api.entities.Identity.Identity#getassetbalance)
 - [getHeldAssets](../wiki/api.entities.Identity.Identity#getheldassets)
-- [getHeldAssetsV2](../wiki/api.entities.Identity.Identity#getheldassetsv2)
 - [getHistoricalInstructions](../wiki/api.entities.Identity.Identity#gethistoricalinstructions)
 - [getInstructions](../wiki/api.entities.Identity.Identity#getinstructions)
 - [getInvolvedInstructions](../wiki/api.entities.Identity.Identity#getinvolvedinstructions)
 - [getPendingDistributions](../wiki/api.entities.Identity.Identity#getpendingdistributions)
 - [getPrimaryAccount](../wiki/api.entities.Identity.Identity#getprimaryaccount)
-- [getScopeId](../wiki/api.entities.Identity.Identity#getscopeid)
 - [getSecondaryAccounts](../wiki/api.entities.Identity.Identity#getsecondaryaccounts)
 - [getTrustingAssets](../wiki/api.entities.Identity.Identity#gettrustingassets)
-- [getTrustingAssetsV2](../wiki/api.entities.Identity.Identity#gettrustingassetsv2)
 - [getVenues](../wiki/api.entities.Identity.Identity#getvenues)
 - [hasRole](../wiki/api.entities.Identity.Identity#hasrole)
 - [hasValidCdd](../wiki/api.entities.Identity.Identity#hasvalidcdd)
@@ -57,7 +54,7 @@ Represents an Identity in the Polymesh blockchain
 
 #### Defined in
 
-[api/entities/Identity/index.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Identity/index.ts#L114)
+[api/entities/Identity/index.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/api/entities/Identity/index.ts#L110)
 
 ___
 
@@ -67,7 +64,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Identity/index.ts#L112)
+[api/entities/Identity/index.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/api/entities/Identity/index.ts#L108)
 
 ___
 
@@ -79,7 +76,7 @@ Identity ID as stored in the blockchain
 
 #### Defined in
 
-[api/entities/Identity/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Identity/index.ts#L109)
+[api/entities/Identity/index.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/api/entities/Identity/index.ts#L105)
 
 ___
 
@@ -89,7 +86,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Identity/index.ts#L113)
+[api/entities/Identity/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/api/entities/Identity/index.ts#L109)
 
 ___
 
@@ -103,7 +100,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -213,35 +210,6 @@ ___
 ### getHeldAssets
 
 ▸ **getHeldAssets**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`Asset`](../wiki/api.entities.Asset.Asset)\>\>
-
-Retrieve a list of all Assets which were held at one point by this Identity
-
-**`Note`**
-
- uses the middleware
-
-**`Note`**
-
- supports pagination
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `opts` | `Object` |
-| `opts.order?` | [`Order`](../wiki/types.Order) |
-| `opts.size?` | `BigNumber` |
-| `opts.start?` | `BigNumber` |
-
-#### Returns
-
-`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`Asset`](../wiki/api.entities.Asset.Asset)\>\>
-
-___
-
-### getHeldAssetsV2
-
-▸ **getHeldAssetsV2**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`Asset`](../wiki/api.entities.Asset.Asset)\>\>
 
 Retrieve a list of all Assets which were held at one point by this Identity
 
@@ -358,31 +326,6 @@ Retrieve the primary Account associated with the Identity
 
 ___
 
-### getScopeId
-
-▸ **getScopeId**(`args`): `Promise`<``null`` \| `string`\>
-
-Retrieve the Scope ID associated to this Identity's Investor Uniqueness Claim for a specific Asset, or null
-  if there is none
-
-**`Note`**
-
- more on Investor Uniqueness [here](https://developers.polymesh.network/introduction/identity#polymesh-unique-identity-system-puis) and
-  [here](https://developers.polymesh.network/polymesh-docs/primitives/confidential-identity)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `args` | `Object` |
-| `args.asset` | `string` \| [`Asset`](../wiki/api.entities.Asset.Asset) |
-
-#### Returns
-
-`Promise`<``null`` \| `string`\>
-
-___
-
 ### getSecondaryAccounts
 
 ▸ **getSecondaryAccounts**(`paginationOpts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`PermissionedAccount`](../wiki/types.PermissionedAccount)\>\>
@@ -442,22 +385,6 @@ Get the list of Assets for which this Identity is a trusted claim issuer
 
 **`Note`**
 
- uses the middleware
-
-#### Returns
-
-`Promise`<[`Asset`](../wiki/api.entities.Asset.Asset)[]\>
-
-___
-
-### getTrustingAssetsV2
-
-▸ **getTrustingAssetsV2**(): `Promise`<[`Asset`](../wiki/api.entities.Asset.Asset)[]\>
-
-Get the list of Assets for which this Identity is a trusted claim issuer
-
-**`Note`**
-
  uses the middlewareV2
 
 #### Returns
@@ -479,18 +406,6 @@ Retrieve all Venues created by this Identity
 #### Returns
 
 `Promise`<[`Venue`](../wiki/api.entities.Venue.Venue)[]\>
-
-▸ **getVenues**(`callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `callback` | [`SubCallback`](../wiki/types#subcallback)<[`Venue`](../wiki/api.entities.Venue.Venue)[]\> |
-
-#### Returns
-
-`Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 ___
 

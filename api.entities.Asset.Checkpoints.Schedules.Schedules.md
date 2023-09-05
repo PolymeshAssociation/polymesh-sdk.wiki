@@ -14,9 +14,7 @@ Handles all Asset Checkpoint Schedules related functionality
 
 ### Methods
 
-- [complexityOf](../wiki/api.entities.Asset.Checkpoints.Schedules.Schedules#complexityof)
 - [create](../wiki/api.entities.Asset.Checkpoints.Schedules.Schedules#create)
-- [currentComplexity](../wiki/api.entities.Asset.Checkpoints.Schedules.Schedules#currentcomplexity)
 - [get](../wiki/api.entities.Asset.Checkpoints.Schedules.Schedules#get)
 - [getOne](../wiki/api.entities.Asset.Checkpoints.Schedules.Schedules#getone)
 - [maxComplexity](../wiki/api.entities.Asset.Checkpoints.Schedules.Schedules#maxcomplexity)
@@ -24,29 +22,15 @@ Handles all Asset Checkpoint Schedules related functionality
 
 ## Methods
 
-### complexityOf
-
-▸ **complexityOf**(`period`): `BigNumber`
-
-Calculate an abstract measure of the complexity of a given Calendar Period
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `period` | [`CalendarPeriod`](../wiki/types.CalendarPeriod) |
-
-#### Returns
-
-`BigNumber`
-
-___
-
 ### create
 
 ▸ **create**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`CheckpointSchedule`](../wiki/api.entities.CheckpointSchedule.CheckpointSchedule), [`CheckpointSchedule`](../wiki/api.entities.CheckpointSchedule.CheckpointSchedule)\>\>
 
 Create a schedule for Checkpoint creation (e.g. "Create a checkpoint every week for 5 weeks, starting next tuesday")
+
+**`Note`**
+
+ ⚠️ Chain v6 introduces changes in how checkpoints are created. Only a set amount of points can be specified, infinitely repeating schedules are deprecated
 
 **`Note`**
 
@@ -69,19 +53,6 @@ Create a schedule for Checkpoint creation (e.g. "Create a checkpoint every week 
 #### Returns
 
 `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`CheckpointSchedule`](../wiki/api.entities.CheckpointSchedule.CheckpointSchedule), [`CheckpointSchedule`](../wiki/api.entities.CheckpointSchedule.CheckpointSchedule)\>\>
-
-___
-
-### currentComplexity
-
-▸ **currentComplexity**(): `Promise`<`BigNumber`\>
-
-Calculate the sum of the complexity of all current Checkpoint Schedules for this Asset.
-  The number cannot exceed the Asset's maximum complexity (obtained via [maxComplexity](../wiki/api.entities.Asset.Checkpoints.Schedules.Schedules#maxcomplexity))
-
-#### Returns
-
-`Promise`<`BigNumber`\>
 
 ___
 

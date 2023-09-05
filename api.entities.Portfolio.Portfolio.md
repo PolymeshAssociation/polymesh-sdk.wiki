@@ -27,7 +27,6 @@ Represents a base Portfolio for a specific Identity in the Polymesh blockchain
 - [getAssetBalances](../wiki/api.entities.Portfolio.Portfolio#getassetbalances)
 - [getCustodian](../wiki/api.entities.Portfolio.Portfolio#getcustodian)
 - [getTransactionHistory](../wiki/api.entities.Portfolio.Portfolio#gettransactionhistory)
-- [getTransactionHistoryV2](../wiki/api.entities.Portfolio.Portfolio#gettransactionhistoryv2)
 - [isCustodiedBy](../wiki/api.entities.Portfolio.Portfolio#iscustodiedby)
 - [isEqual](../wiki/api.entities.Portfolio.Portfolio#isequal)
 - [isOwnedBy](../wiki/api.entities.Portfolio.Portfolio#isownedby)
@@ -48,7 +47,7 @@ Identity of the Portfolio's owner
 
 #### Defined in
 
-[api/entities/Portfolio/index.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Portfolio/index.ts#L82)
+[api/entities/Portfolio/index.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/api/entities/Portfolio/index.ts#L71)
 
 ___
 
@@ -62,7 +61,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -119,37 +118,7 @@ ___
 
 ### getTransactionHistory
 
-▸ **getTransactionHistory**(`filters?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`HistoricSettlement`](../wiki/api.entities.Portfolio.types.HistoricSettlement)\>\>
-
-Retrieve a list of transactions where this portfolio was involved. Can be filtered using parameters
-
-**`Note`**
-
- supports pagination
-
-**`Note`**
-
- uses the middleware
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `filters` | `Object` | - |
-| `filters.account?` | `string` | Account involved in the settlement |
-| `filters.size?` | `BigNumber` | page size |
-| `filters.start?` | `BigNumber` | page offset |
-| `filters.ticker?` | `string` | ticker involved in the transaction |
-
-#### Returns
-
-`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`HistoricSettlement`](../wiki/api.entities.Portfolio.types.HistoricSettlement)\>\>
-
-___
-
-### getTransactionHistoryV2
-
-▸ **getTransactionHistoryV2**(`filters?`): `Promise`<[`HistoricSettlement`](../wiki/api.entities.Portfolio.types.HistoricSettlement)[]\>
+▸ **getTransactionHistory**(`filters?`): `Promise`<[`HistoricSettlement`](../wiki/api.entities.Portfolio.types.HistoricSettlement)[]\>
 
 Retrieve a list of transactions where this portfolio was involved. Can be filtered using parameters
 

@@ -6,6 +6,8 @@
 
 - **`EventIdentifier`**
 
+  ↳ [`HistoricPolyxTransaction`](../wiki/api.entities.Account.types.HistoricPolyxTransaction)
+
   ↳ [`HistoricAssetTransaction`](../wiki/api.entities.Asset.types.HistoricAssetTransaction)
 
 ## Table of contents
@@ -25,7 +27,7 @@
 
 #### Defined in
 
-[types/index.ts:719](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/types/index.ts#L719)
+[types/index.ts:717](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/types/index.ts#L717)
 
 ___
 
@@ -35,7 +37,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:718](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/types/index.ts#L718)
+[types/index.ts:716](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/types/index.ts#L716)
 
 ___
 
@@ -45,7 +47,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:717](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/types/index.ts#L717)
+[types/index.ts:715](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/types/index.ts#L715)
 
 ___
 
@@ -55,4 +57,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:720](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/types/index.ts#L720)
+[types/index.ts:718](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/types/index.ts#L718)

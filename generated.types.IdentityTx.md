@@ -16,6 +16,8 @@
 - [CddRegisterDid](../wiki/generated.types.IdentityTx#cddregisterdid)
 - [CddRegisterDidWithCdd](../wiki/generated.types.IdentityTx#cddregisterdidwithcdd)
 - [ChangeCddRequirementForMkRotation](../wiki/generated.types.IdentityTx#changecddrequirementformkrotation)
+- [CreateChildIdentities](../wiki/generated.types.IdentityTx#createchildidentities)
+- [CreateChildIdentity](../wiki/generated.types.IdentityTx#createchildidentity)
 - [FreezeSecondaryKeys](../wiki/generated.types.IdentityTx#freezesecondarykeys)
 - [GcAddCddClaim](../wiki/generated.types.IdentityTx#gcaddcddclaim)
 - [GcRevokeCddClaim](../wiki/generated.types.IdentityTx#gcrevokecddclaim)
@@ -34,6 +36,7 @@
 - [SetPermissionToSigner](../wiki/generated.types.IdentityTx#setpermissiontosigner)
 - [SetSecondaryKeyPermissions](../wiki/generated.types.IdentityTx#setsecondarykeypermissions)
 - [UnfreezeSecondaryKeys](../wiki/generated.types.IdentityTx#unfreezesecondarykeys)
+- [UnlinkChildIdentity](../wiki/generated.types.IdentityTx#unlinkchildidentity)
 
 ## Enumeration Members
 
@@ -43,7 +46,7 @@
 
 #### Defined in
 
-[generated/types.ts:305](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L305)
+[generated/types.ts:305](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L305)
 
 ___
 
@@ -53,7 +56,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:315](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L315)
+[generated/types.ts:315](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L315)
 
 ___
 
@@ -63,7 +66,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:309](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L309)
+[generated/types.ts:309](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L309)
 
 ___
 
@@ -73,7 +76,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:318](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L318)
+[generated/types.ts:318](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L318)
 
 ___
 
@@ -83,7 +86,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:321](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L321)
+[generated/types.ts:321](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L321)
 
 ___
 
@@ -93,7 +96,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:317](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L317)
+[generated/types.ts:317](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L317)
 
 ___
 
@@ -103,7 +106,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:326](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L326)
+[generated/types.ts:326](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L326)
 
 ___
 
@@ -113,7 +116,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:302](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L302)
+[generated/types.ts:302](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L302)
 
 ___
 
@@ -123,7 +126,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:329](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L329)
+[generated/types.ts:329](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L329)
 
 ___
 
@@ -133,7 +136,27 @@ ___
 
 #### Defined in
 
-[generated/types.ts:306](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L306)
+[generated/types.ts:306](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L306)
+
+___
+
+### CreateChildIdentities
+
+• **CreateChildIdentities** = ``"identity.createChildIdentities"``
+
+#### Defined in
+
+[generated/types.ts:331](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L331)
+
+___
+
+### CreateChildIdentity
+
+• **CreateChildIdentity** = ``"identity.createChildIdentity"``
+
+#### Defined in
+
+[generated/types.ts:330](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L330)
 
 ___
 
@@ -143,7 +166,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:313](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L313)
+[generated/types.ts:313](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L313)
 
 ___
 
@@ -153,7 +176,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:319](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L319)
+[generated/types.ts:319](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L319)
 
 ___
 
@@ -163,7 +186,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:320](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L320)
+[generated/types.ts:320](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L320)
 
 ___
 
@@ -173,7 +196,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:303](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L303)
+[generated/types.ts:303](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L303)
 
 ___
 
@@ -183,7 +206,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:307](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L307)
+[generated/types.ts:307](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L307)
 
 ___
 
@@ -193,7 +216,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:308](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L308)
+[generated/types.ts:308](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L308)
 
 ___
 
@@ -203,7 +226,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:312](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L312)
+[generated/types.ts:312](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L312)
 
 ___
 
@@ -213,7 +236,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:325](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L325)
+[generated/types.ts:325](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L325)
 
 ___
 
@@ -223,7 +246,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:328](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L328)
+[generated/types.ts:328](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L328)
 
 ___
 
@@ -233,7 +256,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:316](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L316)
+[generated/types.ts:316](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L316)
 
 ___
 
@@ -243,7 +266,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:304](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L304)
+[generated/types.ts:304](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L304)
 
 ___
 
@@ -253,7 +276,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:324](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L324)
+[generated/types.ts:324](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L324)
 
 ___
 
@@ -263,7 +286,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:310](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L310)
+[generated/types.ts:310](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L310)
 
 ___
 
@@ -273,7 +296,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:322](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L322)
+[generated/types.ts:322](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L322)
 
 ___
 
@@ -283,7 +306,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:323](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L323)
+[generated/types.ts:323](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L323)
 
 ___
 
@@ -293,7 +316,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:311](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L311)
+[generated/types.ts:311](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L311)
 
 ___
 
@@ -303,7 +326,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:327](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L327)
+[generated/types.ts:327](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L327)
 
 ___
 
@@ -313,4 +336,14 @@ ___
 
 #### Defined in
 
-[generated/types.ts:314](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L314)
+[generated/types.ts:314](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L314)
+
+___
+
+### UnlinkChildIdentity
+
+• **UnlinkChildIdentity** = ``"identity.unlinkChildIdentity"``
+
+#### Defined in
+
+[generated/types.ts:332](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L332)

@@ -6,34 +6,22 @@
 
 ### Properties
 
-- [middleware](../wiki/api.client.Polymesh.ConnectParams#middleware)
 - [middlewareV2](../wiki/api.client.Polymesh.ConnectParams#middlewarev2)
 - [nodeUrl](../wiki/api.client.Polymesh.ConnectParams#nodeurl)
+- [polkadot](../wiki/api.client.Polymesh.ConnectParams#polkadot)
 - [signingManager](../wiki/api.client.Polymesh.ConnectParams#signingmanager)
 
 ## Properties
-
-### middleware
-
-• `Optional` **middleware**: [`MiddlewareConfig`](../wiki/types.MiddlewareConfig)
-
-**`Deprecated`**
-
- in favour of middlewareV2
-
-#### Defined in
-
-[api/client/Polymesh.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/client/Polymesh.ts#L44)
-
-___
 
 ### middlewareV2
 
 • `Optional` **middlewareV2**: [`MiddlewareConfig`](../wiki/types.MiddlewareConfig)
 
+Allows for historical data to be queried. Required for some methods to work
+
 #### Defined in
 
-[api/client/Polymesh.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/client/Polymesh.ts#L45)
+[api/client/Polymesh.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/api/client/Polymesh.ts#L47)
 
 ___
 
@@ -41,9 +29,23 @@ ___
 
 • **nodeUrl**: `string`
 
+The websocket URL for the Polymesh node to connect to
+
 #### Defined in
 
-[api/client/Polymesh.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/client/Polymesh.ts#L39)
+[api/client/Polymesh.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/api/client/Polymesh.ts#L39)
+
+___
+
+### polkadot
+
+• `Optional` **polkadot**: [`PolkadotConfig`](../wiki/types.PolkadotConfig)
+
+Advanced options that will be used with the underling polkadot.js instance
+
+#### Defined in
+
+[api/client/Polymesh.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/api/client/Polymesh.ts#L51)
 
 ___
 
@@ -51,6 +53,8 @@ ___
 
 • `Optional` **signingManager**: `SigningManager`
 
+Handles signing of transactions. Required to be set before submitting transactions
+
 #### Defined in
 
-[api/client/Polymesh.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/client/Polymesh.ts#L40)
+[api/client/Polymesh.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/api/client/Polymesh.ts#L43)

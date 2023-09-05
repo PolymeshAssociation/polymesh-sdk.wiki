@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[api/procedures/types.ts:838](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/procedures/types.ts#L838)
+[api/procedures/types.ts:838](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/api/procedures/types.ts#L838)

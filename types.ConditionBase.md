@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[types/index.ts:440](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/types/index.ts#L440)
+[types/index.ts:404](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/types/index.ts#L404)
 
 ___
 
@@ -29,4 +29,4 @@ if undefined, the default trusted claim issuers for the Asset are used
 
 #### Defined in
 
-[types/index.ts:444](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/types/index.ts#L444)
+[types/index.ts:408](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/types/index.ts#L408)

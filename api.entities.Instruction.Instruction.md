@@ -27,7 +27,6 @@ Represents a settlement Instruction to be executed on a certain Venue
 - [getInvolvedPortfolios](../wiki/api.entities.Instruction.Instruction#getinvolvedportfolios)
 - [getLegs](../wiki/api.entities.Instruction.Instruction#getlegs)
 - [getStatus](../wiki/api.entities.Instruction.Instruction#getstatus)
-- [getStatusV2](../wiki/api.entities.Instruction.Instruction#getstatusv2)
 - [isEqual](../wiki/api.entities.Instruction.Instruction#isequal)
 - [isExecuted](../wiki/api.entities.Instruction.Instruction#isexecuted)
 - [isPending](../wiki/api.entities.Instruction.Instruction#ispending)
@@ -49,7 +48,7 @@ Unique identifier number of the instruction
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Instruction/index.ts#L89)
+[api/entities/Instruction/index.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/api/entities/Instruction/index.ts#L89)
 
 ___
 
@@ -63,7 +62,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -107,7 +106,7 @@ ___
 
 ▸ **executeManually**(`args?`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
 
-Executes an Instruction of type `SettleManual`
+Executes an Instruction either of type `SettleManual` or a `Failed` instruction
 
 **`Note`**
 
@@ -209,22 +208,6 @@ ___
 ### getStatus
 
 ▸ **getStatus**(): `Promise`<[`InstructionStatusResult`](../wiki/api.entities.Instruction.types#instructionstatusresult)\>
-
-Retrieve current status of this Instruction
-
-**`Note`**
-
- uses the middleware
-
-#### Returns
-
-`Promise`<[`InstructionStatusResult`](../wiki/api.entities.Instruction.types#instructionstatusresult)\>
-
-___
-
-### getStatusV2
-
-▸ **getStatusV2**(): `Promise`<[`InstructionStatusResult`](../wiki/api.entities.Instruction.types#instructionstatusresult)\>
 
 Retrieve current status of this Instruction
 
@@ -357,6 +340,10 @@ Reschedules a failed Instruction to be tried again
 **`Throws`**
 
  if the Instruction status is not `InstructionStatus.Failed`
+
+**`Deprecated`**
+
+ chain v6 will allow executeManually to be used instead
 
 **`Note`**
 

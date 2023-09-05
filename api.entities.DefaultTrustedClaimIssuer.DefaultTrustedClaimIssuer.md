@@ -24,22 +24,18 @@ Represents a default trusted claim issuer for a specific Asset in the Polymesh b
 ### Methods
 
 - [addedAt](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#addedat)
-- [addedAtV2](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#addedatv2)
 - [areSecondaryAccountsFrozen](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#aresecondaryaccountsfrozen)
 - [checkRoles](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#checkroles)
 - [exists](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#exists)
 - [getAssetBalance](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getassetbalance)
 - [getHeldAssets](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getheldassets)
-- [getHeldAssetsV2](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getheldassetsv2)
 - [getHistoricalInstructions](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#gethistoricalinstructions)
 - [getInstructions](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getinstructions)
 - [getInvolvedInstructions](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getinvolvedinstructions)
 - [getPendingDistributions](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getpendingdistributions)
 - [getPrimaryAccount](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getprimaryaccount)
-- [getScopeId](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getscopeid)
 - [getSecondaryAccounts](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getsecondaryaccounts)
 - [getTrustingAssets](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#gettrustingassets)
-- [getTrustingAssetsV2](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#gettrustingassetsv2)
 - [getVenues](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getvenues)
 - [hasRole](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#hasrole)
 - [hasValidCdd](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#hasvalidcdd)
@@ -61,7 +57,7 @@ Asset for which this Identity is a Default Trusted Claim Issuer
 
 #### Defined in
 
-[api/entities/DefaultTrustedClaimIssuer.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/DefaultTrustedClaimIssuer.ts#L39)
+[api/entities/DefaultTrustedClaimIssuer.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/api/entities/DefaultTrustedClaimIssuer.ts#L35)
 
 ___
 
@@ -75,7 +71,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Identity/index.ts#L114)
+[api/entities/Identity/index.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/api/entities/Identity/index.ts#L110)
 
 ___
 
@@ -89,7 +85,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Identity/index.ts#L112)
+[api/entities/Identity/index.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/api/entities/Identity/index.ts#L108)
 
 ___
 
@@ -105,7 +101,7 @@ Identity ID as stored in the blockchain
 
 #### Defined in
 
-[api/entities/Identity/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Identity/index.ts#L109)
+[api/entities/Identity/index.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/api/entities/Identity/index.ts#L105)
 
 ___
 
@@ -119,7 +115,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Identity/index.ts#L113)
+[api/entities/Identity/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/api/entities/Identity/index.ts#L109)
 
 ___
 
@@ -133,33 +129,13 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
 ### addedAt
 
 ▸ **addedAt**(): `Promise`<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)\>
-
-Retrieve the identifier data (block number, date and event index) of the event that was emitted when the trusted claim issuer was added
-
-**`Note`**
-
- uses the middleware
-
-**`Note`**
-
- there is a possibility that the data is not ready by the time it is requested. In that case, `null` is returned
-
-#### Returns
-
-`Promise`<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)\>
-
-___
-
-### addedAtV2
-
-▸ **addedAtV2**(): `Promise`<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)\>
 
 Retrieve the identifier data (block number, date and event index) of the event that was emitted when the trusted claim issuer was added
 
@@ -308,39 +284,6 @@ Retrieve a list of all Assets which were held at one point by this Identity
 
 **`Note`**
 
- uses the middleware
-
-**`Note`**
-
- supports pagination
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `opts` | `Object` |
-| `opts.order?` | [`Order`](../wiki/types.Order) |
-| `opts.size?` | `BigNumber` |
-| `opts.start?` | `BigNumber` |
-
-#### Returns
-
-`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`Asset`](../wiki/api.entities.Asset.Asset)\>\>
-
-#### Inherited from
-
-[Identity](../wiki/api.entities.Identity.Identity).[getHeldAssets](../wiki/api.entities.Identity.Identity#getheldassets)
-
-___
-
-### getHeldAssetsV2
-
-▸ **getHeldAssetsV2**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`Asset`](../wiki/api.entities.Asset.Asset)\>\>
-
-Retrieve a list of all Assets which were held at one point by this Identity
-
-**`Note`**
-
  uses the middlewareV2
 
 **`Note`**
@@ -362,7 +305,7 @@ Retrieve a list of all Assets which were held at one point by this Identity
 
 #### Inherited from
 
-[Identity](../wiki/api.entities.Identity.Identity).[getHeldAssetsV2](../wiki/api.entities.Identity.Identity#getheldassetsv2)
+[Identity](../wiki/api.entities.Identity.Identity).[getHeldAssets](../wiki/api.entities.Identity.Identity#getheldassets)
 
 ___
 
@@ -480,35 +423,6 @@ Retrieve the primary Account associated with the Identity
 
 ___
 
-### getScopeId
-
-▸ **getScopeId**(`args`): `Promise`<``null`` \| `string`\>
-
-Retrieve the Scope ID associated to this Identity's Investor Uniqueness Claim for a specific Asset, or null
-  if there is none
-
-**`Note`**
-
- more on Investor Uniqueness [here](https://developers.polymesh.network/introduction/identity#polymesh-unique-identity-system-puis) and
-  [here](https://developers.polymesh.network/polymesh-docs/primitives/confidential-identity)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `args` | `Object` |
-| `args.asset` | `string` \| [`Asset`](../wiki/api.entities.Asset.Asset) |
-
-#### Returns
-
-`Promise`<``null`` \| `string`\>
-
-#### Inherited from
-
-[Identity](../wiki/api.entities.Identity.Identity).[getScopeId](../wiki/api.entities.Identity.Identity#getscopeid)
-
-___
-
 ### getSecondaryAccounts
 
 ▸ **getSecondaryAccounts**(`paginationOpts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`PermissionedAccount`](../wiki/types.PermissionedAccount)\>\>
@@ -580,26 +494,6 @@ Get the list of Assets for which this Identity is a trusted claim issuer
 
 **`Note`**
 
- uses the middleware
-
-#### Returns
-
-`Promise`<[`Asset`](../wiki/api.entities.Asset.Asset)[]\>
-
-#### Inherited from
-
-[Identity](../wiki/api.entities.Identity.Identity).[getTrustingAssets](../wiki/api.entities.Identity.Identity#gettrustingassets)
-
-___
-
-### getTrustingAssetsV2
-
-▸ **getTrustingAssetsV2**(): `Promise`<[`Asset`](../wiki/api.entities.Asset.Asset)[]\>
-
-Get the list of Assets for which this Identity is a trusted claim issuer
-
-**`Note`**
-
  uses the middlewareV2
 
 #### Returns
@@ -608,7 +502,7 @@ Get the list of Assets for which this Identity is a trusted claim issuer
 
 #### Inherited from
 
-[Identity](../wiki/api.entities.Identity.Identity).[getTrustingAssetsV2](../wiki/api.entities.Identity.Identity#gettrustingassetsv2)
+[Identity](../wiki/api.entities.Identity.Identity).[getTrustingAssets](../wiki/api.entities.Identity.Identity#gettrustingassets)
 
 ___
 
@@ -625,22 +519,6 @@ Retrieve all Venues created by this Identity
 #### Returns
 
 `Promise`<[`Venue`](../wiki/api.entities.Venue.Venue)[]\>
-
-#### Inherited from
-
-[Identity](../wiki/api.entities.Identity.Identity).[getVenues](../wiki/api.entities.Identity.Identity#getvenues)
-
-▸ **getVenues**(`callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `callback` | [`SubCallback`](../wiki/types#subcallback)<[`Venue`](../wiki/api.entities.Venue.Venue)[]\> |
-
-#### Returns
-
-`Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 #### Inherited from
 

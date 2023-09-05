@@ -16,11 +16,9 @@ Handles all Asset Permissions (External Agents) related functionality on the Ide
 
 - [checkPermissions](../wiki/api.entities.Identity.AssetPermissions.AssetPermissions#checkpermissions)
 - [enabledAt](../wiki/api.entities.Identity.AssetPermissions.AssetPermissions#enabledat)
-- [enabledAtV2](../wiki/api.entities.Identity.AssetPermissions.AssetPermissions#enabledatv2)
 - [get](../wiki/api.entities.Identity.AssetPermissions.AssetPermissions#get)
 - [getGroup](../wiki/api.entities.Identity.AssetPermissions.AssetPermissions#getgroup)
 - [getOperationHistory](../wiki/api.entities.Identity.AssetPermissions.AssetPermissions#getoperationhistory)
-- [getOperationHistoryV2](../wiki/api.entities.Identity.AssetPermissions.AssetPermissions#getoperationhistoryv2)
 - [setGroup](../wiki/api.entities.Identity.AssetPermissions.AssetPermissions#setgroup)
 - [waive](../wiki/api.entities.Identity.AssetPermissions.AssetPermissions#waive)
 
@@ -49,34 +47,6 @@ ___
 ### enabledAt
 
 ▸ **enabledAt**(`__namedParameters`): `Promise`<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)\>
-
-Retrieve the identifier data (block number, date and event index) of the event that was emitted when this Identity was enabled/added as
-  an Agent with permissions over a specific Asset
-
-**`Note`**
-
- uses the middleware
-
-**`Note`**
-
- there is a possibility that the data is not ready by the time it is requested. In that case, `null` is returned
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `__namedParameters` | `Object` |
-| `__namedParameters.asset` | `string` \| [`Asset`](../wiki/api.entities.Asset.Asset) |
-
-#### Returns
-
-`Promise`<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)\>
-
-___
-
-### enabledAtV2
-
-▸ **enabledAtV2**(`__namedParameters`): `Promise`<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)\>
 
 Retrieve the identifier data (block number, date and event index) of the event that was emitted when this Identity was enabled/added as
   an Agent with permissions over a specific Asset
@@ -141,7 +111,7 @@ Retrieve all Events triggered by Operations this Identity has performed on a spe
 
 **`Note`**
 
- uses the middleware
+ uses the middlewareV2
 
 **`Note`**
 
@@ -155,37 +125,6 @@ Retrieve all Events triggered by Operations this Identity has performed on a spe
 | `opts.asset` | `string` \| [`Asset`](../wiki/api.entities.Asset.Asset) | - |
 | `opts.eventId?` | [`EventIdEnum`](../wiki/types.EventIdEnum) | filters results by event |
 | `opts.moduleId?` | [`ModuleIdEnum`](../wiki/types.ModuleIdEnum) | filters results by module |
-| `opts.size?` | `BigNumber` | page size |
-| `opts.start?` | `BigNumber` | page offset |
-
-#### Returns
-
-`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`EventIdentifier`](../wiki/types.EventIdentifier)\>\>
-
-___
-
-### getOperationHistoryV2
-
-▸ **getOperationHistoryV2**(`opts`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`EventIdentifier`](../wiki/types.EventIdentifier)\>\>
-
-Retrieve all Events triggered by Operations this Identity has performed on a specific Asset
-
-**`Note`**
-
- uses the middlewareV2
-
-**`Note`**
-
- supports pagination
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `opts` | `Object` | - |
-| `opts.asset` | `string` \| [`Asset`](../wiki/api.entities.Asset.Asset) | - |
-| `opts.eventId?` | [`PublicEnum8F5A39C8Ee`](../wiki/types.PublicEnum8F5A39C8Ee) | filters results by event |
-| `opts.moduleId?` | [`PublicEnum7A0B4Cc03E`](../wiki/types.PublicEnum7A0B4Cc03E) | filters results by module |
 | `opts.size?` | `BigNumber` | page size |
 | `opts.start?` | `BigNumber` | page offset |
 

@@ -23,8 +23,16 @@
 - [ExecuteManualInstruction](../wiki/generated.types.SettlementTx#executemanualinstruction)
 - [ExecuteScheduledInstruction](../wiki/generated.types.SettlementTx#executescheduledinstruction)
 - [ExecuteScheduledInstructionV2](../wiki/generated.types.SettlementTx#executescheduledinstructionv2)
+- [ExecuteScheduledInstructionV3](../wiki/generated.types.SettlementTx#executescheduledinstructionv3)
+- [PlaceholderAddAndAffirmInstruction](../wiki/generated.types.SettlementTx#placeholderaddandaffirminstruction)
+- [PlaceholderAddAndAffirmInstructionWithMemo](../wiki/generated.types.SettlementTx#placeholderaddandaffirminstructionwithmemo)
+- [PlaceholderAddInstruction](../wiki/generated.types.SettlementTx#placeholderaddinstruction)
+- [PlaceholderAddInstructionWithMemo](../wiki/generated.types.SettlementTx#placeholderaddinstructionwithmemo)
+- [PlaceholderAffirmInstruction](../wiki/generated.types.SettlementTx#placeholderaffirminstruction)
 - [PlaceholderClaimReceipt](../wiki/generated.types.SettlementTx#placeholderclaimreceipt)
+- [PlaceholderRejectInstruction](../wiki/generated.types.SettlementTx#placeholderrejectinstruction)
 - [PlaceholderUnclaimReceipt](../wiki/generated.types.SettlementTx#placeholderunclaimreceipt)
+- [PlaceholderWithdrawAffirmation](../wiki/generated.types.SettlementTx#placeholderwithdrawaffirmation)
 - [RejectInstruction](../wiki/generated.types.SettlementTx#rejectinstruction)
 - [RejectInstructionV2](../wiki/generated.types.SettlementTx#rejectinstructionv2)
 - [RescheduleInstruction](../wiki/generated.types.SettlementTx#rescheduleinstruction)
@@ -44,7 +52,7 @@
 
 #### Defined in
 
-[generated/types.ts:625](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L625)
+[generated/types.ts:636](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L636)
 
 ___
 
@@ -54,7 +62,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:640](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L640)
+[generated/types.ts:651](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L651)
 
 ___
 
@@ -64,7 +72,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:645](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L645)
+[generated/types.ts:656](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L656)
 
 ___
 
@@ -74,7 +82,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:624](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L624)
+[generated/types.ts:635](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L635)
 
 ___
 
@@ -84,7 +92,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:639](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L639)
+[generated/types.ts:650](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L650)
 
 ___
 
@@ -94,7 +102,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:644](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L644)
+[generated/types.ts:655](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L655)
 
 ___
 
@@ -104,7 +112,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:626](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L626)
+[generated/types.ts:637](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L637)
 
 ___
 
@@ -114,7 +122,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:646](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L646)
+[generated/types.ts:657](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L657)
 
 ___
 
@@ -124,7 +132,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:629](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L629)
+[generated/types.ts:640](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L640)
 
 ___
 
@@ -134,7 +142,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:633](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L633)
+[generated/types.ts:644](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L644)
 
 ___
 
@@ -144,7 +152,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:635](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L635)
+[generated/types.ts:646](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L646)
 
 ___
 
@@ -154,7 +162,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:630](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L630)
+[generated/types.ts:641](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L641)
 
 ___
 
@@ -164,7 +172,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:621](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L621)
+[generated/types.ts:632](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L632)
 
 ___
 
@@ -174,7 +182,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:634](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L634)
+[generated/types.ts:645](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L645)
 
 ___
 
@@ -184,7 +192,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:641](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L641)
+[generated/types.ts:652](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L652)
 
 ___
 
@@ -194,7 +202,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:636](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L636)
+[generated/types.ts:647](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L647)
 
 ___
 
@@ -204,7 +212,67 @@ ___
 
 #### Defined in
 
-[generated/types.ts:649](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L649)
+[generated/types.ts:660](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L660)
+
+___
+
+### ExecuteScheduledInstructionV3
+
+• **ExecuteScheduledInstructionV3** = ``"settlement.executeScheduledInstructionV3"``
+
+#### Defined in
+
+[generated/types.ts:668](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L668)
+
+___
+
+### PlaceholderAddAndAffirmInstruction
+
+• **PlaceholderAddAndAffirmInstruction** = ``"settlement.placeholderAddAndAffirmInstruction"``
+
+#### Defined in
+
+[generated/types.ts:662](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L662)
+
+___
+
+### PlaceholderAddAndAffirmInstructionWithMemo
+
+• **PlaceholderAddAndAffirmInstructionWithMemo** = ``"settlement.placeholderAddAndAffirmInstructionWithMemo"``
+
+#### Defined in
+
+[generated/types.ts:667](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L667)
+
+___
+
+### PlaceholderAddInstruction
+
+• **PlaceholderAddInstruction** = ``"settlement.placeholderAddInstruction"``
+
+#### Defined in
+
+[generated/types.ts:661](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L661)
+
+___
+
+### PlaceholderAddInstructionWithMemo
+
+• **PlaceholderAddInstructionWithMemo** = ``"settlement.placeholderAddInstructionWithMemo"``
+
+#### Defined in
+
+[generated/types.ts:666](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L666)
+
+___
+
+### PlaceholderAffirmInstruction
+
+• **PlaceholderAffirmInstruction** = ``"settlement.placeholderAffirmInstruction"``
+
+#### Defined in
+
+[generated/types.ts:663](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L663)
 
 ___
 
@@ -214,7 +282,17 @@ ___
 
 #### Defined in
 
-[generated/types.ts:642](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L642)
+[generated/types.ts:653](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L653)
+
+___
+
+### PlaceholderRejectInstruction
+
+• **PlaceholderRejectInstruction** = ``"settlement.placeholderRejectInstruction"``
+
+#### Defined in
+
+[generated/types.ts:665](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L665)
 
 ___
 
@@ -224,7 +302,17 @@ ___
 
 #### Defined in
 
-[generated/types.ts:643](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L643)
+[generated/types.ts:654](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L654)
+
+___
+
+### PlaceholderWithdrawAffirmation
+
+• **PlaceholderWithdrawAffirmation** = ``"settlement.placeholderWithdrawAffirmation"``
+
+#### Defined in
+
+[generated/types.ts:664](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L664)
 
 ___
 
@@ -234,7 +322,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:628](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L628)
+[generated/types.ts:639](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L639)
 
 ___
 
@@ -244,7 +332,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:648](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L648)
+[generated/types.ts:659](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L659)
 
 ___
 
@@ -254,7 +342,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:637](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L637)
+[generated/types.ts:648](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L648)
 
 ___
 
@@ -264,7 +352,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:632](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L632)
+[generated/types.ts:643](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L643)
 
 ___
 
@@ -274,7 +362,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:631](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L631)
+[generated/types.ts:642](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L642)
 
 ___
 
@@ -284,7 +372,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:622](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L622)
+[generated/types.ts:633](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L633)
 
 ___
 
@@ -294,7 +382,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:638](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L638)
+[generated/types.ts:649](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L649)
 
 ___
 
@@ -304,7 +392,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:623](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L623)
+[generated/types.ts:634](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L634)
 
 ___
 
@@ -314,7 +402,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:627](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L627)
+[generated/types.ts:638](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L638)
 
 ___
 
@@ -324,4 +412,4 @@ ___
 
 #### Defined in
 
-[generated/types.ts:647](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95e180d2/src/generated/types.ts#L647)
+[generated/types.ts:658](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/generated/types.ts#L658)

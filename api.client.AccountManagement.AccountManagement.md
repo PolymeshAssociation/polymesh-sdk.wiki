@@ -115,7 +115,7 @@ ___
 
 ▸ **getAccount**(`args`): `Promise`<[`Account`](../wiki/api.entities.Account.Account) \| [`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig)\>
 
-Return an Account instance from an address. If the Account has multiSig signers, the returned value will be a api/entities/MultiSig!MultiSig instance
+Return an Account instance from an address. If the Account has multiSig signers, the returned value will be a [MultiSig](../wiki/api.entities.Account.MultiSig.MultiSig) instance
 
 #### Parameters
 

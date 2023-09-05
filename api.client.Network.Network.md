@@ -9,9 +9,7 @@ Handles all Network related functionality, including querying for historical eve
 ### Methods
 
 - [getEventByIndexedArgs](../wiki/api.client.Network.Network#geteventbyindexedargs)
-- [getEventByIndexedArgsV2](../wiki/api.client.Network.Network#geteventbyindexedargsv2)
 - [getEventsByIndexedArgs](../wiki/api.client.Network.Network#geteventsbyindexedargs)
-- [getEventsByIndexedArgsV2](../wiki/api.client.Network.Network#geteventsbyindexedargsv2)
 - [getLatestBlock](../wiki/api.client.Network.Network#getlatestblock)
 - [getMiddlewareLag](../wiki/api.client.Network.Network#getmiddlewarelag)
 - [getMiddlewareMetadata](../wiki/api.client.Network.Network#getmiddlewaremetadata)
@@ -19,7 +17,6 @@ Handles all Network related functionality, including querying for historical eve
 - [getProtocolFees](../wiki/api.client.Network.Network#getprotocolfees)
 - [getSs58Format](../wiki/api.client.Network.Network#getss58format)
 - [getTransactionByHash](../wiki/api.client.Network.Network#gettransactionbyhash)
-- [getTransactionByHashV2](../wiki/api.client.Network.Network#gettransactionbyhashv2)
 - [getTreasuryAccount](../wiki/api.client.Network.Network#gettreasuryaccount)
 - [getTreasuryBalance](../wiki/api.client.Network.Network#gettreasurybalance)
 - [getVersion](../wiki/api.client.Network.Network#getversion)
@@ -35,7 +32,7 @@ Retrieve a single event by any of its indexed arguments. Can be filtered using p
 
 **`Note`**
 
- uses the middleware
+ uses the middlewareV2
 
 #### Parameters
 
@@ -47,33 +44,6 @@ Retrieve a single event by any of its indexed arguments. Can be filtered using p
 | `opts.eventArg2?` | `string` | event parameter value to filter by in position 2 |
 | `opts.eventId` | [`EventIdEnum`](../wiki/types.EventIdEnum) | type of the event to fetch |
 | `opts.moduleId` | [`ModuleIdEnum`](../wiki/types.ModuleIdEnum) | type of the module to fetch |
-
-#### Returns
-
-`Promise`<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)\>
-
-___
-
-### getEventByIndexedArgsV2
-
-▸ **getEventByIndexedArgsV2**(`opts`): `Promise`<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)\>
-
-Retrieve a single event by any of its indexed arguments. Can be filtered using parameters
-
-**`Note`**
-
- uses the middlewareV2
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `opts` | `Object` | - |
-| `opts.eventArg0?` | `string` | event parameter value to filter by in position 0 |
-| `opts.eventArg1?` | `string` | event parameter value to filter by in position 1 |
-| `opts.eventArg2?` | `string` | event parameter value to filter by in position 2 |
-| `opts.eventId` | [`PublicEnum8F5A39C8Ee`](../wiki/types.PublicEnum8F5A39C8Ee) | type of the event to fetch |
-| `opts.moduleId` | [`PublicEnum7A0B4Cc03E`](../wiki/types.PublicEnum7A0B4Cc03E) | type of the module to fetch |
 
 #### Returns
 
@@ -89,7 +59,7 @@ Retrieve a list of events. Can be filtered using parameters
 
 **`Note`**
 
- uses the middleware
+ uses the middlewareV2
 
 #### Parameters
 
@@ -101,35 +71,6 @@ Retrieve a list of events. Can be filtered using parameters
 | `opts.eventArg2?` | `string` | event parameter value to filter by in position 2 |
 | `opts.eventId` | [`EventIdEnum`](../wiki/types.EventIdEnum) | type of the event to fetch |
 | `opts.moduleId` | [`ModuleIdEnum`](../wiki/types.ModuleIdEnum) | type of the module to fetch |
-| `opts.size?` | `BigNumber` | page size |
-| `opts.start?` | `BigNumber` | page offset |
-
-#### Returns
-
-`Promise`<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)[]\>
-
-___
-
-### getEventsByIndexedArgsV2
-
-▸ **getEventsByIndexedArgsV2**(`opts`): `Promise`<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)[]\>
-
-Retrieve a list of events. Can be filtered using parameters
-
-**`Note`**
-
- uses the middlewareV2
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `opts` | `Object` | - |
-| `opts.eventArg0?` | `string` | event parameter value to filter by in position 0 |
-| `opts.eventArg1?` | `string` | event parameter value to filter by in position 1 |
-| `opts.eventArg2?` | `string` | event parameter value to filter by in position 2 |
-| `opts.eventId` | [`PublicEnum8F5A39C8Ee`](../wiki/types.PublicEnum8F5A39C8Ee) | type of the event to fetch |
-| `opts.moduleId` | [`PublicEnum7A0B4Cc03E`](../wiki/types.PublicEnum7A0B4Cc03E) | type of the module to fetch |
 | `opts.size?` | `BigNumber` | page size |
 | `opts.start?` | `BigNumber` | page offset |
 
@@ -174,7 +115,7 @@ ___
 ▸ **getMiddlewareMetadata**(): `Promise`<``null`` \| [`MiddlewareMetadata`](../wiki/types.MiddlewareMetadata)\>
 
 Retrieve middleware metadata.
-Returns null if middleware V2 is disabled
+Returns null if middleware is disabled
 
 **`Note`**
 
@@ -232,29 +173,6 @@ ___
 ### getTransactionByHash
 
 ▸ **getTransactionByHash**(`opts`): `Promise`<``null`` \| [`ExtrinsicDataWithFees`](../wiki/types.ExtrinsicDataWithFees)\>
-
-Retrieve a transaction by hash
-
-**`Note`**
-
- uses the middleware
-
-#### Parameters
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `opts` | `Object` | - |
-| `opts.txHash` | `string` | hash of the transaction |
-
-#### Returns
-
-`Promise`<``null`` \| [`ExtrinsicDataWithFees`](../wiki/types.ExtrinsicDataWithFees)\>
-
-___
-
-### getTransactionByHashV2
-
-▸ **getTransactionByHashV2**(`opts`): `Promise`<``null`` \| [`ExtrinsicDataWithFees`](../wiki/types.ExtrinsicDataWithFees)\>
 
 Retrieve a transaction by hash
 
