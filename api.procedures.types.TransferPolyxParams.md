@@ -20,7 +20,7 @@ amount of POLYX to be transferred
 
 #### Defined in
 
-[api/procedures/types.ts:436](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07b115c8/src/api/procedures/types.ts#L436)
+[api/procedures/types.ts:436](https://github.com/PolymeshAssociation/polymesh-sdk/blob/496bce4b/src/api/procedures/types.ts#L436)
 
 ___
 
@@ -32,7 +32,7 @@ identifier string to help differentiate transfers
 
 #### Defined in
 
-[api/procedures/types.ts:440](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07b115c8/src/api/procedures/types.ts#L440)
+[api/procedures/types.ts:440](https://github.com/PolymeshAssociation/polymesh-sdk/blob/496bce4b/src/api/procedures/types.ts#L440)
 
 ___
 
@@ -44,4 +44,4 @@ Account that will receive the POLYX
 
 #### Defined in
 
-[api/procedures/types.ts:432](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07b115c8/src/api/procedures/types.ts#L432)
+[api/procedures/types.ts:432](https://github.com/PolymeshAssociation/polymesh-sdk/blob/496bce4b/src/api/procedures/types.ts#L432)

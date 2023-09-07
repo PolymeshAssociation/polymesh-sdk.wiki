@@ -56,4 +56,4 @@
 
 #### Defined in
 
-[types/index.ts:1528](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07b115c8/src/types/index.ts#L1528)
+[types/index.ts:1528](https://github.com/PolymeshAssociation/polymesh-sdk/blob/496bce4b/src/types/index.ts#L1528)

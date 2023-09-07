@@ -60,4 +60,4 @@
 
 #### Defined in
 
-[types/index.ts:1500](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07b115c8/src/types/index.ts#L1500)
+[types/index.ts:1500](https://github.com/PolymeshAssociation/polymesh-sdk/blob/496bce4b/src/types/index.ts#L1500)
