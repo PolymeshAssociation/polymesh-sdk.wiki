@@ -28,7 +28,7 @@ The type of investors this restriction applies to. e.g. non-accredited
 
 #### Defined in
 
-[types/index.ts:1322](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/types/index.ts#L1322)
+[types/index.ts:1322](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07b115c8/src/types/index.ts#L1322)
 
 ___
 
@@ -50,7 +50,7 @@ TransferRestrictionBase.exemptedIds
 
 #### Defined in
 
-[types/index.ts:1305](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/types/index.ts#L1305)
+[types/index.ts:1305](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07b115c8/src/types/index.ts#L1305)
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1332](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/types/index.ts#L1332)
+[types/index.ts:1332](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07b115c8/src/types/index.ts#L1332)
 
 ___
 
@@ -72,7 +72,7 @@ The maximum amount of investors that must meet the Claim criteria
 
 #### Defined in
 
-[types/index.ts:1330](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/types/index.ts#L1330)
+[types/index.ts:1330](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07b115c8/src/types/index.ts#L1330)
 
 ___
 
@@ -84,4 +84,4 @@ The minimum amount of investors the must meet the Claim criteria
 
 #### Defined in
 
-[types/index.ts:1326](https://github.com/PolymeshAssociation/polymesh-sdk/blob/95f248df/src/types/index.ts#L1326)
+[types/index.ts:1326](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07b115c8/src/types/index.ts#L1326)
