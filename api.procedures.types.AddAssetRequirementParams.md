@@ -20,4 +20,4 @@ array of conditions that form the requirement that must be added.
 
 #### Defined in
 
-[api/procedures/types.ts:637](https://github.com/PolymeshAssociation/polymesh-sdk/blob/496bce4b/src/api/procedures/types.ts#L637)
+[api/procedures/types.ts:637](https://github.com/PolymeshAssociation/polymesh-sdk/blob/eaf96971/src/api/procedures/types.ts#L637)

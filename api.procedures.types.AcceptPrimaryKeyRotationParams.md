@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[api/procedures/types.ts:249](https://github.com/PolymeshAssociation/polymesh-sdk/blob/496bce4b/src/api/procedures/types.ts#L249)
+[api/procedures/types.ts:249](https://github.com/PolymeshAssociation/polymesh-sdk/blob/eaf96971/src/api/procedures/types.ts#L249)
 
 ___
 
@@ -31,4 +31,4 @@ Authorization from the owner who initiated the change
 
 #### Defined in
 
-[api/procedures/types.ts:245](https://github.com/PolymeshAssociation/polymesh-sdk/blob/496bce4b/src/api/procedures/types.ts#L245)
+[api/procedures/types.ts:245](https://github.com/PolymeshAssociation/polymesh-sdk/blob/eaf96971/src/api/procedures/types.ts#L245)

@@ -25,7 +25,7 @@
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/496bce4b/src/api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts#L51)
+[api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/eaf96971/src/api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts#L51)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/496bce4b/src/api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts#L44)
+[api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/eaf96971/src/api/entities/Asset/TransferRestrictions/TransferRestrictionBase.ts#L44)
