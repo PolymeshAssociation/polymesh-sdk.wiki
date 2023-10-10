@@ -25,7 +25,7 @@ Represents the StatType from the `statistics` module.
 
 #### Defined in
 
-[types/index.ts:327](https://github.com/PolymeshAssociation/polymesh-sdk/blob/d20c685c/src/types/index.ts#L327)
+[types/index.ts:327](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/types/index.ts#L327)
 
 ___
 
@@ -35,7 +35,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:326](https://github.com/PolymeshAssociation/polymesh-sdk/blob/d20c685c/src/types/index.ts#L326)
+[types/index.ts:326](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/types/index.ts#L326)
 
 ___
 
@@ -47,7 +47,7 @@ ScopedPercentage is an SDK only type, on chain it is `Balance` with a claimType 
 
 #### Defined in
 
-[types/index.ts:335](https://github.com/PolymeshAssociation/polymesh-sdk/blob/d20c685c/src/types/index.ts#L335)
+[types/index.ts:335](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/types/index.ts#L335)
 
 ___
 
@@ -59,4 +59,4 @@ ScopedCount is an SDK only type, on chain it is `Count` with a claimType option 
 
 #### Defined in
 
-[types/index.ts:331](https://github.com/PolymeshAssociation/polymesh-sdk/blob/d20c685c/src/types/index.ts#L331)
+[types/index.ts:331](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/types/index.ts#L331)

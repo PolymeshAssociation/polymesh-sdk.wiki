@@ -60,7 +60,7 @@ Class used to manage all Asset functionality
 
 #### Defined in
 
-[api/entities/Asset/index.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/d20c685c/src/api/entities/Asset/index.ts#L114)
+[api/entities/Asset/index.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Asset/index.ts#L114)
 
 ___
 
@@ -70,7 +70,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/d20c685c/src/api/entities/Asset/index.ts#L119)
+[api/entities/Asset/index.ts:119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Asset/index.ts#L119)
 
 ___
 
@@ -80,7 +80,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/d20c685c/src/api/entities/Asset/index.ts#L116)
+[api/entities/Asset/index.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Asset/index.ts#L116)
 
 ___
 
@@ -90,7 +90,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:120](https://github.com/PolymeshAssociation/polymesh-sdk/blob/d20c685c/src/api/entities/Asset/index.ts#L120)
+[api/entities/Asset/index.ts:120](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Asset/index.ts#L120)
 
 ___
 
@@ -102,7 +102,7 @@ Identity ID of the Asset (used for Claims)
 
 #### Defined in
 
-[api/entities/Asset/index.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/d20c685c/src/api/entities/Asset/index.ts#L104)
+[api/entities/Asset/index.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Asset/index.ts#L104)
 
 ___
 
@@ -112,7 +112,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/d20c685c/src/api/entities/Asset/index.ts#L112)
+[api/entities/Asset/index.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Asset/index.ts#L112)
 
 ___
 
@@ -122,7 +122,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:115](https://github.com/PolymeshAssociation/polymesh-sdk/blob/d20c685c/src/api/entities/Asset/index.ts#L115)
+[api/entities/Asset/index.ts:115](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Asset/index.ts#L115)
 
 ___
 
@@ -132,7 +132,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:122](https://github.com/PolymeshAssociation/polymesh-sdk/blob/d20c685c/src/api/entities/Asset/index.ts#L122)
+[api/entities/Asset/index.ts:122](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Asset/index.ts#L122)
 
 ___
 
@@ -142,7 +142,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/d20c685c/src/api/entities/Asset/index.ts#L118)
+[api/entities/Asset/index.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Asset/index.ts#L118)
 
 ___
 
@@ -152,7 +152,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:121](https://github.com/PolymeshAssociation/polymesh-sdk/blob/d20c685c/src/api/entities/Asset/index.ts#L121)
+[api/entities/Asset/index.ts:121](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Asset/index.ts#L121)
 
 ___
 
@@ -162,7 +162,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/d20c685c/src/api/entities/Asset/index.ts#L113)
+[api/entities/Asset/index.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Asset/index.ts#L113)
 
 ___
 
@@ -174,7 +174,7 @@ ticker of the Asset
 
 #### Defined in
 
-[api/entities/Asset/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/d20c685c/src/api/entities/Asset/index.ts#L109)
+[api/entities/Asset/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Asset/index.ts#L109)
 
 ___
 
@@ -184,7 +184,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/index.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/d20c685c/src/api/entities/Asset/index.ts#L117)
+[api/entities/Asset/index.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Asset/index.ts#L117)
 
 ___
 
@@ -198,7 +198,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/d20c685c/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
