@@ -21,7 +21,7 @@ portfolio from which funds will be withdrawn to pay for the Asset tokens
 
 #### Defined in
 
-[api/procedures/types.ts:939](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/procedures/types.ts#L939)
+[api/procedures/types.ts:1015](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/procedures/types.ts#L1015)
 
 ___
 
@@ -33,7 +33,7 @@ maximum average price to pay per Asset token (optional)
 
 #### Defined in
 
-[api/procedures/types.ts:947](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/procedures/types.ts#L947)
+[api/procedures/types.ts:1023](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/procedures/types.ts#L1023)
 
 ___
 
@@ -45,7 +45,7 @@ amount of Asset tokens to purchase
 
 #### Defined in
 
-[api/procedures/types.ts:943](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/procedures/types.ts#L943)
+[api/procedures/types.ts:1019](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/procedures/types.ts#L1019)
 
 ___
 
@@ -57,4 +57,4 @@ portfolio in which the purchased Asset tokens will be stored
 
 #### Defined in
 
-[api/procedures/types.ts:935](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/procedures/types.ts#L935)
+[api/procedures/types.ts:1011](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/procedures/types.ts#L1011)

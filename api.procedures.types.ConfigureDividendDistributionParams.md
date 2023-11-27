@@ -23,14 +23,14 @@
 
 ### checkpoint
 
-• **checkpoint**: [`InputCaCheckpoint`](../wiki/api.entities.Asset.Checkpoints.types#inputcacheckpoint)
+• **checkpoint**: [`InputCaCheckpoint`](../wiki/api.entities.Asset.Fungible.Checkpoints.types#inputcacheckpoint)
 
 checkpoint to be used to calculate Dividends. If a Schedule is passed, the next Checkpoint it creates will be used.
   If a Date is passed, a Checkpoint will be created at that date and used
 
 #### Defined in
 
-[api/procedures/types.ts:733](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/procedures/types.ts#L733)
+[api/procedures/types.ts:809](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/procedures/types.ts#L809)
 
 ___
 
@@ -42,7 +42,7 @@ ticker of the currency in which Dividends will be distributed
 
 #### Defined in
 
-[api/procedures/types.ts:741](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/procedures/types.ts#L741)
+[api/procedures/types.ts:817](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/procedures/types.ts#L817)
 
 ___
 
@@ -54,7 +54,7 @@ date at which the issuer publicly declared the Dividend Distribution. Optional, 
 
 #### Defined in
 
-[api/procedures/types.ts:712](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/procedures/types.ts#L712)
+[api/procedures/types.ts:788](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/procedures/types.ts#L788)
 
 ___
 
@@ -66,7 +66,7 @@ default percentage (0-100) of the Benefits to be held for tax purposes
 
 #### Defined in
 
-[api/procedures/types.ts:723](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/procedures/types.ts#L723)
+[api/procedures/types.ts:799](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/procedures/types.ts#L799)
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:713](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/procedures/types.ts#L713)
+[api/procedures/types.ts:789](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/procedures/types.ts#L789)
 
 ___
 
@@ -88,7 +88,7 @@ optional, defaults to never expiring
 
 #### Defined in
 
-[api/procedures/types.ts:757](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/procedures/types.ts#L757)
+[api/procedures/types.ts:833](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/procedures/types.ts#L833)
 
 ___
 
@@ -100,7 +100,7 @@ maximum amount of `currency` to distribute in total
 
 #### Defined in
 
-[api/procedures/types.ts:749](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/procedures/types.ts#L749)
+[api/procedures/types.ts:825](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/procedures/types.ts#L825)
 
 ___
 
@@ -112,7 +112,7 @@ portfolio from which the Dividends will be distributed. Optional, defaults to th
 
 #### Defined in
 
-[api/procedures/types.ts:737](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/procedures/types.ts#L737)
+[api/procedures/types.ts:813](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/procedures/types.ts#L813)
 
 ___
 
@@ -124,7 +124,7 @@ date from which Asset Holders can claim their Dividends
 
 #### Defined in
 
-[api/procedures/types.ts:753](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/procedures/types.ts#L753)
+[api/procedures/types.ts:829](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/procedures/types.ts#L829)
 
 ___
 
@@ -136,7 +136,7 @@ amount of `currency` to distribute per each share of the Asset that a target hol
 
 #### Defined in
 
-[api/procedures/types.ts:745](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/procedures/types.ts#L745)
+[api/procedures/types.ts:821](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/procedures/types.ts#L821)
 
 ___
 
@@ -150,7 +150,7 @@ Asset Holder Identities to be included (or excluded) from the Dividend Distribut
 
 #### Defined in
 
-[api/procedures/types.ts:719](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/procedures/types.ts#L719)
+[api/procedures/types.ts:795](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/procedures/types.ts#L795)
 
 ___
 
@@ -163,4 +163,4 @@ percentage (0-100) of the Benefits to be held for tax purposes from individual A
 
 #### Defined in
 
-[api/procedures/types.ts:728](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/procedures/types.ts#L728)
+[api/procedures/types.ts:804](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/procedures/types.ts#L804)

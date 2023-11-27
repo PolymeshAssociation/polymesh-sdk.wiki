@@ -35,13 +35,13 @@ Represents a group of permissions for an Asset
 
 ### asset
 
-• **asset**: [`Asset`](../wiki/api.entities.Asset.Asset)
+• **asset**: [`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)
 
 Asset for which this group specifies permissions
 
 #### Defined in
 
-[api/entities/PermissionGroup.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/PermissionGroup.ts#L19)
+[api/entities/PermissionGroup.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/PermissionGroup.ts#L19)
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/Entity.ts#L46)
 
 ## Methods
 

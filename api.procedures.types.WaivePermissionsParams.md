@@ -12,8 +12,8 @@
 
 ### asset
 
-• **asset**: `string` \| [`Asset`](../wiki/api.entities.Asset.Asset)
+• **asset**: `string` \| [`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)
 
 #### Defined in
 
-[api/procedures/types.ts:955](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/procedures/types.ts#L955)
+[api/procedures/types.ts:1031](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/procedures/types.ts#L1031)

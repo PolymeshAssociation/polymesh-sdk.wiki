@@ -58,7 +58,7 @@ Polymesh-specific address of the Account. Serves as an identifier
 
 #### Defined in
 
-[api/entities/Account/index.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Account/index.ts#L77)
+[api/entities/Account/index.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/Account/index.ts#L76)
 
 ___
 
@@ -72,7 +72,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account/index.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Account/index.ts#L86)
+[api/entities/Account/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/Account/index.ts#L85)
 
 ___
 
@@ -89,7 +89,7 @@ Substrate chains, while the address depends on the chain as well.
 
 #### Defined in
 
-[api/entities/Account/index.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Account/index.ts#L83)
+[api/entities/Account/index.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/Account/index.ts#L82)
 
 ___
 
@@ -103,7 +103,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account/index.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Account/index.ts#L87)
+[api/entities/Account/index.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/Account/index.ts#L86)
 
 ___
 
@@ -117,7 +117,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/Entity.ts#L46)
 
 ## Methods
 

@@ -9,10 +9,13 @@ Handles all Asset related functionality
 ### Methods
 
 - [createAsset](../wiki/api.client.Assets.Assets#createasset)
+- [createNftCollection](../wiki/api.client.Assets.Assets#createnftcollection)
 - [get](../wiki/api.client.Assets.Assets#get)
 - [getAsset](../wiki/api.client.Assets.Assets#getasset)
 - [getAssets](../wiki/api.client.Assets.Assets#getassets)
+- [getFungibleAsset](../wiki/api.client.Assets.Assets#getfungibleasset)
 - [getGlobalMetadataKeys](../wiki/api.client.Assets.Assets#getglobalmetadatakeys)
+- [getNftCollection](../wiki/api.client.Assets.Assets#getnftcollection)
 - [getTickerReservation](../wiki/api.client.Assets.Assets#gettickerreservation)
 - [getTickerReservations](../wiki/api.client.Assets.Assets#gettickerreservations)
 - [isTickerAvailable](../wiki/api.client.Assets.Assets#istickeravailable)
@@ -22,7 +25,7 @@ Handles all Asset related functionality
 
 ### createAsset
 
-▸ **createAsset**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Asset`](../wiki/api.entities.Asset.Asset), [`Asset`](../wiki/api.entities.Asset.Asset)\>\>
+▸ **createAsset**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset), [`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>\>
 
 Create an Asset
 
@@ -45,13 +48,42 @@ Create an Asset
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Asset`](../wiki/api.entities.Asset.Asset), [`Asset`](../wiki/api.entities.Asset.Asset)\>\>
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset), [`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>\>
+
+___
+
+### createNftCollection
+
+▸ **createNftCollection**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection), [`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection)\>\>
+
+Create an NftCollection
+
+**`Note`**
+
+ if ticker is already reserved, then required role:
+  - Ticker Owner
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [createNftCollection.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `args` | [`CreateNftCollectionParams`](../wiki/api.procedures.types.CreateNftCollectionParams) |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+
+#### Returns
+
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection), [`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection)\>\>
 
 ___
 
 ### get
 
-▸ **get**(`paginationOpts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`Asset`](../wiki/api.entities.Asset.Asset)\>\>
+▸ **get**(`paginationOpts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset) \| [`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection)\>\>
 
 Retrieve all the Assets on chain
 
@@ -67,32 +99,36 @@ Retrieve all the Assets on chain
 
 #### Returns
 
-`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`Asset`](../wiki/api.entities.Asset.Asset)\>\>
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset) \| [`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection)\>\>
 
 ___
 
 ### getAsset
 
-▸ **getAsset**(`args`): `Promise`<[`Asset`](../wiki/api.entities.Asset.Asset)\>
+▸ **getAsset**(`args`): `Promise`<[`Asset`](../wiki/api.entities.Asset.types#asset)\>
 
-Retrieve an Asset
+Retrieve a FungibleAsset or NftCollection
+
+**`Note`**
+
+ `getFungibleAsset` and `getNftCollection` are similar to this method, but return a more specific type
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `args` | `Object` | - |
-| `args.ticker` | `string` | Asset ticker |
+| Name | Type |
+| :------ | :------ |
+| `args` | `Object` |
+| `args.ticker` | `string` |
 
 #### Returns
 
-`Promise`<[`Asset`](../wiki/api.entities.Asset.Asset)\>
+`Promise`<[`Asset`](../wiki/api.entities.Asset.types#asset)\>
 
 ___
 
 ### getAssets
 
-▸ **getAssets**(`args?`): `Promise`<[`Asset`](../wiki/api.entities.Asset.Asset)[]\>
+▸ **getAssets**(`args?`): `Promise`<[`Asset`](../wiki/api.entities.Asset.types#asset)[]\>
 
 Retrieve all of the Assets owned by an Identity
 
@@ -109,7 +145,26 @@ Retrieve all of the Assets owned by an Identity
 
 #### Returns
 
-`Promise`<[`Asset`](../wiki/api.entities.Asset.Asset)[]\>
+`Promise`<[`Asset`](../wiki/api.entities.Asset.types#asset)[]\>
+
+___
+
+### getFungibleAsset
+
+▸ **getFungibleAsset**(`args`): `Promise`<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>
+
+Retrieve a FungibleAsset
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `args` | `Object` | - |
+| `args.ticker` | `string` | Asset ticker |
+
+#### Returns
+
+`Promise`<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>
 
 ___
 
@@ -122,6 +177,25 @@ Retrieve all the Asset Global Metadata on chain. This includes metadata id, name
 #### Returns
 
 `Promise`<[`GlobalMetadataKey`](../wiki/api.entities.MetadataEntry.types#globalmetadatakey)[]\>
+
+___
+
+### getNftCollection
+
+▸ **getNftCollection**(`args`): `Promise`<[`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection)\>
+
+Retrieve an NftCollection
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `args` | `Object` | - |
+| `args.ticker` | `string` | NftCollection ticker |
+
+#### Returns
+
+`Promise`<[`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection)\>
 
 ___
 

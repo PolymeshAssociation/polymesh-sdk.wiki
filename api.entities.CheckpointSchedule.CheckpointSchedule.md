@@ -15,11 +15,9 @@ Represents a Checkpoint Schedule for an Asset. Schedules can be set up to create
 ### Properties
 
 - [asset](../wiki/api.entities.CheckpointSchedule.CheckpointSchedule#asset)
-- [complexity](../wiki/api.entities.CheckpointSchedule.CheckpointSchedule#complexity)
 - [expiryDate](../wiki/api.entities.CheckpointSchedule.CheckpointSchedule#expirydate)
 - [id](../wiki/api.entities.CheckpointSchedule.CheckpointSchedule#id)
-- [period](../wiki/api.entities.CheckpointSchedule.CheckpointSchedule#period)
-- [start](../wiki/api.entities.CheckpointSchedule.CheckpointSchedule#start)
+- [pendingPoints](../wiki/api.entities.CheckpointSchedule.CheckpointSchedule#pendingpoints)
 - [uuid](../wiki/api.entities.CheckpointSchedule.CheckpointSchedule#uuid)
 
 ### Methods
@@ -36,38 +34,25 @@ Represents a Checkpoint Schedule for an Asset. Schedules can be set up to create
 
 ### asset
 
-• **asset**: [`Asset`](../wiki/api.entities.Asset.Asset)
+• **asset**: [`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)
 
 Asset for which Checkpoints are scheduled
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/CheckpointSchedule/index.ts#L65)
-
-___
-
-### complexity
-
-• **complexity**: `BigNumber`
-
-abstract measure of the complexity of this Schedule. Shorter periods translate into more complexity
-
-#### Defined in
-
-[api/entities/CheckpointSchedule/index.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/CheckpointSchedule/index.ts#L87)
+[api/entities/CheckpointSchedule/index.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/CheckpointSchedule/index.ts#L48)
 
 ___
 
 ### expiryDate
 
-• **expiryDate**: ``null`` \| `Date`
+• **expiryDate**: `Date`
 
 date at which the last Checkpoint will be created with this Schedule.
-  A null value means that this Schedule never expires
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/CheckpointSchedule/index.ts#L82)
+[api/entities/CheckpointSchedule/index.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/CheckpointSchedule/index.ts#L58)
 
 ___
 
@@ -79,32 +64,19 @@ schedule identifier number
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/CheckpointSchedule/index.ts#L60)
+[api/entities/CheckpointSchedule/index.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/CheckpointSchedule/index.ts#L43)
 
 ___
 
-### period
+### pendingPoints
 
-• **period**: ``null`` \| [`CalendarPeriod`](../wiki/types.CalendarPeriod)
+• **pendingPoints**: `Date`[]
 
-how often this Schedule creates a Checkpoint. A null value means this Schedule
-  creates a single Checkpoint and then expires
-
-#### Defined in
-
-[api/entities/CheckpointSchedule/index.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/CheckpointSchedule/index.ts#L71)
-
-___
-
-### start
-
-• **start**: `Date`
-
-first Checkpoint creation date
+dates in the future where checkpoints are schedule to be created
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/CheckpointSchedule/index.ts#L76)
+[api/entities/CheckpointSchedule/index.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/CheckpointSchedule/index.ts#L53)
 
 ___
 
@@ -118,7 +90,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/Entity.ts#L46)
 
 ## Methods
 

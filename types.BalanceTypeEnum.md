@@ -2,10 +2,7 @@
 
 [types](../wiki/types).BalanceTypeEnum
 
-**`Enum Name`**
-
- BalanceTypeEnum
- Represents possible all possible balance types
+Represents possible all possible balance types
 
 ## Table of contents
 
@@ -25,7 +22,7 @@
 
 #### Defined in
 
-[middleware/types.ts:29290](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/middleware/types.ts#L29290)
+[middleware/types.ts:11167](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/middleware/types.ts#L11167)
 
 ___
 
@@ -35,7 +32,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29291](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/middleware/types.ts#L29291)
+[middleware/types.ts:11168](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/middleware/types.ts#L11168)
 
 ___
 
@@ -45,7 +42,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29292](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/middleware/types.ts#L29292)
+[middleware/types.ts:11169](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/middleware/types.ts#L11169)
 
 ___
 
@@ -55,7 +52,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29293](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/middleware/types.ts#L29293)
+[middleware/types.ts:11170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/middleware/types.ts#L11170)
 
 ___
 
@@ -65,4 +62,4 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29294](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/middleware/types.ts#L29294)
+[middleware/types.ts:11171](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/middleware/types.ts#L11171)

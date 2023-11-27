@@ -20,10 +20,15 @@ A proposal for a MultiSig transaction. This is a wrapper around an extrinsic tha
 
 ### Methods
 
+- [approve](../wiki/api.entities.MultiSigProposal.MultiSigProposal#approve)
+- [createdAt](../wiki/api.entities.MultiSigProposal.MultiSigProposal#createdat)
+- [creator](../wiki/api.entities.MultiSigProposal.MultiSigProposal#creator)
 - [details](../wiki/api.entities.MultiSigProposal.MultiSigProposal#details)
 - [exists](../wiki/api.entities.MultiSigProposal.MultiSigProposal#exists)
 - [isEqual](../wiki/api.entities.MultiSigProposal.MultiSigProposal#isequal)
+- [reject](../wiki/api.entities.MultiSigProposal.MultiSigProposal#reject)
 - [toHuman](../wiki/api.entities.MultiSigProposal.MultiSigProposal#tohuman)
+- [votes](../wiki/api.entities.MultiSigProposal.MultiSigProposal#votes)
 - [generateUuid](../wiki/api.entities.MultiSigProposal.MultiSigProposal#generateuuid)
 - [isUniqueIdentifiers](../wiki/api.entities.MultiSigProposal.MultiSigProposal#isuniqueidentifiers)
 - [unserialize](../wiki/api.entities.MultiSigProposal.MultiSigProposal#unserialize)
@@ -36,7 +41,7 @@ A proposal for a MultiSig transaction. This is a wrapper around an extrinsic tha
 
 #### Defined in
 
-[api/entities/MultiSigProposal/index.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/MultiSigProposal/index.ts#L30)
+[api/entities/MultiSigProposal/index.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/MultiSigProposal/index.ts#L53)
 
 ___
 
@@ -46,7 +51,7 @@ ___
 
 #### Defined in
 
-[api/entities/MultiSigProposal/index.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/MultiSigProposal/index.ts#L29)
+[api/entities/MultiSigProposal/index.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/MultiSigProposal/index.ts#L52)
 
 ___
 
@@ -60,9 +65,72 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/Entity.ts#L46)
 
 ## Methods
+
+### approve
+
+▸ **approve**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+
+Approve this MultiSig proposal
+
+**`Note`**
+
+ this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [approve.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+
+#### Returns
+
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+
+___
+
+### createdAt
+
+▸ **createdAt**(): `Promise`<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)\>
+
+Retrieve the identifier data (block number, date and event index) of the event that was emitted when this MultiSig Proposal was created
+
+**`Note`**
+
+ uses the middlewareV2
+
+**`Note`**
+
+ there is a possibility that the data is not ready by the time it is requested. In that case, `null` is returned
+
+#### Returns
+
+`Promise`<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)\>
+
+___
+
+### creator
+
+▸ **creator**(): `Promise`<``null`` \| [`Account`](../wiki/api.entities.Account.Account)\>
+
+Retrieve the account which created this MultiSig Proposal
+
+**`Note`**
+
+ uses the middlewareV2
+
+**`Note`**
+
+ there is a possibility that the data is not ready by the time it is requested. In that case, `null` is returned
+
+#### Returns
+
+`Promise`<``null`` \| [`Account`](../wiki/api.entities.Account.Account)\>
+
+___
 
 ### details
 
@@ -114,6 +182,29 @@ Determine whether this Entity is the same as another one
 
 ___
 
+### reject
+
+▸ **reject**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+
+Reject this MultiSig proposal
+
+**`Note`**
+
+ this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [reject.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+
+#### Returns
+
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+
+___
+
 ### toHuman
 
 ▸ **toHuman**(): [`HumanReadable`](../wiki/api.entities.MultiSigProposal.HumanReadable)
@@ -127,6 +218,22 @@ Returns a human readable representation
 #### Overrides
 
 [Entity](../wiki/api.entities.Entity.Entity).[toHuman](../wiki/api.entities.Entity.Entity#tohuman)
+
+___
+
+### votes
+
+▸ **votes**(): `Promise`<[`MultiSigProposalVote`](../wiki/api.entities.MultiSigProposal.types#multisigproposalvote)[]\>
+
+Fetches the individual votes for this MultiSig proposal and their identifier data (block number, date and event index) of the event that was emitted when this MultiSig Proposal Vote was casted
+
+**`Note`**
+
+ uses the middlewareV2
+
+#### Returns
+
+`Promise`<[`MultiSigProposalVote`](../wiki/api.entities.MultiSigProposal.types#multisigproposalvote)[]\>
 
 ___
 

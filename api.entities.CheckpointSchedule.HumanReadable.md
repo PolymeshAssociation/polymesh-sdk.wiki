@@ -6,24 +6,12 @@
 
 ### Properties
 
-- [complexity](../wiki/api.entities.CheckpointSchedule.HumanReadable#complexity)
 - [expiryDate](../wiki/api.entities.CheckpointSchedule.HumanReadable#expirydate)
 - [id](../wiki/api.entities.CheckpointSchedule.HumanReadable#id)
-- [period](../wiki/api.entities.CheckpointSchedule.HumanReadable#period)
-- [start](../wiki/api.entities.CheckpointSchedule.HumanReadable#start)
+- [pendingPoints](../wiki/api.entities.CheckpointSchedule.HumanReadable#pendingpoints)
 - [ticker](../wiki/api.entities.CheckpointSchedule.HumanReadable#ticker)
 
 ## Properties
-
-### complexity
-
-• **complexity**: `string`
-
-#### Defined in
-
-[api/entities/CheckpointSchedule/index.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/CheckpointSchedule/index.ts#L31)
-
-___
 
 ### expiryDate
 
@@ -31,7 +19,7 @@ ___
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/CheckpointSchedule/index.ts#L30)
+[api/entities/CheckpointSchedule/index.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/CheckpointSchedule/index.ts#L17)
 
 ___
 
@@ -41,27 +29,17 @@ ___
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/CheckpointSchedule/index.ts#L26)
+[api/entities/CheckpointSchedule/index.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/CheckpointSchedule/index.ts#L14)
 
 ___
 
-### period
+### pendingPoints
 
-• **period**: ``null`` \| [`CalendarPeriodHumanReadable`](../wiki/api.entities.CheckpointSchedule.CalendarPeriodHumanReadable)
-
-#### Defined in
-
-[api/entities/CheckpointSchedule/index.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/CheckpointSchedule/index.ts#L28)
-
-___
-
-### start
-
-• **start**: `string`
+• **pendingPoints**: `string`[]
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/CheckpointSchedule/index.ts#L29)
+[api/entities/CheckpointSchedule/index.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/CheckpointSchedule/index.ts#L16)
 
 ___
 
@@ -71,4 +49,4 @@ ___
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/api/entities/CheckpointSchedule/index.ts#L27)
+[api/entities/CheckpointSchedule/index.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/CheckpointSchedule/index.ts#L15)

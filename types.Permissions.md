@@ -19,13 +19,13 @@ Permissions a Secondary Key has over the Identity. A null value means the key ha
 
 ### assets
 
-• **assets**: ``null`` \| [`SectionPermissions`](../wiki/types.SectionPermissions)<[`Asset`](../wiki/api.entities.Asset.Asset)\>
+• **assets**: ``null`` \| [`SectionPermissions`](../wiki/types.SectionPermissions)<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>
 
 Assets over which this key has permissions
 
 #### Defined in
 
-[types/index.ts:981](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/types/index.ts#L981)
+[types/index.ts:1019](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/types/index.ts#L1019)
 
 ___
 
@@ -35,7 +35,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:995](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/types/index.ts#L995)
+[types/index.ts:1033](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/types/index.ts#L1033)
 
 ___
 
@@ -51,7 +51,7 @@ NOTE: If transactions is null, ignore this value
 
 #### Defined in
 
-[types/index.ts:993](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/types/index.ts#L993)
+[types/index.ts:1031](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/types/index.ts#L1031)
 
 ___
 
@@ -63,4 +63,4 @@ Transactions this key can execute
 
 #### Defined in
 
-[types/index.ts:985](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b356ee75/src/types/index.ts#L985)
+[types/index.ts:1023](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/types/index.ts#L1023)

@@ -10,11 +10,15 @@ Handles all Claims related functionality
 
 - [addClaims](../wiki/api.client.Claims.Claims#addclaims)
 - [editClaims](../wiki/api.client.Claims.Claims#editclaims)
+- [getAllCustomClaimTypes](../wiki/api.client.Claims.Claims#getallcustomclaimtypes)
 - [getCddClaims](../wiki/api.client.Claims.Claims#getcddclaims)
 - [getClaimScopes](../wiki/api.client.Claims.Claims#getclaimscopes)
+- [getCustomClaimTypeById](../wiki/api.client.Claims.Claims#getcustomclaimtypebyid)
+- [getCustomClaimTypeByName](../wiki/api.client.Claims.Claims#getcustomclaimtypebyname)
 - [getIdentitiesWithClaims](../wiki/api.client.Claims.Claims#getidentitieswithclaims)
 - [getIssuedClaims](../wiki/api.client.Claims.Claims#getissuedclaims)
 - [getTargetingClaims](../wiki/api.client.Claims.Claims#gettargetingclaims)
+- [registerCustomClaimType](../wiki/api.client.Claims.Claims#registercustomclaimtype)
 - [revokeClaims](../wiki/api.client.Claims.Claims#revokeclaims)
 
 ## Methods
@@ -77,6 +81,35 @@ Edit claims associated to Identities (only the expiry date can be modified)
 
 ___
 
+### getAllCustomClaimTypes
+
+▸ **getAllCustomClaimTypes**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`CustomClaimTypeWithDid`](../wiki/types#customclaimtypewithdid)\>\>
+
+Retrieve registered CustomClaimTypes
+
+**`Note`**
+
+ supports pagination
+
+**`Note`**
+
+ uses the middlewareV2 (Required)
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `opts` | `Object` | - |
+| `opts.dids?` | `string`[] | Fetch CustomClaimTypes issued by the given `dids` |
+| `opts.size?` | `BigNumber` | - |
+| `opts.start?` | `BigNumber` | - |
+
+#### Returns
+
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`CustomClaimTypeWithDid`](../wiki/types#customclaimtypewithdid)\>\>
+
+___
+
 ### getCddClaims
 
 ▸ **getCddClaims**(`opts?`): `Promise`<[`ClaimData`](../wiki/types.ClaimData)<[`CddClaim`](../wiki/types.CddClaim)\>[]\>
@@ -114,6 +147,42 @@ Retrieve all scopes in which claims have been made for the target Identity.
 #### Returns
 
 `Promise`<[`ClaimScope`](../wiki/types.ClaimScope)[]\>
+
+___
+
+### getCustomClaimTypeById
+
+▸ **getCustomClaimTypeById**(`id`): `Promise`<``null`` \| [`CustomClaimType`](../wiki/types#customclaimtype)\>
+
+Retrieves a custom claim type based on its ID
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `id` | `BigNumber` | The ID of the custom claim type to retrieve |
+
+#### Returns
+
+`Promise`<``null`` \| [`CustomClaimType`](../wiki/types#customclaimtype)\>
+
+___
+
+### getCustomClaimTypeByName
+
+▸ **getCustomClaimTypeByName**(`name`): `Promise`<``null`` \| [`CustomClaimType`](../wiki/types#customclaimtype)\>
+
+Retrieves a custom claim type based on its name
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `name` | `string` | The name of the custom claim type to retrieve |
+
+#### Returns
+
+`Promise`<``null`` \| [`CustomClaimType`](../wiki/types#customclaimtype)\>
 
 ___
 
@@ -209,6 +278,36 @@ Retrieve all claims issued about an Identity, grouped by claim issuer
 #### Returns
 
 `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`IdentityWithClaims`](../wiki/types.IdentityWithClaims)\>\>
+
+___
+
+### registerCustomClaimType
+
+▸ **registerCustomClaimType**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`BigNumber`, `BigNumber`\>\>
+
+Creates a custom claim type using the `name` and returns the `id` of the created claim type
+
+**`Throws`**
+
+ if
+ - the `name` is longer than allowed
+ - a custom claim type with the same `name` already exists
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [registerCustomClaimType.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `args` | [`RegisterCustomClaimTypeParams`](../wiki/api.procedures.types.RegisterCustomClaimTypeParams) |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+
+#### Returns
+
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`BigNumber`, `BigNumber`\>\>
 
 ___
 
