@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[types/index.ts:1357](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/types/index.ts#L1357)
+[types/index.ts:1357](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L1357)
 
 ___
 
@@ -45,4 +45,4 @@ TransferRestrictionBase.exemptedIds
 
 #### Defined in
 
-[types/index.ts:1353](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/types/index.ts#L1353)
+[types/index.ts:1353](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L1353)

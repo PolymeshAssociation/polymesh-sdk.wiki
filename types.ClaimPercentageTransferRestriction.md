@@ -28,7 +28,7 @@ The type of investors this restriction applies to. e.g. Canadian investor
 
 #### Defined in
 
-[types/index.ts:1386](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/types/index.ts#L1386)
+[types/index.ts:1386](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L1386)
 
 ___
 
@@ -50,7 +50,7 @@ TransferRestrictionBase.exemptedIds
 
 #### Defined in
 
-[types/index.ts:1353](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/types/index.ts#L1353)
+[types/index.ts:1353](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L1353)
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1396](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/types/index.ts#L1396)
+[types/index.ts:1396](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L1396)
 
 ___
 
@@ -72,7 +72,7 @@ The maximum percentage of the total supply that investors meeting the Claim crit
 
 #### Defined in
 
-[types/index.ts:1394](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/types/index.ts#L1394)
+[types/index.ts:1394](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L1394)
 
 ___
 
@@ -84,4 +84,4 @@ The minimum percentage of the total supply that investors meeting the Claim crit
 
 #### Defined in
 
-[types/index.ts:1390](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/types/index.ts#L1390)
+[types/index.ts:1390](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L1390)

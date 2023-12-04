@@ -39,7 +39,7 @@ The [NftCollection](../wiki/api.entities.Asset.NonFungible.NftCollection) this N
 
 #### Defined in
 
-[api/entities/Asset/NonFungible/Nft.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/Asset/NonFungible/Nft.ts#L40)
+[api/entities/Asset/NonFungible/Nft.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Asset/NonFungible/Nft.ts#L40)
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/NonFungible/Nft.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/Asset/NonFungible/Nft.ts#L35)
+[api/entities/Asset/NonFungible/Nft.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Asset/NonFungible/Nft.ts#L35)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/720afb69/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
