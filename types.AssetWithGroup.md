@@ -13,11 +13,11 @@
 
 ### asset
 
-• **asset**: [`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)
+• **asset**: [`Asset`](../wiki/api.entities.Asset.Asset)
 
 #### Defined in
 
-[types/index.ts:1623](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L1623)
+[types/index.ts:1575](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L1575)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:1624](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L1624)
+[types/index.ts:1576](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L1576)

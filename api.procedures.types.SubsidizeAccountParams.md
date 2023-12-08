@@ -19,7 +19,7 @@ amount of POLYX to be subsidized. This can be increased/decreased later on
 
 #### Defined in
 
-[api/procedures/types.ts:279](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/procedures/types.ts#L279)
+[api/procedures/types.ts:274](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/procedures/types.ts#L274)
 
 ___
 
@@ -31,4 +31,4 @@ Account to subsidize
 
 #### Defined in
 
-[api/procedures/types.ts:275](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/procedures/types.ts#L275)
+[api/procedures/types.ts:270](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/procedures/types.ts#L270)

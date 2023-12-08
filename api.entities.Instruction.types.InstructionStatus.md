@@ -6,12 +6,21 @@
 
 ### Enumeration Members
 
+- [Executed](../wiki/api.entities.Instruction.types.InstructionStatus#executed)
 - [Failed](../wiki/api.entities.Instruction.types.InstructionStatus#failed)
 - [Pending](../wiki/api.entities.Instruction.types.InstructionStatus#pending)
-- [Rejected](../wiki/api.entities.Instruction.types.InstructionStatus#rejected)
-- [Success](../wiki/api.entities.Instruction.types.InstructionStatus#success)
 
 ## Enumeration Members
+
+### Executed
+
+• **Executed** = ``"Executed"``
+
+#### Defined in
+
+[api/entities/Instruction/types.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Instruction/types.ts#L9)
+
+___
 
 ### Failed
 
@@ -19,7 +28,7 @@
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Instruction/types.ts#L15)
+[api/entities/Instruction/types.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Instruction/types.ts#L8)
 
 ___
 
@@ -29,24 +38,4 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Instruction/types.ts#L14)
-
-___
-
-### Rejected
-
-• **Rejected** = ``"Rejected"``
-
-#### Defined in
-
-[api/entities/Instruction/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Instruction/types.ts#L17)
-
-___
-
-### Success
-
-• **Success** = ``"Success"``
-
-#### Defined in
-
-[api/entities/Instruction/types.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Instruction/types.ts#L16)
+[api/entities/Instruction/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Instruction/types.ts#L7)

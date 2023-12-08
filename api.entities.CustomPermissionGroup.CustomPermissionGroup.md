@@ -32,7 +32,7 @@ Represents a group of custom permissions for an Asset
 
 ### asset
 
-• **asset**: [`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)
+• **asset**: [`Asset`](../wiki/api.entities.Asset.Asset)
 
 Asset for which this group specifies permissions
 
@@ -42,7 +42,7 @@ Asset for which this group specifies permissions
 
 #### Defined in
 
-[api/entities/PermissionGroup.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/PermissionGroup.ts#L19)
+[api/entities/PermissionGroup.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/PermissionGroup.ts#L19)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[api/entities/CustomPermissionGroup.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/CustomPermissionGroup.ts#L39)
+[api/entities/CustomPermissionGroup.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/CustomPermissionGroup.ts#L39)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Entity.ts#L46)
 
 ## Methods
 

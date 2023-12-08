@@ -32,6 +32,7 @@ Represents a settlement Instruction to be executed on a certain Venue
 - [isPending](../wiki/api.entities.Instruction.Instruction#ispending)
 - [onStatusChange](../wiki/api.entities.Instruction.Instruction#onstatuschange)
 - [reject](../wiki/api.entities.Instruction.Instruction#reject)
+- [reschedule](../wiki/api.entities.Instruction.Instruction#reschedule)
 - [toHuman](../wiki/api.entities.Instruction.Instruction#tohuman)
 - [withdraw](../wiki/api.entities.Instruction.Instruction#withdraw)
 - [generateUuid](../wiki/api.entities.Instruction.Instruction#generateuuid)
@@ -47,7 +48,7 @@ Unique identifier number of the instruction
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Instruction/index.ts#L89)
+[api/entities/Instruction/index.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Instruction/index.ts#L89)
 
 ___
 
@@ -61,7 +62,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -184,7 +185,7 @@ ___
 
 ### getLegs
 
-▸ **getLegs**(`paginationOpts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`Leg`](../wiki/api.entities.Instruction.types#leg)\>\>
+▸ **getLegs**(`paginationOpts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`Leg`](../wiki/api.entities.Instruction.types.Leg)\>\>
 
 Retrieve all legs of this Instruction
 
@@ -200,7 +201,7 @@ Retrieve all legs of this Instruction
 
 #### Returns
 
-`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`Leg`](../wiki/api.entities.Instruction.types#leg)\>\>
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`Leg`](../wiki/api.entities.Instruction.types.Leg)\>\>
 
 ___
 
@@ -322,6 +323,37 @@ Reject this instruction
 | Name | Type |
 | :------ | :------ |
 | `args?` | [`RejectInstructionParams`](../wiki/api.procedures.types#rejectinstructionparams) |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+
+#### Returns
+
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
+
+___
+
+### reschedule
+
+▸ **reschedule**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
+
+Reschedules a failed Instruction to be tried again
+
+**`Throws`**
+
+ if the Instruction status is not `InstructionStatus.Failed`
+
+**`Deprecated`**
+
+ chain v6 will allow executeManually to be used instead
+
+**`Note`**
+
+ this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [reschedule.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
 | `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns

@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[types/index.ts:515](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L515)
+[types/index.ts:484](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L484)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:514](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L514)
+[types/index.ts:483](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L483)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:513](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L513)
+[types/index.ts:482](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L482)

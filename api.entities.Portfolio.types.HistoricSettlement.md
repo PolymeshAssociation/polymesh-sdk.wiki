@@ -22,7 +22,7 @@ Array of Accounts that participated by affirming the settlement
 
 #### Defined in
 
-[api/entities/Portfolio/types.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Portfolio/types.ts#L39)
+[api/entities/Portfolio/types.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Portfolio/types.ts#L23)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[api/entities/Portfolio/types.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Portfolio/types.ts#L34)
+[api/entities/Portfolio/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Portfolio/types.ts#L18)
 
 ___
 
@@ -42,17 +42,17 @@ ___
 
 #### Defined in
 
-[api/entities/Portfolio/types.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Portfolio/types.ts#L33)
+[api/entities/Portfolio/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Portfolio/types.ts#L17)
 
 ___
 
 ### legs
 
-• **legs**: [`SettlementLeg`](../wiki/api.entities.Portfolio.types#settlementleg)[]
+• **legs**: [`SettlementLeg`](../wiki/api.entities.Portfolio.types.SettlementLeg)[]
 
 #### Defined in
 
-[api/entities/Portfolio/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Portfolio/types.ts#L40)
+[api/entities/Portfolio/types.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Portfolio/types.ts#L24)
 
 ___
 
@@ -62,4 +62,4 @@ ___
 
 #### Defined in
 
-[api/entities/Portfolio/types.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Portfolio/types.ts#L35)
+[api/entities/Portfolio/types.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Portfolio/types.ts#L19)

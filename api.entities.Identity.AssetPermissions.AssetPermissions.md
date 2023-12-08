@@ -35,7 +35,7 @@ Check whether this Identity has specific transaction Permissions over an Asset
 | Name | Type |
 | :------ | :------ |
 | `args` | `Object` |
-| `args.asset` | `string` \| [`BaseAsset`](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset) |
+| `args.asset` | `string` \| [`Asset`](../wiki/api.entities.Asset.Asset) |
 | `args.transactions` | ``null`` \| [`TxTag`](../wiki/generated.types#txtag)[] |
 
 #### Returns
@@ -64,7 +64,7 @@ Retrieve the identifier data (block number, date and event index) of the event t
 | Name | Type |
 | :------ | :------ |
 | `__namedParameters` | `Object` |
-| `__namedParameters.asset` | `string` \| [`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset) \| [`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection) |
+| `__namedParameters.asset` | `string` \| [`Asset`](../wiki/api.entities.Asset.Asset) |
 
 #### Returns
 
@@ -95,7 +95,7 @@ Retrieve this Identity's Permission Group for a specific Asset
 | Name | Type |
 | :------ | :------ |
 | `__namedParameters` | `Object` |
-| `__namedParameters.asset` | `string` \| [`BaseAsset`](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset) |
+| `__namedParameters.asset` | `string` \| [`Asset`](../wiki/api.entities.Asset.Asset) |
 
 #### Returns
 
@@ -122,7 +122,7 @@ Retrieve all Events triggered by Operations this Identity has performed on a spe
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `opts` | `Object` | - |
-| `opts.asset` | `string` \| [`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset) | - |
+| `opts.asset` | `string` \| [`Asset`](../wiki/api.entities.Asset.Asset) | - |
 | `opts.eventId?` | [`EventIdEnum`](../wiki/types.EventIdEnum) | filters results by event |
 | `opts.moduleId?` | [`ModuleIdEnum`](../wiki/types.ModuleIdEnum) | filters results by module |
 | `opts.size?` | `BigNumber` | page size |

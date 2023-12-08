@@ -6,22 +6,11 @@
 
 ### Enumeration Members
 
-- [ControllerTransfer](../wiki/generated.types.NftTx#controllertransfer)
 - [CreateNftCollection](../wiki/generated.types.NftTx#createnftcollection)
 - [IssueNft](../wiki/generated.types.NftTx#issuenft)
 - [RedeemNft](../wiki/generated.types.NftTx#redeemnft)
 
 ## Enumeration Members
-
-### ControllerTransfer
-
-• **ControllerTransfer** = ``"nft.controllerTransfer"``
-
-#### Defined in
-
-[generated/types.ts:784](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/generated/types.ts#L784)
-
-___
 
 ### CreateNftCollection
 
@@ -29,7 +18,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:781](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/generated/types.ts#L781)
+[generated/types.ts:771](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/generated/types.ts#L771)
 
 ___
 
@@ -39,7 +28,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:782](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/generated/types.ts#L782)
+[generated/types.ts:772](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/generated/types.ts#L772)
 
 ___
 
@@ -49,4 +38,4 @@ ___
 
 #### Defined in
 
-[generated/types.ts:783](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/generated/types.ts#L783)
+[generated/types.ts:773](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/generated/types.ts#L773)

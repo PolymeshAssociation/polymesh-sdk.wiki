@@ -9,13 +9,10 @@
 - [Call](../wiki/generated.types.PolymeshContractsTx#call)
 - [Instantiate](../wiki/generated.types.PolymeshContractsTx#instantiate)
 - [InstantiateWithCode](../wiki/generated.types.PolymeshContractsTx#instantiatewithcode)
-- [InstantiateWithCodeAsPrimaryKey](../wiki/generated.types.PolymeshContractsTx#instantiatewithcodeasprimarykey)
 - [InstantiateWithCodePerms](../wiki/generated.types.PolymeshContractsTx#instantiatewithcodeperms)
-- [InstantiateWithHashAsPrimaryKey](../wiki/generated.types.PolymeshContractsTx#instantiatewithhashasprimarykey)
 - [InstantiateWithHashPerms](../wiki/generated.types.PolymeshContractsTx#instantiatewithhashperms)
 - [RemoveCode](../wiki/generated.types.PolymeshContractsTx#removecode)
 - [UpdateCallRuntimeWhitelist](../wiki/generated.types.PolymeshContractsTx#updatecallruntimewhitelist)
-- [UpgradeApi](../wiki/generated.types.PolymeshContractsTx#upgradeapi)
 - [UploadCode](../wiki/generated.types.PolymeshContractsTx#uploadcode)
 
 ## Enumeration Members
@@ -26,7 +23,7 @@
 
 #### Defined in
 
-[generated/types.ts:748](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/generated/types.ts#L748)
+[generated/types.ts:741](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/generated/types.ts#L741)
 
 ___
 
@@ -36,7 +33,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:750](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/generated/types.ts#L750)
+[generated/types.ts:743](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/generated/types.ts#L743)
 
 ___
 
@@ -46,17 +43,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:749](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/generated/types.ts#L749)
-
-___
-
-### InstantiateWithCodeAsPrimaryKey
-
-• **InstantiateWithCodeAsPrimaryKey** = ``"polymeshContracts.instantiateWithCodeAsPrimaryKey"``
-
-#### Defined in
-
-[generated/types.ts:756](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/generated/types.ts#L756)
+[generated/types.ts:742](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/generated/types.ts#L742)
 
 ___
 
@@ -66,17 +53,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:753](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/generated/types.ts#L753)
-
-___
-
-### InstantiateWithHashAsPrimaryKey
-
-• **InstantiateWithHashAsPrimaryKey** = ``"polymeshContracts.instantiateWithHashAsPrimaryKey"``
-
-#### Defined in
-
-[generated/types.ts:757](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/generated/types.ts#L757)
+[generated/types.ts:746](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/generated/types.ts#L746)
 
 ___
 
@@ -86,7 +63,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:754](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/generated/types.ts#L754)
+[generated/types.ts:747](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/generated/types.ts#L747)
 
 ___
 
@@ -96,7 +73,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:752](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/generated/types.ts#L752)
+[generated/types.ts:745](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/generated/types.ts#L745)
 
 ___
 
@@ -106,17 +83,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:755](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/generated/types.ts#L755)
-
-___
-
-### UpgradeApi
-
-• **UpgradeApi** = ``"polymeshContracts.upgradeApi"``
-
-#### Defined in
-
-[generated/types.ts:758](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/generated/types.ts#L758)
+[generated/types.ts:748](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/generated/types.ts#L748)
 
 ___
 
@@ -126,4 +93,4 @@ ___
 
 #### Defined in
 
-[generated/types.ts:751](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/generated/types.ts#L751)
+[generated/types.ts:744](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/generated/types.ts#L744)

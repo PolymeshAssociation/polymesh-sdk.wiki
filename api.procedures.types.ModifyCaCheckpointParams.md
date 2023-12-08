@@ -12,8 +12,8 @@
 
 ### checkpoint
 
-• **checkpoint**: ``null`` \| [`InputCaCheckpoint`](../wiki/api.entities.Asset.Fungible.Checkpoints.types#inputcacheckpoint)
+• **checkpoint**: ``null`` \| [`InputCaCheckpoint`](../wiki/api.entities.Asset.Checkpoints.types#inputcacheckpoint)
 
 #### Defined in
 
-[api/procedures/types.ts:925](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/procedures/types.ts#L925)
+[api/procedures/types.ts:849](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/procedures/types.ts#L849)

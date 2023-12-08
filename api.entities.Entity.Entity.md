@@ -17,9 +17,7 @@ Represents an object or resource in the Polymesh Ecosystem with its own set of p
 
   ↳ [`Account`](../wiki/api.entities.Account.Account)
 
-  ↳ [`BaseAsset`](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset)
-
-  ↳ [`Nft`](../wiki/api.entities.Asset.NonFungible.Nft.Nft)
+  ↳ [`Asset`](../wiki/api.entities.Asset.Asset)
 
   ↳ [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)
 
@@ -72,7 +70,7 @@ Represents an object or resource in the Polymesh Ecosystem with its own set of p
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Entity.ts#L46)
 
 ## Methods
 

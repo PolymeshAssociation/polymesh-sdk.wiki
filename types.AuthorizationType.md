@@ -27,7 +27,7 @@ Type of Authorization Request
 
 #### Defined in
 
-[types/index.ts:203](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L203)
+[types/index.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L181)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L208)
+[types/index.ts:186](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L186)
 
 ___
 
@@ -47,7 +47,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:200](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L200)
+[types/index.ts:178](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L178)
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:207](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L207)
+[types/index.ts:185](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L185)
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:205](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L205)
+[types/index.ts:183](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L183)
 
 ___
 
@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:206](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L206)
+[types/index.ts:184](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L184)
 
 ___
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:201](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L201)
+[types/index.ts:179](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L179)
 
 ___
 
@@ -97,7 +97,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:209](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L209)
+[types/index.ts:187](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L187)
 
 ___
 
@@ -107,7 +107,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:204](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L204)
+[types/index.ts:182](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L182)
 
 ___
 
@@ -117,4 +117,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:202](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/types/index.ts#L202)
+[types/index.ts:180](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L180)

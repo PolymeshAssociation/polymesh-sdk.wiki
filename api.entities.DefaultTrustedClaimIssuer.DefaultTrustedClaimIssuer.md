@@ -28,9 +28,7 @@ Represents a default trusted claim issuer for a specific Asset in the Polymesh b
 - [checkRoles](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#checkroles)
 - [exists](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#exists)
 - [getAssetBalance](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getassetbalance)
-- [getChildIdentities](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getchildidentities)
 - [getHeldAssets](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getheldassets)
-- [getHeldNfts](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getheldnfts)
 - [getHistoricalInstructions](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#gethistoricalinstructions)
 - [getInstructions](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getinstructions)
 - [getInvolvedInstructions](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#getinvolvedinstructions)
@@ -42,12 +40,10 @@ Represents a default trusted claim issuer for a specific Asset in the Polymesh b
 - [hasRole](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#hasrole)
 - [hasValidCdd](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#hasvalidcdd)
 - [isCddProvider](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#iscddprovider)
-- [isChild](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#ischild)
 - [isEqual](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#isequal)
 - [isGcMember](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#isgcmember)
 - [toHuman](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#tohuman)
 - [trustedFor](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#trustedfor)
-- [unlinkChild](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#unlinkchild)
 - [generateUuid](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#generateuuid)
 - [unserialize](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer#unserialize)
 
@@ -55,13 +51,13 @@ Represents a default trusted claim issuer for a specific Asset in the Polymesh b
 
 ### asset
 
-• **asset**: [`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)
+• **asset**: [`Asset`](../wiki/api.entities.Asset.Asset)
 
 Asset for which this Identity is a Default Trusted Claim Issuer
 
 #### Defined in
 
-[api/entities/DefaultTrustedClaimIssuer.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/DefaultTrustedClaimIssuer.ts#L35)
+[api/entities/DefaultTrustedClaimIssuer.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/DefaultTrustedClaimIssuer.ts#L35)
 
 ___
 
@@ -75,7 +71,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Identity/index.ts#L119)
+[api/entities/Identity/index.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Identity/index.ts#L110)
 
 ___
 
@@ -89,7 +85,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Identity/index.ts#L117)
+[api/entities/Identity/index.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Identity/index.ts#L108)
 
 ___
 
@@ -105,7 +101,7 @@ Identity ID as stored in the blockchain
 
 #### Defined in
 
-[api/entities/Identity/index.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Identity/index.ts#L114)
+[api/entities/Identity/index.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Identity/index.ts#L105)
 
 ___
 
@@ -119,7 +115,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Identity/index.ts#L118)
+[api/entities/Identity/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Identity/index.ts#L109)
 
 ___
 
@@ -133,7 +129,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -280,29 +276,9 @@ Retrieve the balance of a particular Asset
 
 ___
 
-### getChildIdentities
-
-▸ **getChildIdentities**(): `Promise`<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)[]\>
-
-Returns the list of all child identities
-
-**`Note`**
-
- this query can be potentially **SLOW** depending on the number of parent Identities present on the chain
-
-#### Returns
-
-`Promise`<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)[]\>
-
-#### Inherited from
-
-[Identity](../wiki/api.entities.Identity.Identity).[getChildIdentities](../wiki/api.entities.Identity.Identity#getchildidentities)
-
-___
-
 ### getHeldAssets
 
-▸ **getHeldAssets**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>\>
+▸ **getHeldAssets**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`Asset`](../wiki/api.entities.Asset.Asset)\>\>
 
 Retrieve a list of all Assets which were held at one point by this Identity
 
@@ -325,44 +301,11 @@ Retrieve a list of all Assets which were held at one point by this Identity
 
 #### Returns
 
-`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>\>
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`Asset`](../wiki/api.entities.Asset.Asset)\>\>
 
 #### Inherited from
 
 [Identity](../wiki/api.entities.Identity.Identity).[getHeldAssets](../wiki/api.entities.Identity.Identity#getheldassets)
-
-___
-
-### getHeldNfts
-
-▸ **getHeldNfts**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`HeldNfts`](../wiki/types.HeldNfts)\>\>
-
-Retrieve a list of all NftCollections which were held at one point by this Identity
-
-**`Note`**
-
- uses the middlewareV2
-
-**`Note`**
-
- supports pagination
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `opts` | `Object` |
-| `opts.order?` | [`NftHoldersOrderBy`](../wiki/types.NftHoldersOrderBy) |
-| `opts.size?` | `BigNumber` |
-| `opts.start?` | `BigNumber` |
-
-#### Returns
-
-`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`HeldNfts`](../wiki/types.HeldNfts)\>\>
-
-#### Inherited from
-
-[Identity](../wiki/api.entities.Identity.Identity).[getHeldNfts](../wiki/api.entities.Identity.Identity#getheldnfts)
 
 ___
 
@@ -545,7 +488,7 @@ ___
 
 ### getTrustingAssets
 
-▸ **getTrustingAssets**(): `Promise`<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)[]\>
+▸ **getTrustingAssets**(): `Promise`<[`Asset`](../wiki/api.entities.Asset.Asset)[]\>
 
 Get the list of Assets for which this Identity is a trusted claim issuer
 
@@ -555,7 +498,7 @@ Get the list of Assets for which this Identity is a trusted claim issuer
 
 #### Returns
 
-`Promise`<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)[]\>
+`Promise`<[`Asset`](../wiki/api.entities.Asset.Asset)[]\>
 
 #### Inherited from
 
@@ -637,22 +580,6 @@ Check whether this Identity is a CDD provider
 
 ___
 
-### isChild
-
-▸ **isChild**(): `Promise`<`boolean`\>
-
-Check whether this Identity is a child Identity
-
-#### Returns
-
-`Promise`<`boolean`\>
-
-#### Inherited from
-
-[Identity](../wiki/api.entities.Identity.Identity).[isChild](../wiki/api.entities.Identity.Identity#ischild)
-
-___
-
 ### isEqual
 
 ▸ **isEqual**(`entity`): `boolean`
@@ -716,40 +643,6 @@ Retrieve claim types for which this Claim Issuer is trusted. A null value means 
 #### Returns
 
 `Promise`<``null`` \| [`ClaimType`](../wiki/types.ClaimType)[]\>
-
-___
-
-### unlinkChild
-
-▸ **unlinkChild**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
-
-Unlinks a child identity
-
-**`Throws`**
-
- if
- - the `child` is not a child of this identity
- - the transaction signer is not the primary key of the parent identity
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [unlinkChild.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `args` | [`UnlinkChildParams`](../wiki/api.procedures.types.UnlinkChildParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
-
-#### Returns
-
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
-
-#### Inherited from
-
-[Identity](../wiki/api.entities.Identity.Identity).[unlinkChild](../wiki/api.entities.Identity.Identity#unlinkchild)
 
 ___
 

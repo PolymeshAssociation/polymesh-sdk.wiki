@@ -23,7 +23,6 @@ Represents a numbered (non-default) Portfolio for an Identity
 - [createdAt](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio#createdat)
 - [exists](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio#exists)
 - [getAssetBalances](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio#getassetbalances)
-- [getCollections](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio#getcollections)
 - [getCustodian](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio#getcustodian)
 - [getName](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio#getname)
 - [getTransactionHistory](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio#gettransactionhistory)
@@ -48,7 +47,7 @@ Portfolio identifier number
 
 #### Defined in
 
-[api/entities/NumberedPortfolio.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/NumberedPortfolio.ts#L39)
+[api/entities/NumberedPortfolio.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/NumberedPortfolio.ts#L40)
 
 ___
 
@@ -64,7 +63,7 @@ Identity of the Portfolio's owner
 
 #### Defined in
 
-[api/entities/Portfolio/index.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Portfolio/index.ts#L79)
+[api/entities/Portfolio/index.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Portfolio/index.ts#L71)
 
 ___
 
@@ -78,7 +77,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -122,14 +121,14 @@ ___
 
 ▸ **getAssetBalances**(`args?`): `Promise`<[`PortfolioBalance`](../wiki/api.entities.Portfolio.types.PortfolioBalance)[]\>
 
-Retrieve the balances of all fungible assets in this Portfolio
+Retrieve the balances of all Assets in this Portfolio
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `args?` | `Object` | - |
-| `args.assets` | (`string` \| [`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset))[] | array of FungibleAssets (or tickers) for which to fetch balances (optional, all balances are retrieved if not passed) |
+| `args.assets` | (`string` \| [`Asset`](../wiki/api.entities.Asset.Asset))[] | array of Assets (or tickers) for which to fetch balances (optional, all balances are retrieved if not passed) |
 
 #### Returns
 
@@ -138,29 +137,6 @@ Retrieve the balances of all fungible assets in this Portfolio
 #### Inherited from
 
 [Portfolio](../wiki/api.entities.Portfolio.Portfolio).[getAssetBalances](../wiki/api.entities.Portfolio.Portfolio#getassetbalances)
-
-___
-
-### getCollections
-
-▸ **getCollections**(`args?`): `Promise`<[`PortfolioCollection`](../wiki/api.entities.Portfolio.types.PortfolioCollection)[]\>
-
-Retrieve the NFTs held in this portfolio
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `args?` | `Object` |
-| `args.collections` | (`string` \| [`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection))[] |
-
-#### Returns
-
-`Promise`<[`PortfolioCollection`](../wiki/api.entities.Portfolio.types.PortfolioCollection)[]\>
-
-#### Inherited from
-
-[Portfolio](../wiki/api.entities.Portfolio.Portfolio).[getCollections](../wiki/api.entities.Portfolio.Portfolio#getcollections)
 
 ___
 

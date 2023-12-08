@@ -10,16 +10,14 @@
 
 ### Interfaces
 
-- [FungibleLeg](../wiki/api.entities.Instruction.types.FungibleLeg)
 - [InstructionAffirmation](../wiki/api.entities.Instruction.types.InstructionAffirmation)
-- [NftLeg](../wiki/api.entities.Instruction.types.NftLeg)
+- [Leg](../wiki/api.entities.Instruction.types.Leg)
 
 ### Type Aliases
 
 - [InstructionDetails](../wiki/api.entities.Instruction.types#instructiondetails)
 - [InstructionEndCondition](../wiki/api.entities.Instruction.types#instructionendcondition)
 - [InstructionStatusResult](../wiki/api.entities.Instruction.types#instructionstatusresult)
-- [Leg](../wiki/api.entities.Instruction.types#leg)
 
 ## Type Aliases
 
@@ -29,7 +27,7 @@
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Instruction/types.ts#L39)
+[api/entities/Instruction/types.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Instruction/types.ts#L31)
 
 ___
 
@@ -39,7 +37,7 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Instruction/types.ts#L26)
+[api/entities/Instruction/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Instruction/types.ts#L18)
 
 ___
 
@@ -49,14 +47,4 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Instruction/types.ts#L81)
-
-___
-
-### Leg
-
-Ƭ **Leg**: [`FungibleLeg`](../wiki/api.entities.Instruction.types.FungibleLeg) \| [`NftLeg`](../wiki/api.entities.Instruction.types.NftLeg)
-
-#### Defined in
-
-[api/entities/Instruction/types.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/Instruction/types.ts#L68)
+[api/entities/Instruction/types.ts:64](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Instruction/types.ts#L64)

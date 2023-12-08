@@ -2,7 +2,10 @@
 
 [types](../wiki/types).InstructionStatusEnum
 
-Represents all possible states of an Instruction
+**`Enum Name`**
+
+ InstructionStatusEnum
+ Represents all possible states of an Instruction
 
 ## Table of contents
 
@@ -21,7 +24,7 @@ Represents all possible states of an Instruction
 
 #### Defined in
 
-[middleware/types.ts:68406](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/middleware/types.ts#L68406)
+[middleware/types.ts:30025](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L30025)
 
 ___
 
@@ -31,7 +34,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:68407](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/middleware/types.ts#L68407)
+[middleware/types.ts:30026](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L30026)
 
 ___
 
@@ -41,7 +44,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:68408](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/middleware/types.ts#L68408)
+[middleware/types.ts:30027](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L30027)
 
 ___
 
@@ -51,4 +54,4 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:68409](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/middleware/types.ts#L68409)
+[middleware/types.ts:30028](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L30028)

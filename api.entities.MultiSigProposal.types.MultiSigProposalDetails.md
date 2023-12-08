@@ -13,7 +13,6 @@
 - [rejectionAmount](../wiki/api.entities.MultiSigProposal.types.MultiSigProposalDetails#rejectionamount)
 - [status](../wiki/api.entities.MultiSigProposal.types.MultiSigProposalDetails#status)
 - [txTag](../wiki/api.entities.MultiSigProposal.types.MultiSigProposalDetails#txtag)
-- [voted](../wiki/api.entities.MultiSigProposal.types.MultiSigProposalDetails#voted)
 
 ## Properties
 
@@ -25,19 +24,19 @@ The number of approvals this proposal has received
 
 #### Defined in
 
-[api/entities/MultiSigProposal/types.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/MultiSigProposal/types.ts#L19)
+[api/entities/MultiSigProposal/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/MultiSigProposal/types.ts#L18)
 
 ___
 
 ### args
 
-• **args**: [`AnyJson`](../wiki/types#anyjson)
+• **args**: `string`[]
 
 The arguments to be passed to the transaction for this proposal
 
 #### Defined in
 
-[api/entities/MultiSigProposal/types.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/MultiSigProposal/types.ts#L43)
+[api/entities/MultiSigProposal/types.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/MultiSigProposal/types.ts#L42)
 
 ___
 
@@ -49,7 +48,7 @@ Determines if the proposal will automatically be closed once a threshold of reje
 
 #### Defined in
 
-[api/entities/MultiSigProposal/types.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/MultiSigProposal/types.ts#L35)
+[api/entities/MultiSigProposal/types.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/MultiSigProposal/types.ts#L34)
 
 ___
 
@@ -61,7 +60,7 @@ An optional time in which this proposal will expire if a decision isn't reached 
 
 #### Defined in
 
-[api/entities/MultiSigProposal/types.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/MultiSigProposal/types.ts#L31)
+[api/entities/MultiSigProposal/types.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/MultiSigProposal/types.ts#L30)
 
 ___
 
@@ -73,7 +72,7 @@ The number of rejections this proposal has received
 
 #### Defined in
 
-[api/entities/MultiSigProposal/types.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/MultiSigProposal/types.ts#L23)
+[api/entities/MultiSigProposal/types.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/MultiSigProposal/types.ts#L22)
 
 ___
 
@@ -85,7 +84,7 @@ The current status of the proposal
 
 #### Defined in
 
-[api/entities/MultiSigProposal/types.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/MultiSigProposal/types.ts#L27)
+[api/entities/MultiSigProposal/types.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/MultiSigProposal/types.ts#L26)
 
 ___
 
@@ -97,16 +96,4 @@ The tag for the transaction being proposed for the MultiSig to execute
 
 #### Defined in
 
-[api/entities/MultiSigProposal/types.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/MultiSigProposal/types.ts#L39)
-
-___
-
-### voted
-
-• **voted**: [`Account`](../wiki/api.entities.Account.Account)[]
-
-Accounts of signing keys that have already voted on this proposal
-
-#### Defined in
-
-[api/entities/MultiSigProposal/types.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/72e15108/src/api/entities/MultiSigProposal/types.ts#L47)
+[api/entities/MultiSigProposal/types.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/MultiSigProposal/types.ts#L38)
