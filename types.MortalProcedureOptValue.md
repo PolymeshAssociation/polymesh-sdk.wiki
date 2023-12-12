@@ -19,7 +19,7 @@ This transaction will be rejected if not included in a block after a while (defa
 
 #### Defined in
 
-[types/index.ts:1483](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L1483)
+[types/index.ts:1531](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L1531)
 
 ___
 
@@ -39,4 +39,4 @@ The number of blocks the for which the transaction remains valid. Target block t
 
 #### Defined in
 
-[types/index.ts:1490](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L1490)
+[types/index.ts:1538](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L1538)

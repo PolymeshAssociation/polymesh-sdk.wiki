@@ -2,10 +2,7 @@
 
 [types](../wiki/types).SettlementResultEnum
 
-**`Enum Name`**
-
- SettlementResultEnum
- Represents all possible states of a Settlement
+Represents all possible states of a Settlement
 
 ## Table of contents
 
@@ -24,7 +21,7 @@
 
 #### Defined in
 
-[middleware/types.ts:28765](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L28765)
+[middleware/types.ts:84494](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L84494)
 
 ___
 
@@ -34,7 +31,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:28766](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L28766)
+[middleware/types.ts:84495](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L84495)
 
 ___
 
@@ -44,7 +41,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:28767](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L28767)
+[middleware/types.ts:84496](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L84496)
 
 ___
 
@@ -54,4 +51,4 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:28768](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L28768)
+[middleware/types.ts:84497](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L84497)

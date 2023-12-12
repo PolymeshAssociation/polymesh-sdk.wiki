@@ -12,6 +12,8 @@ Represents an Identity in the Polymesh blockchain
 
   ↳↳ [`DefaultTrustedClaimIssuer`](../wiki/api.entities.DefaultTrustedClaimIssuer.DefaultTrustedClaimIssuer)
 
+  ↳↳ [`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)
+
 ## Table of contents
 
 ### Properties
@@ -28,7 +30,9 @@ Represents an Identity in the Polymesh blockchain
 - [checkRoles](../wiki/api.entities.Identity.Identity#checkroles)
 - [exists](../wiki/api.entities.Identity.Identity#exists)
 - [getAssetBalance](../wiki/api.entities.Identity.Identity#getassetbalance)
+- [getChildIdentities](../wiki/api.entities.Identity.Identity#getchildidentities)
 - [getHeldAssets](../wiki/api.entities.Identity.Identity#getheldassets)
+- [getHeldNfts](../wiki/api.entities.Identity.Identity#getheldnfts)
 - [getHistoricalInstructions](../wiki/api.entities.Identity.Identity#gethistoricalinstructions)
 - [getInstructions](../wiki/api.entities.Identity.Identity#getinstructions)
 - [getInvolvedInstructions](../wiki/api.entities.Identity.Identity#getinvolvedinstructions)
@@ -40,9 +44,11 @@ Represents an Identity in the Polymesh blockchain
 - [hasRole](../wiki/api.entities.Identity.Identity#hasrole)
 - [hasValidCdd](../wiki/api.entities.Identity.Identity#hasvalidcdd)
 - [isCddProvider](../wiki/api.entities.Identity.Identity#iscddprovider)
+- [isChild](../wiki/api.entities.Identity.Identity#ischild)
 - [isEqual](../wiki/api.entities.Identity.Identity#isequal)
 - [isGcMember](../wiki/api.entities.Identity.Identity#isgcmember)
 - [toHuman](../wiki/api.entities.Identity.Identity#tohuman)
+- [unlinkChild](../wiki/api.entities.Identity.Identity#unlinkchild)
 - [generateUuid](../wiki/api.entities.Identity.Identity#generateuuid)
 - [unserialize](../wiki/api.entities.Identity.Identity#unserialize)
 
@@ -54,7 +60,7 @@ Represents an Identity in the Polymesh blockchain
 
 #### Defined in
 
-[api/entities/Identity/index.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Identity/index.ts#L110)
+[api/entities/Identity/index.ts:119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/api/entities/Identity/index.ts#L119)
 
 ___
 
@@ -64,7 +70,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Identity/index.ts#L108)
+[api/entities/Identity/index.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/api/entities/Identity/index.ts#L117)
 
 ___
 
@@ -76,7 +82,7 @@ Identity ID as stored in the blockchain
 
 #### Defined in
 
-[api/entities/Identity/index.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Identity/index.ts#L105)
+[api/entities/Identity/index.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/api/entities/Identity/index.ts#L114)
 
 ___
 
@@ -86,7 +92,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Identity/index.ts#L109)
+[api/entities/Identity/index.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/api/entities/Identity/index.ts#L118)
 
 ___
 
@@ -100,7 +106,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -207,9 +213,25 @@ Retrieve the balance of a particular Asset
 
 ___
 
+### getChildIdentities
+
+▸ **getChildIdentities**(): `Promise`<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)[]\>
+
+Returns the list of all child identities
+
+**`Note`**
+
+ this query can be potentially **SLOW** depending on the number of parent Identities present on the chain
+
+#### Returns
+
+`Promise`<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)[]\>
+
+___
+
 ### getHeldAssets
 
-▸ **getHeldAssets**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`Asset`](../wiki/api.entities.Asset.Asset)\>\>
+▸ **getHeldAssets**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>\>
 
 Retrieve a list of all Assets which were held at one point by this Identity
 
@@ -232,7 +254,36 @@ Retrieve a list of all Assets which were held at one point by this Identity
 
 #### Returns
 
-`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`Asset`](../wiki/api.entities.Asset.Asset)\>\>
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>\>
+
+___
+
+### getHeldNfts
+
+▸ **getHeldNfts**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`HeldNfts`](../wiki/types.HeldNfts)\>\>
+
+Retrieve a list of all NftCollections which were held at one point by this Identity
+
+**`Note`**
+
+ uses the middlewareV2
+
+**`Note`**
+
+ supports pagination
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `opts` | `Object` |
+| `opts.order?` | [`NftHoldersOrderBy`](../wiki/types.NftHoldersOrderBy) |
+| `opts.size?` | `BigNumber` |
+| `opts.start?` | `BigNumber` |
+
+#### Returns
+
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`HeldNfts`](../wiki/types.HeldNfts)\>\>
 
 ___
 
@@ -379,7 +430,7 @@ ___
 
 ### getTrustingAssets
 
-▸ **getTrustingAssets**(): `Promise`<[`Asset`](../wiki/api.entities.Asset.Asset)[]\>
+▸ **getTrustingAssets**(): `Promise`<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)[]\>
 
 Get the list of Assets for which this Identity is a trusted claim issuer
 
@@ -389,7 +440,7 @@ Get the list of Assets for which this Identity is a trusted claim issuer
 
 #### Returns
 
-`Promise`<[`Asset`](../wiki/api.entities.Asset.Asset)[]\>
+`Promise`<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)[]\>
 
 ___
 
@@ -451,6 +502,18 @@ Check whether this Identity is a CDD provider
 
 ___
 
+### isChild
+
+▸ **isChild**(): `Promise`<`boolean`\>
+
+Check whether this Identity is a child Identity
+
+#### Returns
+
+`Promise`<`boolean`\>
+
+___
+
 ### isEqual
 
 ▸ **isEqual**(`entity`): `boolean`
@@ -498,6 +561,36 @@ Return the Identity's DID
 #### Overrides
 
 [Entity](../wiki/api.entities.Entity.Entity).[toHuman](../wiki/api.entities.Entity.Entity#tohuman)
+
+___
+
+### unlinkChild
+
+▸ **unlinkChild**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+
+Unlinks a child identity
+
+**`Throws`**
+
+ if
+ - the `child` is not a child of this identity
+ - the transaction signer is not the primary key of the parent identity
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [unlinkChild.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `args` | [`UnlinkChildParams`](../wiki/api.procedures.types.UnlinkChildParams) |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+
+#### Returns
+
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 

@@ -13,6 +13,7 @@
 ### Properties
 
 - [address](../wiki/types.ExtrinsicDataWithFees#address)
+- [blockDate](../wiki/types.ExtrinsicDataWithFees#blockdate)
 - [blockHash](../wiki/types.ExtrinsicDataWithFees#blockhash)
 - [blockNumber](../wiki/types.ExtrinsicDataWithFees#blocknumber)
 - [extrinsicHash](../wiki/types.ExtrinsicDataWithFees#extrinsichash)
@@ -38,7 +39,21 @@ public key of the signer. Unsigned transactions have no signer, in which case th
 
 #### Defined in
 
-[types/index.ts:349](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L349)
+[types/index.ts:380](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L380)
+
+___
+
+### blockDate
+
+• **blockDate**: `Date`
+
+#### Inherited from
+
+[ExtrinsicData](../wiki/types.ExtrinsicData).[blockDate](../wiki/types.ExtrinsicData#blockdate)
+
+#### Defined in
+
+[types/index.ts:375](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L375)
 
 ___
 
@@ -52,7 +67,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:343](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L343)
+[types/index.ts:373](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L373)
 
 ___
 
@@ -66,7 +81,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:344](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L344)
+[types/index.ts:374](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L374)
 
 ___
 
@@ -80,7 +95,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:358](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L358)
+[types/index.ts:389](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L389)
 
 ___
 
@@ -94,7 +109,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:345](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L345)
+[types/index.ts:376](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L376)
 
 ___
 
@@ -104,7 +119,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:362](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L362)
+[types/index.ts:393](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L393)
 
 ___
 
@@ -120,7 +135,7 @@ nonce of the transaction. Null for unsigned transactions where address is null
 
 #### Defined in
 
-[types/index.ts:353](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L353)
+[types/index.ts:384](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L384)
 
 ___
 
@@ -134,7 +149,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:355](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L355)
+[types/index.ts:386](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L386)
 
 ___
 
@@ -148,7 +163,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:357](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L357)
+[types/index.ts:388](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L388)
 
 ___
 
@@ -162,7 +177,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:356](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L356)
+[types/index.ts:387](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L387)
 
 ___
 
@@ -176,4 +191,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:354](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L354)
+[types/index.ts:385](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L385)

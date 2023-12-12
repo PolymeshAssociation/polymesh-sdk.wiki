@@ -10,6 +10,7 @@
 - [Affiliate](../wiki/types.ClaimType#affiliate)
 - [Blocked](../wiki/types.ClaimType#blocked)
 - [BuyLockup](../wiki/types.ClaimType#buylockup)
+- [Custom](../wiki/types.ClaimType#custom)
 - [CustomerDueDiligence](../wiki/types.ClaimType#customerduediligence)
 - [Exempted](../wiki/types.ClaimType#exempted)
 - [Jurisdiction](../wiki/types.ClaimType#jurisdiction)
@@ -24,7 +25,7 @@
 
 #### Defined in
 
-[types/index.ts:209](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L209)
+[types/index.ts:231](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L231)
 
 ___
 
@@ -34,7 +35,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:210](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L210)
+[types/index.ts:232](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L232)
 
 ___
 
@@ -44,7 +45,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:217](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L217)
+[types/index.ts:239](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L239)
 
 ___
 
@@ -54,7 +55,17 @@ ___
 
 #### Defined in
 
-[types/index.ts:211](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L211)
+[types/index.ts:233](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L233)
+
+___
+
+### Custom
+
+• **Custom** = ``"Custom"``
+
+#### Defined in
+
+[types/index.ts:240](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L240)
 
 ___
 
@@ -64,7 +75,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:213](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L213)
+[types/index.ts:235](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L235)
 
 ___
 
@@ -74,7 +85,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:216](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L216)
+[types/index.ts:238](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L238)
 
 ___
 
@@ -84,7 +95,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:215](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L215)
+[types/index.ts:237](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L237)
 
 ___
 
@@ -94,7 +105,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:214](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L214)
+[types/index.ts:236](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L236)
 
 ___
 
@@ -104,4 +115,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:212](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/types/index.ts#L212)
+[types/index.ts:234](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/types/index.ts#L234)

@@ -7,6 +7,8 @@
 ### Enumeration Members
 
 - [AcceptPortfolioCustody](../wiki/generated.types.PortfolioTx#acceptportfoliocustody)
+- [AllowIdentityToCreatePortfolios](../wiki/generated.types.PortfolioTx#allowidentitytocreateportfolios)
+- [CreateCustodyPortfolio](../wiki/generated.types.PortfolioTx#createcustodyportfolio)
 - [CreatePortfolio](../wiki/generated.types.PortfolioTx#createportfolio)
 - [DeletePortfolio](../wiki/generated.types.PortfolioTx#deleteportfolio)
 - [MovePortfolioFunds](../wiki/generated.types.PortfolioTx#moveportfoliofunds)
@@ -15,6 +17,7 @@
 - [QuitPortfolioCustody](../wiki/generated.types.PortfolioTx#quitportfoliocustody)
 - [RemovePortfolioPreApproval](../wiki/generated.types.PortfolioTx#removeportfoliopreapproval)
 - [RenamePortfolio](../wiki/generated.types.PortfolioTx#renameportfolio)
+- [RevokeCreatePortfoliosPermission](../wiki/generated.types.PortfolioTx#revokecreateportfoliospermission)
 
 ## Enumeration Members
 
@@ -24,7 +27,27 @@
 
 #### Defined in
 
-[generated/types.ts:611](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/generated/types.ts#L611)
+[generated/types.ts:611](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/generated/types.ts#L611)
+
+___
+
+### AllowIdentityToCreatePortfolios
+
+• **AllowIdentityToCreatePortfolios** = ``"portfolio.allowIdentityToCreatePortfolios"``
+
+#### Defined in
+
+[generated/types.ts:615](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/generated/types.ts#L615)
+
+___
+
+### CreateCustodyPortfolio
+
+• **CreateCustodyPortfolio** = ``"portfolio.createCustodyPortfolio"``
+
+#### Defined in
+
+[generated/types.ts:617](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/generated/types.ts#L617)
 
 ___
 
@@ -34,7 +57,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:606](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/generated/types.ts#L606)
+[generated/types.ts:606](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/generated/types.ts#L606)
 
 ___
 
@@ -44,7 +67,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:607](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/generated/types.ts#L607)
+[generated/types.ts:607](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/generated/types.ts#L607)
 
 ___
 
@@ -54,7 +77,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:608](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/generated/types.ts#L608)
+[generated/types.ts:608](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/generated/types.ts#L608)
 
 ___
 
@@ -64,7 +87,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:612](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/generated/types.ts#L612)
+[generated/types.ts:612](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/generated/types.ts#L612)
 
 ___
 
@@ -74,7 +97,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:613](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/generated/types.ts#L613)
+[generated/types.ts:613](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/generated/types.ts#L613)
 
 ___
 
@@ -84,7 +107,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:610](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/generated/types.ts#L610)
+[generated/types.ts:610](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/generated/types.ts#L610)
 
 ___
 
@@ -94,7 +117,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:614](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/generated/types.ts#L614)
+[generated/types.ts:614](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/generated/types.ts#L614)
 
 ___
 
@@ -104,4 +127,14 @@ ___
 
 #### Defined in
 
-[generated/types.ts:609](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/generated/types.ts#L609)
+[generated/types.ts:609](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/generated/types.ts#L609)
+
+___
+
+### RevokeCreatePortfoliosPermission
+
+• **RevokeCreatePortfoliosPermission** = ``"portfolio.revokeCreatePortfoliosPermission"``
+
+#### Defined in
+
+[generated/types.ts:616](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/generated/types.ts#L616)

@@ -25,6 +25,7 @@ Represents a base Portfolio for a specific Identity in the Polymesh blockchain
 
 - [exists](../wiki/api.entities.Portfolio.Portfolio#exists)
 - [getAssetBalances](../wiki/api.entities.Portfolio.Portfolio#getassetbalances)
+- [getCollections](../wiki/api.entities.Portfolio.Portfolio#getcollections)
 - [getCustodian](../wiki/api.entities.Portfolio.Portfolio#getcustodian)
 - [getTransactionHistory](../wiki/api.entities.Portfolio.Portfolio#gettransactionhistory)
 - [isCustodiedBy](../wiki/api.entities.Portfolio.Portfolio#iscustodiedby)
@@ -47,7 +48,7 @@ Identity of the Portfolio's owner
 
 #### Defined in
 
-[api/entities/Portfolio/index.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Portfolio/index.ts#L71)
+[api/entities/Portfolio/index.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/api/entities/Portfolio/index.ts#L79)
 
 ___
 
@@ -61,7 +62,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -85,18 +86,37 @@ ___
 
 ▸ **getAssetBalances**(`args?`): `Promise`<[`PortfolioBalance`](../wiki/api.entities.Portfolio.types.PortfolioBalance)[]\>
 
-Retrieve the balances of all Assets in this Portfolio
+Retrieve the balances of all fungible assets in this Portfolio
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `args?` | `Object` | - |
-| `args.assets` | (`string` \| [`Asset`](../wiki/api.entities.Asset.Asset))[] | array of Assets (or tickers) for which to fetch balances (optional, all balances are retrieved if not passed) |
+| `args.assets` | (`string` \| [`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset))[] | array of FungibleAssets (or tickers) for which to fetch balances (optional, all balances are retrieved if not passed) |
 
 #### Returns
 
 `Promise`<[`PortfolioBalance`](../wiki/api.entities.Portfolio.types.PortfolioBalance)[]\>
+
+___
+
+### getCollections
+
+▸ **getCollections**(`args?`): `Promise`<[`PortfolioCollection`](../wiki/api.entities.Portfolio.types.PortfolioCollection)[]\>
+
+Retrieve the NFTs held in this portfolio
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `args?` | `Object` |
+| `args.collections` | (`string` \| [`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection))[] |
+
+#### Returns
+
+`Promise`<[`PortfolioCollection`](../wiki/api.entities.Portfolio.types.PortfolioCollection)[]\>
 
 ___
 

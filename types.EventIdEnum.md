@@ -2,10 +2,7 @@
 
 [types](../wiki/types).EventIdEnum
 
-**`Enum Name`**
-
- EventIdEnum
- Events are emitted when chain state is changed. This enum represents all known events
+Events are emitted when chain state is changed. This enum represents all known events
 
 ## Table of contents
 
@@ -20,8 +17,10 @@
 - [AgentAdded](../wiki/types.EventIdEnum#agentadded)
 - [AgentRemoved](../wiki/types.EventIdEnum#agentremoved)
 - [AllGood](../wiki/types.EventIdEnum#allgood)
+- [ApiHashUpdated](../wiki/types.EventIdEnum#apihashupdated)
 - [Approval](../wiki/types.EventIdEnum#approval)
 - [Approved](../wiki/types.EventIdEnum#approved)
+- [AssetAffirmationExemption](../wiki/types.EventIdEnum#assetaffirmationexemption)
 - [AssetBalanceUpdated](../wiki/types.EventIdEnum#assetbalanceupdated)
 - [AssetCompliancePaused](../wiki/types.EventIdEnum#assetcompliancepaused)
 - [AssetComplianceReplaced](../wiki/types.EventIdEnum#assetcompliancereplaced)
@@ -176,6 +175,7 @@
 - [InstantiationUnFreezed](../wiki/types.EventIdEnum#instantiationunfreezed)
 - [InstructionAffirmed](../wiki/types.EventIdEnum#instructionaffirmed)
 - [InstructionAuthorized](../wiki/types.EventIdEnum#instructionauthorized)
+- [InstructionAutomaticallyAffirmed](../wiki/types.EventIdEnum#instructionautomaticallyaffirmed)
 - [InstructionCreated](../wiki/types.EventIdEnum#instructioncreated)
 - [InstructionExecuted](../wiki/types.EventIdEnum#instructionexecuted)
 - [InstructionFailed](../wiki/types.EventIdEnum#instructionfailed)
@@ -244,6 +244,8 @@
 - [PortfolioCustodianChanged](../wiki/types.EventIdEnum#portfoliocustodianchanged)
 - [PortfolioDeleted](../wiki/types.EventIdEnum#portfoliodeleted)
 - [PortfolioRenamed](../wiki/types.EventIdEnum#portfoliorenamed)
+- [PreApprovedAsset](../wiki/types.EventIdEnum#preapprovedasset)
+- [PreApprovedPortfolio](../wiki/types.EventIdEnum#preapprovedportfolio)
 - [PrimaryIssuanceAgentTransfered](../wiki/types.EventIdEnum#primaryissuanceagenttransfered)
 - [PrimaryIssuanceAgentTransferred](../wiki/types.EventIdEnum#primaryissuanceagenttransferred)
 - [PrimaryKeyUpdated](../wiki/types.EventIdEnum#primarykeyupdated)
@@ -283,6 +285,8 @@
 - [RelayedTx](../wiki/types.EventIdEnum#relayedtx)
 - [ReleaseCoordinatorUpdated](../wiki/types.EventIdEnum#releasecoordinatorupdated)
 - [Remarked](../wiki/types.EventIdEnum#remarked)
+- [RemoveAssetAffirmationExemption](../wiki/types.EventIdEnum#removeassetaffirmationexemption)
+- [RemovePreApprovedAsset](../wiki/types.EventIdEnum#removepreapprovedasset)
 - [Removed](../wiki/types.EventIdEnum#removed)
 - [RemovedPayingKey](../wiki/types.EventIdEnum#removedpayingkey)
 - [Requested](../wiki/types.EventIdEnum#requested)
@@ -290,8 +294,10 @@
 - [Reserved](../wiki/types.EventIdEnum#reserved)
 - [Restored](../wiki/types.EventIdEnum#restored)
 - [Resumed](../wiki/types.EventIdEnum#resumed)
+- [RevokePreApprovedPortfolio](../wiki/types.EventIdEnum#revokepreapprovedportfolio)
 - [Reward](../wiki/types.EventIdEnum#reward)
 - [RewardPaymentSchedulingInterrupted](../wiki/types.EventIdEnum#rewardpaymentschedulinginterrupted)
+- [ScRuntimeCall](../wiki/types.EventIdEnum#scruntimecall)
 - [ScheduleCreated](../wiki/types.EventIdEnum#schedulecreated)
 - [ScheduleRemoved](../wiki/types.EventIdEnum#scheduleremoved)
 - [ScheduleUpdated](../wiki/types.EventIdEnum#scheduleupdated)
@@ -382,7 +388,7 @@
 
 #### Defined in
 
-[middleware/types.ts:29454](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29454)
+[middleware/types.ts:52727](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52727)
 
 ___
 
@@ -392,7 +398,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29455](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29455)
+[middleware/types.ts:52728](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52728)
 
 ___
 
@@ -402,7 +408,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29456](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29456)
+[middleware/types.ts:52729](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52729)
 
 ___
 
@@ -412,7 +418,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29457](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29457)
+[middleware/types.ts:52730](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52730)
 
 ___
 
@@ -422,7 +428,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29458](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29458)
+[middleware/types.ts:52731](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52731)
 
 ___
 
@@ -432,7 +438,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29459](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29459)
+[middleware/types.ts:52732](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52732)
 
 ___
 
@@ -442,7 +448,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29460](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29460)
+[middleware/types.ts:52733](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52733)
 
 ___
 
@@ -452,7 +458,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29461](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29461)
+[middleware/types.ts:52734](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52734)
 
 ___
 
@@ -462,7 +468,17 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29462](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29462)
+[middleware/types.ts:52735](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52735)
+
+___
+
+### ApiHashUpdated
+
+• **ApiHashUpdated** = ``"ApiHashUpdated"``
+
+#### Defined in
+
+[middleware/types.ts:52736](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52736)
 
 ___
 
@@ -472,7 +488,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29463](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29463)
+[middleware/types.ts:52737](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52737)
 
 ___
 
@@ -482,7 +498,17 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29464](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29464)
+[middleware/types.ts:52738](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52738)
+
+___
+
+### AssetAffirmationExemption
+
+• **AssetAffirmationExemption** = ``"AssetAffirmationExemption"``
+
+#### Defined in
+
+[middleware/types.ts:52739](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52739)
 
 ___
 
@@ -492,7 +518,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29465](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29465)
+[middleware/types.ts:52740](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52740)
 
 ___
 
@@ -502,7 +528,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29466](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29466)
+[middleware/types.ts:52741](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52741)
 
 ___
 
@@ -512,7 +538,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29467](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29467)
+[middleware/types.ts:52742](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52742)
 
 ___
 
@@ -522,7 +548,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29468](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29468)
+[middleware/types.ts:52743](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52743)
 
 ___
 
@@ -532,7 +558,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29469](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29469)
+[middleware/types.ts:52744](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52744)
 
 ___
 
@@ -542,7 +568,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29470](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29470)
+[middleware/types.ts:52745](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52745)
 
 ___
 
@@ -552,7 +578,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29471](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29471)
+[middleware/types.ts:52746](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52746)
 
 ___
 
@@ -562,7 +588,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29472](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29472)
+[middleware/types.ts:52747](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52747)
 
 ___
 
@@ -572,7 +598,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29473](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29473)
+[middleware/types.ts:52748](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52748)
 
 ___
 
@@ -582,7 +608,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29474](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29474)
+[middleware/types.ts:52749](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52749)
 
 ___
 
@@ -592,7 +618,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29475](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29475)
+[middleware/types.ts:52750](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52750)
 
 ___
 
@@ -602,7 +628,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29476](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29476)
+[middleware/types.ts:52751](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52751)
 
 ___
 
@@ -612,7 +638,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29477](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29477)
+[middleware/types.ts:52752](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52752)
 
 ___
 
@@ -622,7 +648,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29478](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29478)
+[middleware/types.ts:52753](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52753)
 
 ___
 
@@ -632,7 +658,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29479](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29479)
+[middleware/types.ts:52754](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52754)
 
 ___
 
@@ -642,7 +668,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29480](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29480)
+[middleware/types.ts:52755](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52755)
 
 ___
 
@@ -652,7 +678,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29481](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29481)
+[middleware/types.ts:52756](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52756)
 
 ___
 
@@ -662,7 +688,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29482](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29482)
+[middleware/types.ts:52757](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52757)
 
 ___
 
@@ -672,7 +698,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29483](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29483)
+[middleware/types.ts:52758](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52758)
 
 ___
 
@@ -682,7 +708,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29484](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29484)
+[middleware/types.ts:52759](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52759)
 
 ___
 
@@ -692,7 +718,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29485](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29485)
+[middleware/types.ts:52760](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52760)
 
 ___
 
@@ -702,7 +728,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29486](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29486)
+[middleware/types.ts:52761](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52761)
 
 ___
 
@@ -712,7 +738,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29487](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29487)
+[middleware/types.ts:52762](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52762)
 
 ___
 
@@ -722,7 +748,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29488](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29488)
+[middleware/types.ts:52763](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52763)
 
 ___
 
@@ -732,7 +758,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29489](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29489)
+[middleware/types.ts:52764](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52764)
 
 ___
 
@@ -742,7 +768,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29490](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29490)
+[middleware/types.ts:52765](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52765)
 
 ___
 
@@ -752,7 +778,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29491](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29491)
+[middleware/types.ts:52766](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52766)
 
 ___
 
@@ -762,7 +788,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29492](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29492)
+[middleware/types.ts:52767](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52767)
 
 ___
 
@@ -772,7 +798,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29493](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29493)
+[middleware/types.ts:52768](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52768)
 
 ___
 
@@ -782,7 +808,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29494](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29494)
+[middleware/types.ts:52769](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52769)
 
 ___
 
@@ -792,7 +818,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29495](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29495)
+[middleware/types.ts:52770](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52770)
 
 ___
 
@@ -802,7 +828,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29496](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29496)
+[middleware/types.ts:52771](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52771)
 
 ___
 
@@ -812,7 +838,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29497](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29497)
+[middleware/types.ts:52772](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52772)
 
 ___
 
@@ -822,7 +848,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29498](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29498)
+[middleware/types.ts:52773](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52773)
 
 ___
 
@@ -832,7 +858,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29499](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29499)
+[middleware/types.ts:52774](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52774)
 
 ___
 
@@ -842,7 +868,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29500](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29500)
+[middleware/types.ts:52775](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52775)
 
 ___
 
@@ -852,7 +878,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29501](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29501)
+[middleware/types.ts:52776](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52776)
 
 ___
 
@@ -862,7 +888,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29502](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29502)
+[middleware/types.ts:52777](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52777)
 
 ___
 
@@ -872,7 +898,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29503](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29503)
+[middleware/types.ts:52778](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52778)
 
 ___
 
@@ -882,7 +908,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29504](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29504)
+[middleware/types.ts:52779](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52779)
 
 ___
 
@@ -892,7 +918,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29505](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29505)
+[middleware/types.ts:52780](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52780)
 
 ___
 
@@ -902,7 +928,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29506](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29506)
+[middleware/types.ts:52781](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52781)
 
 ___
 
@@ -912,7 +938,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29508](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29508)
+[middleware/types.ts:52783](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52783)
 
 ___
 
@@ -922,7 +948,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29509](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29509)
+[middleware/types.ts:52784](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52784)
 
 ___
 
@@ -932,7 +958,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29510](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29510)
+[middleware/types.ts:52785](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52785)
 
 ___
 
@@ -942,7 +968,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29507](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29507)
+[middleware/types.ts:52782](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52782)
 
 ___
 
@@ -952,7 +978,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29511](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29511)
+[middleware/types.ts:52786](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52786)
 
 ___
 
@@ -962,7 +988,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29512](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29512)
+[middleware/types.ts:52787](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52787)
 
 ___
 
@@ -972,7 +998,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29513](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29513)
+[middleware/types.ts:52788](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52788)
 
 ___
 
@@ -982,7 +1008,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29514](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29514)
+[middleware/types.ts:52789](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52789)
 
 ___
 
@@ -992,7 +1018,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29515](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29515)
+[middleware/types.ts:52790](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52790)
 
 ___
 
@@ -1002,7 +1028,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29516](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29516)
+[middleware/types.ts:52791](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52791)
 
 ___
 
@@ -1012,7 +1038,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29517](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29517)
+[middleware/types.ts:52792](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52792)
 
 ___
 
@@ -1022,7 +1048,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29518](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29518)
+[middleware/types.ts:52793](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52793)
 
 ___
 
@@ -1032,7 +1058,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29519](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29519)
+[middleware/types.ts:52794](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52794)
 
 ___
 
@@ -1042,7 +1068,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29520](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29520)
+[middleware/types.ts:52795](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52795)
 
 ___
 
@@ -1052,7 +1078,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29521](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29521)
+[middleware/types.ts:52796](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52796)
 
 ___
 
@@ -1062,7 +1088,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29522](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29522)
+[middleware/types.ts:52797](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52797)
 
 ___
 
@@ -1072,7 +1098,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29523](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29523)
+[middleware/types.ts:52798](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52798)
 
 ___
 
@@ -1082,7 +1108,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29524](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29524)
+[middleware/types.ts:52799](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52799)
 
 ___
 
@@ -1092,7 +1118,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29525](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29525)
+[middleware/types.ts:52800](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52800)
 
 ___
 
@@ -1102,7 +1128,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29526](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29526)
+[middleware/types.ts:52801](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52801)
 
 ___
 
@@ -1112,7 +1138,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29527](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29527)
+[middleware/types.ts:52802](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52802)
 
 ___
 
@@ -1122,7 +1148,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29528](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29528)
+[middleware/types.ts:52803](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52803)
 
 ___
 
@@ -1132,7 +1158,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29529](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29529)
+[middleware/types.ts:52804](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52804)
 
 ___
 
@@ -1142,7 +1168,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29530](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29530)
+[middleware/types.ts:52805](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52805)
 
 ___
 
@@ -1152,7 +1178,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29531](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29531)
+[middleware/types.ts:52806](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52806)
 
 ___
 
@@ -1162,7 +1188,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29532](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29532)
+[middleware/types.ts:52807](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52807)
 
 ___
 
@@ -1172,7 +1198,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29533](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29533)
+[middleware/types.ts:52808](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52808)
 
 ___
 
@@ -1182,7 +1208,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29534](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29534)
+[middleware/types.ts:52809](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52809)
 
 ___
 
@@ -1192,7 +1218,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29535](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29535)
+[middleware/types.ts:52810](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52810)
 
 ___
 
@@ -1202,7 +1228,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29536](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29536)
+[middleware/types.ts:52811](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52811)
 
 ___
 
@@ -1212,7 +1238,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29537](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29537)
+[middleware/types.ts:52812](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52812)
 
 ___
 
@@ -1222,7 +1248,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29538](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29538)
+[middleware/types.ts:52813](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52813)
 
 ___
 
@@ -1232,7 +1258,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29539](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29539)
+[middleware/types.ts:52814](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52814)
 
 ___
 
@@ -1242,7 +1268,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29540](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29540)
+[middleware/types.ts:52815](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52815)
 
 ___
 
@@ -1252,7 +1278,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29541](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29541)
+[middleware/types.ts:52816](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52816)
 
 ___
 
@@ -1262,7 +1288,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29542](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29542)
+[middleware/types.ts:52817](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52817)
 
 ___
 
@@ -1272,7 +1298,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29543](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29543)
+[middleware/types.ts:52818](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52818)
 
 ___
 
@@ -1282,7 +1308,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29544](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29544)
+[middleware/types.ts:52819](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52819)
 
 ___
 
@@ -1292,7 +1318,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29545](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29545)
+[middleware/types.ts:52820](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52820)
 
 ___
 
@@ -1302,7 +1328,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29546](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29546)
+[middleware/types.ts:52821](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52821)
 
 ___
 
@@ -1312,7 +1338,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29547](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29547)
+[middleware/types.ts:52822](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52822)
 
 ___
 
@@ -1322,7 +1348,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29548](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29548)
+[middleware/types.ts:52823](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52823)
 
 ___
 
@@ -1332,7 +1358,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29549](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29549)
+[middleware/types.ts:52824](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52824)
 
 ___
 
@@ -1342,7 +1368,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29550](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29550)
+[middleware/types.ts:52825](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52825)
 
 ___
 
@@ -1352,7 +1378,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29551](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29551)
+[middleware/types.ts:52826](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52826)
 
 ___
 
@@ -1362,7 +1388,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29552](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29552)
+[middleware/types.ts:52827](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52827)
 
 ___
 
@@ -1372,7 +1398,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29553](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29553)
+[middleware/types.ts:52828](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52828)
 
 ___
 
@@ -1382,7 +1408,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29554](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29554)
+[middleware/types.ts:52829](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52829)
 
 ___
 
@@ -1392,7 +1418,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29555](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29555)
+[middleware/types.ts:52830](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52830)
 
 ___
 
@@ -1402,7 +1428,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29556](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29556)
+[middleware/types.ts:52831](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52831)
 
 ___
 
@@ -1412,7 +1438,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29557](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29557)
+[middleware/types.ts:52832](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52832)
 
 ___
 
@@ -1422,7 +1448,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29558](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29558)
+[middleware/types.ts:52833](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52833)
 
 ___
 
@@ -1432,7 +1458,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29559](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29559)
+[middleware/types.ts:52834](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52834)
 
 ___
 
@@ -1442,7 +1468,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29560](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29560)
+[middleware/types.ts:52835](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52835)
 
 ___
 
@@ -1452,7 +1478,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29561](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29561)
+[middleware/types.ts:52836](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52836)
 
 ___
 
@@ -1462,7 +1488,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29562](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29562)
+[middleware/types.ts:52837](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52837)
 
 ___
 
@@ -1472,7 +1498,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29563](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29563)
+[middleware/types.ts:52838](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52838)
 
 ___
 
@@ -1482,7 +1508,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29564](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29564)
+[middleware/types.ts:52839](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52839)
 
 ___
 
@@ -1492,7 +1518,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29565](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29565)
+[middleware/types.ts:52840](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52840)
 
 ___
 
@@ -1502,7 +1528,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29566](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29566)
+[middleware/types.ts:52841](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52841)
 
 ___
 
@@ -1512,7 +1538,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29567](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29567)
+[middleware/types.ts:52842](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52842)
 
 ___
 
@@ -1522,7 +1548,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29568](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29568)
+[middleware/types.ts:52843](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52843)
 
 ___
 
@@ -1532,7 +1558,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29569](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29569)
+[middleware/types.ts:52844](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52844)
 
 ___
 
@@ -1542,7 +1568,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29570](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29570)
+[middleware/types.ts:52845](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52845)
 
 ___
 
@@ -1552,7 +1578,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29571](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29571)
+[middleware/types.ts:52846](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52846)
 
 ___
 
@@ -1562,7 +1588,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29572](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29572)
+[middleware/types.ts:52847](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52847)
 
 ___
 
@@ -1572,7 +1598,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29573](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29573)
+[middleware/types.ts:52848](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52848)
 
 ___
 
@@ -1582,7 +1608,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29574](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29574)
+[middleware/types.ts:52849](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52849)
 
 ___
 
@@ -1592,7 +1618,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29575](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29575)
+[middleware/types.ts:52850](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52850)
 
 ___
 
@@ -1602,7 +1628,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29576](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29576)
+[middleware/types.ts:52851](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52851)
 
 ___
 
@@ -1612,7 +1638,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29577](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29577)
+[middleware/types.ts:52852](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52852)
 
 ___
 
@@ -1622,7 +1648,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29578](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29578)
+[middleware/types.ts:52853](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52853)
 
 ___
 
@@ -1632,7 +1658,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29579](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29579)
+[middleware/types.ts:52854](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52854)
 
 ___
 
@@ -1642,7 +1668,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29580](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29580)
+[middleware/types.ts:52855](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52855)
 
 ___
 
@@ -1652,7 +1678,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29581](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29581)
+[middleware/types.ts:52856](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52856)
 
 ___
 
@@ -1662,7 +1688,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29582](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29582)
+[middleware/types.ts:52857](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52857)
 
 ___
 
@@ -1672,7 +1698,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29583](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29583)
+[middleware/types.ts:52858](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52858)
 
 ___
 
@@ -1682,7 +1708,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29584](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29584)
+[middleware/types.ts:52859](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52859)
 
 ___
 
@@ -1692,7 +1718,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29585](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29585)
+[middleware/types.ts:52860](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52860)
 
 ___
 
@@ -1702,7 +1728,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29586](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29586)
+[middleware/types.ts:52861](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52861)
 
 ___
 
@@ -1712,7 +1738,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29587](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29587)
+[middleware/types.ts:52862](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52862)
 
 ___
 
@@ -1722,7 +1748,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29588](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29588)
+[middleware/types.ts:52863](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52863)
 
 ___
 
@@ -1732,7 +1758,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29589](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29589)
+[middleware/types.ts:52864](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52864)
 
 ___
 
@@ -1742,7 +1768,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29590](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29590)
+[middleware/types.ts:52865](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52865)
 
 ___
 
@@ -1752,7 +1778,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29591](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29591)
+[middleware/types.ts:52866](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52866)
 
 ___
 
@@ -1762,7 +1788,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29592](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29592)
+[middleware/types.ts:52867](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52867)
 
 ___
 
@@ -1772,7 +1798,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29593](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29593)
+[middleware/types.ts:52868](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52868)
 
 ___
 
@@ -1782,7 +1808,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29594](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29594)
+[middleware/types.ts:52869](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52869)
 
 ___
 
@@ -1792,7 +1818,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29595](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29595)
+[middleware/types.ts:52870](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52870)
 
 ___
 
@@ -1802,7 +1828,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29596](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29596)
+[middleware/types.ts:52871](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52871)
 
 ___
 
@@ -1812,7 +1838,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29597](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29597)
+[middleware/types.ts:52872](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52872)
 
 ___
 
@@ -1822,7 +1848,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29598](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29598)
+[middleware/types.ts:52873](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52873)
 
 ___
 
@@ -1832,7 +1858,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29599](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29599)
+[middleware/types.ts:52874](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52874)
 
 ___
 
@@ -1842,7 +1868,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29600](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29600)
+[middleware/types.ts:52875](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52875)
 
 ___
 
@@ -1852,7 +1878,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29601](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29601)
+[middleware/types.ts:52876](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52876)
 
 ___
 
@@ -1862,7 +1888,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29602](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29602)
+[middleware/types.ts:52877](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52877)
 
 ___
 
@@ -1872,7 +1898,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29603](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29603)
+[middleware/types.ts:52878](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52878)
 
 ___
 
@@ -1882,7 +1908,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29604](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29604)
+[middleware/types.ts:52879](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52879)
 
 ___
 
@@ -1892,7 +1918,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29605](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29605)
+[middleware/types.ts:52880](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52880)
 
 ___
 
@@ -1902,7 +1928,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29606](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29606)
+[middleware/types.ts:52881](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52881)
 
 ___
 
@@ -1912,7 +1938,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29607](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29607)
+[middleware/types.ts:52882](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52882)
 
 ___
 
@@ -1922,7 +1948,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29608](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29608)
+[middleware/types.ts:52883](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52883)
 
 ___
 
@@ -1932,7 +1958,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29609](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29609)
+[middleware/types.ts:52884](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52884)
 
 ___
 
@@ -1942,7 +1968,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29610](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29610)
+[middleware/types.ts:52885](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52885)
 
 ___
 
@@ -1952,7 +1978,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29611](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29611)
+[middleware/types.ts:52886](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52886)
 
 ___
 
@@ -1962,7 +1988,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29612](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29612)
+[middleware/types.ts:52887](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52887)
 
 ___
 
@@ -1972,7 +1998,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29613](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29613)
+[middleware/types.ts:52888](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52888)
 
 ___
 
@@ -1982,7 +2008,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29614](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29614)
+[middleware/types.ts:52889](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52889)
 
 ___
 
@@ -1992,7 +2018,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29615](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29615)
+[middleware/types.ts:52890](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52890)
 
 ___
 
@@ -2002,7 +2028,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29616](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29616)
+[middleware/types.ts:52891](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52891)
 
 ___
 
@@ -2012,7 +2038,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29617](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29617)
+[middleware/types.ts:52892](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52892)
 
 ___
 
@@ -2022,7 +2048,17 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29618](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29618)
+[middleware/types.ts:52893](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52893)
+
+___
+
+### InstructionAutomaticallyAffirmed
+
+• **InstructionAutomaticallyAffirmed** = ``"InstructionAutomaticallyAffirmed"``
+
+#### Defined in
+
+[middleware/types.ts:52894](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52894)
 
 ___
 
@@ -2032,7 +2068,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29619](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29619)
+[middleware/types.ts:52895](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52895)
 
 ___
 
@@ -2042,7 +2078,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29620](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29620)
+[middleware/types.ts:52896](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52896)
 
 ___
 
@@ -2052,7 +2088,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29621](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29621)
+[middleware/types.ts:52897](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52897)
 
 ___
 
@@ -2062,7 +2098,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29622](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29622)
+[middleware/types.ts:52898](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52898)
 
 ___
 
@@ -2072,7 +2108,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29623](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29623)
+[middleware/types.ts:52899](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52899)
 
 ___
 
@@ -2082,7 +2118,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29624](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29624)
+[middleware/types.ts:52900](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52900)
 
 ___
 
@@ -2092,7 +2128,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29625](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29625)
+[middleware/types.ts:52901](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52901)
 
 ___
 
@@ -2102,7 +2138,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29626](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29626)
+[middleware/types.ts:52902](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52902)
 
 ___
 
@@ -2112,7 +2148,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29627](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29627)
+[middleware/types.ts:52903](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52903)
 
 ___
 
@@ -2122,7 +2158,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29628](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29628)
+[middleware/types.ts:52904](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52904)
 
 ___
 
@@ -2132,7 +2168,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29629](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29629)
+[middleware/types.ts:52905](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52905)
 
 ___
 
@@ -2142,7 +2178,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29630](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29630)
+[middleware/types.ts:52906](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52906)
 
 ___
 
@@ -2152,7 +2188,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29631](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29631)
+[middleware/types.ts:52907](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52907)
 
 ___
 
@@ -2162,7 +2198,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29632](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29632)
+[middleware/types.ts:52908](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52908)
 
 ___
 
@@ -2172,7 +2208,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29633](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29633)
+[middleware/types.ts:52909](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52909)
 
 ___
 
@@ -2182,7 +2218,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29634](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29634)
+[middleware/types.ts:52910](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52910)
 
 ___
 
@@ -2192,7 +2228,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29635](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29635)
+[middleware/types.ts:52911](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52911)
 
 ___
 
@@ -2202,7 +2238,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29636](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29636)
+[middleware/types.ts:52912](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52912)
 
 ___
 
@@ -2212,7 +2248,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29637](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29637)
+[middleware/types.ts:52913](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52913)
 
 ___
 
@@ -2222,7 +2258,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29638](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29638)
+[middleware/types.ts:52914](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52914)
 
 ___
 
@@ -2232,7 +2268,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29639](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29639)
+[middleware/types.ts:52915](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52915)
 
 ___
 
@@ -2242,7 +2278,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29640](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29640)
+[middleware/types.ts:52916](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52916)
 
 ___
 
@@ -2252,7 +2288,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29641](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29641)
+[middleware/types.ts:52917](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52917)
 
 ___
 
@@ -2262,7 +2298,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29642](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29642)
+[middleware/types.ts:52918](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52918)
 
 ___
 
@@ -2272,7 +2308,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29643](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29643)
+[middleware/types.ts:52919](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52919)
 
 ___
 
@@ -2282,7 +2318,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29644](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29644)
+[middleware/types.ts:52920](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52920)
 
 ___
 
@@ -2292,7 +2328,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29645](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29645)
+[middleware/types.ts:52921](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52921)
 
 ___
 
@@ -2302,7 +2338,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29646](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29646)
+[middleware/types.ts:52922](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52922)
 
 ___
 
@@ -2312,7 +2348,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29647](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29647)
+[middleware/types.ts:52923](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52923)
 
 ___
 
@@ -2322,7 +2358,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29648](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29648)
+[middleware/types.ts:52924](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52924)
 
 ___
 
@@ -2332,7 +2368,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29649](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29649)
+[middleware/types.ts:52925](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52925)
 
 ___
 
@@ -2342,7 +2378,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29650](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29650)
+[middleware/types.ts:52926](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52926)
 
 ___
 
@@ -2352,7 +2388,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29651](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29651)
+[middleware/types.ts:52927](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52927)
 
 ___
 
@@ -2362,7 +2398,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29652](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29652)
+[middleware/types.ts:52928](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52928)
 
 ___
 
@@ -2372,7 +2408,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29653](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29653)
+[middleware/types.ts:52929](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52929)
 
 ___
 
@@ -2382,7 +2418,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29654](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29654)
+[middleware/types.ts:52930](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52930)
 
 ___
 
@@ -2392,7 +2428,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29655](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29655)
+[middleware/types.ts:52931](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52931)
 
 ___
 
@@ -2402,7 +2438,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29656](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29656)
+[middleware/types.ts:52932](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52932)
 
 ___
 
@@ -2412,7 +2448,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29657](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29657)
+[middleware/types.ts:52933](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52933)
 
 ___
 
@@ -2422,7 +2458,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29658](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29658)
+[middleware/types.ts:52934](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52934)
 
 ___
 
@@ -2432,7 +2468,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29661](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29661)
+[middleware/types.ts:52937](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52937)
 
 ___
 
@@ -2442,7 +2478,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29662](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29662)
+[middleware/types.ts:52938](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52938)
 
 ___
 
@@ -2452,7 +2488,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29663](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29663)
+[middleware/types.ts:52939](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52939)
 
 ___
 
@@ -2462,7 +2498,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29664](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29664)
+[middleware/types.ts:52940](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52940)
 
 ___
 
@@ -2472,7 +2508,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29660](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29660)
+[middleware/types.ts:52936](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52936)
 
 ___
 
@@ -2482,7 +2518,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29665](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29665)
+[middleware/types.ts:52941](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52941)
 
 ___
 
@@ -2492,7 +2528,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29659](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29659)
+[middleware/types.ts:52935](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52935)
 
 ___
 
@@ -2502,7 +2538,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29666](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29666)
+[middleware/types.ts:52942](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52942)
 
 ___
 
@@ -2512,7 +2548,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29667](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29667)
+[middleware/types.ts:52943](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52943)
 
 ___
 
@@ -2522,7 +2558,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29668](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29668)
+[middleware/types.ts:52944](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52944)
 
 ___
 
@@ -2532,7 +2568,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29669](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29669)
+[middleware/types.ts:52945](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52945)
 
 ___
 
@@ -2542,7 +2578,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29670](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29670)
+[middleware/types.ts:52946](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52946)
 
 ___
 
@@ -2552,7 +2588,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29671](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29671)
+[middleware/types.ts:52947](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52947)
 
 ___
 
@@ -2562,7 +2598,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29672](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29672)
+[middleware/types.ts:52948](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52948)
 
 ___
 
@@ -2572,7 +2608,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29673](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29673)
+[middleware/types.ts:52949](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52949)
 
 ___
 
@@ -2582,7 +2618,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29674](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29674)
+[middleware/types.ts:52950](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52950)
 
 ___
 
@@ -2592,7 +2628,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29675](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29675)
+[middleware/types.ts:52951](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52951)
 
 ___
 
@@ -2602,7 +2638,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29676](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29676)
+[middleware/types.ts:52952](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52952)
 
 ___
 
@@ -2612,7 +2648,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29677](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29677)
+[middleware/types.ts:52953](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52953)
 
 ___
 
@@ -2622,7 +2658,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29678](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29678)
+[middleware/types.ts:52954](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52954)
 
 ___
 
@@ -2632,7 +2668,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29679](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29679)
+[middleware/types.ts:52955](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52955)
 
 ___
 
@@ -2642,7 +2678,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29680](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29680)
+[middleware/types.ts:52956](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52956)
 
 ___
 
@@ -2652,7 +2688,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29681](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29681)
+[middleware/types.ts:52957](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52957)
 
 ___
 
@@ -2662,7 +2698,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29682](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29682)
+[middleware/types.ts:52958](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52958)
 
 ___
 
@@ -2672,7 +2708,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29683](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29683)
+[middleware/types.ts:52959](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52959)
 
 ___
 
@@ -2682,7 +2718,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29684](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29684)
+[middleware/types.ts:52960](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52960)
 
 ___
 
@@ -2692,7 +2728,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29685](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29685)
+[middleware/types.ts:52961](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52961)
 
 ___
 
@@ -2702,7 +2738,27 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29686](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29686)
+[middleware/types.ts:52962](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52962)
+
+___
+
+### PreApprovedAsset
+
+• **PreApprovedAsset** = ``"PreApprovedAsset"``
+
+#### Defined in
+
+[middleware/types.ts:52963](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52963)
+
+___
+
+### PreApprovedPortfolio
+
+• **PreApprovedPortfolio** = ``"PreApprovedPortfolio"``
+
+#### Defined in
+
+[middleware/types.ts:52964](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52964)
 
 ___
 
@@ -2712,7 +2768,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29687](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29687)
+[middleware/types.ts:52965](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52965)
 
 ___
 
@@ -2722,7 +2778,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29688](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29688)
+[middleware/types.ts:52966](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52966)
 
 ___
 
@@ -2732,7 +2788,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29689](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29689)
+[middleware/types.ts:52967](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52967)
 
 ___
 
@@ -2742,7 +2798,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29690](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29690)
+[middleware/types.ts:52968](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52968)
 
 ___
 
@@ -2752,7 +2808,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29691](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29691)
+[middleware/types.ts:52969](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52969)
 
 ___
 
@@ -2762,7 +2818,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29692](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29692)
+[middleware/types.ts:52970](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52970)
 
 ___
 
@@ -2772,7 +2828,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29693](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29693)
+[middleware/types.ts:52971](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52971)
 
 ___
 
@@ -2782,7 +2838,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29694](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29694)
+[middleware/types.ts:52972](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52972)
 
 ___
 
@@ -2792,7 +2848,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29695](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29695)
+[middleware/types.ts:52973](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52973)
 
 ___
 
@@ -2802,7 +2858,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29696](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29696)
+[middleware/types.ts:52974](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52974)
 
 ___
 
@@ -2812,7 +2868,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29697](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29697)
+[middleware/types.ts:52975](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52975)
 
 ___
 
@@ -2822,7 +2878,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29698](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29698)
+[middleware/types.ts:52976](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52976)
 
 ___
 
@@ -2832,7 +2888,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29699](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29699)
+[middleware/types.ts:52977](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52977)
 
 ___
 
@@ -2842,7 +2898,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29700](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29700)
+[middleware/types.ts:52978](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52978)
 
 ___
 
@@ -2852,7 +2908,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29701](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29701)
+[middleware/types.ts:52979](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52979)
 
 ___
 
@@ -2862,7 +2918,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29702](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29702)
+[middleware/types.ts:52980](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52980)
 
 ___
 
@@ -2872,7 +2928,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29703](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29703)
+[middleware/types.ts:52981](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52981)
 
 ___
 
@@ -2882,7 +2938,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29704](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29704)
+[middleware/types.ts:52982](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52982)
 
 ___
 
@@ -2892,7 +2948,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29705](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29705)
+[middleware/types.ts:52983](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52983)
 
 ___
 
@@ -2902,7 +2958,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29707](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29707)
+[middleware/types.ts:52985](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52985)
 
 ___
 
@@ -2912,7 +2968,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29708](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29708)
+[middleware/types.ts:52986](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52986)
 
 ___
 
@@ -2922,7 +2978,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29709](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29709)
+[middleware/types.ts:52987](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52987)
 
 ___
 
@@ -2932,7 +2988,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29706](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29706)
+[middleware/types.ts:52984](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52984)
 
 ___
 
@@ -2942,7 +2998,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29710](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29710)
+[middleware/types.ts:52988](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52988)
 
 ___
 
@@ -2952,7 +3008,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29711](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29711)
+[middleware/types.ts:52989](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52989)
 
 ___
 
@@ -2962,7 +3018,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29712](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29712)
+[middleware/types.ts:52990](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52990)
 
 ___
 
@@ -2972,7 +3028,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29713](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29713)
+[middleware/types.ts:52991](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52991)
 
 ___
 
@@ -2982,7 +3038,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29714](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29714)
+[middleware/types.ts:52992](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52992)
 
 ___
 
@@ -2992,7 +3048,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29715](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29715)
+[middleware/types.ts:52993](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52993)
 
 ___
 
@@ -3002,7 +3058,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29716](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29716)
+[middleware/types.ts:52994](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52994)
 
 ___
 
@@ -3012,7 +3068,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29717](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29717)
+[middleware/types.ts:52995](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52995)
 
 ___
 
@@ -3022,7 +3078,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29718](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29718)
+[middleware/types.ts:52996](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52996)
 
 ___
 
@@ -3032,7 +3088,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29719](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29719)
+[middleware/types.ts:52997](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52997)
 
 ___
 
@@ -3042,7 +3098,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29720](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29720)
+[middleware/types.ts:52998](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52998)
 
 ___
 
@@ -3052,7 +3108,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29721](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29721)
+[middleware/types.ts:52999](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L52999)
 
 ___
 
@@ -3062,7 +3118,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29722](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29722)
+[middleware/types.ts:53000](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53000)
 
 ___
 
@@ -3072,7 +3128,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29723](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29723)
+[middleware/types.ts:53001](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53001)
 
 ___
 
@@ -3082,7 +3138,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29724](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29724)
+[middleware/types.ts:53002](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53002)
 
 ___
 
@@ -3092,7 +3148,27 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29725](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29725)
+[middleware/types.ts:53003](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53003)
+
+___
+
+### RemoveAssetAffirmationExemption
+
+• **RemoveAssetAffirmationExemption** = ``"RemoveAssetAffirmationExemption"``
+
+#### Defined in
+
+[middleware/types.ts:53004](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53004)
+
+___
+
+### RemovePreApprovedAsset
+
+• **RemovePreApprovedAsset** = ``"RemovePreApprovedAsset"``
+
+#### Defined in
+
+[middleware/types.ts:53005](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53005)
 
 ___
 
@@ -3102,7 +3178,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29726](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29726)
+[middleware/types.ts:53006](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53006)
 
 ___
 
@@ -3112,7 +3188,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29727](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29727)
+[middleware/types.ts:53007](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53007)
 
 ___
 
@@ -3122,7 +3198,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29728](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29728)
+[middleware/types.ts:53008](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53008)
 
 ___
 
@@ -3132,7 +3208,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29729](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29729)
+[middleware/types.ts:53009](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53009)
 
 ___
 
@@ -3142,7 +3218,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29730](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29730)
+[middleware/types.ts:53010](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53010)
 
 ___
 
@@ -3152,7 +3228,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29731](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29731)
+[middleware/types.ts:53011](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53011)
 
 ___
 
@@ -3162,7 +3238,17 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29732](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29732)
+[middleware/types.ts:53012](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53012)
+
+___
+
+### RevokePreApprovedPortfolio
+
+• **RevokePreApprovedPortfolio** = ``"RevokePreApprovedPortfolio"``
+
+#### Defined in
+
+[middleware/types.ts:53013](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53013)
 
 ___
 
@@ -3172,7 +3258,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29733](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29733)
+[middleware/types.ts:53014](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53014)
 
 ___
 
@@ -3182,7 +3268,17 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29734](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29734)
+[middleware/types.ts:53015](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53015)
+
+___
+
+### ScRuntimeCall
+
+• **ScRuntimeCall** = ``"SCRuntimeCall"``
+
+#### Defined in
+
+[middleware/types.ts:53016](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53016)
 
 ___
 
@@ -3192,7 +3288,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29735](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29735)
+[middleware/types.ts:53017](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53017)
 
 ___
 
@@ -3202,7 +3298,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29736](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29736)
+[middleware/types.ts:53018](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53018)
 
 ___
 
@@ -3212,7 +3308,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29737](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29737)
+[middleware/types.ts:53019](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53019)
 
 ___
 
@@ -3222,7 +3318,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29738](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29738)
+[middleware/types.ts:53020](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53020)
 
 ___
 
@@ -3232,7 +3328,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29739](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29739)
+[middleware/types.ts:53021](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53021)
 
 ___
 
@@ -3242,7 +3338,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29740](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29740)
+[middleware/types.ts:53022](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53022)
 
 ___
 
@@ -3252,7 +3348,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29741](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29741)
+[middleware/types.ts:53023](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53023)
 
 ___
 
@@ -3262,7 +3358,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29742](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29742)
+[middleware/types.ts:53024](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53024)
 
 ___
 
@@ -3272,7 +3368,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29743](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29743)
+[middleware/types.ts:53025](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53025)
 
 ___
 
@@ -3282,7 +3378,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29744](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29744)
+[middleware/types.ts:53026](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53026)
 
 ___
 
@@ -3292,7 +3388,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29745](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29745)
+[middleware/types.ts:53027](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53027)
 
 ___
 
@@ -3302,7 +3398,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29746](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29746)
+[middleware/types.ts:53028](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53028)
 
 ___
 
@@ -3312,7 +3408,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29747](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29747)
+[middleware/types.ts:53029](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53029)
 
 ___
 
@@ -3322,7 +3418,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29748](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29748)
+[middleware/types.ts:53030](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53030)
 
 ___
 
@@ -3332,7 +3428,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29749](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29749)
+[middleware/types.ts:53031](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53031)
 
 ___
 
@@ -3342,7 +3438,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29750](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29750)
+[middleware/types.ts:53032](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53032)
 
 ___
 
@@ -3352,7 +3448,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29751](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29751)
+[middleware/types.ts:53033](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53033)
 
 ___
 
@@ -3362,7 +3458,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29752](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29752)
+[middleware/types.ts:53034](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53034)
 
 ___
 
@@ -3372,7 +3468,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29753](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29753)
+[middleware/types.ts:53035](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53035)
 
 ___
 
@@ -3382,7 +3478,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29754](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29754)
+[middleware/types.ts:53036](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53036)
 
 ___
 
@@ -3392,7 +3488,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29755](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29755)
+[middleware/types.ts:53037](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53037)
 
 ___
 
@@ -3402,7 +3498,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29756](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29756)
+[middleware/types.ts:53038](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53038)
 
 ___
 
@@ -3412,7 +3508,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29757](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29757)
+[middleware/types.ts:53039](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53039)
 
 ___
 
@@ -3422,7 +3518,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29758](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29758)
+[middleware/types.ts:53040](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53040)
 
 ___
 
@@ -3432,7 +3528,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29759](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29759)
+[middleware/types.ts:53041](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53041)
 
 ___
 
@@ -3442,7 +3538,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29760](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29760)
+[middleware/types.ts:53042](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53042)
 
 ___
 
@@ -3452,7 +3548,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29761](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29761)
+[middleware/types.ts:53043](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53043)
 
 ___
 
@@ -3462,7 +3558,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29762](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29762)
+[middleware/types.ts:53044](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53044)
 
 ___
 
@@ -3472,7 +3568,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29763](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29763)
+[middleware/types.ts:53045](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53045)
 
 ___
 
@@ -3482,7 +3578,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29764](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29764)
+[middleware/types.ts:53046](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53046)
 
 ___
 
@@ -3492,7 +3588,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29765](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29765)
+[middleware/types.ts:53047](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53047)
 
 ___
 
@@ -3502,7 +3598,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29766](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29766)
+[middleware/types.ts:53048](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53048)
 
 ___
 
@@ -3512,7 +3608,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29767](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29767)
+[middleware/types.ts:53049](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53049)
 
 ___
 
@@ -3522,7 +3618,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29768](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29768)
+[middleware/types.ts:53050](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53050)
 
 ___
 
@@ -3532,7 +3628,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29769](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29769)
+[middleware/types.ts:53051](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53051)
 
 ___
 
@@ -3542,7 +3638,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29770](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29770)
+[middleware/types.ts:53052](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53052)
 
 ___
 
@@ -3552,7 +3648,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29771](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29771)
+[middleware/types.ts:53053](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53053)
 
 ___
 
@@ -3562,7 +3658,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29772](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29772)
+[middleware/types.ts:53054](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53054)
 
 ___
 
@@ -3572,7 +3668,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29773](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29773)
+[middleware/types.ts:53055](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53055)
 
 ___
 
@@ -3582,7 +3678,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29774](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29774)
+[middleware/types.ts:53056](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53056)
 
 ___
 
@@ -3592,7 +3688,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29775](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29775)
+[middleware/types.ts:53057](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53057)
 
 ___
 
@@ -3602,7 +3698,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29776](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29776)
+[middleware/types.ts:53058](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53058)
 
 ___
 
@@ -3612,7 +3708,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29777](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29777)
+[middleware/types.ts:53059](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53059)
 
 ___
 
@@ -3622,7 +3718,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29778](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29778)
+[middleware/types.ts:53060](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53060)
 
 ___
 
@@ -3632,7 +3728,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29779](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29779)
+[middleware/types.ts:53061](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53061)
 
 ___
 
@@ -3642,7 +3738,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29780](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29780)
+[middleware/types.ts:53062](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53062)
 
 ___
 
@@ -3652,7 +3748,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29781](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29781)
+[middleware/types.ts:53063](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53063)
 
 ___
 
@@ -3662,7 +3758,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29782](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29782)
+[middleware/types.ts:53064](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53064)
 
 ___
 
@@ -3672,7 +3768,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29783](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29783)
+[middleware/types.ts:53065](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53065)
 
 ___
 
@@ -3682,7 +3778,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29784](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29784)
+[middleware/types.ts:53066](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53066)
 
 ___
 
@@ -3692,7 +3788,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29785](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29785)
+[middleware/types.ts:53067](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53067)
 
 ___
 
@@ -3702,7 +3798,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29786](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29786)
+[middleware/types.ts:53068](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53068)
 
 ___
 
@@ -3712,7 +3808,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29787](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29787)
+[middleware/types.ts:53069](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53069)
 
 ___
 
@@ -3722,7 +3818,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29788](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29788)
+[middleware/types.ts:53070](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53070)
 
 ___
 
@@ -3732,7 +3828,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29789](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29789)
+[middleware/types.ts:53071](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53071)
 
 ___
 
@@ -3742,7 +3838,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29790](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29790)
+[middleware/types.ts:53072](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53072)
 
 ___
 
@@ -3752,7 +3848,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29791](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29791)
+[middleware/types.ts:53073](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53073)
 
 ___
 
@@ -3762,7 +3858,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29792](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29792)
+[middleware/types.ts:53074](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53074)
 
 ___
 
@@ -3772,7 +3868,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29793](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29793)
+[middleware/types.ts:53075](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53075)
 
 ___
 
@@ -3782,7 +3878,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29794](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29794)
+[middleware/types.ts:53076](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53076)
 
 ___
 
@@ -3792,7 +3888,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29795](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29795)
+[middleware/types.ts:53077](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53077)
 
 ___
 
@@ -3802,7 +3898,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29796](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29796)
+[middleware/types.ts:53078](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53078)
 
 ___
 
@@ -3812,7 +3908,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29797](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29797)
+[middleware/types.ts:53079](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53079)
 
 ___
 
@@ -3822,7 +3918,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29798](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29798)
+[middleware/types.ts:53080](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53080)
 
 ___
 
@@ -3832,7 +3928,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29799](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29799)
+[middleware/types.ts:53081](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53081)
 
 ___
 
@@ -3842,7 +3938,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29800](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29800)
+[middleware/types.ts:53082](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53082)
 
 ___
 
@@ -3852,7 +3948,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29801](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29801)
+[middleware/types.ts:53083](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53083)
 
 ___
 
@@ -3862,7 +3958,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29802](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29802)
+[middleware/types.ts:53084](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53084)
 
 ___
 
@@ -3872,7 +3968,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29803](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29803)
+[middleware/types.ts:53085](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53085)
 
 ___
 
@@ -3882,7 +3978,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29804](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29804)
+[middleware/types.ts:53086](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53086)
 
 ___
 
@@ -3892,7 +3988,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29805](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29805)
+[middleware/types.ts:53087](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53087)
 
 ___
 
@@ -3902,7 +3998,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29806](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29806)
+[middleware/types.ts:53088](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53088)
 
 ___
 
@@ -3912,7 +4008,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29807](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29807)
+[middleware/types.ts:53089](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53089)
 
 ___
 
@@ -3922,7 +4018,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29808](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29808)
+[middleware/types.ts:53090](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53090)
 
 ___
 
@@ -3932,7 +4028,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29809](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29809)
+[middleware/types.ts:53091](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53091)
 
 ___
 
@@ -3942,7 +4038,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29810](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29810)
+[middleware/types.ts:53092](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53092)
 
 ___
 
@@ -3952,7 +4048,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29811](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29811)
+[middleware/types.ts:53093](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53093)
 
 ___
 
@@ -3962,7 +4058,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29812](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29812)
+[middleware/types.ts:53094](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53094)
 
 ___
 
@@ -3972,7 +4068,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29813](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29813)
+[middleware/types.ts:53095](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53095)
 
 ___
 
@@ -3982,7 +4078,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29814](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29814)
+[middleware/types.ts:53096](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53096)
 
 ___
 
@@ -3992,4 +4088,4 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:29815](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/middleware/types.ts#L29815)
+[middleware/types.ts:53097](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/middleware/types.ts#L53097)

@@ -6,47 +6,14 @@
 
 ### Properties
 
-- [nextCheckpointDate](../wiki/api.entities.CheckpointSchedule.Params#nextcheckpointdate)
-- [period](../wiki/api.entities.CheckpointSchedule.Params#period)
-- [remaining](../wiki/api.entities.CheckpointSchedule.Params#remaining)
-- [start](../wiki/api.entities.CheckpointSchedule.Params#start)
+- [pendingPoints](../wiki/api.entities.CheckpointSchedule.Params#pendingpoints)
 
 ## Properties
 
-### nextCheckpointDate
+### pendingPoints
 
-• **nextCheckpointDate**: `Date`
-
-#### Defined in
-
-[api/entities/CheckpointSchedule/index.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/CheckpointSchedule/index.ts#L38)
-
-___
-
-### period
-
-• **period**: [`CalendarPeriod`](../wiki/types.CalendarPeriod)
+• **pendingPoints**: `Date`[]
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/CheckpointSchedule/index.ts#L35)
-
-___
-
-### remaining
-
-• **remaining**: `BigNumber`
-
-#### Defined in
-
-[api/entities/CheckpointSchedule/index.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/CheckpointSchedule/index.ts#L37)
-
-___
-
-### start
-
-• **start**: `Date`
-
-#### Defined in
-
-[api/entities/CheckpointSchedule/index.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2d3ac2ae/src/api/entities/CheckpointSchedule/index.ts#L36)
+[api/entities/CheckpointSchedule/index.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/api/entities/CheckpointSchedule/index.ts#L21)

@@ -9,8 +9,10 @@ Handles all Identity related functionality
 ### Methods
 
 - [attestPrimaryKeyRotation](../wiki/api.client.Identities.Identities#attestprimarykeyrotation)
+- [createChild](../wiki/api.client.Identities.Identities#createchild)
 - [createPortfolio](../wiki/api.client.Identities.Identities#createportfolio)
 - [createPortfolios](../wiki/api.client.Identities.Identities#createportfolios)
+- [getChildIdentity](../wiki/api.client.Identities.Identities#getchildidentity)
 - [getIdentity](../wiki/api.client.Identities.Identities#getidentity)
 - [isIdentityValid](../wiki/api.client.Identities.Identities#isidentityvalid)
 - [registerIdentity](../wiki/api.client.Identities.Identities#registeridentity)
@@ -54,6 +56,42 @@ Get CDD Provider's attestation to change primary key
 #### Returns
 
 `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+
+___
+
+### createChild
+
+▸ **createChild**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity), [`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)\>\>
+
+Creates a child identity and makes the `secondaryKey` as the primary key of the child identity
+
+**`Note`**
+
+ the given `secondaryKey` is removed as secondary key from the signing Identity
+
+**`Throws`**
+
+ if
+ - the transaction signer is not the primary account of which the `secondaryKey` is a secondary key
+ - the `secondaryKey` can't be unlinked (can happen when it's part of a multisig with some balance)
+ - the signing account is not a primary key
+ - the signing Identity is already a child of some other identity
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [createChild.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `args` | [`CreateChildIdentityParams`](../wiki/api.procedures.types.CreateChildIdentityParams) |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+
+#### Returns
+
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity), [`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)\>\>
 
 ___
 
@@ -104,6 +142,29 @@ Creates a set of new Portfolios under the ownership of the signing Identity
 #### Returns
 
 `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio)[], [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio)[]\>\>
+
+___
+
+### getChildIdentity
+
+▸ **getChildIdentity**(`args`): `Promise`<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)\>
+
+Create a ChildIdentity instance from a DID
+
+**`Throws`**
+
+ if there is no ChildIdentity with the passed DID
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `args` | `Object` |
+| `args.did` | `string` |
+
+#### Returns
+
+`Promise`<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)\>
 
 ___
 
