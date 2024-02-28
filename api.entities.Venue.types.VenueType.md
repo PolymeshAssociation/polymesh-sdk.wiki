@@ -21,7 +21,7 @@ Primary issuance
 
 #### Defined in
 
-[api/entities/Venue/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/api/entities/Venue/types.ts#L15)
+[api/entities/Venue/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/api/entities/Venue/types.ts#L15)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[api/entities/Venue/types.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/api/entities/Venue/types.ts#L20)
+[api/entities/Venue/types.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/api/entities/Venue/types.ts#L20)
 
 ___
 
@@ -43,7 +43,7 @@ Default type
 
 #### Defined in
 
-[api/entities/Venue/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/api/entities/Venue/types.ts#L11)
+[api/entities/Venue/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/api/entities/Venue/types.ts#L11)
 
 ___
 
@@ -55,4 +55,4 @@ Offering/Fundraise
 
 #### Defined in
 
-[api/entities/Venue/types.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/api/entities/Venue/types.ts#L19)
+[api/entities/Venue/types.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/api/entities/Venue/types.ts#L19)

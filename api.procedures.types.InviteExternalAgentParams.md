@@ -28,7 +28,7 @@ date at which the authorization request for invitation expires (optional)
 
 #### Defined in
 
-[api/procedures/types.ts:910](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/api/procedures/types.ts#L910)
+[api/procedures/types.ts:910](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/api/procedures/types.ts#L910)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:895](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/api/procedures/types.ts#L895)
+[api/procedures/types.ts:895](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/api/procedures/types.ts#L895)
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:894](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/api/procedures/types.ts#L894)
+[api/procedures/types.ts:894](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/api/procedures/types.ts#L894)

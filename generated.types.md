@@ -67,7 +67,7 @@
 
 #### Defined in
 
-[generated/types.ts:834](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/generated/types.ts#L834)
+[generated/types.ts:835](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/generated/types.ts#L835)
 
 ## Variables
 
@@ -126,4 +126,4 @@
 
 #### Defined in
 
-[generated/types.ts:881](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/generated/types.ts#L881)
+[generated/types.ts:882](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/generated/types.ts#L882)

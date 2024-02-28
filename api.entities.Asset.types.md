@@ -54,7 +54,7 @@ be narrowed via `instanceof` operator, or by using a more specific getter
 
 #### Defined in
 
-[api/entities/Asset/types.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/api/entities/Asset/types.ts#L26)
+[api/entities/Asset/types.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/api/entities/Asset/types.ts#L26)
 
 ___
 
@@ -70,7 +70,7 @@ A metadata entry for which each NFT in the collection must have an entry for
 
 #### Defined in
 
-[api/entities/Asset/types.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/api/entities/Asset/types.ts#L127)
+[api/entities/Asset/types.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/api/entities/Asset/types.ts#L127)
 
 ___
 
@@ -82,4 +82,4 @@ The data needed to uniquely identify a metadata specification
 
 #### Defined in
 
-[api/entities/Asset/types.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b92c3c6b/src/api/entities/Asset/types.ts#L100)
+[api/entities/Asset/types.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/api/entities/Asset/types.ts#L100)
