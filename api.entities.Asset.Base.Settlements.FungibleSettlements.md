@@ -6,7 +6,7 @@ Handles all Asset Settlements related functionality
 
 ## Hierarchy
 
-- `BaseSettlements`<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>
+- `BaseSettlements`\<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>
 
   ↳ **`FungibleSettlements`**
 
@@ -15,23 +15,18 @@ Handles all Asset Settlements related functionality
 ### Methods
 
 - [canTransfer](../wiki/api.entities.Asset.Base.Settlements.FungibleSettlements#cantransfer)
+- [preApprove](../wiki/api.entities.Asset.Base.Settlements.FungibleSettlements#preapprove)
+- [removePreApproval](../wiki/api.entities.Asset.Base.Settlements.FungibleSettlements#removepreapproval)
 
 ## Methods
 
 ### canTransfer
 
-▸ **canTransfer**(`args`): `Promise`<[`TransferBreakdown`](../wiki/api.entities.Asset.types.TransferBreakdown)\>
+▸ **canTransfer**(`args`): `Promise`\<[`TransferBreakdown`](../wiki/api.entities.Asset.types.TransferBreakdown)\>
 
 Check whether it is possible to create a settlement instruction to transfer a certain amount of this asset between two Portfolios. Returns a breakdown of
   the transaction containing general errors (such as insufficient balance or invalid receiver), any broken transfer restrictions, and any compliance
   failures
-
-**`Note`**
-
- this takes locked tokens into account. For example, if portfolio A has 1000 tokens and this function is called to check if 700 of them can be
-  transferred to portfolio B (assuming everything else checks out) the result will be success. If an instruction is created and authorized to transfer those 700 tokens,
-  they would become locked. From that point, further calls to this function would return failed results because of the funds being locked, even though they haven't been
-  transferred yet
 
 #### Parameters
 
@@ -44,4 +39,77 @@ Check whether it is possible to create a settlement instruction to transfer a ce
 
 #### Returns
 
-`Promise`<[`TransferBreakdown`](../wiki/api.entities.Asset.types.TransferBreakdown)\>
+`Promise`\<[`TransferBreakdown`](../wiki/api.entities.Asset.types.TransferBreakdown)\>
+
+**`Note`**
+
+this takes locked tokens into account. For example, if portfolio A has 1000 tokens and this function is called to check if 700 of them can be
+  transferred to portfolio B (assuming everything else checks out) the result will be success. If an instruction is created and authorized to transfer those 700 tokens,
+  they would become locked. From that point, further calls to this function would return failed results because of the funds being locked, even though they haven't been
+  transferred yet
+
+#### Defined in
+
+[api/entities/Asset/Base/Settlements/index.ts:202](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Base/Settlements/index.ts#L202)
+
+___
+
+### preApprove
+
+▸ **preApprove**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+Pre-approves receiving this asset for the signing identity. Receiving this asset in a settlement will not require manual affirmation
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+
+#### Returns
+
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Note`**
+
+this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [preApprove.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Inherited from
+
+BaseSettlements.preApprove
+
+#### Defined in
+
+[api/entities/Asset/Base/Settlements/index.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Base/Settlements/index.ts#L37)
+
+___
+
+### removePreApproval
+
+▸ **removePreApproval**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+Removes pre-approval for this asset
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+
+#### Returns
+
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Note`**
+
+this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [removePreApproval.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Inherited from
+
+BaseSettlements.removePreApproval
+
+#### Defined in
+
+[api/entities/Asset/Base/Settlements/index.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Base/Settlements/index.ts#L47)

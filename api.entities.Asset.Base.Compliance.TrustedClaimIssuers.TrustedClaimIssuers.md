@@ -6,7 +6,7 @@ Handles all Asset Default Trusted Claim Issuers related functionality
 
 ## Hierarchy
 
-- `Namespace`<[`BaseAsset`](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset)\>
+- `Namespace`\<[`BaseAsset`](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset)\>
 
   ↳ **`TrustedClaimIssuers`**
 
@@ -23,14 +23,9 @@ Handles all Asset Default Trusted Claim Issuers related functionality
 
 ### add
 
-▸ **add**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+▸ **add**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Add the supplied Identities to the Asset's list of trusted claim issuers
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [add.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -41,48 +36,60 @@ Add the supplied Identities to the Asset's list of trusted claim issuers
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [add.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L95)
 
 ___
 
 ### get
 
-▸ **get**(): `Promise`<[`TrustedClaimIssuer`](../wiki/types.TrustedClaimIssuer)<``true``\>[]\>
+▸ **get**(): `Promise`\<[`TrustedClaimIssuer`](../wiki/types.TrustedClaimIssuer)\<``true``\>[]\>
 
 Retrieve the current Default Trusted Claim Issuers of the Asset
 
-**`Note`**
-
- can be subscribed to
-
 #### Returns
 
-`Promise`<[`TrustedClaimIssuer`](../wiki/types.TrustedClaimIssuer)<``true``\>[]\>
+`Promise`\<[`TrustedClaimIssuer`](../wiki/types.TrustedClaimIssuer)\<``true``\>[]\>
 
-▸ **get**(`callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
+**`Note`**
+
+can be subscribed to
+
+#### Defined in
+
+[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L114)
+
+▸ **get**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `callback` | [`SubCallback`](../wiki/types#subcallback)<[`TrustedClaimIssuer`](../wiki/types.TrustedClaimIssuer)<``true``\>[]\> |
+| `callback` | [`SubCallback`](../wiki/types#subcallback)\<[`TrustedClaimIssuer`](../wiki/types.TrustedClaimIssuer)\<``true``\>[]\> |
 
 #### Returns
 
-`Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
+`Promise`\<[`UnsubCallback`](../wiki/types#unsubcallback)\>
+
+#### Defined in
+
+[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:115](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L115)
 
 ___
 
 ### remove
 
-▸ **remove**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+▸ **remove**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Remove the supplied Identities from the Asset's list of trusted claim issuers   *
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [remove.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -93,22 +100,26 @@ Remove the supplied Identities from the Asset's list of trusted claim issuers   
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [remove.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L105)
 
 ___
 
 ### set
 
-▸ **set**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+▸ **set**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Assign a new default list of trusted claim issuers to the Asset by replacing the existing ones with the list passed as a parameter
 
 This requires two transactions
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [set.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -119,4 +130,13 @@ This requires two transactions
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [set.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L85)

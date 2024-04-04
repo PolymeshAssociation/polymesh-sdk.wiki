@@ -13,13 +13,13 @@
 
 ### defaultTrustedClaimIssuers
 
-• **defaultTrustedClaimIssuers**: [`TrustedClaimIssuer`](../wiki/types.TrustedClaimIssuer)<``false``\>[]
+• **defaultTrustedClaimIssuers**: [`TrustedClaimIssuer`](../wiki/types.TrustedClaimIssuer)\<``false``\>[]
 
 used for conditions where no trusted claim issuers were specified
 
 #### Defined in
 
-[types/index.ts:502](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/types/index.ts#L502)
+[types/index.ts:508](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/types/index.ts#L508)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:498](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/types/index.ts#L498)
+[types/index.ts:504](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/types/index.ts#L504)

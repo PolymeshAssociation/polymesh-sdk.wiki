@@ -29,21 +29,11 @@ Handles functionality related to Account Management
 
 ### acceptPrimaryKey
 
-▸ **acceptPrimaryKey**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+▸ **acceptPrimaryKey**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Accepts the authorization to become the new primary key of the issuing identity.
 
 If a CDD service provider approved this change (or this is not required), primary key of the Identity is updated.
-
-**`Note`**
-
- The caller (new primary key) must be either a secondary key of the issuing identity, or
-unlinked to any identity.
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [acceptPrimaryKey.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -54,26 +44,29 @@ unlinked to any identity.
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Note`**
+
+The caller (new primary key) must be either a secondary key of the issuing identity, or
+unlinked to any identity.
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [acceptPrimaryKey.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/AccountManagement.ts:356](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/AccountManagement.ts#L356)
 
 ___
 
 ### createMultiSigAccount
 
-▸ **createMultiSigAccount**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig), [`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig)\>\>
+▸ **createMultiSigAccount**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig), [`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig)\>\>
 
 Create a MultiSig Account
-
-**`Note`**
-
- this will create an [Authorization Request](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest) for each signing Account which will have to be accepted before they can approve transactions. None of the signing Accounts can be associated with an Identity when accepting the Authorization
-  An [Account](../wiki/api.entities.Account.Account) or [Identity](../wiki/api.entities.Identity.Identity) can fetch its pending Authorization Requests by calling [authorizations.getReceived](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getreceived).
-  Also, an Account or Identity can directly fetch the details of an Authorization Request by calling [authorizations.getOne](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getone)
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [createMultiSigAccount.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -84,20 +77,30 @@ Create a MultiSig Account
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig), [`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig)\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig), [`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig)\>\>
+
+**`Note`**
+
+this will create an [Authorization Request](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest) for each signing Account which will have to be accepted before they can approve transactions. None of the signing Accounts can be associated with an Identity when accepting the Authorization
+  An [Account](../wiki/api.entities.Account.Account) or [Identity](../wiki/api.entities.Identity.Identity) can fetch its pending Authorization Requests by calling [authorizations.getReceived](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getreceived).
+  Also, an Account or Identity can directly fetch the details of an Authorization Request by calling [authorizations.getOne](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getone)
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [createMultiSigAccount.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/AccountManagement.ts:219](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/AccountManagement.ts#L219)
 
 ___
 
 ### freezeSecondaryAccounts
 
-▸ **freezeSecondaryAccounts**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+▸ **freezeSecondaryAccounts**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Freeze all of the secondary Accounts in the signing Identity. This means revoking their permission to perform any operation on the blockchain and freezing their funds until the Accounts are unfrozen via [unfreezeSecondaryAccounts](../wiki/api.client.AccountManagement.AccountManagement#unfreezesecondaryaccounts)
-
-**`Note`**
-
- this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [freezeSecondaryAccounts.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -107,13 +110,22 @@ Freeze all of the secondary Accounts in the signing Identity. This means revokin
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Note`**
+
+this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [freezeSecondaryAccounts.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/AccountManagement.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/AccountManagement.ts#L181)
 
 ___
 
 ### getAccount
 
-▸ **getAccount**(`args`): `Promise`<[`Account`](../wiki/api.entities.Account.Account) \| [`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig)\>
+▸ **getAccount**(`args`): `Promise`\<[`Account`](../wiki/api.entities.Account.Account) \| [`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig)\>
 
 Return an Account instance from an address. If the Account has multiSig signers, the returned value will be a [MultiSig](../wiki/api.entities.Account.MultiSig.MultiSig) instance
 
@@ -126,19 +138,19 @@ Return an Account instance from an address. If the Account has multiSig signers,
 
 #### Returns
 
-`Promise`<[`Account`](../wiki/api.entities.Account.Account) \| [`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig)\>
+`Promise`\<[`Account`](../wiki/api.entities.Account.Account) \| [`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig)\>
+
+#### Defined in
+
+[api/client/AccountManagement.ts:276](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/AccountManagement.ts#L276)
 
 ___
 
 ### getAccountBalance
 
-▸ **getAccountBalance**(`args?`): `Promise`<[`Balance`](../wiki/types.Balance)\>
+▸ **getAccountBalance**(`args?`): `Promise`\<[`Balance`](../wiki/types.Balance)\>
 
 Get the free/locked POLYX balance of an Account
-
-**`Note`**
-
- can be subscribed to
 
 #### Parameters
 
@@ -149,21 +161,33 @@ Get the free/locked POLYX balance of an Account
 
 #### Returns
 
-`Promise`<[`Balance`](../wiki/types.Balance)\>
+`Promise`\<[`Balance`](../wiki/types.Balance)\>
 
-▸ **getAccountBalance**(`callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
+**`Note`**
+
+can be subscribed to
+
+#### Defined in
+
+[api/client/AccountManagement.ts:230](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/AccountManagement.ts#L230)
+
+▸ **getAccountBalance**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `callback` | [`SubCallback`](../wiki/types#subcallback)<[`Balance`](../wiki/types.Balance)\> |
+| `callback` | [`SubCallback`](../wiki/types#subcallback)\<[`Balance`](../wiki/types.Balance)\> |
 
 #### Returns
 
-`Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
+`Promise`\<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
-▸ **getAccountBalance**(`args`, `callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
+#### Defined in
+
+[api/client/AccountManagement.ts:231](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/AccountManagement.ts#L231)
+
+▸ **getAccountBalance**(`args`, `callback`): `Promise`\<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 #### Parameters
 
@@ -171,11 +195,15 @@ Get the free/locked POLYX balance of an Account
 | :------ | :------ |
 | `args` | `Object` |
 | `args.account` | `string` \| [`Account`](../wiki/api.entities.Account.Account) |
-| `callback` | [`SubCallback`](../wiki/types#subcallback)<[`Balance`](../wiki/types.Balance)\> |
+| `callback` | [`SubCallback`](../wiki/types#subcallback)\<[`Balance`](../wiki/types.Balance)\> |
 
 #### Returns
 
-`Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
+`Promise`\<[`UnsubCallback`](../wiki/types#unsubcallback)\>
+
+#### Defined in
+
+[api/client/AccountManagement.ts:232](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/AccountManagement.ts#L232)
 
 ___
 
@@ -189,21 +217,29 @@ Return the signing Account, or null if no signing Account has been set
 
 ``null`` \| [`Account`](../wiki/api.entities.Account.Account)
 
+#### Defined in
+
+[api/client/AccountManagement.ts:298](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/AccountManagement.ts#L298)
+
 ___
 
 ### getSigningAccounts
 
-▸ **getSigningAccounts**(): `Promise`<[`Account`](../wiki/api.entities.Account.Account)[]\>
+▸ **getSigningAccounts**(): `Promise`\<[`Account`](../wiki/api.entities.Account.Account)[]\>
 
 Return a list that contains all the signing Accounts associated to the SDK instance's Signing Manager
 
-**`Throws`**
-
- — if there is no Signing Manager attached to the SDK
-
 #### Returns
 
-`Promise`<[`Account`](../wiki/api.entities.Account.Account)[]\>
+`Promise`\<[`Account`](../wiki/api.entities.Account.Account)[]\>
+
+**`Throws`**
+
+— if there is no Signing Manager attached to the SDK
+
+#### Defined in
+
+[api/client/AccountManagement.ts:311](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/AccountManagement.ts#L311)
 
 ___
 
@@ -225,24 +261,17 @@ Return an Subsidy instance for a pair of beneficiary and subsidizer Account
 
 [`Subsidy`](../wiki/api.entities.Subsidy.Subsidy)
 
+#### Defined in
+
+[api/client/AccountManagement.ts:318](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/AccountManagement.ts#L318)
+
 ___
 
 ### inviteAccount
 
-▸ **inviteAccount**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+▸ **inviteAccount**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
 
 Send an invitation to an Account to join the signing Identity as a secondary Account
-
-**`Note`**
-
- this will create an [Authorization Request](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest) which has to be accepted by the `targetAccount`.
-  An [Account](../wiki/api.entities.Account.Account) or [Identity](../wiki/api.entities.Identity.Identity) can fetch its pending Authorization Requests by calling [authorizations.getReceived](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getreceived).
-  Also, an Account or Identity can directly fetch the details of an Authorization Request by calling [authorizations.getOne](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getone)
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [inviteAccount.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -253,7 +282,22 @@ Send an invitation to an Account to join the signing Identity as a secondary Acc
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+
+**`Note`**
+
+this will create an [Authorization Request](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest) which has to be accepted by the `targetAccount`.
+  An [Account](../wiki/api.entities.Account.Account) or [Identity](../wiki/api.entities.Identity.Identity) can fetch its pending Authorization Requests by calling [authorizations.getReceived](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getreceived).
+  Also, an Account or Identity can directly fetch the details of an Authorization Request by calling [authorizations.getOne](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getone)
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [inviteAccount.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/AccountManagement.ts:171](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/AccountManagement.ts#L171)
 
 ___
 
@@ -274,18 +318,17 @@ Returns `true`
 
 `boolean`
 
+#### Defined in
+
+[api/client/AccountManagement.ts:335](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/AccountManagement.ts#L335)
+
 ___
 
 ### leaveIdentity
 
-▸ **leaveIdentity**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+▸ **leaveIdentity**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Disassociate the signing Account from its Identity. This operation can only be done if the signing Account is a secondary Account
-
-**`Note`**
-
- this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [leaveIdentity.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -295,24 +338,24 @@ Disassociate the signing Account from its Identity. This operation can only be d
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Note`**
+
+this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [leaveIdentity.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/AccountManagement.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/AccountManagement.ts#L123)
 
 ___
 
 ### modifyPermissions
 
-▸ **modifyPermissions**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+▸ **modifyPermissions**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Modify all permissions of a list of secondary Accounts associated with the signing Identity
-
-**`Throws`**
-
- if the signing Account is not the primary Account of the Identity whose secondary Account permissions are being modified
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [modifyPermissions.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -323,20 +366,28 @@ Modify all permissions of a list of secondary Accounts associated with the signi
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Throws`**
+
+if the signing Account is not the primary Account of the Identity whose secondary Account permissions are being modified
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [modifyPermissions.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/AccountManagement.ts:157](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/AccountManagement.ts#L157)
 
 ___
 
 ### removeSecondaryAccounts
 
-▸ **removeSecondaryAccounts**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+▸ **removeSecondaryAccounts**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Remove a list of secondary Accounts associated with the signing Identity
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [removeSecondaryAccounts.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -347,24 +398,24 @@ Remove a list of secondary Accounts associated with the signing Identity
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [removeSecondaryAccounts.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/AccountManagement.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/AccountManagement.ts#L133)
 
 ___
 
 ### revokePermissions
 
-▸ **revokePermissions**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+▸ **revokePermissions**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Revoke all permissions of a list of secondary Accounts associated with the signing Identity
-
-**`Throws`**
-
- if the signing Account is not the primary Account of the Identity whose secondary Account permissions are being revoked
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [revokePermissions.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -376,26 +427,28 @@ Revoke all permissions of a list of secondary Accounts associated with the signi
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Throws`**
+
+if the signing Account is not the primary Account of the Identity whose secondary Account permissions are being revoked
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [revokePermissions.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/AccountManagement.ts:145](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/AccountManagement.ts#L145)
 
 ___
 
 ### subsidizeAccount
 
-▸ **subsidizeAccount**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+▸ **subsidizeAccount**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
 
 Send an Authorization Request to an Account to subsidize its transaction fees
-
-**`Note`**
-
- this will create an [Authorization Request](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest) which has to be accepted by the `beneficiary` Account.
-  An [Account](../wiki/api.entities.Account.Account) or [Identity](../wiki/api.entities.Identity.Identity) can fetch its pending Authorization Requests by calling [authorizations.getReceived](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getreceived).
-  Also, an Account or Identity can directly fetch the details of an Authorization Request by calling [authorizations.getOne](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getone)
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [subsidizeAccount.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -406,20 +459,30 @@ Send an Authorization Request to an Account to subsidize its transaction fees
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+
+**`Note`**
+
+this will create an [Authorization Request](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest) which has to be accepted by the `beneficiary` Account.
+  An [Account](../wiki/api.entities.Account.Account) or [Identity](../wiki/api.entities.Identity.Identity) can fetch its pending Authorization Requests by calling [authorizations.getReceived](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getreceived).
+  Also, an Account or Identity can directly fetch the details of an Authorization Request by calling [authorizations.getOne](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getone)
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [subsidizeAccount.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/AccountManagement.ts:205](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/AccountManagement.ts#L205)
 
 ___
 
 ### unfreezeSecondaryAccounts
 
-▸ **unfreezeSecondaryAccounts**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+▸ **unfreezeSecondaryAccounts**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Unfreeze all of the secondary Accounts in the signing Identity. This will restore their permissions as they were before being frozen
-
-**`Note`**
-
- this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [unfreezeSecondaryAccounts.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -429,4 +492,13 @@ Unfreeze all of the secondary Accounts in the signing Identity. This will restor
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Note`**
+
+this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [unfreezeSecondaryAccounts.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/AccountManagement.ts:191](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/AccountManagement.ts#L191)

@@ -6,7 +6,7 @@ Handles all Asset Corporate Actions related functionality
 
 ## Hierarchy
 
-- `Namespace`<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>
+- `Namespace`\<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>
 
   ↳ **`CorporateActions`**
 
@@ -31,50 +31,53 @@ Handles all Asset Corporate Actions related functionality
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L26)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L26)
 
 ## Methods
 
 ### getAgents
 
-▸ **getAgents**(): `Promise`<[`Identity`](../wiki/api.entities.Identity.Identity)[]\>
+▸ **getAgents**(): `Promise`\<[`Identity`](../wiki/api.entities.Identity.Identity)[]\>
 
 Retrieve a list of agent Identities
 
 #### Returns
 
-`Promise`<[`Identity`](../wiki/api.entities.Identity.Identity)[]\>
+`Promise`\<[`Identity`](../wiki/api.entities.Identity.Identity)[]\>
+
+#### Defined in
+
+[api/entities/Asset/Fungible/CorporateActions/index.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L76)
 
 ___
 
 ### getDefaultConfig
 
-▸ **getDefaultConfig**(): `Promise`<[`CorporateActionDefaultConfig`](../wiki/api.entities.Asset.Fungible.CorporateActions.types.CorporateActionDefaultConfig)\>
+▸ **getDefaultConfig**(): `Promise`\<[`CorporateActionDefaultConfig`](../wiki/api.entities.Asset.Fungible.CorporateActions.types.CorporateActionDefaultConfig)\>
 
 Retrieve default config comprising of targets, global tax withholding percentage and per-Identity tax withholding percentages.
 
+#### Returns
+
+`Promise`\<[`CorporateActionDefaultConfig`](../wiki/api.entities.Asset.Fungible.CorporateActions.types.CorporateActionDefaultConfig)\>
+
 **`Note`**
 
- This config is applied to every Corporate Action that is created until they are modified. Modifying the default config
+This config is applied to every Corporate Action that is created until they are modified. Modifying the default config
   does not impact existing Corporate Actions.
   When creating a Corporate Action, values passed explicitly will override this default config
 
-#### Returns
+#### Defined in
 
-`Promise`<[`CorporateActionDefaultConfig`](../wiki/api.entities.Asset.Fungible.CorporateActions.types.CorporateActionDefaultConfig)\>
+[api/entities/Asset/Fungible/CorporateActions/index.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L111)
 
 ___
 
 ### remove
 
-▸ **remove**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+▸ **remove**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Remove a Corporate Action
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [remove.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -85,26 +88,24 @@ Remove a Corporate Action
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [remove.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/entities/Asset/Fungible/CorporateActions/index.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L69)
 
 ___
 
 ### setDefaultConfig
 
-▸ **setDefaultConfig**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+▸ **setDefaultConfig**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Assign default config values(targets, global tax withholding percentage and per-Identity tax withholding percentages)
-
-**`Note`**
-
- These config values are applied to every Corporate Action that is created until they are modified. Modifying these values
-  does not impact existing Corporate Actions.
-  When creating a Corporate Action, values passed explicitly will override these default config values
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [setDefaultConfig.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -115,4 +116,19 @@ Assign default config values(targets, global tax withholding percentage and per-
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Note`**
+
+These config values are applied to every Corporate Action that is created until they are modified. Modifying these values
+  does not impact existing Corporate Actions.
+  When creating a Corporate Action, values passed explicitly will override these default config values
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [setDefaultConfig.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/entities/Asset/Fungible/CorporateActions/index.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L59)

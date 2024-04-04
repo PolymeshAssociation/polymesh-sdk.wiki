@@ -1,4 +1,4 @@
-# Interface: CreateTransactionBatchParams<ReturnValues\>
+# Interface: CreateTransactionBatchParams\<ReturnValues\>
 
 [api/procedures/types](../wiki/api.procedures.types).CreateTransactionBatchParams
 
@@ -18,8 +18,8 @@
 
 ### transactions
 
-• **transactions**: `Readonly`<[`TransactionArray`](../wiki/types#transactionarray)<`ReturnValues`\>\>
+• **transactions**: `Readonly`\<[`TransactionArray`](../wiki/types#transactionarray)\<`ReturnValues`\>\>
 
 #### Defined in
 
-[api/procedures/types.ts:1086](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/api/procedures/types.ts#L1086)
+[api/procedures/types.ts:1123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/procedures/types.ts#L1123)

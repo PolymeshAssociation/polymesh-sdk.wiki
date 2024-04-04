@@ -24,6 +24,7 @@
 - [TransferBreakdown](../wiki/api.entities.Asset#transferbreakdown)
 - [TransferRestrictionResult](../wiki/api.entities.Asset#transferrestrictionresult)
 - [UniqueIdentifiers](../wiki/api.entities.Asset#uniqueidentifiers)
+- [VenueFilteringDetails](../wiki/api.entities.Asset#venuefilteringdetails)
 
 ## References
 
@@ -144,3 +145,9 @@ ___
 ### UniqueIdentifiers
 
 Re-exports [UniqueIdentifiers](../wiki/api.entities.Asset.types.UniqueIdentifiers)
+
+___
+
+### VenueFilteringDetails
+
+Re-exports [VenueFilteringDetails](../wiki/api.entities.Asset.types.VenueFilteringDetails)

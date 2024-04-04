@@ -6,7 +6,7 @@ Represents a Subsidy relationship on chain
 
 ## Hierarchy
 
-- [`Entity`](../wiki/api.entities.Entity.Entity)<[`UniqueIdentifiers`](../wiki/api.entities.Subsidy.UniqueIdentifiers), `HumanReadable`\>
+- [`Entity`](../wiki/api.entities.Entity.Entity)\<[`UniqueIdentifiers`](../wiki/api.entities.Subsidy.UniqueIdentifiers), `HumanReadable`\>
 
   ↳ **`Subsidy`**
 
@@ -41,7 +41,7 @@ Account whose transactions are being paid for
 
 #### Defined in
 
-[api/entities/Subsidy/index.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/api/entities/Subsidy/index.ts#L54)
+[api/entities/Subsidy/index.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Subsidy/index.ts#L54)
 
 ___
 
@@ -53,7 +53,7 @@ Account that is paying for the transactions
 
 #### Defined in
 
-[api/entities/Subsidy/index.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/api/entities/Subsidy/index.ts#L58)
+[api/entities/Subsidy/index.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Subsidy/index.ts#L58)
 
 ___
 
@@ -67,99 +67,115 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
 ### decreaseAllowance
 
-▸ **decreaseAllowance**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+▸ **decreaseAllowance**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Decrease allowance for this Subsidy relationship
-
-**`Note`**
-
- Only the subsidizer is allowed to decrease the allowance
-
-**`Throws`**
-
- if the amount to decrease by is more than the existing allowance
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [decreaseAllowance.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `args` | `Pick`<[`DecreaseAllowanceParams`](../wiki/api.procedures.types.DecreaseAllowanceParams), ``"allowance"``\> |
+| `args` | `Pick`\<[`DecreaseAllowanceParams`](../wiki/api.procedures.types.DecreaseAllowanceParams), ``"allowance"``\> |
 | `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Note`**
+
+Only the subsidizer is allowed to decrease the allowance
+
+**`Throws`**
+
+if the amount to decrease by is more than the existing allowance
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [decreaseAllowance.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/entities/Subsidy/index.ts:179](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Subsidy/index.ts#L179)
 
 ___
 
 ### exists
 
-▸ **exists**(): `Promise`<`boolean`\>
+▸ **exists**(): `Promise`\<`boolean`\>
 
 Determine whether this Subsidy relationship exists on chain
 
 #### Returns
 
-`Promise`<`boolean`\>
+`Promise`\<`boolean`\>
 
 #### Overrides
 
 [Entity](../wiki/api.entities.Entity.Entity).[exists](../wiki/api.entities.Entity.Entity#exists)
 
+#### Defined in
+
+[api/entities/Subsidy/index.ts:186](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Subsidy/index.ts#L186)
+
 ___
 
 ### getAllowance
 
-▸ **getAllowance**(): `Promise`<`BigNumber`\>
+▸ **getAllowance**(): `Promise`\<`BigNumber`\>
 
 Get amount of POLYX subsidized for this Subsidy relationship
 
-**`Throws`**
-
- if the Subsidy does not exist
-
 #### Returns
 
-`Promise`<`BigNumber`\>
+`Promise`\<`BigNumber`\>
+
+**`Throws`**
+
+if the Subsidy does not exist
+
+#### Defined in
+
+[api/entities/Subsidy/index.ts:205](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Subsidy/index.ts#L205)
 
 ___
 
 ### increaseAllowance
 
-▸ **increaseAllowance**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+▸ **increaseAllowance**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Increase allowance for this Subsidy relationship
-
-**`Note`**
-
- Only the subsidizer is allowed to increase the allowance
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [increaseAllowance.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `args` | `Pick`<[`IncreaseAllowanceParams`](../wiki/api.procedures.types.IncreaseAllowanceParams), ``"allowance"``\> |
+| `args` | `Pick`\<[`IncreaseAllowanceParams`](../wiki/api.procedures.types.IncreaseAllowanceParams), ``"allowance"``\> |
 | `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Note`**
+
+Only the subsidizer is allowed to increase the allowance
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [increaseAllowance.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/entities/Subsidy/index.ts:165](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Subsidy/index.ts#L165)
 
 ___
 
@@ -173,7 +189,7 @@ Determine whether this Entity is the same as another one
 
 | Name | Type |
 | :------ | :------ |
-| `entity` | [`Entity`](../wiki/api.entities.Entity.Entity)<`unknown`, `unknown`\> |
+| `entity` | [`Entity`](../wiki/api.entities.Entity.Entity)\<`unknown`, `unknown`\> |
 
 #### Returns
 
@@ -183,22 +199,17 @@ Determine whether this Entity is the same as another one
 
 [Entity](../wiki/api.entities.Entity.Entity).[isEqual](../wiki/api.entities.Entity.Entity#isequal)
 
+#### Defined in
+
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Entity.ts#L61)
+
 ___
 
 ### quit
 
-▸ **quit**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+▸ **quit**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Terminate this Subsidy relationship. The beneficiary Account will be forced to pay for their own transactions
-
-**`Note`**
-
- both the beneficiary and the subsidizer are allowed to unilaterally quit the Subsidy
-
-**`Note`**
-
- this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [quit.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -208,39 +219,56 @@ Terminate this Subsidy relationship. The beneficiary Account will be forced to p
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Note`**
+
+both the beneficiary and the subsidizer are allowed to unilaterally quit the Subsidy
+
+**`Note`**
+
+this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [quit.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/entities/Subsidy/index.ts:139](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Subsidy/index.ts#L139)
 
 ___
 
 ### setAllowance
 
-▸ **setAllowance**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+▸ **setAllowance**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Set allowance for this Subsidy relationship
-
-**`Note`**
-
- Only the subsidizer is allowed to set the allowance
-
-**`Throws`**
-
- if the allowance to set is equal to the current allowance
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [setAllowance.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `args` | `Pick`<[`SetAllowanceParams`](../wiki/api.procedures.types.SetAllowanceParams), ``"allowance"``\> |
+| `args` | `Pick`\<[`SetAllowanceParams`](../wiki/api.procedures.types.SetAllowanceParams), ``"allowance"``\> |
 | `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Note`**
+
+Only the subsidizer is allowed to set the allowance
+
+**`Throws`**
+
+if the allowance to set is equal to the current allowance
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [setAllowance.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/entities/Subsidy/index.ts:153](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Subsidy/index.ts#L153)
 
 ___
 
@@ -258,11 +286,15 @@ Return the Subsidy's static data
 
 [Entity](../wiki/api.entities.Entity.Entity).[toHuman](../wiki/api.entities.Entity.Entity#tohuman)
 
+#### Defined in
+
+[api/entities/Subsidy/index.ts:227](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Subsidy/index.ts#L227)
+
 ___
 
 ### generateUuid
 
-▸ `Static` **generateUuid**<`Identifiers`\>(`identifiers`): `string`
+▸ `Static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
 
 Generate the Entity's UUID from its identifying properties
 
@@ -286,11 +318,15 @@ Generate the Entity's UUID from its identifying properties
 
 [Entity](../wiki/api.entities.Entity.Entity).[generateUuid](../wiki/api.entities.Entity.Entity#generateuuid)
 
+#### Defined in
+
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Entity.ts#L14)
+
 ___
 
 ### unserialize
 
-▸ `Static` **unserialize**<`Identifiers`\>(`serialized`): `Identifiers`
+▸ `Static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -313,3 +349,7 @@ Unserialize a UUID into its Unique Identifiers
 #### Inherited from
 
 [Entity](../wiki/api.entities.Entity.Entity).[unserialize](../wiki/api.entities.Entity.Entity#unserialize)
+
+#### Defined in
+
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Entity.ts#L23)

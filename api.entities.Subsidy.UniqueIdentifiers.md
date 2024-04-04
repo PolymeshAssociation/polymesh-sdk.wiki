@@ -19,7 +19,7 @@ beneficiary address
 
 #### Defined in
 
-[api/entities/Subsidy/index.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/api/entities/Subsidy/index.ts#L28)
+[api/entities/Subsidy/index.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Subsidy/index.ts#L28)
 
 ___
 
@@ -31,4 +31,4 @@ subsidizer address
 
 #### Defined in
 
-[api/entities/Subsidy/index.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/api/entities/Subsidy/index.ts#L32)
+[api/entities/Subsidy/index.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Subsidy/index.ts#L32)

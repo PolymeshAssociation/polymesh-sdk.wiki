@@ -1,4 +1,4 @@
-# Class: Authorizations<Parent\>
+# Class: Authorizations\<Parent\>
 
 [api/entities/common/namespaces/Authorizations](../wiki/api.entities.common.namespaces.Authorizations).Authorizations
 
@@ -12,7 +12,7 @@ Handles all Authorization related functionality
 
 ## Hierarchy
 
-- `Namespace`<`Parent`\>
+- `Namespace`\<`Parent`\>
 
   ↳ **`Authorizations`**
 
@@ -30,17 +30,9 @@ Handles all Authorization related functionality
 
 ### getHistoricalAuthorizations
 
-▸ **getHistoricalAuthorizations**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+▸ **getHistoricalAuthorizations**(`opts?`): `Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
 
 Fetch all historical Authorization Requests for which this Signer is the target
-
-**`Note`**
-
- supports pagination
-
-**`Note`**
-
- uses the middlewareV2
 
 #### Parameters
 
@@ -54,19 +46,27 @@ Fetch all historical Authorization Requests for which this Signer is the target
 
 #### Returns
 
-`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+`Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+
+**`Note`**
+
+supports pagination
+
+**`Note`**
+
+uses the middlewareV2
+
+#### Defined in
+
+[api/entities/common/namespaces/Authorizations.ts:147](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/common/namespaces/Authorizations.ts#L147)
 
 ___
 
 ### getOne
 
-▸ **getOne**(`args`): `Promise`<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>
+▸ **getOne**(`args`): `Promise`\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>
 
 Retrieve a single Authorization Request targeting this Signer by its ID
-
-**`Throws`**
-
- if there is no Authorization Request with the passed ID targeting this Signer
 
 #### Parameters
 
@@ -77,13 +77,21 @@ Retrieve a single Authorization Request targeting this Signer by its ID
 
 #### Returns
 
-`Promise`<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>
+`Promise`\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>
+
+**`Throws`**
+
+if there is no Authorization Request with the passed ID targeting this Signer
+
+#### Defined in
+
+[api/entities/common/namespaces/Authorizations.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/common/namespaces/Authorizations.ts#L77)
 
 ___
 
 ### getReceived
 
-▸ **getReceived**(`opts?`): `Promise`<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)[]\>
+▸ **getReceived**(`opts?`): `Promise`\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)[]\>
 
 Fetch all pending Authorization Requests for which this Signer is the target
 
@@ -97,4 +105,8 @@ Fetch all pending Authorization Requests for which this Signer is the target
 
 #### Returns
 
-`Promise`<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)[]\>
+`Promise`\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)[]\>
+
+#### Defined in
+
+[api/entities/common/namespaces/Authorizations.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/common/namespaces/Authorizations.ts#L41)

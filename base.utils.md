@@ -22,3 +22,7 @@
 #### Returns
 
 [`TransactionArgument`](../wiki/types#transactionargument)
+
+#### Defined in
+
+[base/utils.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/base/utils.ts#L59)

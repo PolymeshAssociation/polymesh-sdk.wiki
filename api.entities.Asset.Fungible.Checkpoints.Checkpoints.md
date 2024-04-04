@@ -6,7 +6,7 @@ Handles all Asset Checkpoints related functionality
 
 ## Hierarchy
 
-- `Namespace`<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>
+- `Namespace`\<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>
 
   ↳ **`Checkpoints`**
 
@@ -30,20 +30,15 @@ Handles all Asset Checkpoints related functionality
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Checkpoints/index.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2c78f6c3/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L36)
+[api/entities/Asset/Fungible/Checkpoints/index.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L36)
 
 ## Methods
 
 ### create
 
-▸ **create**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint), [`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint)\>\>
+▸ **create**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint), [`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint)\>\>
 
 Create a snapshot of Asset Holders and their respective balances at this moment
-
-**`Note`**
-
- this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [create.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -53,19 +48,24 @@ Create a snapshot of Asset Holders and their respective balances at this moment
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint), [`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint)\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint), [`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint)\>\>
+
+**`Note`**
+
+this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [create.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/entities/Asset/Fungible/Checkpoints/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L60)
 
 ___
 
 ### get
 
-▸ **get**(`paginationOpts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`CheckpointWithData`](../wiki/types.CheckpointWithData)\>\>
+▸ **get**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`CheckpointWithData`](../wiki/types.CheckpointWithData)\>\>
 
 Retrieve all Checkpoints created on this Asset, together with their corresponding creation Date and Total Supply
-
-**`Note`**
-
- supports pagination
 
 #### Parameters
 
@@ -75,19 +75,23 @@ Retrieve all Checkpoints created on this Asset, together with their correspondin
 
 #### Returns
 
-`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`CheckpointWithData`](../wiki/types.CheckpointWithData)\>\>
+`Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`CheckpointWithData`](../wiki/types.CheckpointWithData)\>\>
+
+**`Note`**
+
+supports pagination
+
+#### Defined in
+
+[api/entities/Asset/Fungible/Checkpoints/index.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L94)
 
 ___
 
 ### getOne
 
-▸ **getOne**(`args`): `Promise`<[`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint)\>
+▸ **getOne**(`args`): `Promise`\<[`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint)\>
 
 Retrieve a single Checkpoint for this Asset by its ID
-
-**`Throws`**
-
- if there is no Checkpoint with the passed ID
 
 #### Parameters
 
@@ -98,4 +102,12 @@ Retrieve a single Checkpoint for this Asset by its ID
 
 #### Returns
 
-`Promise`<[`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint)\>
+`Promise`\<[`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint)\>
+
+**`Throws`**
+
+if there is no Checkpoint with the passed ID
+
+#### Defined in
+
+[api/entities/Asset/Fungible/Checkpoints/index.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L69)

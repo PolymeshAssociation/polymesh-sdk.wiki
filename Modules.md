@@ -95,3 +95,4 @@
 - [generated/types](../wiki/generated.types)
 - [types](../wiki/types)
 - [types/utils](../wiki/types.utils)
+- [utils](../wiki/utils)

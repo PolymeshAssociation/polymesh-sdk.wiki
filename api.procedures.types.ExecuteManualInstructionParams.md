@@ -6,14 +6,16 @@
 
 ### Properties
 
-- [id](../wiki/api.procedures.types.ExecuteManualInstructionParams#id)
+- [skipAffirmationCheck](../wiki/api.procedures.types.ExecuteManualInstructionParams#skipaffirmationcheck)
 
 ## Properties
 
-### id
+### skipAffirmationCheck
 
-• **id**: `BigNumber`
+• `Optional` **skipAffirmationCheck**: `boolean`
+
+(optional) Set to `true` to skip affirmation check, useful for batch transactions
 
 #### Defined in
 
-[api/procedures/types.ts:466](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a966e45f/src/api/procedures/types.ts#L466)
+[api/procedures/types.ts:621](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/procedures/types.ts#L621)
