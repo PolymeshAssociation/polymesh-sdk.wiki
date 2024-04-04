@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[types/index.ts:1310](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/types/index.ts#L1310)
+[types/index.ts:1304](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1304)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1309](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/types/index.ts#L1309)
+[types/index.ts:1303](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1303)
 
 ___
 
@@ -40,4 +40,4 @@ identifier string to help differentiate transfers
 
 #### Defined in
 
-[types/index.ts:1314](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/types/index.ts#L1314)
+[types/index.ts:1308](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1308)

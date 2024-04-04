@@ -22,7 +22,7 @@ optional message explaining the reason for failure in special cases
 
 #### Defined in
 
-[types/index.ts:1088](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/types/index.ts#L1088)
+[types/index.ts:1082](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1082)
 
 ___
 
@@ -34,7 +34,7 @@ required roles which the Identity *DOESN'T* have. Only present if `result` is `f
 
 #### Defined in
 
-[types/index.ts:1080](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/types/index.ts#L1080)
+[types/index.ts:1074](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1074)
 
 ___
 
@@ -46,4 +46,4 @@ whether the signer possesses all the required roles or not
 
 #### Defined in
 
-[types/index.ts:1084](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/types/index.ts#L1084)
+[types/index.ts:1078](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1078)

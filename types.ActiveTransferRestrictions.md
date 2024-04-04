@@ -1,4 +1,4 @@
-# Interface: ActiveTransferRestrictions\<Restriction\>
+# Interface: ActiveTransferRestrictions<Restriction\>
 
 [types](../wiki/types).ActiveTransferRestrictions
 
@@ -25,7 +25,7 @@ amount of restrictions that can be added before reaching the shared limit
 
 #### Defined in
 
-[types/index.ts:1416](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/types/index.ts#L1416)
+[types/index.ts:1410](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1410)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:1412](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/types/index.ts#L1412)
+[types/index.ts:1406](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1406)

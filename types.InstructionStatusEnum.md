@@ -21,7 +21,7 @@ Represents all possible states of an Instruction
 
 #### Defined in
 
-[middleware/types.ts:69085](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/middleware/types.ts#L69085)
+[middleware/types.ts:68406](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/middleware/types.ts#L68406)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:69086](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/middleware/types.ts#L69086)
+[middleware/types.ts:68407](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/middleware/types.ts#L68407)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:69087](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/middleware/types.ts#L69087)
+[middleware/types.ts:68408](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/middleware/types.ts#L68408)
 
 ___
 
@@ -51,4 +51,4 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:69088](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/middleware/types.ts#L69088)
+[middleware/types.ts:68409](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/middleware/types.ts#L68409)

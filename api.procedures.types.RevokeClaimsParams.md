@@ -13,13 +13,13 @@
 
 ### claims
 
-• **claims**: `Omit`\<[`ClaimTarget`](../wiki/types.ClaimTarget), ``"expiry"``\>[]
+• **claims**: `Omit`<[`ClaimTarget`](../wiki/types.ClaimTarget), ``"expiry"``\>[]
 
 array of claims to be revoked
 
 #### Defined in
 
-[api/procedures/types.ts:412](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/procedures/types.ts#L412)
+[api/procedures/types.ts:412](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/procedures/types.ts#L412)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:413](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/procedures/types.ts#L413)
+[api/procedures/types.ts:413](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/procedures/types.ts#L413)

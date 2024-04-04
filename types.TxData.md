@@ -1,4 +1,4 @@
-# Interface: TxData\<Args\>
+# Interface: TxData<Args\>
 
 [types](../wiki/types).TxData
 
@@ -27,7 +27,7 @@ arguments with which the transaction will be called
 
 #### Defined in
 
-[types/index.ts:1705](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/types/index.ts#L1705)
+[types/index.ts:1699](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1699)
 
 ___
 
@@ -39,4 +39,4 @@ transaction string identifier
 
 #### Defined in
 
-[types/index.ts:1701](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/types/index.ts#L1701)
+[types/index.ts:1695](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1695)

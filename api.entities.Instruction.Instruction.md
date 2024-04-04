@@ -6,7 +6,7 @@ Represents a settlement Instruction to be executed on a certain Venue
 
 ## Hierarchy
 
-- [`Entity`](../wiki/api.entities.Entity.Entity)\<[`UniqueIdentifiers`](../wiki/api.entities.Instruction.UniqueIdentifiers), `string`\>
+- [`Entity`](../wiki/api.entities.Entity.Entity)<[`UniqueIdentifiers`](../wiki/api.entities.Instruction.UniqueIdentifiers), `string`\>
 
   ↳ **`Instruction`**
 
@@ -20,24 +20,20 @@ Represents a settlement Instruction to be executed on a certain Venue
 ### Methods
 
 - [affirm](../wiki/api.entities.Instruction.Instruction#affirm)
-- [affirmAsMediator](../wiki/api.entities.Instruction.Instruction#affirmasmediator)
 - [details](../wiki/api.entities.Instruction.Instruction#details)
 - [executeManually](../wiki/api.entities.Instruction.Instruction#executemanually)
 - [exists](../wiki/api.entities.Instruction.Instruction#exists)
 - [getAffirmations](../wiki/api.entities.Instruction.Instruction#getaffirmations)
 - [getInvolvedPortfolios](../wiki/api.entities.Instruction.Instruction#getinvolvedportfolios)
 - [getLegs](../wiki/api.entities.Instruction.Instruction#getlegs)
-- [getMediators](../wiki/api.entities.Instruction.Instruction#getmediators)
 - [getStatus](../wiki/api.entities.Instruction.Instruction#getstatus)
 - [isEqual](../wiki/api.entities.Instruction.Instruction#isequal)
 - [isExecuted](../wiki/api.entities.Instruction.Instruction#isexecuted)
 - [isPending](../wiki/api.entities.Instruction.Instruction#ispending)
 - [onStatusChange](../wiki/api.entities.Instruction.Instruction#onstatuschange)
 - [reject](../wiki/api.entities.Instruction.Instruction#reject)
-- [rejectAsMediator](../wiki/api.entities.Instruction.Instruction#rejectasmediator)
 - [toHuman](../wiki/api.entities.Instruction.Instruction#tohuman)
 - [withdraw](../wiki/api.entities.Instruction.Instruction#withdraw)
-- [withdrawAsMediator](../wiki/api.entities.Instruction.Instruction#withdrawasmediator)
 - [generateUuid](../wiki/api.entities.Instruction.Instruction#generateuuid)
 - [unserialize](../wiki/api.entities.Instruction.Instruction#unserialize)
 
@@ -51,7 +47,7 @@ Unique identifier number of the instruction
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Instruction/index.ts#L93)
+[api/entities/Instruction/index.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/entities/Instruction/index.ts#L89)
 
 ___
 
@@ -65,15 +61,20 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
 ### affirm
 
-▸ **affirm**(`args?`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
+▸ **affirm**(`args?`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
 
 Affirm this instruction (authorize)
+
+**`Note`**
+
+ this method is of type [OptionalArgsProcedureMethod](../wiki/types.OptionalArgsProcedureMethod), which means you can call [affirm.checkAuthorization](../wiki/types.OptionalArgsProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -84,68 +85,32 @@ Affirm this instruction (authorize)
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
-
-**`Note`**
-
-this method is of type [OptionalArgsProcedureMethod](../wiki/types.OptionalArgsProcedureMethod), which means you can call [affirm.checkAuthorization](../wiki/types.OptionalArgsProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/entities/Instruction/index.ts:516](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Instruction/index.ts#L516)
-
-___
-
-### affirmAsMediator
-
-▸ **affirmAsMediator**(`args?`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
-
-Affirm this instruction as a mediator (authorize)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `args?` | [`AffirmAsMediatorParams`](../wiki/api.procedures.types#affirmasmediatorparams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
-
-#### Returns
-
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
-
-**`Note`**
-
-this method is of type [OptionalArgsProcedureMethod](../wiki/types.OptionalArgsProcedureMethod), which means you can call [affirmAsMediator.checkAuthorization](../wiki/types.OptionalArgsProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/entities/Instruction/index.ts:550](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Instruction/index.ts#L550)
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
 
 ___
 
 ### details
 
-▸ **details**(): `Promise`\<[`InstructionDetails`](../wiki/api.entities.Instruction.types#instructiondetails)\>
+▸ **details**(): `Promise`<[`InstructionDetails`](../wiki/api.entities.Instruction.types#instructiondetails)\>
 
 Retrieve information specific to this Instruction
 
 #### Returns
 
-`Promise`\<[`InstructionDetails`](../wiki/api.entities.Instruction.types#instructiondetails)\>
-
-#### Defined in
-
-[api/entities/Instruction/index.ts:288](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Instruction/index.ts#L288)
+`Promise`<[`InstructionDetails`](../wiki/api.entities.Instruction.types#instructiondetails)\>
 
 ___
 
 ### executeManually
 
-▸ **executeManually**(`args?`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
+▸ **executeManually**(`args?`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
 
 Executes an Instruction either of type `SettleManual` or a `Failed` instruction
+
+**`Note`**
+
+ this method is of type [OptionalArgsProcedureMethod](../wiki/types.OptionalArgsProcedureMethod), which means you can call [executeManually.checkAuthorization](../wiki/types.OptionalArgsProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -156,44 +121,35 @@ Executes an Instruction either of type `SettleManual` or a `Failed` instruction
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
-
-**`Note`**
-
-this method is of type [OptionalArgsProcedureMethod](../wiki/types.OptionalArgsProcedureMethod), which means you can call [executeManually.checkAuthorization](../wiki/types.OptionalArgsProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/entities/Instruction/index.ts:570](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Instruction/index.ts#L570)
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
 
 ___
 
 ### exists
 
-▸ **exists**(): `Promise`\<`boolean`\>
+▸ **exists**(): `Promise`<`boolean`\>
 
 Determine whether this Instruction exists on chain (or existed and was pruned)
 
 #### Returns
 
-`Promise`\<`boolean`\>
+`Promise`<`boolean`\>
 
 #### Overrides
 
 [Entity](../wiki/api.entities.Entity.Entity).[exists](../wiki/api.entities.Entity.Entity#exists)
 
-#### Defined in
-
-[api/entities/Instruction/index.ts:270](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Instruction/index.ts#L270)
-
 ___
 
 ### getAffirmations
 
-▸ **getAffirmations**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`InstructionAffirmation`](../wiki/api.entities.Instruction.types.InstructionAffirmation)\>\>
+▸ **getAffirmations**(`paginationOpts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`InstructionAffirmation`](../wiki/api.entities.Instruction.types.InstructionAffirmation)\>\>
 
 Retrieve every authorization generated by this Instruction (status and authorizing Identity)
+
+**`Note`**
+
+ supports pagination
 
 #### Parameters
 
@@ -203,21 +159,13 @@ Retrieve every authorization generated by this Instruction (status and authorizi
 
 #### Returns
 
-`Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`InstructionAffirmation`](../wiki/api.entities.Instruction.types.InstructionAffirmation)\>\>
-
-**`Note`**
-
-supports pagination
-
-#### Defined in
-
-[api/entities/Instruction/index.ts:340](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Instruction/index.ts#L340)
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`InstructionAffirmation`](../wiki/api.entities.Instruction.types.InstructionAffirmation)\>\>
 
 ___
 
 ### getInvolvedPortfolios
 
-▸ **getInvolvedPortfolios**(`args`): `Promise`\<([`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio) \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio.DefaultPortfolio))[]\>
+▸ **getInvolvedPortfolios**(`args`): `Promise`<([`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio) \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio.DefaultPortfolio))[]\>
 
 Retrieve all the involved portfolios in this Instruction where the given identity is a custodian of
 
@@ -230,19 +178,19 @@ Retrieve all the involved portfolios in this Instruction where the given identit
 
 #### Returns
 
-`Promise`\<([`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio) \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio.DefaultPortfolio))[]\>
-
-#### Defined in
-
-[api/entities/Instruction/index.ts:616](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Instruction/index.ts#L616)
+`Promise`<([`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio) \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio.DefaultPortfolio))[]\>
 
 ___
 
 ### getLegs
 
-▸ **getLegs**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`Leg`](../wiki/api.entities.Instruction.types#leg)\>\>
+▸ **getLegs**(`paginationOpts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`Leg`](../wiki/api.entities.Instruction.types#leg)\>\>
 
 Retrieve all legs of this Instruction
+
+**`Note`**
+
+ supports pagination
 
 #### Parameters
 
@@ -252,51 +200,23 @@ Retrieve all legs of this Instruction
 
 #### Returns
 
-`Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`Leg`](../wiki/api.entities.Instruction.types#leg)\>\>
-
-**`Note`**
-
-supports pagination
-
-#### Defined in
-
-[api/entities/Instruction/index.ts:386](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Instruction/index.ts#L386)
-
-___
-
-### getMediators
-
-▸ **getMediators**(): `Promise`\<[`MediatorAffirmation`](../wiki/api.entities.Instruction.types#mediatoraffirmation)[]\>
-
-Returns the mediators for the Instruction, along with their affirmation status
-
-#### Returns
-
-`Promise`\<[`MediatorAffirmation`](../wiki/api.entities.Instruction.types#mediatoraffirmation)[]\>
-
-#### Defined in
-
-[api/entities/Instruction/index.ts:661](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Instruction/index.ts#L661)
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`Leg`](../wiki/api.entities.Instruction.types#leg)\>\>
 
 ___
 
 ### getStatus
 
-▸ **getStatus**(): `Promise`\<[`InstructionStatusResult`](../wiki/api.entities.Instruction.types#instructionstatusresult)\>
+▸ **getStatus**(): `Promise`<[`InstructionStatusResult`](../wiki/api.entities.Instruction.types#instructionstatusresult)\>
 
 Retrieve current status of this Instruction
 
-#### Returns
-
-`Promise`\<[`InstructionStatusResult`](../wiki/api.entities.Instruction.types#instructionstatusresult)\>
-
 **`Note`**
 
-uses the middlewareV2
+ uses the middlewareV2
 
-#### Defined in
+#### Returns
 
-[api/entities/Instruction/index.ts:462](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Instruction/index.ts#L462)
+`Promise`<[`InstructionStatusResult`](../wiki/api.entities.Instruction.types#instructionstatusresult)\>
 
 ___
 
@@ -310,7 +230,7 @@ Determine whether this Entity is the same as another one
 
 | Name | Type |
 | :------ | :------ |
-| `entity` | [`Entity`](../wiki/api.entities.Entity.Entity)\<`unknown`, `unknown`\> |
+| `entity` | [`Entity`](../wiki/api.entities.Entity.Entity)<`unknown`, `unknown`\> |
 
 #### Returns
 
@@ -320,81 +240,82 @@ Determine whether this Entity is the same as another one
 
 [Entity](../wiki/api.entities.Entity.Entity).[isEqual](../wiki/api.entities.Entity.Entity#isequal)
 
-#### Defined in
-
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Entity.ts#L61)
-
 ___
 
 ### isExecuted
 
-▸ **isExecuted**(): `Promise`\<`boolean`\>
+▸ **isExecuted**(): `Promise`<`boolean`\>
 
 Retrieve whether the Instruction has already been executed and pruned from
   the chain.
 
 #### Returns
 
-`Promise`\<`boolean`\>
-
-#### Defined in
-
-[api/entities/Instruction/index.ts:184](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Instruction/index.ts#L184)
+`Promise`<`boolean`\>
 
 ___
 
 ### isPending
 
-▸ **isPending**(): `Promise`\<`boolean`\>
+▸ **isPending**(): `Promise`<`boolean`\>
 
 Retrieve whether the Instruction is still pending on chain
 
 #### Returns
 
-`Promise`\<`boolean`\>
-
-#### Defined in
-
-[api/entities/Instruction/index.ts:213](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Instruction/index.ts#L213)
+`Promise`<`boolean`\>
 
 ___
 
 ### onStatusChange
 
-▸ **onStatusChange**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/types#unsubcallback)\>
+▸ **onStatusChange**(`callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 Retrieve current status of the Instruction. This can be subscribed to know if instruction fails
+
+**`Note`**
+
+ can be subscribed to
+
+**`Note`**
+
+ current status as `Executed` means that the Instruction has been executed/rejected and pruned from
+  the chain.
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `callback` | [`SubCallback`](../wiki/types#subcallback)\<[`InstructionStatus`](../wiki/api.entities.Instruction.types.InstructionStatus)\> |
+| `callback` | [`SubCallback`](../wiki/types#subcallback)<[`InstructionStatus`](../wiki/api.entities.Instruction.types.InstructionStatus)\> |
 
 #### Returns
 
-`Promise`\<[`UnsubCallback`](../wiki/types#unsubcallback)\>
-
-**`Note`**
-
-can be subscribed to
-
-**`Note`**
-
-current status as `Executed` means that the Instruction has been executed/rejected and pruned from
-  the chain.
-
-#### Defined in
-
-[api/entities/Instruction/index.ts:238](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Instruction/index.ts#L238)
+`Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 ___
 
 ### reject
 
-▸ **reject**(`args?`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
+▸ **reject**(`args?`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
 
 Reject this instruction
+
+**`Note`**
+
+ reject on `SettleOnAffirmation` will execute the settlement and it will fail immediately.
+
+**`Note`**
+
+ reject on `SettleOnBlock` behaves just like unauthorize
+
+**`Note`**
+
+ reject on `SettleManual` behaves just like unauthorize
+
+**`Note`**
+
+ this method is of type [OptionalArgsProcedureMethod](../wiki/types.OptionalArgsProcedureMethod), which means you can call [reject.checkAuthorization](../wiki/types.OptionalArgsProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -405,67 +326,7 @@ Reject this instruction
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
-
-**`Note`**
-
-reject on `SettleOnAffirmation` will execute the settlement and it will fail immediately.
-
-**`Note`**
-
-reject on `SettleOnBlock` behaves just like unauthorize
-
-**`Note`**
-
-reject on `SettleManual` behaves just like unauthorize
-
-**`Note`**
-
-this method is of type [OptionalArgsProcedureMethod](../wiki/types.OptionalArgsProcedureMethod), which means you can call [reject.checkAuthorization](../wiki/types.OptionalArgsProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/entities/Instruction/index.ts:506](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Instruction/index.ts#L506)
-
-___
-
-### rejectAsMediator
-
-▸ **rejectAsMediator**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
-
-Reject this instruction as a mediator
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
-
-#### Returns
-
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
-
-**`Note`**
-
-reject on `SettleOnAffirmation` will execute the settlement and it will fail immediately.
-
-**`Note`**
-
-reject on `SettleOnBlock` behaves just like unauthorize
-
-**`Note`**
-
-reject on `SettleManual` behaves just like unauthorize
-
-**`Note`**
-
-this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [rejectAsMediator.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/entities/Instruction/index.ts:540](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Instruction/index.ts#L540)
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
 
 ___
 
@@ -483,17 +344,18 @@ Return the Instruction's ID
 
 [Entity](../wiki/api.entities.Entity.Entity).[toHuman](../wiki/api.entities.Entity.Entity#tohuman)
 
-#### Defined in
-
-[api/entities/Instruction/index.ts:609](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Instruction/index.ts#L609)
-
 ___
 
 ### withdraw
 
-▸ **withdraw**(`args?`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
+▸ **withdraw**(`args?`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
 
 Withdraw affirmation from this instruction (unauthorize)
+
+**`Note`**
+
+ this method is of type [OptionalArgsProcedureMethod](../wiki/types.OptionalArgsProcedureMethod), which means you can call [withdraw.checkAuthorization](../wiki/types.OptionalArgsProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -504,49 +366,13 @@ Withdraw affirmation from this instruction (unauthorize)
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
-
-**`Note`**
-
-this method is of type [OptionalArgsProcedureMethod](../wiki/types.OptionalArgsProcedureMethod), which means you can call [withdraw.checkAuthorization](../wiki/types.OptionalArgsProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/entities/Instruction/index.ts:526](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Instruction/index.ts#L526)
-
-___
-
-### withdrawAsMediator
-
-▸ **withdrawAsMediator**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
-
-Withdraw affirmation from this instruction as a mediator (unauthorize)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
-
-#### Returns
-
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
-
-**`Note`**
-
-this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [withdrawAsMediator.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/entities/Instruction/index.ts:560](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Instruction/index.ts#L560)
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
 
 ___
 
 ### generateUuid
 
-▸ `Static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
+▸ `Static` **generateUuid**<`Identifiers`\>(`identifiers`): `string`
 
 Generate the Entity's UUID from its identifying properties
 
@@ -570,15 +396,11 @@ Generate the Entity's UUID from its identifying properties
 
 [Entity](../wiki/api.entities.Entity.Entity).[generateUuid](../wiki/api.entities.Entity.Entity#generateuuid)
 
-#### Defined in
-
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Entity.ts#L14)
-
 ___
 
 ### unserialize
 
-▸ `Static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
+▸ `Static` **unserialize**<`Identifiers`\>(`serialized`): `Identifiers`
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -601,7 +423,3 @@ Unserialize a UUID into its Unique Identifiers
 #### Inherited from
 
 [Entity](../wiki/api.entities.Entity.Entity).[unserialize](../wiki/api.entities.Entity.Entity#unserialize)
-
-#### Defined in
-
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Entity.ts#L23)

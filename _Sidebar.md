@@ -130,5 +130,4 @@
   - [Types](../wiki/types)
     - [Utils](../wiki/types.utils)
 
-</details>- [Utils](../wiki/utils)
-
+</details>

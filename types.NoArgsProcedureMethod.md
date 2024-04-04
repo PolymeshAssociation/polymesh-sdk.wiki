@@ -1,4 +1,4 @@
-# Interface: NoArgsProcedureMethod\<ProcedureReturnValue, ReturnValue\>
+# Interface: NoArgsProcedureMethod<ProcedureReturnValue, ReturnValue\>
 
 [types](../wiki/types).NoArgsProcedureMethod
 
@@ -13,7 +13,7 @@
 
 ### NoArgsProcedureMethod
 
-▸ **NoArgsProcedureMethod**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`ProcedureReturnValue`, `ReturnValue`\>\>
+▸ **NoArgsProcedureMethod**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`ProcedureReturnValue`, `ReturnValue`\>\>
 
 #### Parameters
 
@@ -23,11 +23,7 @@
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`ProcedureReturnValue`, `ReturnValue`\>\>
-
-#### Defined in
-
-[types/index.ts:1589](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/types/index.ts#L1589)
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`ProcedureReturnValue`, `ReturnValue`\>\>
 
 ## Table of contents
 
@@ -39,11 +35,11 @@
 
 ### checkAuthorization
 
-• **checkAuthorization**: (`opts?`: [`ProcedureOpts`](../wiki/types.ProcedureOpts)) => `Promise`\<[`ProcedureAuthorizationStatus`](../wiki/types.ProcedureAuthorizationStatus)\>
+• **checkAuthorization**: (`opts?`: [`ProcedureOpts`](../wiki/types.ProcedureOpts)) => `Promise`<[`ProcedureAuthorizationStatus`](../wiki/types.ProcedureAuthorizationStatus)\>
 
 #### Type declaration
 
-▸ (`opts?`): `Promise`\<[`ProcedureAuthorizationStatus`](../wiki/types.ProcedureAuthorizationStatus)\>
+▸ (`opts?`): `Promise`<[`ProcedureAuthorizationStatus`](../wiki/types.ProcedureAuthorizationStatus)\>
 
 ##### Parameters
 
@@ -53,8 +49,8 @@
 
 ##### Returns
 
-`Promise`\<[`ProcedureAuthorizationStatus`](../wiki/types.ProcedureAuthorizationStatus)\>
+`Promise`<[`ProcedureAuthorizationStatus`](../wiki/types.ProcedureAuthorizationStatus)\>
 
 #### Defined in
 
-[types/index.ts:1590](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/types/index.ts#L1590)
+[types/index.ts:1584](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1584)

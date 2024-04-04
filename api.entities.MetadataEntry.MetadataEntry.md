@@ -6,7 +6,7 @@ Represents an Asset MetadataEntry in the Polymesh blockchain
 
 ## Hierarchy
 
-- [`Entity`](../wiki/api.entities.Entity.Entity)\<[`UniqueIdentifiers`](../wiki/api.entities.MetadataEntry.UniqueIdentifiers), [`HumanReadable`](../wiki/api.entities.MetadataEntry.HumanReadable)\>
+- [`Entity`](../wiki/api.entities.Entity.Entity)<[`UniqueIdentifiers`](../wiki/api.entities.MetadataEntry.UniqueIdentifiers), [`HumanReadable`](../wiki/api.entities.MetadataEntry.HumanReadable)\>
 
   ↳ **`MetadataEntry`**
 
@@ -21,12 +21,9 @@ Represents an Asset MetadataEntry in the Polymesh blockchain
 
 ### Methods
 
-- [clear](../wiki/api.entities.MetadataEntry.MetadataEntry#clear)
 - [details](../wiki/api.entities.MetadataEntry.MetadataEntry#details)
 - [exists](../wiki/api.entities.MetadataEntry.MetadataEntry#exists)
 - [isEqual](../wiki/api.entities.MetadataEntry.MetadataEntry#isequal)
-- [isModifiable](../wiki/api.entities.MetadataEntry.MetadataEntry#ismodifiable)
-- [remove](../wiki/api.entities.MetadataEntry.MetadataEntry#remove)
 - [set](../wiki/api.entities.MetadataEntry.MetadataEntry#set)
 - [toHuman](../wiki/api.entities.MetadataEntry.MetadataEntry#tohuman)
 - [value](../wiki/api.entities.MetadataEntry.MetadataEntry#value)
@@ -43,7 +40,7 @@ Asset for which this is the metadata
 
 #### Defined in
 
-[api/entities/MetadataEntry/index.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/MetadataEntry/index.ts#L46)
+[api/entities/MetadataEntry/index.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/entities/MetadataEntry/index.ts#L37)
 
 ___
 
@@ -55,7 +52,7 @@ identifier number of the MetadataEntry
 
 #### Defined in
 
-[api/entities/MetadataEntry/index.ts:56](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/MetadataEntry/index.ts#L56)
+[api/entities/MetadataEntry/index.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/entities/MetadataEntry/index.ts#L47)
 
 ___
 
@@ -67,7 +64,7 @@ Type of metadata represented by this instance
 
 #### Defined in
 
-[api/entities/MetadataEntry/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/MetadataEntry/index.ts#L51)
+[api/entities/MetadataEntry/index.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/entities/MetadataEntry/index.ts#L42)
 
 ___
 
@@ -81,75 +78,35 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
-### clear
-
-▸ **clear**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-Removes the asset metadata value
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
-
-#### Returns
-
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-**`Throws`**
-
-- if the Metadata doesn't exists
-  - if the Metadata value is locked
-
-**`Note`**
-
-this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [clear.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/entities/MetadataEntry/index.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/MetadataEntry/index.ts#L116)
-
-___
-
 ### details
 
-▸ **details**(): `Promise`\<[`MetadataDetails`](../wiki/api.entities.MetadataEntry.types.MetadataDetails)\>
+▸ **details**(): `Promise`<[`MetadataDetails`](../wiki/api.entities.MetadataEntry.types.MetadataDetails)\>
 
 Retrieve name and specs for this MetadataEntry
 
 #### Returns
 
-`Promise`\<[`MetadataDetails`](../wiki/api.entities.MetadataEntry.types.MetadataDetails)\>
-
-#### Defined in
-
-[api/entities/MetadataEntry/index.ts:141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/MetadataEntry/index.ts#L141)
+`Promise`<[`MetadataDetails`](../wiki/api.entities.MetadataEntry.types.MetadataDetails)\>
 
 ___
 
 ### exists
 
-▸ **exists**(): `Promise`\<`boolean`\>
+▸ **exists**(): `Promise`<`boolean`\>
 
 Determine whether this MetadataEntry exists on chain
 
 #### Returns
 
-`Promise`\<`boolean`\>
+`Promise`<`boolean`\>
 
 #### Overrides
 
 [Entity](../wiki/api.entities.Entity.Entity).[exists](../wiki/api.entities.Entity.Entity#exists)
-
-#### Defined in
-
-[api/entities/MetadataEntry/index.ts:217](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/MetadataEntry/index.ts#L217)
 
 ___
 
@@ -163,7 +120,7 @@ Determine whether this Entity is the same as another one
 
 | Name | Type |
 | :------ | :------ |
-| `entity` | [`Entity`](../wiki/api.entities.Entity.Entity)\<`unknown`, `unknown`\> |
+| `entity` | [`Entity`](../wiki/api.entities.Entity.Entity)<`unknown`, `unknown`\> |
 
 #### Returns
 
@@ -173,72 +130,22 @@ Determine whether this Entity is the same as another one
 
 [Entity](../wiki/api.entities.Entity.Entity).[isEqual](../wiki/api.entities.Entity.Entity#isequal)
 
-#### Defined in
-
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Entity.ts#L61)
-
-___
-
-### isModifiable
-
-▸ **isModifiable**(): `Promise`\<\{ `canModify`: `boolean` ; `reason?`: [`PolymeshError`](../wiki/base.PolymeshError.PolymeshError)  }\>
-
-Check if the MetadataEntry can be modified.
-A MetadataEntry is modifiable if it exists and is not locked
-
-#### Returns
-
-`Promise`\<\{ `canModify`: `boolean` ; `reason?`: [`PolymeshError`](../wiki/base.PolymeshError.PolymeshError)  }\>
-
-#### Defined in
-
-[api/entities/MetadataEntry/index.ts:250](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/MetadataEntry/index.ts#L250)
-
-___
-
-### remove
-
-▸ **remove**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-Removes a local Asset Metadata key along with its value
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
-
-#### Returns
-
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-**`Note`**
-
-A global Metadata key cannot be deleted
-
-**`Throws`**
-
-- if the Metadata type is global
-  - if the Metadata doesn't exists
-  - if the Metadata value is locked
-  - if the Metadata is a mandatory key for any NFT Collection
-
-**`Note`**
-
-this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [remove.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/entities/MetadataEntry/index.ts:134](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/MetadataEntry/index.ts#L134)
-
 ___
 
 ### set
 
-▸ **set**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry), [`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)\>\>
+▸ **set**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry), [`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)\>\>
 
 Assign new value for the MetadataEntry along with its details or optionally only set the details (expiry + lock status) of any Metadata value
+
+**`Note`**
+
+ - Value or the details can only be set if the MetadataEntry is not locked
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [set.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -249,20 +156,7 @@ Assign new value for the MetadataEntry along with its details or optionally only
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry), [`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)\>\>
-
-**`Note`**
-
-- Value or the details can only be set if the MetadataEntry is not locked
-
-**`Note`**
-
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [set.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/entities/MetadataEntry/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/MetadataEntry/index.ts#L102)
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry), [`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)\>\>
 
 ___
 
@@ -280,35 +174,27 @@ Return the MetadataEntry's ID, Asset ticker and Metadata type
 
 [Entity](../wiki/api.entities.Entity.Entity).[toHuman](../wiki/api.entities.Entity.Entity#tohuman)
 
-#### Defined in
-
-[api/entities/MetadataEntry/index.ts:313](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/MetadataEntry/index.ts#L313)
-
 ___
 
 ### value
 
-▸ **value**(): `Promise`\<``null`` \| [`MetadataValue`](../wiki/api.entities.MetadataEntry.types#metadatavalue)\>
+▸ **value**(): `Promise`<``null`` \| [`MetadataValue`](../wiki/api.entities.MetadataEntry.types#metadatavalue)\>
 
 Retrieve the value and details (expiry + lock status) for this MetadataEntry
 
-#### Returns
-
-`Promise`\<``null`` \| [`MetadataValue`](../wiki/api.entities.MetadataEntry.types#metadatavalue)\>
-
 **`Note`**
 
-- This returns `null` if no value is yet specified for this MetadataEntry
+ - This returns `null` if no value is yet specified for this MetadataEntry
 
-#### Defined in
+#### Returns
 
-[api/entities/MetadataEntry/index.ts:188](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/MetadataEntry/index.ts#L188)
+`Promise`<``null`` \| [`MetadataValue`](../wiki/api.entities.MetadataEntry.types#metadatavalue)\>
 
 ___
 
 ### generateUuid
 
-▸ `Static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
+▸ `Static` **generateUuid**<`Identifiers`\>(`identifiers`): `string`
 
 Generate the Entity's UUID from its identifying properties
 
@@ -332,15 +218,11 @@ Generate the Entity's UUID from its identifying properties
 
 [Entity](../wiki/api.entities.Entity.Entity).[generateUuid](../wiki/api.entities.Entity.Entity#generateuuid)
 
-#### Defined in
-
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Entity.ts#L14)
-
 ___
 
 ### unserialize
 
-▸ `Static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
+▸ `Static` **unserialize**<`Identifiers`\>(`serialized`): `Identifiers`
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -363,7 +245,3 @@ Unserialize a UUID into its Unique Identifiers
 #### Inherited from
 
 [Entity](../wiki/api.entities.Entity.Entity).[unserialize](../wiki/api.entities.Entity.Entity#unserialize)
-
-#### Defined in
-
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Entity.ts#L23)

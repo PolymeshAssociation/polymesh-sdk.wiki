@@ -20,16 +20,19 @@ Handles all Network related functionality, including querying for historical eve
 - [getTreasuryAccount](../wiki/api.client.Network.Network#gettreasuryaccount)
 - [getTreasuryBalance](../wiki/api.client.Network.Network#gettreasurybalance)
 - [getVersion](../wiki/api.client.Network.Network#getversion)
-- [submitTransaction](../wiki/api.client.Network.Network#submittransaction)
 - [transferPolyx](../wiki/api.client.Network.Network#transferpolyx)
 
 ## Methods
 
 ### getEventByIndexedArgs
 
-▸ **getEventByIndexedArgs**(`opts`): `Promise`\<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)\>
+▸ **getEventByIndexedArgs**(`opts`): `Promise`<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)\>
 
 Retrieve a single event by any of its indexed arguments. Can be filtered using parameters
+
+**`Note`**
+
+ uses the middlewareV2
 
 #### Parameters
 
@@ -44,23 +47,19 @@ Retrieve a single event by any of its indexed arguments. Can be filtered using p
 
 #### Returns
 
-`Promise`\<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)\>
-
-**`Note`**
-
-uses the middlewareV2
-
-#### Defined in
-
-[api/client/Network.ts:165](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/Network.ts#L165)
+`Promise`<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)\>
 
 ___
 
 ### getEventsByIndexedArgs
 
-▸ **getEventsByIndexedArgs**(`opts`): `Promise`\<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)[]\>
+▸ **getEventsByIndexedArgs**(`opts`): `Promise`<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)[]\>
 
 Retrieve a list of events. Can be filtered using parameters
+
+**`Note`**
+
+ uses the middlewareV2
 
 #### Parameters
 
@@ -77,96 +76,72 @@ Retrieve a list of events. Can be filtered using parameters
 
 #### Returns
 
-`Promise`\<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)[]\>
-
-**`Note`**
-
-uses the middlewareV2
-
-#### Defined in
-
-[api/client/Network.ts:302](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/Network.ts#L302)
+`Promise`<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)[]\>
 
 ___
 
 ### getLatestBlock
 
-▸ **getLatestBlock**(): `Promise`\<`BigNumber`\>
+▸ **getLatestBlock**(): `Promise`<`BigNumber`\>
 
 Retrieve the number of the latest finalized block in the chain
 
 #### Returns
 
-`Promise`\<`BigNumber`\>
-
-#### Defined in
-
-[api/client/Network.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/Network.ts#L59)
+`Promise`<`BigNumber`\>
 
 ___
 
 ### getMiddlewareLag
 
-▸ **getMiddlewareLag**(): `Promise`\<`BigNumber`\>
+▸ **getMiddlewareLag**(): `Promise`<`BigNumber`\>
 
 Get the number of blocks the middleware needs to process to be synced with chain.
 The lag can be around somewhere upto 15 blocks, but this can increase if the block size being processed by the Middleware is too large.
 If the lag is too large, its recommended to check the indexer health to make sure the Middleware is processing the blocks.
 
-#### Returns
-
-`Promise`\<`BigNumber`\>
-
 **`Note`**
 
-uses the middleware V2
+ uses the middleware V2
 
-#### Defined in
+#### Returns
 
-[api/client/Network.ts:453](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/Network.ts#L453)
+`Promise`<`BigNumber`\>
 
 ___
 
 ### getMiddlewareMetadata
 
-▸ **getMiddlewareMetadata**(): `Promise`\<``null`` \| [`MiddlewareMetadata`](../wiki/types.MiddlewareMetadata)\>
+▸ **getMiddlewareMetadata**(): `Promise`<``null`` \| [`MiddlewareMetadata`](../wiki/types.MiddlewareMetadata)\>
 
 Retrieve middleware metadata.
 Returns null if middleware is disabled
 
-#### Returns
-
-`Promise`\<``null`` \| [`MiddlewareMetadata`](../wiki/types.MiddlewareMetadata)\>
-
 **`Note`**
 
-uses the middleware V2
+ uses the middleware V2
 
-#### Defined in
+#### Returns
 
-[api/client/Network.ts:442](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/Network.ts#L442)
+`Promise`<``null`` \| [`MiddlewareMetadata`](../wiki/types.MiddlewareMetadata)\>
 
 ___
 
 ### getNetworkProperties
 
-▸ **getNetworkProperties**(): `Promise`\<[`NetworkProperties`](../wiki/types.NetworkProperties)\>
+▸ **getNetworkProperties**(): `Promise`<[`NetworkProperties`](../wiki/types.NetworkProperties)\>
 
 Retrieve information for the current network
 
 #### Returns
 
-`Promise`\<[`NetworkProperties`](../wiki/types.NetworkProperties)\>
-
-#### Defined in
-
-[api/client/Network.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/Network.ts#L80)
+`Promise`<[`NetworkProperties`](../wiki/types.NetworkProperties)\>
 
 ___
 
 ### getProtocolFees
 
-▸ **getProtocolFees**(`args`): `Promise`\<[`ProtocolFees`](../wiki/types.ProtocolFees)[]\>
+▸ **getProtocolFees**(`args`): `Promise`<[`ProtocolFees`](../wiki/types.ProtocolFees)[]\>
 
 Retrieve the protocol fees associated with running specific transactions
 
@@ -179,11 +154,7 @@ Retrieve the protocol fees associated with running specific transactions
 
 #### Returns
 
-`Promise`\<[`ProtocolFees`](../wiki/types.ProtocolFees)[]\>
-
-#### Defined in
-
-[api/client/Network.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/Network.ts#L104)
+`Promise`<[`ProtocolFees`](../wiki/types.ProtocolFees)[]\>
 
 ___
 
@@ -197,17 +168,17 @@ Retrieve the chain's SS58 format
 
 `BigNumber`
 
-#### Defined in
-
-[api/client/Network.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/Network.ts#L73)
-
 ___
 
 ### getTransactionByHash
 
-▸ **getTransactionByHash**(`opts`): `Promise`\<``null`` \| [`ExtrinsicDataWithFees`](../wiki/types.ExtrinsicDataWithFees)\>
+▸ **getTransactionByHash**(`opts`): `Promise`<``null`` \| [`ExtrinsicDataWithFees`](../wiki/types.ExtrinsicDataWithFees)\>
 
 Retrieve a transaction by hash
+
+**`Note`**
+
+ uses the middlewareV2
 
 #### Parameters
 
@@ -218,15 +189,7 @@ Retrieve a transaction by hash
 
 #### Returns
 
-`Promise`\<``null`` \| [`ExtrinsicDataWithFees`](../wiki/types.ExtrinsicDataWithFees)\>
-
-**`Note`**
-
-uses the middlewareV2
-
-#### Defined in
-
-[api/client/Network.ts:350](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/Network.ts#L350)
+`Promise`<``null`` \| [`ExtrinsicDataWithFees`](../wiki/types.ExtrinsicDataWithFees)\>
 
 ___
 
@@ -240,96 +203,58 @@ Get the treasury wallet address
 
 [`Account`](../wiki/api.entities.Account.Account)
 
-#### Defined in
-
-[api/client/Network.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/Network.ts#L111)
-
 ___
 
 ### getTreasuryBalance
 
-▸ **getTreasuryBalance**(): `Promise`\<`BigNumber`\>
+▸ **getTreasuryBalance**(): `Promise`<`BigNumber`\>
 
 Get the Treasury POLYX balance
 
-#### Returns
-
-`Promise`\<`BigNumber`\>
-
 **`Note`**
 
-can be subscribed to
+ can be subscribed to
 
-#### Defined in
+#### Returns
 
-[api/client/Network.ts:124](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/Network.ts#L124)
+`Promise`<`BigNumber`\>
 
-▸ **getTreasuryBalance**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/types#unsubcallback)\>
+▸ **getTreasuryBalance**(`callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `callback` | [`SubCallback`](../wiki/types#subcallback)\<`BigNumber`\> |
+| `callback` | [`SubCallback`](../wiki/types#subcallback)<`BigNumber`\> |
 
 #### Returns
 
-`Promise`\<[`UnsubCallback`](../wiki/types#unsubcallback)\>
-
-#### Defined in
-
-[api/client/Network.ts:125](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/Network.ts#L125)
+`Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 ___
 
 ### getVersion
 
-▸ **getVersion**(): `Promise`\<`string`\>
+▸ **getVersion**(): `Promise`<`string`\>
 
 Fetch the current network version (e.g. 3.1.0)
 
 #### Returns
 
-`Promise`\<`string`\>
-
-#### Defined in
-
-[api/client/Network.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/Network.ts#L66)
-
-___
-
-### submitTransaction
-
-▸ **submitTransaction**(`txPayload`, `signature`): `Promise`\<[`SubmissionDetails`](../wiki/types.SubmissionDetails)\>
-
-Submits a transaction payload with its signature to the chain. `signature` should be hex encoded
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `txPayload` | [`TransactionPayload`](../wiki/base.types.TransactionPayload) |
-| `signature` | `string` |
-
-#### Returns
-
-`Promise`\<[`SubmissionDetails`](../wiki/types.SubmissionDetails)\>
-
-**`Throws`**
-
-if the signature is not hex encoded
-
-#### Defined in
-
-[api/client/Network.ts:203](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/Network.ts#L203)
+`Promise`<`string`\>
 
 ___
 
 ### transferPolyx
 
-▸ **transferPolyx**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **transferPolyx**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Transfer an amount of POLYX to a specified Account
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [transferPolyx.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -340,13 +265,4 @@ Transfer an amount of POLYX to a specified Account
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-**`Note`**
-
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [transferPolyx.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/client/Network.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/Network.ts#L150)
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>

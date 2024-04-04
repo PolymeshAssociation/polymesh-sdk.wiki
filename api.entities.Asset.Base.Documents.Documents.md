@@ -6,7 +6,7 @@ Handles all Asset Document related functionality
 
 ## Hierarchy
 
-- `Namespace`\<[`BaseAsset`](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset)\>
+- `Namespace`<[`BaseAsset`](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset)\>
 
   ↳ **`Documents`**
 
@@ -21,9 +21,13 @@ Handles all Asset Document related functionality
 
 ### get
 
-▸ **get**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`AssetDocument`](../wiki/types.AssetDocument)\>\>
+▸ **get**(`paginationOpts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`AssetDocument`](../wiki/types.AssetDocument)\>\>
 
 Retrieve all documents linked to the Asset
+
+**`Note`**
+
+ supports pagination
 
 #### Parameters
 
@@ -33,23 +37,20 @@ Retrieve all documents linked to the Asset
 
 #### Returns
 
-`Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`AssetDocument`](../wiki/types.AssetDocument)\>\>
-
-**`Note`**
-
-supports pagination
-
-#### Defined in
-
-[api/entities/Asset/Base/Documents/index.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Base/Documents/index.ts#L47)
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`AssetDocument`](../wiki/types.AssetDocument)\>\>
 
 ___
 
 ### set
 
-▸ **set**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **set**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Assign a new list of documents to the Asset by replacing the existing list of documents with the ones passed in the parameters
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [set.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -60,13 +61,4 @@ Assign a new list of documents to the Asset by replacing the existing list of do
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-**`Note`**
-
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [set.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/entities/Asset/Base/Documents/index.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Base/Documents/index.ts#L38)
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>

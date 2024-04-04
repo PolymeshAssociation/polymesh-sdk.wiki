@@ -6,7 +6,7 @@ Handles all Claim Percentage Transfer Restriction related functionality
 
 ## Hierarchy
 
-- [`TransferRestrictionBase`](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictionBase.TransferRestrictionBase)\<[`ClaimPercentage`](../wiki/types.TransferRestrictionType#claimpercentage)\>
+- [`TransferRestrictionBase`](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictionBase.TransferRestrictionBase)<[`ClaimPercentage`](../wiki/types.TransferRestrictionType#claimpercentage)\>
 
   ↳ **`ClaimPercentage`**
 
@@ -25,7 +25,7 @@ Handles all Claim Percentage Transfer Restriction related functionality
 
 ### addRestriction
 
-• **addRestriction**: [`ProcedureMethod`](../wiki/types.ProcedureMethod)\<`Omit`\<[`AddClaimPercentageTransferRestrictionParams`](../wiki/api.procedures.types#addclaimpercentagetransferrestrictionparams), ``"type"``\>, `BigNumber`, `BigNumber`\>
+• **addRestriction**: [`ProcedureMethod`](../wiki/types.ProcedureMethod)<`Omit`<[`AddClaimPercentageTransferRestrictionParams`](../wiki/api.procedures.types#addclaimpercentagetransferrestrictionparams), ``"type"``\>, `BigNumber`, `BigNumber`\>
 
 Add a Percentage Transfer Restriction to this Asset. This can be used to limit the total amount of supply
 investors who share a ClaimType may hold. For example a restriction can be made so Canadian investors must hold
@@ -33,7 +33,7 @@ at least 50% of the supply.
 
 **`Throws`**
 
-if the appropriately scoped Balance statistic (by ClaimType and issuer) is not enabled for this Asset. [enableStat](../wiki/api.entities.Asset.Fungible.TransferRestrictions.ClaimPercentage.ClaimPercentage#enablestat) with appropriate arguments should be called before this method
+ if the appropriately scoped Balance statistic (by ClaimType and issuer) is not enabled for this Asset. [enableStat](../wiki/api.entities.Asset.Fungible.TransferRestrictions.ClaimPercentage.ClaimPercentage#enablestat) with appropriate arguments should be called before this method
 
 #### Overrides
 
@@ -41,20 +41,20 @@ if the appropriately scoped Balance statistic (by ClaimType and issuer) is not e
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L31)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L31)
 
 ___
 
 ### disableStat
 
-• **disableStat**: [`ProcedureMethod`](../wiki/types.ProcedureMethod)\<`Omit`\<[`RemoveScopedBalanceParams`](../wiki/api.procedures.types#removescopedbalanceparams), ``"type"``\>, `void`, `void`\>
+• **disableStat**: [`ProcedureMethod`](../wiki/types.ProcedureMethod)<`Omit`<[`RemoveScopedBalanceParams`](../wiki/api.procedures.types#removescopedbalanceparams), ``"type"``\>, `void`, `void`\>
 
 Disables an investor balance statistic for the Asset. Since statistics introduce slight overhead to each transaction
 involving the Asset, disabling unused stats will reduce gas fees for investors
 
 **`Throws`**
 
-if the stat is being used by a restriction or is not set
+ if the stat is being used by a restriction or is not set
 
 #### Overrides
 
@@ -62,13 +62,13 @@ if the stat is being used by a restriction or is not set
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L68)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L68)
 
 ___
 
 ### enableStat
 
-• **enableStat**: [`ProcedureMethod`](../wiki/types.ProcedureMethod)\<`Omit`\<[`AddClaimPercentageStatParams`](../wiki/api.procedures.types#addclaimpercentagestatparams), ``"type"``\>, `void`, `void`\>
+• **enableStat**: [`ProcedureMethod`](../wiki/types.ProcedureMethod)<`Omit`<[`AddClaimPercentageStatParams`](../wiki/api.procedures.types#addclaimpercentagestatparams), ``"type"``\>, `void`, `void`\>
 
 Enables investor balance statistic for the Asset, which is required before creating restrictions
 that limit the total ownership the Asset's supply
@@ -79,29 +79,29 @@ that limit the total ownership the Asset's supply
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L60)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L60)
 
 ___
 
 ### get
 
-• **get**: () => `Promise`\<[`ActiveTransferRestrictions`](../wiki/types.ActiveTransferRestrictions)\<[`ClaimPercentageTransferRestriction`](../wiki/types.ClaimPercentageTransferRestriction)\>\>
+• **get**: () => `Promise`<[`ActiveTransferRestrictions`](../wiki/types.ActiveTransferRestrictions)<[`ClaimPercentageTransferRestriction`](../wiki/types.ClaimPercentageTransferRestriction)\>\>
 
 #### Type declaration
 
-▸ (): `Promise`\<[`ActiveTransferRestrictions`](../wiki/types.ActiveTransferRestrictions)\<[`ClaimPercentageTransferRestriction`](../wiki/types.ClaimPercentageTransferRestriction)\>\>
+▸ (): `Promise`<[`ActiveTransferRestrictions`](../wiki/types.ActiveTransferRestrictions)<[`ClaimPercentageTransferRestriction`](../wiki/types.ClaimPercentageTransferRestriction)\>\>
 
 Retrieve all active Claim Percentage Transfer Restrictions
 
-##### Returns
-
-`Promise`\<[`ActiveTransferRestrictions`](../wiki/types.ActiveTransferRestrictions)\<[`ClaimPercentageTransferRestriction`](../wiki/types.ClaimPercentageTransferRestriction)\>\>
-
 **`Note`**
 
-there is a maximum number of restrictions allowed across all types.
+ there is a maximum number of restrictions allowed across all types.
   The `availableSlots` property of the result represents how many more restrictions can be added
   before reaching that limit
+
+##### Returns
+
+`Promise`<[`ActiveTransferRestrictions`](../wiki/types.ActiveTransferRestrictions)<[`ClaimPercentageTransferRestriction`](../wiki/types.ClaimPercentageTransferRestriction)\>\>
 
 #### Overrides
 
@@ -109,19 +109,19 @@ there is a maximum number of restrictions allowed across all types.
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L77)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L77)
 
 ___
 
 ### removeRestrictions
 
-• **removeRestrictions**: [`NoArgsProcedureMethod`](../wiki/types.NoArgsProcedureMethod)\<`BigNumber`, `BigNumber`\>
+• **removeRestrictions**: [`NoArgsProcedureMethod`](../wiki/types.NoArgsProcedureMethod)<`BigNumber`, `BigNumber`\>
 
 Removes all Claim Percentage Transfer Restrictions from this Asset
 
 **`Note`**
 
-the result is the total amount of restrictions after the procedure has run
+ the result is the total amount of restrictions after the procedure has run
 
 #### Overrides
 
@@ -129,24 +129,24 @@ the result is the total amount of restrictions after the procedure has run
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L54)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L54)
 
 ___
 
 ### setRestrictions
 
-• **setRestrictions**: [`ProcedureMethod`](../wiki/types.ProcedureMethod)\<`Omit`\<[`SetClaimPercentageTransferRestrictionsParams`](../wiki/api.procedures.types.SetClaimPercentageTransferRestrictionsParams), ``"type"``\>, `BigNumber`, `BigNumber`\>
+• **setRestrictions**: [`ProcedureMethod`](../wiki/types.ProcedureMethod)<`Omit`<[`SetClaimPercentageTransferRestrictionsParams`](../wiki/api.procedures.types.SetClaimPercentageTransferRestrictionsParams), ``"type"``\>, `BigNumber`, `BigNumber`\>
 
 Sets all Claim Percentage Transfer Restrictions on this Asset
 
 **`Note`**
 
-this method sets exempted Identities for restrictions as well. If an Identity is currently exempted from a Claim Percentage Transfer Restriction
+ this method sets exempted Identities for restrictions as well. If an Identity is currently exempted from a Claim Percentage Transfer Restriction
 but not passed into this call then it will be removed
 
 **`Note`**
 
-the result is the total amount of restrictions after the procedure has run
+ the result is the total amount of restrictions after the procedure has run
 
 #### Overrides
 
@@ -154,4 +154,4 @@ the result is the total amount of restrictions after the procedure has run
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L44)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L44)

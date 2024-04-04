@@ -18,9 +18,14 @@ Handles all Settlement related functionality
 
 ### addInstruction
 
-▸ **addInstruction**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[], [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
+▸ **addInstruction**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[], [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
 
 Create an Instruction to exchange Assets
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [addInstruction.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -31,24 +36,20 @@ Create an Instruction to exchange Assets
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[], [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
-
-**`Note`**
-
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [addInstruction.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/client/Settlements.ts:121](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/Settlements.ts#L121)
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[], [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
 
 ___
 
 ### affirmInstruction
 
-▸ **affirmInstruction**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
+▸ **affirmInstruction**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
 
 Affirm an Instruction (authorize)
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [affirmInstruction.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -59,24 +60,20 @@ Affirm an Instruction (authorize)
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
-
-**`Note`**
-
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [affirmInstruction.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/client/Settlements.ts:131](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/Settlements.ts#L131)
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Instruction`](../wiki/api.entities.Instruction.Instruction), [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
 
 ___
 
 ### createVenue
 
-▸ **createVenue**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Venue`](../wiki/api.entities.Venue.Venue), [`Venue`](../wiki/api.entities.Venue.Venue)\>\>
+▸ **createVenue**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Venue`](../wiki/api.entities.Venue.Venue), [`Venue`](../wiki/api.entities.Venue.Venue)\>\>
 
 Create a Venue under the ownership of the signing Identity
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [createVenue.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -87,22 +84,13 @@ Create a Venue under the ownership of the signing Identity
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Venue`](../wiki/api.entities.Venue.Venue), [`Venue`](../wiki/api.entities.Venue.Venue)\>\>
-
-**`Note`**
-
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [createVenue.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/client/Settlements.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/Settlements.ts#L111)
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Venue`](../wiki/api.entities.Venue.Venue), [`Venue`](../wiki/api.entities.Venue.Venue)\>\>
 
 ___
 
 ### getInstruction
 
-▸ **getInstruction**(`args`): `Promise`\<[`Instruction`](../wiki/api.entities.Instruction.Instruction)\>
+▸ **getInstruction**(`args`): `Promise`<[`Instruction`](../wiki/api.entities.Instruction.Instruction)\>
 
 Retrieve an Instruction by its ID
 
@@ -115,17 +103,13 @@ Retrieve an Instruction by its ID
 
 #### Returns
 
-`Promise`\<[`Instruction`](../wiki/api.entities.Instruction.Instruction)\>
-
-#### Defined in
-
-[api/client/Settlements.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/Settlements.ts#L89)
+`Promise`<[`Instruction`](../wiki/api.entities.Instruction.Instruction)\>
 
 ___
 
 ### getVenue
 
-▸ **getVenue**(`args`): `Promise`\<[`Venue`](../wiki/api.entities.Venue.Venue)\>
+▸ **getVenue**(`args`): `Promise`<[`Venue`](../wiki/api.entities.Venue.Venue)\>
 
 Retrieve a Venue by its ID
 
@@ -138,8 +122,4 @@ Retrieve a Venue by its ID
 
 #### Returns
 
-`Promise`\<[`Venue`](../wiki/api.entities.Venue.Venue)\>
-
-#### Defined in
-
-[api/client/Settlements.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/api/client/Settlements.ts#L68)
+`Promise`<[`Venue`](../wiki/api.entities.Venue.Venue)\>

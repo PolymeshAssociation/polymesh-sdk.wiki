@@ -2,10 +2,6 @@
 
 ## Table of contents
 
-### Interfaces
-
-- [TransactionPayload](../wiki/base.types.TransactionPayload)
-
 ### Type Aliases
 
 - [PolymeshError](../wiki/base.types#polymesherror)
@@ -20,13 +16,13 @@
 
 #### Defined in
 
-[base/types.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/base/types.ts#L48)
+[base/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/base/types.ts#L17)
 
 ___
 
 ### PolymeshTransaction
 
-Ƭ **PolymeshTransaction**\<`ReturnValue`, `TransformedReturnValue`, `Args`\>: [`PolymeshTransaction`](../wiki/base.PolymeshTransaction.PolymeshTransaction)\<`ReturnValue`, `TransformedReturnValue`, `Args`\>
+Ƭ **PolymeshTransaction**<`ReturnValue`, `TransformedReturnValue`, `Args`\>: [`PolymeshTransaction`](../wiki/base.PolymeshTransaction.PolymeshTransaction)<`ReturnValue`, `TransformedReturnValue`, `Args`\>
 
 #### Type parameters
 
@@ -38,13 +34,13 @@ ___
 
 #### Defined in
 
-[base/types.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/base/types.ts#L38)
+[base/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/base/types.ts#L7)
 
 ___
 
 ### PolymeshTransactionBatch
 
-Ƭ **PolymeshTransactionBatch**\<`ReturnValue`, `TransformedReturnValue`, `Args`\>: [`PolymeshTransactionBatch`](../wiki/base.PolymeshTransactionBatch.PolymeshTransactionBatch)\<`ReturnValue`, `TransformedReturnValue`, `Args`\>
+Ƭ **PolymeshTransactionBatch**<`ReturnValue`, `TransformedReturnValue`, `Args`\>: [`PolymeshTransactionBatch`](../wiki/base.PolymeshTransactionBatch.PolymeshTransactionBatch)<`ReturnValue`, `TransformedReturnValue`, `Args`\>
 
 #### Type parameters
 
@@ -56,4 +52,4 @@ ___
 
 #### Defined in
 
-[base/types.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b7600eab/src/base/types.ts#L43)
+[base/types.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/base/types.ts#L12)
