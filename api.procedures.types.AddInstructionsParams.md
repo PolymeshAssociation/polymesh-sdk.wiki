@@ -18,4 +18,4 @@ array of Instructions to be added in the Venue
 
 #### Defined in
 
-[api/procedures/types.ts:572](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/procedures/types.ts#L572)
+[api/procedures/types.ts:572](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L572)

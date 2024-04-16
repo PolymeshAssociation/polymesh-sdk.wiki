@@ -25,4 +25,4 @@
 
 #### Defined in
 
-[base/utils.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/base/utils.ts#L59)
+[base/utils.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/base/utils.ts#L59)

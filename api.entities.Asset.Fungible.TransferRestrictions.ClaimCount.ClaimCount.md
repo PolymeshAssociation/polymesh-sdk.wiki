@@ -45,7 +45,7 @@ if the appropriate count statistic (matching ClaimType and issuer) is not enable
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L31)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L31)
 
 ___
 
@@ -66,7 +66,7 @@ if the stat is being used by a restriction or is not set
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L77)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L77)
 
 ___
 
@@ -94,7 +94,7 @@ versions of the chain may expose a new extrinsic to avoid this issue
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L69)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L69)
 
 ___
 
@@ -124,7 +124,7 @@ there is a maximum number of restrictions allowed across all types.
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L86)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L86)
 
 ___
 
@@ -144,7 +144,7 @@ the result is the total amount of restrictions after the procedure has run
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L54)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L54)
 
 ___
 
@@ -169,4 +169,4 @@ the result is the total amount of restrictions after the procedure has run
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L44)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L44)

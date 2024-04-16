@@ -34,7 +34,7 @@
 
 #### Defined in
 
-[api/entities/Asset/types.ts:142](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/types.ts#L142)
+[api/entities/Asset/types.ts:142](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/types.ts#L142)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:761](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/types/index.ts#L761)
+[types/index.ts:761](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/types/index.ts#L761)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:760](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/types/index.ts#L760)
+[types/index.ts:760](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/types/index.ts#L760)
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:759](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/types/index.ts#L759)
+[types/index.ts:759](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/types/index.ts#L759)
 
 ___
 
@@ -92,7 +92,7 @@ Event identifying the type of transaction
 
 #### Defined in
 
-[api/entities/Asset/types.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/types.ts#L111)
+[api/entities/Asset/types.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/types.ts#L111)
 
 ___
 
@@ -106,7 +106,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:762](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/types/index.ts#L762)
+[types/index.ts:762](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/types/index.ts#L762)
 
 ___
 
@@ -122,7 +122,7 @@ Index value of the extrinsic which led to the Asset transaction within the `bloc
 
 #### Defined in
 
-[api/entities/Asset/types.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/types.ts#L116)
+[api/entities/Asset/types.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/types.ts#L116)
 
 ___
 
@@ -138,7 +138,7 @@ Origin portfolio involved in the transaction. This value will be null when the `
 
 #### Defined in
 
-[api/entities/Asset/types.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/types.ts#L102)
+[api/entities/Asset/types.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/types.ts#L102)
 
 ___
 
@@ -154,7 +154,7 @@ Name of the funding round (if provided while issuing the Asset). This value is p
 
 #### Defined in
 
-[api/entities/Asset/types.ts:121](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/types.ts#L121)
+[api/entities/Asset/types.ts:121](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/types.ts#L121)
 
 ___
 
@@ -170,7 +170,7 @@ ID of the instruction being executed. This value is present only when the value 
 
 #### Defined in
 
-[api/entities/Asset/types.ts:125](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/types.ts#L125)
+[api/entities/Asset/types.ts:125](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/types.ts#L125)
 
 ___
 
@@ -186,7 +186,7 @@ Memo provided against the executed instruction. This value is present only when 
 
 #### Defined in
 
-[api/entities/Asset/types.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/types.ts#L129)
+[api/entities/Asset/types.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/types.ts#L129)
 
 ___
 
@@ -198,7 +198,7 @@ The specific NFTs involved in the transaction
 
 #### Defined in
 
-[api/entities/Asset/types.ts:147](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/types.ts#L147)
+[api/entities/Asset/types.ts:147](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/types.ts#L147)
 
 ___
 
@@ -214,4 +214,4 @@ Destination portfolio involved in the transaction . This value will be null when
 
 #### Defined in
 
-[api/entities/Asset/types.ts:106](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/types.ts#L106)
+[api/entities/Asset/types.ts:106](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/types.ts#L106)
