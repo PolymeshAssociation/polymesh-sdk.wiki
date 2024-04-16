@@ -8,43 +8,60 @@ Handles all Identity related functionality
 
 ### Methods
 
+- [allowIdentityToCreatePortfolios](../wiki/api.client.Identities.Identities#allowidentitytocreateportfolios)
 - [attestPrimaryKeyRotation](../wiki/api.client.Identities.Identities#attestprimarykeyrotation)
 - [createChild](../wiki/api.client.Identities.Identities#createchild)
 - [createPortfolio](../wiki/api.client.Identities.Identities#createportfolio)
 - [createPortfolios](../wiki/api.client.Identities.Identities#createportfolios)
+- [getAllowedCustodians](../wiki/api.client.Identities.Identities#getallowedcustodians)
 - [getChildIdentity](../wiki/api.client.Identities.Identities#getchildidentity)
 - [getIdentity](../wiki/api.client.Identities.Identities#getidentity)
 - [isIdentityValid](../wiki/api.client.Identities.Identities#isidentityvalid)
 - [registerIdentity](../wiki/api.client.Identities.Identities#registeridentity)
+- [revokeIdentityToCreatePortfolios](../wiki/api.client.Identities.Identities#revokeidentitytocreateportfolios)
 - [rotatePrimaryKey](../wiki/api.client.Identities.Identities#rotateprimarykey)
 
 ## Methods
 
+### allowIdentityToCreatePortfolios
+
+▸ **allowIdentityToCreatePortfolios**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+Gives permission to the Identity to create Portfolios on behalf of the signing Identity
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `args` | `AllowIdentityToCreatePortfoliosParams` |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+
+#### Returns
+
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Throws`**
+
+if
+ - the provided Identity already has permissions to create portfolios for signing Identity
+ - the provided Identity does not exist
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [allowIdentityToCreatePortfolios.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/Identities.ts:222](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L222)
+
+___
+
 ### attestPrimaryKeyRotation
 
-▸ **attestPrimaryKeyRotation**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+▸ **attestPrimaryKeyRotation**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
 
 Get CDD Provider's attestation to change primary key
-
-**`Note`**
-
- the transaction signer must be a CDD provider
-
-**`Note`**
-
- this creates an [Authorization Requests](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest) which have to be accepted by the `targetAccount` along with the authorization for `RotatingPrimaryKey`.
-  An [Account](../wiki/api.entities.Account.Account) or [Identity](../wiki/api.entities.Identity.Identity) can fetch its pending Authorization Requests by calling [authorizations.getReceived](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getreceived).
-  Also, an Account or Identity can directly fetch the details of an Authorization Request by calling [authorizations.getOne](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getone)
-
-**`Note`**
-
- required role:
-  - Customer Due Diligence Provider
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [attestPrimaryKeyRotation.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -55,32 +72,39 @@ Get CDD Provider's attestation to change primary key
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+
+**`Note`**
+
+the transaction signer must be a CDD provider
+
+**`Note`**
+
+this creates an [Authorization Requests](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest) which have to be accepted by the `targetAccount` along with the authorization for `RotatingPrimaryKey`.
+  An [Account](../wiki/api.entities.Account.Account) or [Identity](../wiki/api.entities.Identity.Identity) can fetch its pending Authorization Requests by calling [authorizations.getReceived](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getreceived).
+  Also, an Account or Identity can directly fetch the details of an Authorization Request by calling [authorizations.getOne](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getone)
+
+**`Note`**
+
+required role:
+  - Customer Due Diligence Provider
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [attestPrimaryKeyRotation.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/Identities.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L129)
 
 ___
 
 ### createChild
 
-▸ **createChild**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity), [`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)\>\>
+▸ **createChild**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity), [`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)\>\>
 
 Creates a child identity and makes the `secondaryKey` as the primary key of the child identity
-
-**`Note`**
-
- the given `secondaryKey` is removed as secondary key from the signing Identity
-
-**`Throws`**
-
- if
- - the transaction signer is not the primary account of which the `secondaryKey` is a secondary key
- - the `secondaryKey` can't be unlinked (can happen when it's part of a multisig with some balance)
- - the signing account is not a primary key
- - the signing Identity is already a child of some other identity
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [createChild.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -91,20 +115,36 @@ Creates a child identity and makes the `secondaryKey` as the primary key of the 
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity), [`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity), [`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)\>\>
+
+**`Note`**
+
+the given `secondaryKey` is removed as secondary key from the signing Identity
+
+**`Throws`**
+
+if
+ - the transaction signer is not the primary account of which the `secondaryKey` is a secondary key
+ - the `secondaryKey` can't be unlinked (can happen when it's part of a multisig with some balance)
+ - the signing account is not a primary key
+ - the signing Identity is already a child of some other identity
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [createChild.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/Identities.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L208)
 
 ___
 
 ### createPortfolio
 
-▸ **createPortfolio**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio)[], [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio)\>\>
+▸ **createPortfolio**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio)[], [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio)\>\>
 
 Create a new Portfolio under the ownership of the signing Identity
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [createPortfolio.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -112,24 +152,33 @@ Create a new Portfolio under the ownership of the signing Identity
 | :------ | :------ |
 | `args` | `Object` |
 | `args.name` | `string` |
+| `args.ownerDid?` | `string` |
 | `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio)[], [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio)\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio)[], [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio)\>\>
+
+**`Note`**
+
+the `ownerDid` is optional. If provided portfolios will be created as Custody Portfolios under the `ownerDid`
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [createPortfolio.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/Identities.ts:154](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L154)
 
 ___
 
 ### createPortfolios
 
-▸ **createPortfolios**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio)[], [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio)[]\>\>
+▸ **createPortfolios**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio)[], [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio)[]\>\>
 
 Creates a set of new Portfolios under the ownership of the signing Identity
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [createPortfolios.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -137,23 +186,60 @@ Creates a set of new Portfolios under the ownership of the signing Identity
 | :------ | :------ |
 | `args` | `Object` |
 | `args.names` | `string`[] |
+| `args.ownerDid?` | `string` |
 | `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio)[], [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio)[]\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio)[], [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio)[]\>\>
+
+**`Note`**
+
+the `ownerDid` is optional. If provided portfolios will be created as Custody Portfolios under the `ownerDid`
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [createPortfolios.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/Identities.ts:165](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L165)
+
+___
+
+### getAllowedCustodians
+
+▸ **getAllowedCustodians**(`did`): `Promise`\<`string`[]\>
+
+Returns a list of allowed custodian did(s) for Identity
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `did` | `string` \| [`Identity`](../wiki/api.entities.Identity.Identity) |
+
+#### Returns
+
+`Promise`\<`string`[]\>
+
+**`Throws`**
+
+if
+- the provided Identity does not exist
+
+#### Defined in
+
+[api/client/Identities.ts:245](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L245)
 
 ___
 
 ### getChildIdentity
 
-▸ **getChildIdentity**(`args`): `Promise`<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)\>
+▸ **getChildIdentity**(`args`): `Promise`\<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)\>
 
 Create a ChildIdentity instance from a DID
-
-**`Throws`**
-
- if there is no ChildIdentity with the passed DID
 
 #### Parameters
 
@@ -164,19 +250,23 @@ Create a ChildIdentity instance from a DID
 
 #### Returns
 
-`Promise`<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)\>
+`Promise`\<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)\>
+
+**`Throws`**
+
+if there is no ChildIdentity with the passed DID
+
+#### Defined in
+
+[api/client/Identities.ts:183](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L183)
 
 ___
 
 ### getIdentity
 
-▸ **getIdentity**(`args`): `Promise`<[`Identity`](../wiki/api.entities.Identity.Identity)\>
+▸ **getIdentity**(`args`): `Promise`\<[`Identity`](../wiki/api.entities.Identity.Identity)\>
 
 Create an Identity instance from a DID
-
-**`Throws`**
-
- if there is no Identity with the passed DID
 
 #### Parameters
 
@@ -187,13 +277,21 @@ Create an Identity instance from a DID
 
 #### Returns
 
-`Promise`<[`Identity`](../wiki/api.entities.Identity.Identity)\>
+`Promise`\<[`Identity`](../wiki/api.entities.Identity.Identity)\>
+
+**`Throws`**
+
+if there is no Identity with the passed DID
+
+#### Defined in
+
+[api/client/Identities.ts:174](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L174)
 
 ___
 
 ### isIdentityValid
 
-▸ **isIdentityValid**(`args`): `Promise`<`boolean`\>
+▸ **isIdentityValid**(`args`): `Promise`\<`boolean`\>
 
 Return whether the supplied Identity/DID exists
 
@@ -206,35 +304,19 @@ Return whether the supplied Identity/DID exists
 
 #### Returns
 
-`Promise`<`boolean`\>
+`Promise`\<`boolean`\>
+
+#### Defined in
+
+[api/client/Identities.ts:190](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L190)
 
 ___
 
 ### registerIdentity
 
-▸ **registerIdentity**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Identity`](../wiki/api.entities.Identity.Identity), [`Identity`](../wiki/api.entities.Identity.Identity)\>\>
+▸ **registerIdentity**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Identity`](../wiki/api.entities.Identity.Identity), [`Identity`](../wiki/api.entities.Identity.Identity)\>\>
 
 Register an Identity, possibly with a CDD claim
-
-**`Note`**
-
- the transaction signer must be a CDD provider
-
-**`Note`**
-
- this may create [Authorization Requests](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest) which have to be accepted by the `targetAccount`.
-  An [Account](../wiki/api.entities.Account.Account) or [Identity](../wiki/api.entities.Identity.Identity) can fetch its pending Authorization Requests by calling [authorizations.getReceived](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getreceived).
-  Also, an Account or Identity can directly fetch the details of an Authorization Request by calling [authorizations.getOne](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getone)
-
-**`Note`**
-
- required role:
-  - Customer Due Diligence Provider
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [registerIdentity.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -245,26 +327,73 @@ Register an Identity, possibly with a CDD claim
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Identity`](../wiki/api.entities.Identity.Identity), [`Identity`](../wiki/api.entities.Identity.Identity)\>\>
-
-___
-
-### rotatePrimaryKey
-
-▸ **rotatePrimaryKey**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
-
-Creates an Authorization to rotate primary key of the signing Identity by the `targetAccount`
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Identity`](../wiki/api.entities.Identity.Identity), [`Identity`](../wiki/api.entities.Identity.Identity)\>\>
 
 **`Note`**
 
- this creates an [Authorization Requests](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest) which have to be accepted by the `targetAccount` along with the optional CDD authorization generated by CDD provider attesting the rotation of primary key
+the transaction signer must be a CDD provider
+
+**`Note`**
+
+this may create [Authorization Requests](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest) which have to be accepted by the `targetAccount`.
   An [Account](../wiki/api.entities.Account.Account) or [Identity](../wiki/api.entities.Identity.Identity) can fetch its pending Authorization Requests by calling [authorizations.getReceived](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getreceived).
   Also, an Account or Identity can directly fetch the details of an Authorization Request by calling [authorizations.getOne](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getone)
 
 **`Note`**
 
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [rotatePrimaryKey.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+required role:
+  - Customer Due Diligence Provider
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [registerIdentity.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/Identities.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L111)
+
+___
+
+### revokeIdentityToCreatePortfolios
+
+▸ **revokeIdentityToCreatePortfolios**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+Revokes permission from the Identity to create Portfolios on behalf of the signing Identity
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `args` | `RevokeIdentityToCreatePortfoliosParams` |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+
+#### Returns
+
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Throws`**
+
+if
+ - the provided Identity already does not have permissions to create portfolios for signing Identity
+ - the provided Identity does not exist
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [revokeIdentityToCreatePortfolios.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/Identities.ts:236](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L236)
+
+___
+
+### rotatePrimaryKey
+
+▸ **rotatePrimaryKey**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+
+Creates an Authorization to rotate primary key of the signing Identity by the `targetAccount`
 
 #### Parameters
 
@@ -275,4 +404,19 @@ Creates an Authorization to rotate primary key of the signing Identity by the `t
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+
+**`Note`**
+
+this creates an [Authorization Requests](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest) which have to be accepted by the `targetAccount` along with the optional CDD authorization generated by CDD provider attesting the rotation of primary key
+  An [Account](../wiki/api.entities.Account.Account) or [Identity](../wiki/api.entities.Identity.Identity) can fetch its pending Authorization Requests by calling [authorizations.getReceived](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getreceived).
+  Also, an Account or Identity can directly fetch the details of an Authorization Request by calling [authorizations.getOne](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getone)
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [rotatePrimaryKey.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/Identities.ts:143](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L143)

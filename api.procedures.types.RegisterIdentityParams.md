@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[api/procedures/types.ts:448](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/procedures/types.ts#L448)
+[api/procedures/types.ts:448](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/procedures/types.ts#L448)
 
 ___
 
@@ -33,23 +33,23 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:452](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/procedures/types.ts#L452)
+[api/procedures/types.ts:452](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/procedures/types.ts#L452)
 
 ___
 
 ### secondaryAccounts
 
-• `Optional` **secondaryAccounts**: [`Modify`](../wiki/types.utils#modify)<[`PermissionedAccount`](../wiki/types.PermissionedAccount), { `permissions`: [`PermissionsLike`](../wiki/types#permissionslike)  }\>[]
+• `Optional` **secondaryAccounts**: [`Modify`](../wiki/types.utils#modify)\<[`PermissionedAccount`](../wiki/types.PermissionedAccount), \{ `permissions`: [`PermissionsLike`](../wiki/types#permissionslike)  }\>[]
 
 (optional) secondary accounts for the new Identity with their corresponding permissions.
 
 **`Note`**
 
- Each Account will need to accept the generated authorizations before being linked to the Identity
+Each Account will need to accept the generated authorizations before being linked to the Identity
 
 #### Defined in
 
-[api/procedures/types.ts:444](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/procedures/types.ts#L444)
+[api/procedures/types.ts:444](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/procedures/types.ts#L444)
 
 ___
 
@@ -61,4 +61,4 @@ The Account that should function as the primary key of the newly created Identit
 
 #### Defined in
 
-[api/procedures/types.ts:439](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/procedures/types.ts#L439)
+[api/procedures/types.ts:439](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/procedures/types.ts#L439)

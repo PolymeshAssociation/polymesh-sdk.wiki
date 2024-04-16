@@ -19,7 +19,7 @@ amount of POLYX to increase the allowance by
 
 #### Defined in
 
-[api/procedures/types.ts:970](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/procedures/types.ts#L970)
+[api/procedures/types.ts:1007](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/procedures/types.ts#L1007)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:971](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/procedures/types.ts#L971)
+[api/procedures/types.ts:1008](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/procedures/types.ts#L1008)

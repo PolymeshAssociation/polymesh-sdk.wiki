@@ -1,4 +1,4 @@
-# Interface: SectionPermissions<T\>
+# Interface: SectionPermissions\<T\>
 
 [types](../wiki/types).SectionPermissions
 
@@ -8,7 +8,7 @@ Signer/agent permissions for a specific type
 
 | Name | Description |
 | :------ | :------ |
-| `T` |  |
+| `T` | type of Permissions (Asset, Transaction, Portfolio, etc) |
 
 ## Hierarchy
 
@@ -33,7 +33,7 @@ Whether the permissions are inclusive or exclusive
 
 #### Defined in
 
-[types/index.ts:994](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L994)
+[types/index.ts:1000](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/types/index.ts#L1000)
 
 ___
 
@@ -45,4 +45,4 @@ Values to be included/excluded
 
 #### Defined in
 
-[types/index.ts:990](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L990)
+[types/index.ts:996](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/types/index.ts#L996)

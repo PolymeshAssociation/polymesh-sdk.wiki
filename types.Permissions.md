@@ -19,23 +19,23 @@ Permissions a Secondary Key has over the Identity. A null value means the key ha
 
 ### assets
 
-• **assets**: ``null`` \| [`SectionPermissions`](../wiki/types.SectionPermissions)<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>
+• **assets**: ``null`` \| [`SectionPermissions`](../wiki/types.SectionPermissions)\<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>
 
 Assets over which this key has permissions
 
 #### Defined in
 
-[types/index.ts:1019](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1019)
+[types/index.ts:1025](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/types/index.ts#L1025)
 
 ___
 
 ### portfolios
 
-• **portfolios**: ``null`` \| [`SectionPermissions`](../wiki/types.SectionPermissions)<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio) \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio.DefaultPortfolio)\>
+• **portfolios**: ``null`` \| [`SectionPermissions`](../wiki/types.SectionPermissions)\<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio) \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio.DefaultPortfolio)\>
 
 #### Defined in
 
-[types/index.ts:1033](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1033)
+[types/index.ts:1039](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/types/index.ts#L1039)
 
 ___
 
@@ -51,7 +51,7 @@ NOTE: If transactions is null, ignore this value
 
 #### Defined in
 
-[types/index.ts:1031](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1031)
+[types/index.ts:1037](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/types/index.ts#L1037)
 
 ___
 
@@ -63,4 +63,4 @@ Transactions this key can execute
 
 #### Defined in
 
-[types/index.ts:1023](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1023)
+[types/index.ts:1029](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/types/index.ts#L1029)

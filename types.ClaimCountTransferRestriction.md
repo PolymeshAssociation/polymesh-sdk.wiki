@@ -28,7 +28,7 @@ The type of investors this restriction applies to. e.g. non-accredited
 
 #### Defined in
 
-[types/index.ts:1370](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1370)
+[types/index.ts:1372](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/types/index.ts#L1372)
 
 ___
 
@@ -36,13 +36,7 @@ ___
 
 • `Optional` **exemptedIds**: `string`[]
 
-array of Scope/Identity IDs that are exempted from the Restriction
-
-**`Note`**
-
- if the Asset requires investor uniqueness, Scope IDs are used. Otherwise, we use Identity IDs. More on Scope IDs and investor uniqueness
-  [here](https://developers.polymesh.network/introduction/identity#polymesh-unique-identity-system-puis) and
-  [here](https://developers.polymesh.network/polymesh-docs/primitives/confidential-identity)
+array of Identity IDs that are exempted from the Restriction
 
 #### Inherited from
 
@@ -50,7 +44,7 @@ TransferRestrictionBase.exemptedIds
 
 #### Defined in
 
-[types/index.ts:1353](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1353)
+[types/index.ts:1355](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/types/index.ts#L1355)
 
 ___
 
@@ -60,7 +54,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:1380](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1380)
+[types/index.ts:1382](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/types/index.ts#L1382)
 
 ___
 
@@ -72,7 +66,7 @@ The maximum amount of investors that must meet the Claim criteria
 
 #### Defined in
 
-[types/index.ts:1378](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1378)
+[types/index.ts:1380](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/types/index.ts#L1380)
 
 ___
 
@@ -84,4 +78,4 @@ The minimum amount of investors the must meet the Claim criteria
 
 #### Defined in
 
-[types/index.ts:1374](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1374)
+[types/index.ts:1376](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/types/index.ts#L1376)

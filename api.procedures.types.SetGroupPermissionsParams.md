@@ -12,8 +12,8 @@
 
 ### permissions
 
-• **permissions**: { `transactions`: [`TransactionPermissions`](../wiki/types.TransactionPermissions)  } \| { `transactionGroups`: [`TxGroup`](../wiki/types.TxGroup)[]  }
+• **permissions**: \{ `transactions`: [`TransactionPermissions`](../wiki/types.TransactionPermissions)  } \| \{ `transactionGroups`: [`TxGroup`](../wiki/types.TxGroup)[]  }
 
 #### Defined in
 
-[api/procedures/types.ts:929](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/procedures/types.ts#L929)
+[api/procedures/types.ts:966](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/procedures/types.ts#L966)

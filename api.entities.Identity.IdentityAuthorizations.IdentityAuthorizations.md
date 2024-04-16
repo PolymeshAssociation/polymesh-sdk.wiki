@@ -6,7 +6,7 @@ Handles all Identity Authorization related functionality
 
 ## Hierarchy
 
-- [`Authorizations`](../wiki/api.entities.common.namespaces.Authorizations.Authorizations)<[`Identity`](../wiki/api.entities.Identity.Identity)\>
+- [`Authorizations`](../wiki/api.entities.common.namespaces.Authorizations.Authorizations)\<[`Identity`](../wiki/api.entities.Identity.Identity)\>
 
   ↳ **`IdentityAuthorizations`**
 
@@ -23,17 +23,9 @@ Handles all Identity Authorization related functionality
 
 ### getHistoricalAuthorizations
 
-▸ **getHistoricalAuthorizations**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+▸ **getHistoricalAuthorizations**(`opts?`): `Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
 
 Fetch all historical Authorization Requests for which this Signer is the target
-
-**`Note`**
-
- supports pagination
-
-**`Note`**
-
- uses the middlewareV2
 
 #### Parameters
 
@@ -47,23 +39,31 @@ Fetch all historical Authorization Requests for which this Signer is the target
 
 #### Returns
 
-`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+`Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+
+**`Note`**
+
+supports pagination
+
+**`Note`**
+
+uses the middlewareV2
 
 #### Inherited from
 
 [Authorizations](../wiki/api.entities.common.namespaces.Authorizations.Authorizations).[getHistoricalAuthorizations](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#gethistoricalauthorizations)
 
+#### Defined in
+
+[api/entities/common/namespaces/Authorizations.ts:147](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/common/namespaces/Authorizations.ts#L147)
+
 ___
 
 ### getOne
 
-▸ **getOne**(`args`): `Promise`<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>
+▸ **getOne**(`args`): `Promise`\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>
 
 Retrieve a single Authorization Request targeting or issued by this Identity by its ID
-
-**`Throws`**
-
- if there is no Authorization Request with the passed ID targeting or issued by this Identity
 
 #### Parameters
 
@@ -74,17 +74,25 @@ Retrieve a single Authorization Request targeting or issued by this Identity by 
 
 #### Returns
 
-`Promise`<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>
+`Promise`\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>
+
+**`Throws`**
+
+if there is no Authorization Request with the passed ID targeting or issued by this Identity
 
 #### Overrides
 
 [Authorizations](../wiki/api.entities.common.namespaces.Authorizations.Authorizations).[getOne](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getone)
 
+#### Defined in
+
+[api/entities/Identity/IdentityAuthorizations.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Identity/IdentityAuthorizations.ts#L60)
+
 ___
 
 ### getReceived
 
-▸ **getReceived**(`opts?`): `Promise`<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)[]\>
+▸ **getReceived**(`opts?`): `Promise`\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)[]\>
 
 Fetch all pending Authorization Requests for which this Signer is the target
 
@@ -98,23 +106,23 @@ Fetch all pending Authorization Requests for which this Signer is the target
 
 #### Returns
 
-`Promise`<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)[]\>
+`Promise`\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)[]\>
 
 #### Inherited from
 
 [Authorizations](../wiki/api.entities.common.namespaces.Authorizations.Authorizations).[getReceived](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getreceived)
 
+#### Defined in
+
+[api/entities/common/namespaces/Authorizations.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/common/namespaces/Authorizations.ts#L41)
+
 ___
 
 ### getSent
 
-▸ **getSent**(`paginationOpts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+▸ **getSent**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
 
 Fetch all pending authorization requests issued by this Identity
-
-**`Note`**
-
- supports pagination
 
 #### Parameters
 
@@ -124,4 +132,12 @@ Fetch all pending authorization requests issued by this Identity
 
 #### Returns
 
-`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+`Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+
+**`Note`**
+
+supports pagination
+
+#### Defined in
+
+[api/entities/Identity/IdentityAuthorizations.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Identity/IdentityAuthorizations.ts#L18)

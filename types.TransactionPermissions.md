@@ -6,7 +6,7 @@ Permissions related to Transactions. Can include/exclude individual transactions
 
 ## Hierarchy
 
-- [`SectionPermissions`](../wiki/types.SectionPermissions)<[`TxTag`](../wiki/generated.types#txtag) \| [`ModuleName`](../wiki/generated.types.ModuleName)\>
+- [`SectionPermissions`](../wiki/types.SectionPermissions)\<[`TxTag`](../wiki/generated.types#txtag) \| [`ModuleName`](../wiki/generated.types.ModuleName)\>
 
   ↳ **`TransactionPermissions`**
 
@@ -31,7 +31,7 @@ Transactions to be exempted from inclusion/exclusion. This allows more granulari
 
 #### Defined in
 
-[types/index.ts:1007](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1007)
+[types/index.ts:1013](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/types/index.ts#L1013)
 
 ___
 
@@ -47,7 +47,7 @@ Whether the permissions are inclusive or exclusive
 
 #### Defined in
 
-[types/index.ts:994](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L994)
+[types/index.ts:1000](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/types/index.ts#L1000)
 
 ___
 
@@ -63,4 +63,4 @@ Values to be included/excluded
 
 #### Defined in
 
-[types/index.ts:990](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L990)
+[types/index.ts:996](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/types/index.ts#L996)

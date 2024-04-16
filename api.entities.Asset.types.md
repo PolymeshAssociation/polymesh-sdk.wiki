@@ -18,6 +18,7 @@
 - [TransferBreakdown](../wiki/api.entities.Asset.types.TransferBreakdown)
 - [TransferRestrictionResult](../wiki/api.entities.Asset.types.TransferRestrictionResult)
 - [UniqueIdentifiers](../wiki/api.entities.Asset.types.UniqueIdentifiers)
+- [VenueFilteringDetails](../wiki/api.entities.Asset.types.VenueFilteringDetails)
 
 ### Type Aliases
 
@@ -54,7 +55,7 @@ be narrowed via `instanceof` operator, or by using a more specific getter
 
 #### Defined in
 
-[api/entities/Asset/types.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/entities/Asset/types.ts#L26)
+[api/entities/Asset/types.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/types.ts#L27)
 
 ___
 
@@ -66,20 +67,20 @@ A metadata entry for which each NFT in the collection must have an entry for
 
 **`Note`**
 
- each NFT **must** have an entry for each metadata value, the entry **should** comply with the relevant spec
+each NFT **must** have an entry for each metadata value, the entry **should** comply with the relevant spec
 
 #### Defined in
 
-[api/entities/Asset/types.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/entities/Asset/types.ts#L127)
+[api/entities/Asset/types.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/types.ts#L170)
 
 ___
 
 ### MetadataKeyId
 
-Ƭ **MetadataKeyId**: { `id`: `BigNumber` ; `type`: [`Global`](../wiki/api.entities.MetadataEntry.types.MetadataType#global)  } \| { `id`: `BigNumber` ; `ticker`: `string` ; `type`: [`Local`](../wiki/api.entities.MetadataEntry.types.MetadataType#local)  }
+Ƭ **MetadataKeyId**: \{ `id`: `BigNumber` ; `type`: [`Global`](../wiki/api.entities.MetadataEntry.types.MetadataType#global)  } \| \{ `id`: `BigNumber` ; `ticker`: `string` ; `type`: [`Local`](../wiki/api.entities.MetadataEntry.types.MetadataType#local)  }
 
 The data needed to uniquely identify a metadata specification
 
 #### Defined in
 
-[api/entities/Asset/types.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/entities/Asset/types.ts#L100)
+[api/entities/Asset/types.ts:132](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/types.ts#L132)

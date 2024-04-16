@@ -19,16 +19,16 @@ Instructions where the Identity is the custodian of the leg portfolios
 
 #### Defined in
 
-[types/index.ts:1615](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1615)
+[types/index.ts:1617](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/types/index.ts#L1617)
 
 ___
 
 ### owned
 
-• **owned**: `Omit`<[`GroupedInstructions`](../wiki/types.GroupedInstructions), ``"affirmed"``\>
+• **owned**: `Omit`\<[`GroupedInstructions`](../wiki/types.GroupedInstructions), ``"affirmed"``\>
 
 Instructions where the Identity is the owner of the leg portfolios
 
 #### Defined in
 
-[types/index.ts:1619](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L1619)
+[types/index.ts:1621](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/types/index.ts#L1621)

@@ -13,11 +13,11 @@
 
 ### claims
 
-• **claims**: [`ClaimData`](../wiki/types.ClaimData)<[`Claim`](../wiki/types#claim)\>[]
+• **claims**: [`ClaimData`](../wiki/types.ClaimData)\<[`Claim`](../wiki/types#claim)\>[]
 
 #### Defined in
 
-[types/index.ts:369](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L369)
+[types/index.ts:369](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/types/index.ts#L369)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:368](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/types/index.ts#L368)
+[types/index.ts:368](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/types/index.ts#L368)

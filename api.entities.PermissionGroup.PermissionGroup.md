@@ -6,7 +6,7 @@ Represents a group of permissions for an Asset
 
 ## Hierarchy
 
-- [`Entity`](../wiki/api.entities.Entity.Entity)<[`UniqueIdentifiers`](../wiki/api.entities.PermissionGroup.UniqueIdentifiers), `unknown`\>
+- [`Entity`](../wiki/api.entities.Entity.Entity)\<[`UniqueIdentifiers`](../wiki/api.entities.PermissionGroup.UniqueIdentifiers), `unknown`\>
 
   ↳ **`PermissionGroup`**
 
@@ -41,7 +41,7 @@ Asset for which this group specifies permissions
 
 #### Defined in
 
-[api/entities/PermissionGroup.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/entities/PermissionGroup.ts#L19)
+[api/entities/PermissionGroup.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/PermissionGroup.ts#L19)
 
 ___
 
@@ -55,35 +55,43 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
 ### exists
 
-▸ `Abstract` **exists**(): `Promise`<`boolean`\>
+▸ `Abstract` **exists**(): `Promise`\<`boolean`\>
 
 Determine whether this Entity exists on chain
 
 #### Returns
 
-`Promise`<`boolean`\>
+`Promise`\<`boolean`\>
 
 #### Inherited from
 
 [Entity](../wiki/api.entities.Entity.Entity).[exists](../wiki/api.entities.Entity.Entity#exists)
 
+#### Defined in
+
+[api/entities/Entity.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Entity.ts#L68)
+
 ___
 
 ### getPermissions
 
-▸ `Abstract` **getPermissions**(): `Promise`<[`GroupPermissions`](../wiki/types#grouppermissions)\>
+▸ `Abstract` **getPermissions**(): `Promise`\<[`GroupPermissions`](../wiki/types#grouppermissions)\>
 
 Retrieve the Permissions associated with this Permission Group
 
 #### Returns
 
-`Promise`<[`GroupPermissions`](../wiki/types#grouppermissions)\>
+`Promise`\<[`GroupPermissions`](../wiki/types#grouppermissions)\>
+
+#### Defined in
+
+[api/entities/PermissionGroup.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/PermissionGroup.ts#L35)
 
 ___
 
@@ -97,7 +105,7 @@ Determine whether this Entity is the same as another one
 
 | Name | Type |
 | :------ | :------ |
-| `entity` | [`Entity`](../wiki/api.entities.Entity.Entity)<`unknown`, `unknown`\> |
+| `entity` | [`Entity`](../wiki/api.entities.Entity.Entity)\<`unknown`, `unknown`\> |
 
 #### Returns
 
@@ -106,6 +114,10 @@ Determine whether this Entity is the same as another one
 #### Inherited from
 
 [Entity](../wiki/api.entities.Entity.Entity).[isEqual](../wiki/api.entities.Entity.Entity#isequal)
+
+#### Defined in
+
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Entity.ts#L61)
 
 ___
 
@@ -123,11 +135,15 @@ Returns Entity data in a human readable (JSON) format
 
 [Entity](../wiki/api.entities.Entity.Entity).[toHuman](../wiki/api.entities.Entity.Entity#tohuman)
 
+#### Defined in
+
+[api/entities/Entity.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Entity.ts#L73)
+
 ___
 
 ### generateUuid
 
-▸ `Static` **generateUuid**<`Identifiers`\>(`identifiers`): `string`
+▸ `Static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
 
 Generate the Entity's UUID from its identifying properties
 
@@ -151,6 +167,10 @@ Generate the Entity's UUID from its identifying properties
 
 [Entity](../wiki/api.entities.Entity.Entity).[generateUuid](../wiki/api.entities.Entity.Entity#generateuuid)
 
+#### Defined in
+
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Entity.ts#L14)
+
 ___
 
 ### isUniqueIdentifiers
@@ -173,11 +193,15 @@ Typeguard that checks whether the object passed corresponds to the unique identi
 
 [Entity](../wiki/api.entities.Entity.Entity).[isUniqueIdentifiers](../wiki/api.entities.Entity.Entity#isuniqueidentifiers)
 
+#### Defined in
+
+[api/entities/Entity.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Entity.ts#L42)
+
 ___
 
 ### unserialize
 
-▸ `Static` **unserialize**<`Identifiers`\>(`serialized`): `Identifiers`
+▸ `Static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -200,3 +224,7 @@ Unserialize a UUID into its Unique Identifiers
 #### Inherited from
 
 [Entity](../wiki/api.entities.Entity.Entity).[unserialize](../wiki/api.entities.Entity.Entity#unserialize)
+
+#### Defined in
+
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Entity.ts#L23)

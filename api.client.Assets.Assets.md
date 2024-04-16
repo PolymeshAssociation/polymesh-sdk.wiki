@@ -25,19 +25,9 @@ Handles all Asset related functionality
 
 ### createAsset
 
-▸ **createAsset**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset), [`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>\>
+▸ **createAsset**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset), [`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>\>
 
 Create an Asset
-
-**`Note`**
-
- if ticker is already reserved, then required role:
-  - Ticker Owner
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [createAsset.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -48,25 +38,29 @@ Create an Asset
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset), [`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset), [`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>\>
+
+**`Note`**
+
+if ticker is already reserved, then required role:
+  - Ticker Owner
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [createAsset.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/Assets.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Assets.ts#L99)
 
 ___
 
 ### createNftCollection
 
-▸ **createNftCollection**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection), [`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection)\>\>
+▸ **createNftCollection**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection), [`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection)\>\>
 
 Create an NftCollection
-
-**`Note`**
-
- if ticker is already reserved, then required role:
-  - Ticker Owner
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [createNftCollection.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -77,19 +71,29 @@ Create an NftCollection
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection), [`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection)\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection), [`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection)\>\>
+
+**`Note`**
+
+if ticker is already reserved, then required role:
+  - Ticker Owner
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [createNftCollection.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/Assets.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Assets.ts#L112)
 
 ___
 
 ### get
 
-▸ **get**(`paginationOpts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset) \| [`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection)\>\>
+▸ **get**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`Asset`](../wiki/api.entities.Asset.types#asset)\>\>
 
 Retrieve all the Assets on chain
-
-**`Note`**
-
- supports pagination
 
 #### Parameters
 
@@ -99,19 +103,23 @@ Retrieve all the Assets on chain
 
 #### Returns
 
-`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset) \| [`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection)\>\>
+`Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`Asset`](../wiki/api.entities.Asset.types#asset)\>\>
+
+**`Note`**
+
+supports pagination
+
+#### Defined in
+
+[api/client/Assets.ts:293](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Assets.ts#L293)
 
 ___
 
 ### getAsset
 
-▸ **getAsset**(`args`): `Promise`<[`Asset`](../wiki/api.entities.Asset.types#asset)\>
+▸ **getAsset**(`args`): `Promise`\<[`Asset`](../wiki/api.entities.Asset.types#asset)\>
 
 Retrieve a FungibleAsset or NftCollection
-
-**`Note`**
-
- `getFungibleAsset` and `getNftCollection` are similar to this method, but return a more specific type
 
 #### Parameters
 
@@ -122,19 +130,23 @@ Retrieve a FungibleAsset or NftCollection
 
 #### Returns
 
-`Promise`<[`Asset`](../wiki/api.entities.Asset.types#asset)\>
+`Promise`\<[`Asset`](../wiki/api.entities.Asset.types#asset)\>
+
+**`Note`**
+
+`getFungibleAsset` and `getNftCollection` are similar to this method, but return a more specific type
+
+#### Defined in
+
+[api/client/Assets.ts:199](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Assets.ts#L199)
 
 ___
 
 ### getAssets
 
-▸ **getAssets**(`args?`): `Promise`<[`Asset`](../wiki/api.entities.Asset.types#asset)[]\>
+▸ **getAssets**(`args?`): `Promise`\<[`Asset`](../wiki/api.entities.Asset.types#asset)[]\>
 
 Retrieve all of the Assets owned by an Identity
-
-**`Note`**
-
- Assets with unreadable characters in their tickers will be left out
 
 #### Parameters
 
@@ -145,13 +157,21 @@ Retrieve all of the Assets owned by an Identity
 
 #### Returns
 
-`Promise`<[`Asset`](../wiki/api.entities.Asset.types#asset)[]\>
+`Promise`\<[`Asset`](../wiki/api.entities.Asset.types#asset)[]\>
+
+**`Note`**
+
+Assets with unreadable characters in their tickers will be left out
+
+#### Defined in
+
+[api/client/Assets.ts:213](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Assets.ts#L213)
 
 ___
 
 ### getFungibleAsset
 
-▸ **getFungibleAsset**(`args`): `Promise`<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>
+▸ **getFungibleAsset**(`args`): `Promise`\<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>
 
 Retrieve a FungibleAsset
 
@@ -164,25 +184,33 @@ Retrieve a FungibleAsset
 
 #### Returns
 
-`Promise`<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>
+`Promise`\<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>
+
+#### Defined in
+
+[api/client/Assets.ts:251](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Assets.ts#L251)
 
 ___
 
 ### getGlobalMetadataKeys
 
-▸ **getGlobalMetadataKeys**(): `Promise`<[`GlobalMetadataKey`](../wiki/api.entities.MetadataEntry.types#globalmetadatakey)[]\>
+▸ **getGlobalMetadataKeys**(): `Promise`\<[`GlobalMetadataKey`](../wiki/api.entities.MetadataEntry.types#globalmetadatakey)[]\>
 
 Retrieve all the Asset Global Metadata on chain. This includes metadata id, name and specs
 
 #### Returns
 
-`Promise`<[`GlobalMetadataKey`](../wiki/api.entities.MetadataEntry.types#globalmetadatakey)[]\>
+`Promise`\<[`GlobalMetadataKey`](../wiki/api.entities.MetadataEntry.types#globalmetadatakey)[]\>
+
+#### Defined in
+
+[api/client/Assets.ts:336](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Assets.ts#L336)
 
 ___
 
 ### getNftCollection
 
-▸ **getNftCollection**(`args`): `Promise`<[`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection)\>
+▸ **getNftCollection**(`args`): `Promise`\<[`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection)\>
 
 Retrieve an NftCollection
 
@@ -195,7 +223,11 @@ Retrieve an NftCollection
 
 #### Returns
 
-`Promise`<[`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection)\>
+`Promise`\<[`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection)\>
+
+#### Defined in
+
+[api/client/Assets.ts:272](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Assets.ts#L272)
 
 ___
 
@@ -216,18 +248,18 @@ Retrieve a Ticker Reservation
 
 [`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation)
 
+#### Defined in
+
+[api/client/Assets.ts:187](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Assets.ts#L187)
+
 ___
 
 ### getTickerReservations
 
-▸ **getTickerReservations**(`args?`): `Promise`<[`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation)[]\>
+▸ **getTickerReservations**(`args?`): `Promise`\<[`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation)[]\>
 
 Retrieve all the ticker reservations currently owned by an Identity. This doesn't include Assets that
   have already been launched
-
-**`Note`**
-
- reservations with unreadable characters in their tickers will be left out
 
 #### Parameters
 
@@ -238,19 +270,44 @@ Retrieve all the ticker reservations currently owned by an Identity. This doesn'
 
 #### Returns
 
-`Promise`<[`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation)[]\>
+`Promise`\<[`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation)[]\>
+
+**`Note`**
+
+reservations with unreadable characters in their tickers will be left out
+
+#### Defined in
+
+[api/client/Assets.ts:153](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Assets.ts#L153)
 
 ___
 
 ### isTickerAvailable
 
-▸ **isTickerAvailable**(`args`): `Promise`<`boolean`\>
+▸ **isTickerAvailable**(`args`): `Promise`\<`boolean`\>
 
 Check if a ticker hasn't been reserved
 
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `args` | `Object` |
+| `args.ticker` | `string` |
+
+#### Returns
+
+`Promise`\<`boolean`\>
+
 **`Note`**
 
- can be subscribed to
+can be subscribed to
+
+#### Defined in
+
+[api/client/Assets.ts:121](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Assets.ts#L121)
+
+▸ **isTickerAvailable**(`args`, `callback`): `Promise`\<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 #### Parameters
 
@@ -258,38 +315,24 @@ Check if a ticker hasn't been reserved
 | :------ | :------ |
 | `args` | `Object` |
 | `args.ticker` | `string` |
+| `callback` | [`SubCallback`](../wiki/types#subcallback)\<`boolean`\> |
 
 #### Returns
 
-`Promise`<`boolean`\>
+`Promise`\<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
-▸ **isTickerAvailable**(`args`, `callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
+#### Defined in
 
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `args` | `Object` |
-| `args.ticker` | `string` |
-| `callback` | [`SubCallback`](../wiki/types#subcallback)<`boolean`\> |
-
-#### Returns
-
-`Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
+[api/client/Assets.ts:122](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Assets.ts#L122)
 
 ___
 
 ### reserveTicker
 
-▸ **reserveTicker**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation), [`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation)\>\>
+▸ **reserveTicker**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation), [`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation)\>\>
 
 Reserve a ticker symbol under the ownership of the signing Identity to later use in the creation of an Asset.
   The ticker will expire after a set amount of time, after which other users can reserve it
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [reserveTicker.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
@@ -300,4 +343,13 @@ Reserve a ticker symbol under the ownership of the signing Identity to later use
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation), [`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation)\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation), [`TickerReservation`](../wiki/api.entities.TickerReservation.TickerReservation)\>\>
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [reserveTicker.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/Assets.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Assets.ts#L86)

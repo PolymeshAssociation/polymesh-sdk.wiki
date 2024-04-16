@@ -19,8 +19,8 @@
 
 ### MultiSigProposalVote
 
-Ƭ **MultiSigProposalVote**: [`EventIdentifier`](../wiki/types.EventIdentifier) & { `action`: [`MultiSigProposalVoteActionEnum`](../wiki/types.MultiSigProposalVoteActionEnum) ; `signer`: [`Signer`](../wiki/types#signer)  }
+Ƭ **MultiSigProposalVote**: [`EventIdentifier`](../wiki/types.EventIdentifier) & \{ `action`: [`MultiSigProposalVoteActionEnum`](../wiki/types.MultiSigProposalVoteActionEnum) ; `signer`: [`Signer`](../wiki/types#signer)  }
 
 #### Defined in
 
-[api/entities/MultiSigProposal/types.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/07a01e64/src/api/entities/MultiSigProposal/types.ts#L55)
+[api/entities/MultiSigProposal/types.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/MultiSigProposal/types.ts#L55)
