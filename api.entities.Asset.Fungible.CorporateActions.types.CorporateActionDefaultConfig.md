@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Fungible/CorporateActions/types.ts#L7)
+[api/entities/Asset/Fungible/CorporateActions/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Fungible/CorporateActions/types.ts#L7)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Fungible/CorporateActions/types.ts#L6)
+[api/entities/Asset/Fungible/CorporateActions/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Fungible/CorporateActions/types.ts#L6)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/types.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Fungible/CorporateActions/types.ts#L8)
+[api/entities/Asset/Fungible/CorporateActions/types.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Fungible/CorporateActions/types.ts#L8)

@@ -18,4 +18,4 @@ The points in time in the future for which to create checkpoints for
 
 #### Defined in
 
-[api/procedures/types.ts:734](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/procedures/types.ts#L734)
+[api/procedures/types.ts:751](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/procedures/types.ts#L751)

@@ -23,4 +23,4 @@
 
 #### Defined in
 
-[api/entities/MultiSigProposal/types.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/MultiSigProposal/types.ts#L55)
+[api/entities/MultiSigProposal/types.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/MultiSigProposal/types.ts#L55)

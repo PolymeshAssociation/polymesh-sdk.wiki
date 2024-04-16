@@ -45,7 +45,7 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L95)
+[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L95)
 
 ___
 
@@ -65,7 +65,7 @@ can be subscribed to
 
 #### Defined in
 
-[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L114)
+[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L114)
 
 ▸ **get**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
@@ -81,7 +81,7 @@ can be subscribed to
 
 #### Defined in
 
-[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:115](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L115)
+[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:115](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L115)
 
 ___
 
@@ -109,7 +109,7 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L105)
+[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L105)
 
 ___
 
@@ -139,4 +139,4 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L85)
+[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L85)

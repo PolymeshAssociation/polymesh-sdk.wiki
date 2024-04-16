@@ -32,7 +32,7 @@ Retrieve all the MetadataEntry for this Asset
 
 #### Defined in
 
-[api/entities/Asset/Base/Metadata/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Base/Metadata/index.ts#L51)
+[api/entities/Asset/Base/Metadata/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Base/Metadata/index.ts#L51)
 
 ___
 
@@ -60,7 +60,7 @@ if there is no MetadataEntry with the passed ID and specified type
 
 #### Defined in
 
-[api/entities/Asset/Base/Metadata/index.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Base/Metadata/index.ts#L97)
+[api/entities/Asset/Base/Metadata/index.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Base/Metadata/index.ts#L97)
 
 ___
 
@@ -93,4 +93,4 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/entities/Asset/Base/Metadata/index.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Base/Metadata/index.ts#L44)
+[api/entities/Asset/Base/Metadata/index.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Base/Metadata/index.ts#L44)

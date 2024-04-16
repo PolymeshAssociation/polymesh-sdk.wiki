@@ -53,6 +53,7 @@
         - [Percentage](../wiki/api.entities.Asset.Fungible.TransferRestrictions.Percentage)
         - [Transfer Restriction Base](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictionBase)
     - [Non Fungible](../wiki/api.entities.Asset.NonFungible)
+      - [Asset Holders](../wiki/api.entities.Asset.NonFungible.AssetHolders)
       - [Nft](../wiki/api.entities.Asset.NonFungible.Nft)
       - [Nft Collection](../wiki/api.entities.Asset.NonFungible.NftCollection)
     - [Types](../wiki/api.entities.Asset.types)

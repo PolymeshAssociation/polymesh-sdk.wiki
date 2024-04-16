@@ -43,4 +43,4 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Issuance/index.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Fungible/Issuance/index.ts#L34)
+[api/entities/Asset/Fungible/Issuance/index.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Fungible/Issuance/index.ts#L34)

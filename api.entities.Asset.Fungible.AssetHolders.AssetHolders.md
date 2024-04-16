@@ -40,4 +40,4 @@ supports pagination
 
 #### Defined in
 
-[api/entities/Asset/Fungible/AssetHolders/index.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Fungible/AssetHolders/index.ts#L17)
+[api/entities/Asset/Fungible/AssetHolders/index.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Fungible/AssetHolders/index.ts#L17)

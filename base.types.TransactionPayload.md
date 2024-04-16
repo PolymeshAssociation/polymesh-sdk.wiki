@@ -21,7 +21,7 @@ Additional information attached to the payload, such as IDs or memos about the t
 
 #### Defined in
 
-[base/types.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/base/types.ts#L35)
+[base/types.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/base/types.ts#L35)
 
 ___
 
@@ -36,7 +36,7 @@ the signer payload and signature will be attached to.
 
 #### Defined in
 
-[base/types.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/base/types.ts#L30)
+[base/types.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/base/types.ts#L30)
 
 ___
 
@@ -48,7 +48,7 @@ This is what a Polkadot signer ".signPayload" method expects
 
 #### Defined in
 
-[base/types.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/base/types.ts#L14)
+[base/types.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/base/types.ts#L14)
 
 ___
 
@@ -64,4 +64,4 @@ the signature should be prefixed with a single byte to indicate its type. Prepen
 
 #### Defined in
 
-[base/types.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/base/types.ts#L21)
+[base/types.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/base/types.ts#L21)

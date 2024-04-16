@@ -8,13 +8,16 @@
 - [Asset](../wiki/api.entities.Asset#asset)
 - [AssetDetails](../wiki/api.entities.Asset#assetdetails)
 - [BaseAsset](../wiki/api.entities.Asset#baseasset)
+- [BaseHistoricAssetTransaction](../wiki/api.entities.Asset#basehistoricassettransaction)
 - [CaCheckpointType](../wiki/api.entities.Asset#cacheckpointtype)
 - [CollectionKey](../wiki/api.entities.Asset#collectionkey)
 - [CorporateActionDefaultConfig](../wiki/api.entities.Asset#corporateactiondefaultconfig)
 - [FungibleAsset](../wiki/api.entities.Asset#fungibleasset)
 - [HistoricAssetTransaction](../wiki/api.entities.Asset#historicassettransaction)
+- [HistoricNftTransaction](../wiki/api.entities.Asset#historicnfttransaction)
 - [HumanReadable](../wiki/api.entities.Asset#humanreadable)
 - [IdentityBalance](../wiki/api.entities.Asset#identitybalance)
+- [IdentityHeldNfts](../wiki/api.entities.Asset#identityheldnfts)
 - [InputCaCheckpoint](../wiki/api.entities.Asset#inputcacheckpoint)
 - [MetadataKeyId](../wiki/api.entities.Asset#metadatakeyid)
 - [Nft](../wiki/api.entities.Asset#nft)
@@ -52,6 +55,12 @@ Re-exports [BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset)
 
 ___
 
+### BaseHistoricAssetTransaction
+
+Re-exports [BaseHistoricAssetTransaction](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction)
+
+___
+
 ### CaCheckpointType
 
 Re-exports [CaCheckpointType](../wiki/api.entities.Asset.Fungible.Checkpoints.types.CaCheckpointType)
@@ -82,6 +91,12 @@ Re-exports [HistoricAssetTransaction](../wiki/api.entities.Asset.types.HistoricA
 
 ___
 
+### HistoricNftTransaction
+
+Re-exports [HistoricNftTransaction](../wiki/api.entities.Asset.types.HistoricNftTransaction)
+
+___
+
 ### HumanReadable
 
 Re-exports [HumanReadable](../wiki/api.entities.Asset.NonFungible.Nft.HumanReadable)
@@ -91,6 +106,12 @@ ___
 ### IdentityBalance
 
 Re-exports [IdentityBalance](../wiki/api.entities.Asset.types.IdentityBalance)
+
+___
+
+### IdentityHeldNfts
+
+Re-exports [IdentityHeldNfts](../wiki/api.entities.Asset.types.IdentityHeldNfts)
 
 ___
 

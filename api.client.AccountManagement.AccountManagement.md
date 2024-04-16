@@ -58,7 +58,7 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/client/AccountManagement.ts:356](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/AccountManagement.ts#L356)
+[api/client/AccountManagement.ts:356](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/AccountManagement.ts#L356)
 
 ___
 
@@ -92,7 +92,7 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/client/AccountManagement.ts:219](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/AccountManagement.ts#L219)
+[api/client/AccountManagement.ts:219](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/AccountManagement.ts#L219)
 
 ___
 
@@ -119,7 +119,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMeth
 
 #### Defined in
 
-[api/client/AccountManagement.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/AccountManagement.ts#L181)
+[api/client/AccountManagement.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/AccountManagement.ts#L181)
 
 ___
 
@@ -142,7 +142,7 @@ Return an Account instance from an address. If the Account has multiSig signers,
 
 #### Defined in
 
-[api/client/AccountManagement.ts:276](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/AccountManagement.ts#L276)
+[api/client/AccountManagement.ts:276](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/AccountManagement.ts#L276)
 
 ___
 
@@ -169,7 +169,7 @@ can be subscribed to
 
 #### Defined in
 
-[api/client/AccountManagement.ts:230](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/AccountManagement.ts#L230)
+[api/client/AccountManagement.ts:230](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/AccountManagement.ts#L230)
 
 ▸ **getAccountBalance**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
@@ -185,7 +185,7 @@ can be subscribed to
 
 #### Defined in
 
-[api/client/AccountManagement.ts:231](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/AccountManagement.ts#L231)
+[api/client/AccountManagement.ts:231](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/AccountManagement.ts#L231)
 
 ▸ **getAccountBalance**(`args`, `callback`): `Promise`\<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
@@ -203,7 +203,7 @@ can be subscribed to
 
 #### Defined in
 
-[api/client/AccountManagement.ts:232](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/AccountManagement.ts#L232)
+[api/client/AccountManagement.ts:232](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/AccountManagement.ts#L232)
 
 ___
 
@@ -219,7 +219,7 @@ Return the signing Account, or null if no signing Account has been set
 
 #### Defined in
 
-[api/client/AccountManagement.ts:298](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/AccountManagement.ts#L298)
+[api/client/AccountManagement.ts:298](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/AccountManagement.ts#L298)
 
 ___
 
@@ -239,7 +239,7 @@ Return a list that contains all the signing Accounts associated to the SDK insta
 
 #### Defined in
 
-[api/client/AccountManagement.ts:311](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/AccountManagement.ts#L311)
+[api/client/AccountManagement.ts:311](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/AccountManagement.ts#L311)
 
 ___
 
@@ -263,7 +263,7 @@ Return an Subsidy instance for a pair of beneficiary and subsidizer Account
 
 #### Defined in
 
-[api/client/AccountManagement.ts:318](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/AccountManagement.ts#L318)
+[api/client/AccountManagement.ts:318](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/AccountManagement.ts#L318)
 
 ___
 
@@ -297,7 +297,7 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/client/AccountManagement.ts:171](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/AccountManagement.ts#L171)
+[api/client/AccountManagement.ts:171](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/AccountManagement.ts#L171)
 
 ___
 
@@ -320,7 +320,7 @@ Returns `true`
 
 #### Defined in
 
-[api/client/AccountManagement.ts:335](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/AccountManagement.ts#L335)
+[api/client/AccountManagement.ts:335](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/AccountManagement.ts#L335)
 
 ___
 
@@ -347,7 +347,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMeth
 
 #### Defined in
 
-[api/client/AccountManagement.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/AccountManagement.ts#L123)
+[api/client/AccountManagement.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/AccountManagement.ts#L123)
 
 ___
 
@@ -379,7 +379,7 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/client/AccountManagement.ts:157](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/AccountManagement.ts#L157)
+[api/client/AccountManagement.ts:157](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/AccountManagement.ts#L157)
 
 ___
 
@@ -407,7 +407,7 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/client/AccountManagement.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/AccountManagement.ts#L133)
+[api/client/AccountManagement.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/AccountManagement.ts#L133)
 
 ___
 
@@ -440,7 +440,7 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/client/AccountManagement.ts:145](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/AccountManagement.ts#L145)
+[api/client/AccountManagement.ts:145](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/AccountManagement.ts#L145)
 
 ___
 
@@ -474,7 +474,7 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/client/AccountManagement.ts:205](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/AccountManagement.ts#L205)
+[api/client/AccountManagement.ts:205](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/AccountManagement.ts#L205)
 
 ___
 
@@ -501,4 +501,4 @@ this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMeth
 
 #### Defined in
 
-[api/client/AccountManagement.ts:191](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/AccountManagement.ts#L191)
+[api/client/AccountManagement.ts:191](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/AccountManagement.ts#L191)

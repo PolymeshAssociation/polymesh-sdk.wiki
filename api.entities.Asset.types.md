@@ -12,8 +12,11 @@
 
 - [AgentWithGroup](../wiki/api.entities.Asset.types.AgentWithGroup)
 - [AssetDetails](../wiki/api.entities.Asset.types.AssetDetails)
+- [BaseHistoricAssetTransaction](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction)
 - [HistoricAssetTransaction](../wiki/api.entities.Asset.types.HistoricAssetTransaction)
+- [HistoricNftTransaction](../wiki/api.entities.Asset.types.HistoricNftTransaction)
 - [IdentityBalance](../wiki/api.entities.Asset.types.IdentityBalance)
+- [IdentityHeldNfts](../wiki/api.entities.Asset.types.IdentityHeldNfts)
 - [NftMetadata](../wiki/api.entities.Asset.types.NftMetadata)
 - [TransferBreakdown](../wiki/api.entities.Asset.types.TransferBreakdown)
 - [TransferRestrictionResult](../wiki/api.entities.Asset.types.TransferRestrictionResult)
@@ -55,7 +58,7 @@ be narrowed via `instanceof` operator, or by using a more specific getter
 
 #### Defined in
 
-[api/entities/Asset/types.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/types.ts#L27)
+[api/entities/Asset/types.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/types.ts#L28)
 
 ___
 
@@ -71,7 +74,7 @@ each NFT **must** have an entry for each metadata value, the entry **should** co
 
 #### Defined in
 
-[api/entities/Asset/types.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/types.ts#L170)
+[api/entities/Asset/types.ts:191](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/types.ts#L191)
 
 ___
 
@@ -83,4 +86,4 @@ The data needed to uniquely identify a metadata specification
 
 #### Defined in
 
-[api/entities/Asset/types.ts:132](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/types.ts#L132)
+[api/entities/Asset/types.ts:153](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/types.ts#L153)

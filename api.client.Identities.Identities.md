@@ -20,6 +20,7 @@ Handles all Identity related functionality
 - [registerIdentity](../wiki/api.client.Identities.Identities#registeridentity)
 - [revokeIdentityToCreatePortfolios](../wiki/api.client.Identities.Identities#revokeidentitytocreateportfolios)
 - [rotatePrimaryKey](../wiki/api.client.Identities.Identities#rotateprimarykey)
+- [rotatePrimaryKeyToSecondary](../wiki/api.client.Identities.Identities#rotateprimarykeytosecondary)
 
 ## Methods
 
@@ -53,7 +54,7 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/client/Identities.ts:222](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L222)
+[api/client/Identities.ts:247](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/Identities.ts#L247)
 
 ___
 
@@ -96,7 +97,7 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/client/Identities.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L129)
+[api/client/Identities.ts:136](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/Identities.ts#L136)
 
 ___
 
@@ -136,7 +137,7 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/client/Identities.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L208)
+[api/client/Identities.ts:233](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/Identities.ts#L233)
 
 ___
 
@@ -170,7 +171,7 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/client/Identities.ts:154](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L154)
+[api/client/Identities.ts:179](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/Identities.ts#L179)
 
 ___
 
@@ -204,7 +205,7 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/client/Identities.ts:165](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L165)
+[api/client/Identities.ts:190](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/Identities.ts#L190)
 
 ___
 
@@ -231,7 +232,7 @@ if
 
 #### Defined in
 
-[api/client/Identities.ts:245](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L245)
+[api/client/Identities.ts:270](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/Identities.ts#L270)
 
 ___
 
@@ -258,7 +259,7 @@ if there is no ChildIdentity with the passed DID
 
 #### Defined in
 
-[api/client/Identities.ts:183](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L183)
+[api/client/Identities.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/Identities.ts#L208)
 
 ___
 
@@ -285,7 +286,7 @@ if there is no Identity with the passed DID
 
 #### Defined in
 
-[api/client/Identities.ts:174](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L174)
+[api/client/Identities.ts:199](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/Identities.ts#L199)
 
 ___
 
@@ -308,7 +309,7 @@ Return whether the supplied Identity/DID exists
 
 #### Defined in
 
-[api/client/Identities.ts:190](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L190)
+[api/client/Identities.ts:215](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/Identities.ts#L215)
 
 ___
 
@@ -351,7 +352,7 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/client/Identities.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L111)
+[api/client/Identities.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/Identities.ts#L118)
 
 ___
 
@@ -385,7 +386,7 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/client/Identities.ts:236](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L236)
+[api/client/Identities.ts:261](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/Identities.ts#L261)
 
 ___
 
@@ -419,4 +420,54 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/client/Identities.ts:143](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/client/Identities.ts#L143)
+[api/client/Identities.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/Identities.ts#L150)
+
+___
+
+### rotatePrimaryKeyToSecondary
+
+▸ **rotatePrimaryKeyToSecondary**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+
+Creates an Authorization to rotate primary key of the signing Identity to an existing secondary key identified by the `targetAccount`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `args` | [`RotatePrimaryKeyToSecondaryParams`](../wiki/api.procedures.types#rotateprimarykeytosecondaryparams) |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+
+#### Returns
+
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+
+**`Note`**
+
+the given `targetAccount` must be an existing secondaryKey or unlinked to any other Identity
+
+**`Note`**
+
+this creates an [Authorization Requests](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest) which have to be accepted by the `targetAccount` along with the optional CDD authorization generated by CDD provider attesting the rotation of primary key
+  An [Account](../wiki/api.entities.Account.Account) or [Identity](../wiki/api.entities.Identity.Identity) can fetch its pending Authorization Requests by calling [authorizations.getReceived](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getreceived).
+  Also, an Account or Identity can directly fetch the details of an Authorization Request by calling [authorizations.getOne](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getone)
+
+**`Throws`**
+
+if the given `targetAccount` is linked with another Identity
+
+**`Throws`**
+
+if the given `targetAccount` is already the primary key of the signing Identity
+
+**`Throws`**
+
+if the given `targetAccount` already has a pending invitation to become the primary key of the signing Identity
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [rotatePrimaryKeyToSecondary.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/Identities.ts:168](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/client/Identities.ts#L168)

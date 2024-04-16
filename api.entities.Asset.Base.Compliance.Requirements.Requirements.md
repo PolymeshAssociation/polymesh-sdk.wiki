@@ -50,7 +50,7 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/entities/Asset/Base/Compliance/Requirements.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Base/Compliance/Requirements.ts#L94)
+[api/entities/Asset/Base/Compliance/Requirements.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Base/Compliance/Requirements.ts#L94)
 
 ___
 
@@ -66,7 +66,7 @@ Check whether Asset compliance requirements are paused or not
 
 #### Defined in
 
-[api/entities/Asset/Base/Compliance/Requirements.ts:219](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Base/Compliance/Requirements.ts#L219)
+[api/entities/Asset/Base/Compliance/Requirements.ts:219](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Base/Compliance/Requirements.ts#L219)
 
 ___
 
@@ -86,7 +86,7 @@ can be subscribed to
 
 #### Defined in
 
-[api/entities/Asset/Base/Compliance/Requirements.ts:126](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Base/Compliance/Requirements.ts#L126)
+[api/entities/Asset/Base/Compliance/Requirements.ts:126](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Base/Compliance/Requirements.ts#L126)
 
 ▸ **get**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
@@ -102,7 +102,7 @@ can be subscribed to
 
 #### Defined in
 
-[api/entities/Asset/Base/Compliance/Requirements.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Base/Compliance/Requirements.ts#L127)
+[api/entities/Asset/Base/Compliance/Requirements.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Base/Compliance/Requirements.ts#L127)
 
 ___
 
@@ -130,7 +130,7 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/entities/Asset/Base/Compliance/Requirements.ts:243](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Base/Compliance/Requirements.ts#L243)
+[api/entities/Asset/Base/Compliance/Requirements.ts:243](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Base/Compliance/Requirements.ts#L243)
 
 ___
 
@@ -157,7 +157,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMeth
 
 #### Defined in
 
-[api/entities/Asset/Base/Compliance/Requirements.ts:202](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Base/Compliance/Requirements.ts#L202)
+[api/entities/Asset/Base/Compliance/Requirements.ts:202](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Base/Compliance/Requirements.ts#L202)
 
 ___
 
@@ -185,7 +185,7 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/entities/Asset/Base/Compliance/Requirements.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Base/Compliance/Requirements.ts#L104)
+[api/entities/Asset/Base/Compliance/Requirements.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Base/Compliance/Requirements.ts#L104)
 
 ___
 
@@ -212,7 +212,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMeth
 
 #### Defined in
 
-[api/entities/Asset/Base/Compliance/Requirements.ts:192](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Base/Compliance/Requirements.ts#L192)
+[api/entities/Asset/Base/Compliance/Requirements.ts:192](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Base/Compliance/Requirements.ts#L192)
 
 ___
 
@@ -247,7 +247,7 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/entities/Asset/Base/Compliance/Requirements.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Base/Compliance/Requirements.ts#L117)
+[api/entities/Asset/Base/Compliance/Requirements.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Base/Compliance/Requirements.ts#L117)
 
 ___
 
@@ -274,4 +274,4 @@ this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMeth
 
 #### Defined in
 
-[api/entities/Asset/Base/Compliance/Requirements.ts:212](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Base/Compliance/Requirements.ts#L212)
+[api/entities/Asset/Base/Compliance/Requirements.ts:212](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Base/Compliance/Requirements.ts#L212)

@@ -8,6 +8,7 @@
 
 - [collectionKeys](../wiki/api.procedures.types.CreateNftCollectionParams#collectionkeys)
 - [documents](../wiki/api.procedures.types.CreateNftCollectionParams#documents)
+- [fundingRound](../wiki/api.procedures.types.CreateNftCollectionParams#fundinground)
 - [name](../wiki/api.procedures.types.CreateNftCollectionParams#name)
 - [nftType](../wiki/api.procedures.types.CreateNftCollectionParams#nfttype)
 - [securityIdentifiers](../wiki/api.procedures.types.CreateNftCollectionParams#securityidentifiers)
@@ -28,7 +29,7 @@ If `imageUri` is specified as a collection key, then each token will need to be 
 
 #### Defined in
 
-[api/procedures/types.ts:371](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/procedures/types.ts#L371)
+[api/procedures/types.ts:371](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/procedures/types.ts#L371)
 
 ___
 
@@ -40,7 +41,19 @@ Links to off chain documents related to the NftCollection
 
 #### Defined in
 
-[api/procedures/types.ts:375](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/procedures/types.ts#L375)
+[api/procedures/types.ts:375](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/procedures/types.ts#L375)
+
+___
+
+### fundingRound
+
+• `Optional` **fundingRound**: `string`
+
+A optional field that can be used to provide information about the funding state of the asset
+
+#### Defined in
+
+[api/procedures/types.ts:380](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/procedures/types.ts#L380)
 
 ___
 
@@ -52,7 +65,7 @@ The collection name. defaults to `ticker`
 
 #### Defined in
 
-[api/procedures/types.ts:355](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/procedures/types.ts#L355)
+[api/procedures/types.ts:355](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/procedures/types.ts#L355)
 
 ___
 
@@ -70,7 +83,7 @@ if provided a BigNumber that does not correspond to a custom type
 
 #### Defined in
 
-[api/procedures/types.ts:360](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/procedures/types.ts#L360)
+[api/procedures/types.ts:360](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/procedures/types.ts#L360)
 
 ___
 
@@ -82,7 +95,7 @@ array of domestic or international alphanumeric security identifiers for the Ass
 
 #### Defined in
 
-[api/procedures/types.ts:364](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/procedures/types.ts#L364)
+[api/procedures/types.ts:364](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/procedures/types.ts#L364)
 
 ___
 
@@ -94,4 +107,4 @@ The primary identifier for the collection. The ticker must either be free, or th
 
 #### Defined in
 
-[api/procedures/types.ts:351](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/procedures/types.ts#L351)
+[api/procedures/types.ts:351](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/procedures/types.ts#L351)

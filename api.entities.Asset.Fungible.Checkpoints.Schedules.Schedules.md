@@ -56,7 +56,7 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Checkpoints/Schedules.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L57)
+[api/entities/Asset/Fungible/Checkpoints/Schedules.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L57)
 
 ___
 
@@ -72,7 +72,7 @@ Retrieve all active Checkpoint Schedules
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Checkpoints/Schedules.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L94)
+[api/entities/Asset/Fungible/Checkpoints/Schedules.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L94)
 
 ___
 
@@ -99,7 +99,7 @@ if there is no Schedule with the passed ID
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Checkpoints/Schedules.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L76)
+[api/entities/Asset/Fungible/Checkpoints/Schedules.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L76)
 
 ___
 
@@ -115,7 +115,7 @@ Retrieve the maximum allowed Schedule complexity for this Asset
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Checkpoints/Schedules.ts:137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L137)
+[api/entities/Asset/Fungible/Checkpoints/Schedules.ts:137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L137)
 
 ___
 
@@ -143,4 +143,4 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Checkpoints/Schedules.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3a0b2c23/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L67)
+[api/entities/Asset/Fungible/Checkpoints/Schedules.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f1df69ad/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L67)
