@@ -29,16 +29,16 @@ Asset over which the Identity will be granted permissions
 
 #### Defined in
 
-[api/procedures/types.ts:1092](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L1092)
+[api/procedures/types.ts:1412](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L1412)
 
 ___
 
 ### transactions
 
-• **transactions**: ``null`` \| [`TransactionPermissions`](../wiki/types.TransactionPermissions)
+• **transactions**: ``null`` \| `TransactionPermissions`
 
 a null value means full permissions
 
 #### Defined in
 
-[api/procedures/types.ts:1099](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L1099)
+[api/procedures/types.ts:1419](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L1419)

@@ -42,7 +42,7 @@ Asset for which this group specifies permissions
 
 #### Defined in
 
-[api/entities/PermissionGroup.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/PermissionGroup.ts#L19)
+[api/entities/PermissionGroup.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/PermissionGroup.ts#L19)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[api/entities/CustomPermissionGroup.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/CustomPermissionGroup.ts#L39)
+[api/entities/CustomPermissionGroup.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CustomPermissionGroup.ts#L39)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -86,19 +86,19 @@ Determine whether this Custom Permission Group exists on chain
 
 #### Defined in
 
-[api/entities/CustomPermissionGroup.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/CustomPermissionGroup.ts#L100)
+[api/entities/CustomPermissionGroup.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CustomPermissionGroup.ts#L100)
 
 ___
 
 ### getPermissions
 
-▸ **getPermissions**(): `Promise`\<[`GroupPermissions`](../wiki/types#grouppermissions)\>
+▸ **getPermissions**(): `Promise`\<`GroupPermissions`\>
 
 Retrieve the list of permissions and transaction groups associated with this Permission Group
 
 #### Returns
 
-`Promise`\<[`GroupPermissions`](../wiki/types#grouppermissions)\>
+`Promise`\<`GroupPermissions`\>
 
 #### Overrides
 
@@ -106,7 +106,7 @@ Retrieve the list of permissions and transaction groups associated with this Per
 
 #### Defined in
 
-[api/entities/CustomPermissionGroup.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/CustomPermissionGroup.ts#L70)
+[api/entities/CustomPermissionGroup.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CustomPermissionGroup.ts#L70)
 
 ___
 
@@ -132,13 +132,13 @@ Determine whether this Entity is the same as another one
 
 #### Defined in
 
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L61)
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L61)
 
 ___
 
 ### setPermissions
 
-▸ **setPermissions**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **setPermissions**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Modify the group's permissions
 
@@ -147,20 +147,20 @@ Modify the group's permissions
 | Name | Type |
 | :------ | :------ |
 | `args` | [`SetGroupPermissionsParams`](../wiki/api.procedures.types.SetGroupPermissionsParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [setPermissions.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [setPermissions.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/CustomPermissionGroup.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/CustomPermissionGroup.ts#L63)
+[api/entities/CustomPermissionGroup.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CustomPermissionGroup.ts#L63)
 
 ___
 
@@ -180,7 +180,7 @@ Return the Group's static data
 
 #### Defined in
 
-[api/entities/CustomPermissionGroup.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/CustomPermissionGroup.ts#L118)
+[api/entities/CustomPermissionGroup.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CustomPermissionGroup.ts#L118)
 
 ___
 
@@ -212,7 +212,7 @@ Generate the Entity's UUID from its identifying properties
 
 #### Defined in
 
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L14)
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L14)
 
 ___
 
@@ -244,4 +244,4 @@ Unserialize a UUID into its Unique Identifiers
 
 #### Defined in
 
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L23)
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L23)

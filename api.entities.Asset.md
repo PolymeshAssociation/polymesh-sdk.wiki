@@ -7,25 +7,35 @@
 - [AgentWithGroup](../wiki/api.entities.Asset#agentwithgroup)
 - [Asset](../wiki/api.entities.Asset#asset)
 - [AssetDetails](../wiki/api.entities.Asset#assetdetails)
+- [AssetDocument](../wiki/api.entities.Asset#assetdocument)
+- [AssetWithGroup](../wiki/api.entities.Asset#assetwithgroup)
 - [BaseAsset](../wiki/api.entities.Asset#baseasset)
 - [BaseHistoricAssetTransaction](../wiki/api.entities.Asset#basehistoricassettransaction)
 - [CaCheckpointType](../wiki/api.entities.Asset#cacheckpointtype)
 - [CollectionKey](../wiki/api.entities.Asset#collectionkey)
 - [CorporateActionDefaultConfig](../wiki/api.entities.Asset#corporateactiondefaultconfig)
 - [FungibleAsset](../wiki/api.entities.Asset#fungibleasset)
+- [HeldNfts](../wiki/api.entities.Asset#heldnfts)
+- [HistoricAgentOperation](../wiki/api.entities.Asset#historicagentoperation)
 - [HistoricAssetTransaction](../wiki/api.entities.Asset#historicassettransaction)
 - [HistoricNftTransaction](../wiki/api.entities.Asset#historicnfttransaction)
 - [HumanReadable](../wiki/api.entities.Asset#humanreadable)
 - [IdentityBalance](../wiki/api.entities.Asset#identitybalance)
 - [IdentityHeldNfts](../wiki/api.entities.Asset#identityheldnfts)
 - [InputCaCheckpoint](../wiki/api.entities.Asset#inputcacheckpoint)
+- [KnownAssetType](../wiki/api.entities.Asset#knownassettype)
+- [KnownNftType](../wiki/api.entities.Asset#knownnfttype)
 - [MetadataKeyId](../wiki/api.entities.Asset#metadatakeyid)
 - [Nft](../wiki/api.entities.Asset#nft)
 - [NftCollection](../wiki/api.entities.Asset#nftcollection)
 - [NftMetadata](../wiki/api.entities.Asset#nftmetadata)
 - [NftUniqueIdentifiers](../wiki/api.entities.Asset#nftuniqueidentifiers)
+- [SecurityIdentifier](../wiki/api.entities.Asset#securityidentifier)
+- [SecurityIdentifierType](../wiki/api.entities.Asset#securityidentifiertype)
 - [TransferBreakdown](../wiki/api.entities.Asset#transferbreakdown)
+- [TransferError](../wiki/api.entities.Asset#transfererror)
 - [TransferRestrictionResult](../wiki/api.entities.Asset#transferrestrictionresult)
+- [TransferStatus](../wiki/api.entities.Asset#transferstatus)
 - [UniqueIdentifiers](../wiki/api.entities.Asset#uniqueidentifiers)
 - [VenueFilteringDetails](../wiki/api.entities.Asset#venuefilteringdetails)
 
@@ -46,6 +56,18 @@ ___
 ### AssetDetails
 
 Re-exports [AssetDetails](../wiki/api.entities.Asset.types.AssetDetails)
+
+___
+
+### AssetDocument
+
+Re-exports [AssetDocument](../wiki/api.entities.Asset.types.AssetDocument)
+
+___
+
+### AssetWithGroup
+
+Re-exports [AssetWithGroup](../wiki/api.entities.Asset.types.AssetWithGroup)
 
 ___
 
@@ -85,6 +107,18 @@ Re-exports [FungibleAsset](../wiki/api.entities.Asset.Fungible.FungibleAsset)
 
 ___
 
+### HeldNfts
+
+Re-exports [HeldNfts](../wiki/api.entities.Asset.types.HeldNfts)
+
+___
+
+### HistoricAgentOperation
+
+Re-exports [HistoricAgentOperation](../wiki/api.entities.Asset.types.HistoricAgentOperation)
+
+___
+
 ### HistoricAssetTransaction
 
 Re-exports [HistoricAssetTransaction](../wiki/api.entities.Asset.types.HistoricAssetTransaction)
@@ -121,6 +155,18 @@ Re-exports [InputCaCheckpoint](../wiki/api.entities.Asset.Fungible.Checkpoints.t
 
 ___
 
+### KnownAssetType
+
+Re-exports [KnownAssetType](../wiki/api.entities.Asset.types.KnownAssetType)
+
+___
+
+### KnownNftType
+
+Re-exports [KnownNftType](../wiki/api.entities.Asset.types.KnownNftType)
+
+___
+
 ### MetadataKeyId
 
 Re-exports [MetadataKeyId](../wiki/api.entities.Asset.types#metadatakeyid)
@@ -151,15 +197,39 @@ Re-exports [NftUniqueIdentifiers](../wiki/api.entities.Asset.NonFungible.Nft#nft
 
 ___
 
+### SecurityIdentifier
+
+Re-exports [SecurityIdentifier](../wiki/api.entities.Asset.types.SecurityIdentifier)
+
+___
+
+### SecurityIdentifierType
+
+Re-exports [SecurityIdentifierType](../wiki/api.entities.Asset.types.SecurityIdentifierType)
+
+___
+
 ### TransferBreakdown
 
 Re-exports [TransferBreakdown](../wiki/api.entities.Asset.types.TransferBreakdown)
 
 ___
 
+### TransferError
+
+Re-exports [TransferError](../wiki/api.entities.Asset.types.TransferError)
+
+___
+
 ### TransferRestrictionResult
 
 Re-exports [TransferRestrictionResult](../wiki/api.entities.Asset.types.TransferRestrictionResult)
+
+___
+
+### TransferStatus
+
+Re-exports [TransferStatus](../wiki/api.entities.Asset.types.TransferStatus)
 
 ___
 

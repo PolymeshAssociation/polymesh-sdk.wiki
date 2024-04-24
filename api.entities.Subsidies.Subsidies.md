@@ -31,7 +31,7 @@ Get the list of Subsidy relationship along with their subsidized amount for whic
 
 #### Defined in
 
-[api/entities/Subsidies.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Subsidies.ts#L12)
+[api/entities/Subsidies.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Subsidies.ts#L12)
 
 ___
 
@@ -52,20 +52,20 @@ can be subscribed to
 
 #### Defined in
 
-[api/entities/Subsidies.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Subsidies.ts#L61)
+[api/entities/Subsidies.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Subsidies.ts#L61)
 
-▸ **getSubsidizer**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/types#unsubcallback)\>
+▸ **getSubsidizer**(`callback`): `Promise`\<`UnsubCallback`\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `callback` | [`SubCallback`](../wiki/types#subcallback)\<``null`` \| [`SubsidyWithAllowance`](../wiki/api.entities.Subsidy.types.SubsidyWithAllowance)\> |
+| `callback` | `SubCallback`\<``null`` \| [`SubsidyWithAllowance`](../wiki/api.entities.Subsidy.types.SubsidyWithAllowance)\> |
 
 #### Returns
 
-`Promise`\<[`UnsubCallback`](../wiki/types#unsubcallback)\>
+`Promise`\<`UnsubCallback`\>
 
 #### Defined in
 
-[api/entities/Subsidies.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Subsidies.ts#L62)
+[api/entities/Subsidies.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Subsidies.ts#L62)

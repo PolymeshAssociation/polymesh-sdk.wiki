@@ -6,7 +6,7 @@ Handles all Claim Count Transfer Restriction related functionality
 
 ## Hierarchy
 
-- [`TransferRestrictionBase`](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictionBase.TransferRestrictionBase)\<[`ClaimCount`](../wiki/types.TransferRestrictionType#claimcount)\>
+- [`TransferRestrictionBase`](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictionBase.TransferRestrictionBase)\<[`ClaimCount`](../wiki/api.procedures.types.TransferRestrictionType#claimcount)\>
 
   ↳ **`ClaimCount`**
 
@@ -25,7 +25,7 @@ Handles all Claim Count Transfer Restriction related functionality
 
 ### addRestriction
 
-• **addRestriction**: [`ProcedureMethod`](../wiki/types.ProcedureMethod)\<`Omit`\<[`AddClaimCountTransferRestrictionParams`](../wiki/api.procedures.types#addclaimcounttransferrestrictionparams), ``"type"``\>, `BigNumber`, `BigNumber`\>
+• **addRestriction**: [`ProcedureMethod`](../wiki/api.procedures.types.ProcedureMethod)\<`Omit`\<[`AddClaimCountTransferRestrictionParams`](../wiki/api.procedures.types#addclaimcounttransferrestrictionparams), ``"type"``\>, `BigNumber`, `BigNumber`\>
 
 Add a ClaimCount Transfer Restriction to this Asset. This limits to total number of individual
 investors that may hold the Asset scoped by some Claim. This can limit the number of holders that
@@ -45,13 +45,13 @@ if the appropriate count statistic (matching ClaimType and issuer) is not enable
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L31)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L31)
 
 ___
 
 ### disableStat
 
-• **disableStat**: [`ProcedureMethod`](../wiki/types.ProcedureMethod)\<`Omit`\<[`RemoveScopedCountParams`](../wiki/api.procedures.types#removescopedcountparams), ``"type"``\>, `void`, `void`\>
+• **disableStat**: [`ProcedureMethod`](../wiki/api.procedures.types.ProcedureMethod)\<`Omit`\<[`RemoveScopedCountParams`](../wiki/api.procedures.types#removescopedcountparams), ``"type"``\>, `void`, `void`\>
 
 Disables a claim count statistic for the Asset. Since statistics introduce slight overhead to each transaction
 involving the Asset, disabling unused stats will reduce gas fees for investors
@@ -66,13 +66,13 @@ if the stat is being used by a restriction or is not set
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L77)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L77)
 
 ___
 
 ### enableStat
 
-• **enableStat**: [`ProcedureMethod`](../wiki/types.ProcedureMethod)\<`Omit`\<[`AddClaimCountStatParams`](../wiki/api.procedures.types#addclaimcountstatparams), ``"type"``\>, `void`, `void`\>
+• **enableStat**: [`ProcedureMethod`](../wiki/api.procedures.types.ProcedureMethod)\<`Omit`\<[`AddClaimCountStatParams`](../wiki/api.procedures.types#addclaimcountstatparams), ``"type"``\>, `void`, `void`\>
 
 Enables an investor count statistic for the Asset to be scoped by a claim, which is required before creating restrictions
 
@@ -94,23 +94,23 @@ versions of the chain may expose a new extrinsic to avoid this issue
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L69)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L69)
 
 ___
 
 ### get
 
-• **get**: () => `Promise`\<[`ActiveTransferRestrictions`](../wiki/types.ActiveTransferRestrictions)\<[`ClaimCountTransferRestriction`](../wiki/types.ClaimCountTransferRestriction)\>\>
+• **get**: () => `Promise`\<`ActiveTransferRestrictions`\<`ClaimCountTransferRestriction`\>\>
 
 #### Type declaration
 
-▸ (): `Promise`\<[`ActiveTransferRestrictions`](../wiki/types.ActiveTransferRestrictions)\<[`ClaimCountTransferRestriction`](../wiki/types.ClaimCountTransferRestriction)\>\>
+▸ (): `Promise`\<`ActiveTransferRestrictions`\<`ClaimCountTransferRestriction`\>\>
 
 Retrieve all active Claim Count Transfer Restrictions
 
 ##### Returns
 
-`Promise`\<[`ActiveTransferRestrictions`](../wiki/types.ActiveTransferRestrictions)\<[`ClaimCountTransferRestriction`](../wiki/types.ClaimCountTransferRestriction)\>\>
+`Promise`\<`ActiveTransferRestrictions`\<`ClaimCountTransferRestriction`\>\>
 
 **`Note`**
 
@@ -124,13 +124,13 @@ there is a maximum number of restrictions allowed across all types.
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L86)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L86)
 
 ___
 
 ### removeRestrictions
 
-• **removeRestrictions**: [`NoArgsProcedureMethod`](../wiki/types.NoArgsProcedureMethod)\<`BigNumber`, `BigNumber`\>
+• **removeRestrictions**: [`NoArgsProcedureMethod`](../wiki/api.procedures.types.NoArgsProcedureMethod)\<`BigNumber`, `BigNumber`\>
 
 Removes all Claim Count Transfer Restrictions from this Asset
 
@@ -144,13 +144,13 @@ the result is the total amount of restrictions after the procedure has run
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L54)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L54)
 
 ___
 
 ### setRestrictions
 
-• **setRestrictions**: [`ProcedureMethod`](../wiki/types.ProcedureMethod)\<`Omit`\<[`SetClaimCountTransferRestrictionsParams`](../wiki/api.procedures.types.SetClaimCountTransferRestrictionsParams), ``"type"``\>, `BigNumber`, `BigNumber`\>
+• **setRestrictions**: [`ProcedureMethod`](../wiki/api.procedures.types.ProcedureMethod)\<`Omit`\<[`SetClaimCountTransferRestrictionsParams`](../wiki/api.procedures.types.SetClaimCountTransferRestrictionsParams), ``"type"``\>, `BigNumber`, `BigNumber`\>
 
 Sets all Claim Count Transfer Restrictions on this Asset
 
@@ -169,4 +169,4 @@ the result is the total amount of restrictions after the procedure has run
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L44)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L44)

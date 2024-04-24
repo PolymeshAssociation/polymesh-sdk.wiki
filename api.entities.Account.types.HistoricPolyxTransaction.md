@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- [`EventIdentifier`](../wiki/types.EventIdentifier)
+- [`EventIdentifier`](../wiki/api.client.types.EventIdentifier)
 
   ↳ **`HistoricPolyxTransaction`**
 
@@ -36,7 +36,7 @@
 
 #### Defined in
 
-[api/entities/Account/types.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Account/types.ts#L87)
+[api/entities/Account/types.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Account/types.ts#L100)
 
 ___
 
@@ -46,11 +46,11 @@ ___
 
 #### Inherited from
 
-[EventIdentifier](../wiki/types.EventIdentifier).[blockDate](../wiki/types.EventIdentifier#blockdate)
+[EventIdentifier](../wiki/api.client.types.EventIdentifier).[blockDate](../wiki/api.client.types.EventIdentifier#blockdate)
 
 #### Defined in
 
-[types/index.ts:761](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/types/index.ts#L761)
+[api/client/types.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/client/types.ts#L170)
 
 ___
 
@@ -60,11 +60,11 @@ ___
 
 #### Inherited from
 
-[EventIdentifier](../wiki/types.EventIdentifier).[blockHash](../wiki/types.EventIdentifier#blockhash)
+[EventIdentifier](../wiki/api.client.types.EventIdentifier).[blockHash](../wiki/api.client.types.EventIdentifier#blockhash)
 
 #### Defined in
 
-[types/index.ts:760](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/types/index.ts#L760)
+[api/client/types.ts:169](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/client/types.ts#L169)
 
 ___
 
@@ -74,11 +74,11 @@ ___
 
 #### Inherited from
 
-[EventIdentifier](../wiki/types.EventIdentifier).[blockNumber](../wiki/types.EventIdentifier#blocknumber)
+[EventIdentifier](../wiki/api.client.types.EventIdentifier).[blockNumber](../wiki/api.client.types.EventIdentifier#blocknumber)
 
 #### Defined in
 
-[types/index.ts:759](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/types/index.ts#L759)
+[api/client/types.ts:168](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/client/types.ts#L168)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account/types.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Account/types.ts#L95)
+[api/entities/Account/types.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Account/types.ts#L108)
 
 ___
 
@@ -98,7 +98,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account/types.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Account/types.ts#L97)
+[api/entities/Account/types.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Account/types.ts#L110)
 
 ___
 
@@ -108,11 +108,11 @@ ___
 
 #### Inherited from
 
-[EventIdentifier](../wiki/types.EventIdentifier).[eventIndex](../wiki/types.EventIdentifier#eventindex)
+[EventIdentifier](../wiki/api.client.types.EventIdentifier).[eventIndex](../wiki/api.client.types.EventIdentifier#eventindex)
 
 #### Defined in
 
-[types/index.ts:762](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/types/index.ts#L762)
+[api/client/types.ts:171](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/client/types.ts#L171)
 
 ___
 
@@ -122,7 +122,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account/types.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Account/types.ts#L93)
+[api/entities/Account/types.ts:106](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Account/types.ts#L106)
 
 ___
 
@@ -138,7 +138,7 @@ this can be null in cases where some balance are endowed/transferred from treasu
 
 #### Defined in
 
-[api/entities/Account/types.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Account/types.ts#L75)
+[api/entities/Account/types.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Account/types.ts#L88)
 
 ___
 
@@ -154,7 +154,7 @@ this can be null in cases where some balance are endowed/transferred from treasu
 
 #### Defined in
 
-[api/entities/Account/types.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Account/types.ts#L70)
+[api/entities/Account/types.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Account/types.ts#L83)
 
 ___
 
@@ -166,7 +166,7 @@ identifier string to help differentiate transfers
 
 #### Defined in
 
-[api/entities/Account/types.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Account/types.ts#L92)
+[api/entities/Account/types.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Account/types.ts#L105)
 
 ___
 
@@ -176,7 +176,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account/types.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Account/types.ts#L96)
+[api/entities/Account/types.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Account/types.ts#L109)
 
 ___
 
@@ -192,7 +192,7 @@ this can be null in case when account balance was burned
 
 #### Defined in
 
-[api/entities/Account/types.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Account/types.ts#L85)
+[api/entities/Account/types.ts:98](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Account/types.ts#L98)
 
 ___
 
@@ -208,7 +208,7 @@ this can be null in case when account balance was burned
 
 #### Defined in
 
-[api/entities/Account/types.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Account/types.ts#L80)
+[api/entities/Account/types.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Account/types.ts#L93)
 
 ___
 
@@ -218,4 +218,4 @@ ___
 
 #### Defined in
 
-[api/entities/Account/types.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Account/types.ts#L88)
+[api/entities/Account/types.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Account/types.ts#L101)

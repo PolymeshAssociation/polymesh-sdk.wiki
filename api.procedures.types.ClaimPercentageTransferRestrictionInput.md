@@ -22,11 +22,11 @@
 
 ### claim
 
-• **claim**: [`InputStatClaim`](../wiki/types#inputstatclaim)
+• **claim**: `InputStatClaim`
 
 #### Defined in
 
-[api/procedures/types.ts:194](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L194)
+[api/procedures/types.ts:514](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L514)
 
 ___
 
@@ -42,7 +42,7 @@ TransferRestrictionInputBase.exemptedIdentities
 
 #### Defined in
 
-[api/procedures/types.ts:167](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L167)
+[api/procedures/types.ts:487](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L487)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:193](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L193)
+[api/procedures/types.ts:513](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L513)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:192](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L192)
+[api/procedures/types.ts:512](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L512)
 
 ___
 
@@ -72,4 +72,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:191](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L191)
+[api/procedures/types.ts:511](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L511)

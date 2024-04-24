@@ -32,7 +32,7 @@ Retrieve all the MetadataEntry for this Asset
 
 #### Defined in
 
-[api/entities/Asset/Base/Metadata/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Base/Metadata/index.ts#L51)
+[api/entities/Asset/Base/Metadata/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Metadata/index.ts#L51)
 
 ___
 
@@ -60,13 +60,13 @@ if there is no MetadataEntry with the passed ID and specified type
 
 #### Defined in
 
-[api/entities/Asset/Base/Metadata/index.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Base/Metadata/index.ts#L97)
+[api/entities/Asset/Base/Metadata/index.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Metadata/index.ts#L97)
 
 ___
 
 ### register
 
-▸ **register**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry), [`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)\>\>
+▸ **register**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry), [`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)\>\>
 
 Register a metadata for this Asset and optionally set its value.
 The metadata value can be set by passing `value` parameter and specifying other optional `details` about the value
@@ -76,11 +76,11 @@ The metadata value can be set by passing `value` parameter and specifying other 
 | Name | Type |
 | :------ | :------ |
 | `args` | [`RegisterMetadataParams`](../wiki/api.procedures.types#registermetadataparams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry), [`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry), [`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)\>\>
 
 **`Note`**
 
@@ -88,9 +88,9 @@ This registers a metadata of type `Local`
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [register.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [register.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/Asset/Base/Metadata/index.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Base/Metadata/index.ts#L44)
+[api/entities/Asset/Base/Metadata/index.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Metadata/index.ts#L44)

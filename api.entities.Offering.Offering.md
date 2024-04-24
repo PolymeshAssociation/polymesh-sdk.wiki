@@ -43,7 +43,7 @@ Asset being offered
 
 #### Defined in
 
-[api/entities/Offering/index.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Offering/index.ts#L65)
+[api/entities/Offering/index.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L65)
 
 ___
 
@@ -55,7 +55,7 @@ identifier number of the Offering
 
 #### Defined in
 
-[api/entities/Offering/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Offering/index.ts#L60)
+[api/entities/Offering/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L60)
 
 ___
 
@@ -69,13 +69,13 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
 ### close
 
-▸ **close**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **close**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Close the Offering
 
@@ -83,20 +83,20 @@ Close the Offering
 
 | Name | Type |
 | :------ | :------ |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 **`Note`**
 
-this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [close.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoArgsProcedureMethod), which means you can call [close.checkAuthorization](../wiki/api.procedures.types.NoArgsProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/Offering/index.ts:160](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Offering/index.ts#L160)
+[api/entities/Offering/index.ts:160](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L160)
 
 ___
 
@@ -116,23 +116,23 @@ can be subscribed to
 
 #### Defined in
 
-[api/entities/Offering/index.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Offering/index.ts#L111)
+[api/entities/Offering/index.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L111)
 
-▸ **details**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/types#unsubcallback)\>
+▸ **details**(`callback`): `Promise`\<`UnsubCallback`\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `callback` | [`SubCallback`](../wiki/types#subcallback)\<[`OfferingDetails`](../wiki/api.entities.Offering.types.OfferingDetails)\> |
+| `callback` | `SubCallback`\<[`OfferingDetails`](../wiki/api.entities.Offering.types.OfferingDetails)\> |
 
 #### Returns
 
-`Promise`\<[`UnsubCallback`](../wiki/types#unsubcallback)\>
+`Promise`\<`UnsubCallback`\>
 
 #### Defined in
 
-[api/entities/Offering/index.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Offering/index.ts#L112)
+[api/entities/Offering/index.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L112)
 
 ___
 
@@ -152,13 +152,13 @@ Determine whether this Offering exists on chain
 
 #### Defined in
 
-[api/entities/Offering/index.ts:271](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Offering/index.ts#L271)
+[api/entities/Offering/index.ts:271](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L271)
 
 ___
 
 ### freeze
 
-▸ **freeze**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering)\>\>
+▸ **freeze**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering)\>\>
 
 Freeze the Offering
 
@@ -166,26 +166,26 @@ Freeze the Offering
 
 | Name | Type |
 | :------ | :------ |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering)\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering)\>\>
 
 **`Note`**
 
-this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [freeze.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoArgsProcedureMethod), which means you can call [freeze.checkAuthorization](../wiki/api.procedures.types.NoArgsProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/Offering/index.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Offering/index.ts#L170)
+[api/entities/Offering/index.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L170)
 
 ___
 
 ### getInvestments
 
-▸ **getInvestments**(`opts?`): `Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`Investment`](../wiki/api.entities.Offering.types.Investment)\>\>
+▸ **getInvestments**(`opts?`): `Promise`\<`ResultSet`\<[`Investment`](../wiki/api.entities.Offering.types.Investment)\>\>
 
 Retrieve all investments made on this Offering
 
@@ -199,7 +199,7 @@ Retrieve all investments made on this Offering
 
 #### Returns
 
-`Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`Investment`](../wiki/api.entities.Offering.types.Investment)\>\>
+`Promise`\<`ResultSet`\<[`Investment`](../wiki/api.entities.Offering.types.Investment)\>\>
 
 **`Note`**
 
@@ -211,13 +211,13 @@ uses the middleware V2
 
 #### Defined in
 
-[api/entities/Offering/index.ts:222](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Offering/index.ts#L222)
+[api/entities/Offering/index.ts:222](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L222)
 
 ___
 
 ### invest
 
-▸ **invest**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **invest**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Invest in the Offering
 
@@ -226,11 +226,11 @@ Invest in the Offering
 | Name | Type |
 | :------ | :------ |
 | `args` | [`InvestInOfferingParams`](../wiki/api.procedures.types.InvestInOfferingParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 **`Note`**
 
@@ -240,12 +240,12 @@ required roles:
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [invest.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [invest.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/Offering/index.ts:209](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Offering/index.ts#L209)
+[api/entities/Offering/index.ts:209](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L209)
 
 ___
 
@@ -271,13 +271,13 @@ Determine whether this Entity is the same as another one
 
 #### Defined in
 
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L61)
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L61)
 
 ___
 
 ### modifyTimes
 
-▸ **modifyTimes**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **modifyTimes**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Modify the start/end time of the Offering
 
@@ -286,11 +286,11 @@ Modify the start/end time of the Offering
 | Name | Type |
 | :------ | :------ |
 | `args` | [`ModifyOfferingTimesParams`](../wiki/api.procedures.types#modifyofferingtimesparams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 **`Throws`**
 
@@ -301,12 +301,12 @@ if:
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [modifyTimes.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [modifyTimes.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/Offering/index.ts:195](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Offering/index.ts#L195)
+[api/entities/Offering/index.ts:195](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L195)
 
 ___
 
@@ -326,13 +326,13 @@ Return the Offering's ID and Asset ticker
 
 #### Defined in
 
-[api/entities/Offering/index.ts:289](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Offering/index.ts#L289)
+[api/entities/Offering/index.ts:289](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L289)
 
 ___
 
 ### unfreeze
 
-▸ **unfreeze**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering)\>\>
+▸ **unfreeze**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering)\>\>
 
 Unfreeze the Offering
 
@@ -340,20 +340,20 @@ Unfreeze the Offering
 
 | Name | Type |
 | :------ | :------ |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering)\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering)\>\>
 
 **`Note`**
 
-this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [unfreeze.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoArgsProcedureMethod), which means you can call [unfreeze.checkAuthorization](../wiki/api.procedures.types.NoArgsProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/Offering/index.ts:180](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Offering/index.ts#L180)
+[api/entities/Offering/index.ts:180](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L180)
 
 ___
 
@@ -385,7 +385,7 @@ Generate the Entity's UUID from its identifying properties
 
 #### Defined in
 
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L14)
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L14)
 
 ___
 
@@ -417,4 +417,4 @@ Unserialize a UUID into its Unique Identifiers
 
 #### Defined in
 
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L23)
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L23)

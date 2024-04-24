@@ -20,7 +20,7 @@ Handles all Asset Holders related functionality
 
 ### get
 
-▸ **get**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`IdentityBalance`](../wiki/api.entities.Asset.types.IdentityBalance)\>\>
+▸ **get**(`paginationOpts?`): `Promise`\<`ResultSet`\<[`IdentityBalance`](../wiki/api.entities.Asset.types.IdentityBalance)\>\>
 
 Retrieve all the Asset Holders with their respective balance
 
@@ -28,11 +28,11 @@ Retrieve all the Asset Holders with their respective balance
 
 | Name | Type |
 | :------ | :------ |
-| `paginationOpts?` | [`PaginationOptions`](../wiki/types.PaginationOptions) |
+| `paginationOpts?` | `PaginationOptions` |
 
 #### Returns
 
-`Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`IdentityBalance`](../wiki/api.entities.Asset.types.IdentityBalance)\>\>
+`Promise`\<`ResultSet`\<[`IdentityBalance`](../wiki/api.entities.Asset.types.IdentityBalance)\>\>
 
 **`Note`**
 
@@ -40,4 +40,4 @@ supports pagination
 
 #### Defined in
 
-[api/entities/Asset/Fungible/AssetHolders/index.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/AssetHolders/index.ts#L17)
+[api/entities/Asset/Fungible/AssetHolders/index.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/AssetHolders/index.ts#L17)

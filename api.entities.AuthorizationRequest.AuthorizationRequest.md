@@ -44,13 +44,13 @@ internal identifier for the Request (used to accept/reject/cancel)
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/AuthorizationRequest.ts#L100)
+[api/entities/AuthorizationRequest.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/AuthorizationRequest.ts#L100)
 
 ___
 
 ### data
 
-• **data**: [`Authorization`](../wiki/types#authorization)
+• **data**: `Authorization`
 
 Authorization Request data corresponding to type of Authorization
 
@@ -69,7 +69,7 @@ Authorization Request data corresponding to type of Authorization
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/AuthorizationRequest.ts#L89)
+[api/entities/AuthorizationRequest.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/AuthorizationRequest.ts#L89)
 
 ___
 
@@ -82,7 +82,7 @@ date at which the Authorization Request expires and can no longer be accepted.
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/AuthorizationRequest.ts#L95)
+[api/entities/AuthorizationRequest.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/AuthorizationRequest.ts#L95)
 
 ___
 
@@ -94,19 +94,19 @@ Identity that emitted the request
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/AuthorizationRequest.ts#L71)
+[api/entities/AuthorizationRequest.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/AuthorizationRequest.ts#L71)
 
 ___
 
 ### target
 
-• **target**: [`Signer`](../wiki/types#signer)
+• **target**: `Signer`
 
 Identity or Account to which the request was emitted
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/AuthorizationRequest.ts#L66)
+[api/entities/AuthorizationRequest.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/AuthorizationRequest.ts#L66)
 
 ___
 
@@ -120,13 +120,13 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
 ### accept
 
-▸ **accept**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **accept**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Accept the Authorization Request. You must be the target of the Request to be able to accept it
 
@@ -134,20 +134,20 @@ Accept the Authorization Request. You must be the target of the Request to be ab
 
 | Name | Type |
 | :------ | :------ |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 **`Note`**
 
-this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [accept.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoArgsProcedureMethod), which means you can call [accept.checkAuthorization](../wiki/api.procedures.types.NoArgsProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:193](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/AuthorizationRequest.ts#L193)
+[api/entities/AuthorizationRequest.ts:193](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/AuthorizationRequest.ts#L193)
 
 ___
 
@@ -167,7 +167,7 @@ Determine whether this Authorization Request exists on chain
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:222](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/AuthorizationRequest.ts#L222)
+[api/entities/AuthorizationRequest.ts:222](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/AuthorizationRequest.ts#L222)
 
 ___
 
@@ -193,7 +193,7 @@ Determine whether this Entity is the same as another one
 
 #### Defined in
 
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L61)
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L61)
 
 ___
 
@@ -209,13 +209,13 @@ Returns whether the Authorization Request has expired
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:213](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/AuthorizationRequest.ts#L213)
+[api/entities/AuthorizationRequest.ts:213](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/AuthorizationRequest.ts#L213)
 
 ___
 
 ### remove
 
-▸ **remove**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **remove**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Remove the Authorization Request
 
@@ -226,20 +226,20 @@ Remove the Authorization Request
 
 | Name | Type |
 | :------ | :------ |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 **`Note`**
 
-this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [remove.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoArgsProcedureMethod), which means you can call [remove.checkAuthorization](../wiki/api.procedures.types.NoArgsProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:206](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/AuthorizationRequest.ts#L206)
+[api/entities/AuthorizationRequest.ts:206](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/AuthorizationRequest.ts#L206)
 
 ___
 
@@ -259,7 +259,7 @@ Return the Authorization's static data
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:236](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/AuthorizationRequest.ts#L236)
+[api/entities/AuthorizationRequest.ts:236](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/AuthorizationRequest.ts#L236)
 
 ___
 
@@ -291,7 +291,7 @@ Generate the Entity's UUID from its identifying properties
 
 #### Defined in
 
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L14)
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L14)
 
 ___
 
@@ -323,4 +323,4 @@ Unserialize a UUID into its Unique Identifiers
 
 #### Defined in
 
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L23)
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L23)

@@ -17,14 +17,14 @@
 
 #### Defined in
 
-[api/entities/KnownPermissionGroup.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/KnownPermissionGroup.ts#L13)
+[api/entities/KnownPermissionGroup.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/KnownPermissionGroup.ts#L13)
 
 ___
 
 ### type
 
-• **type**: [`PermissionGroupType`](../wiki/types.PermissionGroupType)
+• **type**: `PermissionGroupType`
 
 #### Defined in
 
-[api/entities/KnownPermissionGroup.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/KnownPermissionGroup.ts#L12)
+[api/entities/KnownPermissionGroup.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/KnownPermissionGroup.ts#L12)

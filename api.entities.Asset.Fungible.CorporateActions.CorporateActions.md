@@ -31,7 +31,7 @@ Handles all Asset Corporate Actions related functionality
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L26)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L26)
 
 ## Methods
 
@@ -47,7 +47,7 @@ Retrieve a list of agent Identities
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L76)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L76)
 
 ___
 
@@ -69,13 +69,13 @@ This config is applied to every Corporate Action that is created until they are 
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L111)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L111)
 
 ___
 
 ### remove
 
-▸ **remove**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **remove**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Remove a Corporate Action
 
@@ -84,26 +84,26 @@ Remove a Corporate Action
 | Name | Type |
 | :------ | :------ |
 | `args` | [`RemoveCorporateActionParams`](../wiki/api.procedures.types.RemoveCorporateActionParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [remove.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [remove.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L69)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L69)
 
 ___
 
 ### setDefaultConfig
 
-▸ **setDefaultConfig**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **setDefaultConfig**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Assign default config values(targets, global tax withholding percentage and per-Identity tax withholding percentages)
 
@@ -112,11 +112,11 @@ Assign default config values(targets, global tax withholding percentage and per-
 | Name | Type |
 | :------ | :------ |
 | `args` | [`ModifyCaDefaultConfigParams`](../wiki/api.procedures.types#modifycadefaultconfigparams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 **`Note`**
 
@@ -126,9 +126,9 @@ These config values are applied to every Corporate Action that is created until 
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [setDefaultConfig.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [setDefaultConfig.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L59)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L59)

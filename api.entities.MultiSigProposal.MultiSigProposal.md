@@ -41,7 +41,7 @@ A proposal for a MultiSig transaction. This is a wrapper around an extrinsic tha
 
 #### Defined in
 
-[api/entities/MultiSigProposal/index.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/MultiSigProposal/index.ts#L53)
+[api/entities/MultiSigProposal/index.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/MultiSigProposal/index.ts#L53)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[api/entities/MultiSigProposal/index.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/MultiSigProposal/index.ts#L52)
+[api/entities/MultiSigProposal/index.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/MultiSigProposal/index.ts#L52)
 
 ___
 
@@ -65,13 +65,13 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
 ### approve
 
-▸ **approve**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **approve**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Approve this MultiSig proposal
 
@@ -79,32 +79,32 @@ Approve this MultiSig proposal
 
 | Name | Type |
 | :------ | :------ |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 **`Note`**
 
-this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [approve.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoArgsProcedureMethod), which means you can call [approve.checkAuthorization](../wiki/api.procedures.types.NoArgsProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/MultiSigProposal/index.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/MultiSigProposal/index.ts#L97)
+[api/entities/MultiSigProposal/index.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/MultiSigProposal/index.ts#L97)
 
 ___
 
 ### createdAt
 
-▸ **createdAt**(): `Promise`\<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)\>
+▸ **createdAt**(): `Promise`\<``null`` \| [`EventIdentifier`](../wiki/api.client.types.EventIdentifier)\>
 
 Retrieve the identifier data (block number, date and event index) of the event that was emitted when this MultiSig Proposal was created
 
 #### Returns
 
-`Promise`\<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)\>
+`Promise`\<``null`` \| [`EventIdentifier`](../wiki/api.client.types.EventIdentifier)\>
 
 **`Note`**
 
@@ -116,7 +116,7 @@ there is a possibility that the data is not ready by the time it is requested. I
 
 #### Defined in
 
-[api/entities/MultiSigProposal/index.ts:289](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/MultiSigProposal/index.ts#L289)
+[api/entities/MultiSigProposal/index.ts:289](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/MultiSigProposal/index.ts#L289)
 
 ___
 
@@ -140,7 +140,7 @@ there is a possibility that the data is not ready by the time it is requested. I
 
 #### Defined in
 
-[api/entities/MultiSigProposal/index.ts:304](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/MultiSigProposal/index.ts#L304)
+[api/entities/MultiSigProposal/index.ts:304](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/MultiSigProposal/index.ts#L304)
 
 ___
 
@@ -156,7 +156,7 @@ Fetches the details of the Proposal. This includes the amount of approvals and r
 
 #### Defined in
 
-[api/entities/MultiSigProposal/index.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/MultiSigProposal/index.ts#L114)
+[api/entities/MultiSigProposal/index.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/MultiSigProposal/index.ts#L114)
 
 ___
 
@@ -176,7 +176,7 @@ Determines whether this Proposal exists on chain
 
 #### Defined in
 
-[api/entities/MultiSigProposal/index.ts:186](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/MultiSigProposal/index.ts#L186)
+[api/entities/MultiSigProposal/index.ts:186](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/MultiSigProposal/index.ts#L186)
 
 ___
 
@@ -202,13 +202,13 @@ Determine whether this Entity is the same as another one
 
 #### Defined in
 
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L61)
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L61)
 
 ___
 
 ### reject
 
-▸ **reject**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **reject**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Reject this MultiSig proposal
 
@@ -216,20 +216,20 @@ Reject this MultiSig proposal
 
 | Name | Type |
 | :------ | :------ |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 **`Note`**
 
-this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [reject.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoArgsProcedureMethod), which means you can call [reject.checkAuthorization](../wiki/api.procedures.types.NoArgsProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/MultiSigProposal/index.ts:107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/MultiSigProposal/index.ts#L107)
+[api/entities/MultiSigProposal/index.ts:107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/MultiSigProposal/index.ts#L107)
 
 ___
 
@@ -249,7 +249,7 @@ Returns a human readable representation
 
 #### Defined in
 
-[api/entities/MultiSigProposal/index.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/MultiSigProposal/index.ts#L208)
+[api/entities/MultiSigProposal/index.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/MultiSigProposal/index.ts#L208)
 
 ___
 
@@ -269,7 +269,7 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/entities/MultiSigProposal/index.ts:225](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/MultiSigProposal/index.ts#L225)
+[api/entities/MultiSigProposal/index.ts:225](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/MultiSigProposal/index.ts#L225)
 
 ___
 
@@ -301,7 +301,7 @@ Generate the Entity's UUID from its identifying properties
 
 #### Defined in
 
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L14)
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L14)
 
 ___
 
@@ -327,7 +327,7 @@ Typeguard that checks whether the object passed corresponds to the unique identi
 
 #### Defined in
 
-[api/entities/Entity.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L42)
+[api/entities/Entity.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L42)
 
 ___
 
@@ -359,4 +359,4 @@ Unserialize a UUID into its Unique Identifiers
 
 #### Defined in
 
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L23)
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L23)

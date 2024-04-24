@@ -19,7 +19,7 @@ Represents the holdings of an NFT holder
 
 #### Defined in
 
-[api/entities/Asset/types.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/types.ts#L62)
+[api/entities/Asset/types.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/types.ts#L113)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/types.ts#L63)
+[api/entities/Asset/types.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/types.ts#L114)

@@ -8,7 +8,7 @@ Base class for managing Transfer Restrictions
 
 | Name | Type |
 | :------ | :------ |
-| `T` | extends [`TransferRestrictionType`](../wiki/types.TransferRestrictionType) |
+| `T` | extends [`TransferRestrictionType`](../wiki/api.procedures.types.TransferRestrictionType) |
 
 ## Hierarchy
 
@@ -39,7 +39,7 @@ Base class for managing Transfer Restrictions
 
 ### addRestriction
 
-▸ **addRestriction**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`BigNumber`, `BigNumber`\>\>
+▸ **addRestriction**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`BigNumber`, `BigNumber`\>\>
 
 Add a Transfer Restriction of the corresponding type to this Asset
 
@@ -48,11 +48,11 @@ Add a Transfer Restriction of the corresponding type to this Asset
 | Name | Type |
 | :------ | :------ |
 | `args` | [`AddRestrictionParams`](../wiki/api.procedures.types#addrestrictionparams)\<`T`\> |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`BigNumber`, `BigNumber`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`BigNumber`, `BigNumber`\>\>
 
 **`Note`**
 
@@ -60,18 +60,18 @@ the result is the total amount of restrictions after the procedure has run
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [addRestriction.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [addRestriction.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:174](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L174)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:174](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L174)
 
 ___
 
 ### disableStat
 
-▸ **disableStat**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **disableStat**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Removes an Asset statistic
 
@@ -80,11 +80,11 @@ Removes an Asset statistic
 | Name | Type |
 | :------ | :------ |
 | `args` | [`RemoveAssetStatParamsBase`](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictionBase#removeassetstatparamsbase)\<`T`\> |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 **`Throws`**
 
@@ -92,18 +92,18 @@ if the statistic is being used or is not set
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [disableStat.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [disableStat.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:220](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L220)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:220](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L220)
 
 ___
 
 ### enableStat
 
-▸ **enableStat**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **enableStat**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Enables statistic of the corresponding type for this Asset, which are required for restrictions to be created
 
@@ -112,20 +112,20 @@ Enables statistic of the corresponding type for this Asset, which are required f
 | Name | Type |
 | :------ | :------ |
 | `args` | [`SetAssetStatParams`](../wiki/api.procedures.types#setassetstatparams)\<`T`\> |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [enableStat.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [enableStat.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L208)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L208)
 
 ___
 
@@ -147,13 +147,13 @@ there is a maximum number of restrictions allowed across all types.
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:231](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L231)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:231](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L231)
 
 ___
 
 ### removeRestrictions
 
-▸ **removeRestrictions**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`BigNumber`, `BigNumber`\>\>
+▸ **removeRestrictions**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`BigNumber`, `BigNumber`\>\>
 
 Removes all Transfer Restrictions of the corresponding type from this Asset
 
@@ -161,11 +161,11 @@ Removes all Transfer Restrictions of the corresponding type from this Asset
 
 | Name | Type |
 | :------ | :------ |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`BigNumber`, `BigNumber`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`BigNumber`, `BigNumber`\>\>
 
 **`Note`**
 
@@ -173,18 +173,18 @@ the result is the total amount of restrictions after the procedure has run
 
 **`Note`**
 
-this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [removeRestrictions.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoArgsProcedureMethod), which means you can call [removeRestrictions.checkAuthorization](../wiki/api.procedures.types.NoArgsProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:198](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L198)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:198](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L198)
 
 ___
 
 ### setRestrictions
 
-▸ **setRestrictions**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`BigNumber`, `BigNumber`\>\>
+▸ **setRestrictions**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`BigNumber`, `BigNumber`\>\>
 
 Sets all Transfer Restrictions of the corresponding type on this Asset
 
@@ -193,11 +193,11 @@ Sets all Transfer Restrictions of the corresponding type on this Asset
 | Name | Type |
 | :------ | :------ |
 | `args` | [`SetRestrictionsParams`](../wiki/api.procedures.types#setrestrictionsparams)\<`T`\> |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`BigNumber`, `BigNumber`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`BigNumber`, `BigNumber`\>\>
 
 **`Note`**
 
@@ -205,9 +205,9 @@ the result is the total amount of restrictions after the procedure has run
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [setRestrictions.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [setRestrictions.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:186](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L186)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:186](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L186)

@@ -17,14 +17,14 @@
 
 #### Defined in
 
-[api/entities/Account/MultiSig/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Account/MultiSig/types.ts#L7)
+[api/entities/Account/MultiSig/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Account/MultiSig/types.ts#L7)
 
 ___
 
 ### signers
 
-• **signers**: [`Signer`](../wiki/types#signer)[]
+• **signers**: `Signer`[]
 
 #### Defined in
 
-[api/entities/Account/MultiSig/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Account/MultiSig/types.ts#L6)
+[api/entities/Account/MultiSig/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Account/MultiSig/types.ts#L6)

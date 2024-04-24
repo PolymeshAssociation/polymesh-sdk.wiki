@@ -19,17 +19,17 @@
 
 #### Defined in
 
-[api/procedures/types.ts:527](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L527)
+[api/procedures/types.ts:847](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L847)
 
 ___
 
 ### from
 
-• **from**: [`PortfolioLike`](../wiki/types#portfoliolike)
+• **from**: `PortfolioLike`
 
 #### Defined in
 
-[api/procedures/types.ts:525](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L525)
+[api/procedures/types.ts:845](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L845)
 
 ___
 
@@ -39,14 +39,14 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:524](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L524)
+[api/procedures/types.ts:844](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L844)
 
 ___
 
 ### to
 
-• **to**: [`PortfolioLike`](../wiki/types#portfoliolike)
+• **to**: `PortfolioLike`
 
 #### Defined in
 
-[api/procedures/types.ts:526](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L526)
+[api/procedures/types.ts:846](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L846)

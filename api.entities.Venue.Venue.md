@@ -41,7 +41,7 @@ identifier number of the Venue
 
 #### Defined in
 
-[api/entities/Venue/index.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Venue/index.ts#L66)
+[api/entities/Venue/index.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Venue/index.ts#L66)
 
 ___
 
@@ -55,13 +55,13 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
 ### addInstruction
 
-▸ **addInstruction**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[], [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
+▸ **addInstruction**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[], [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
 
 Creates a settlement Instruction in this Venue
 
@@ -70,11 +70,11 @@ Creates a settlement Instruction in this Venue
 | Name | Type |
 | :------ | :------ |
 | `args` | [`AddInstructionParams`](../wiki/api.procedures.types#addinstructionparams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[], [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[], [`Instruction`](../wiki/api.entities.Instruction.Instruction)\>\>
 
 **`Note`**
 
@@ -83,18 +83,18 @@ required role:
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [addInstruction.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [addInstruction.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/Venue/index.ts:256](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Venue/index.ts#L256)
+[api/entities/Venue/index.ts:256](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Venue/index.ts#L256)
 
 ___
 
 ### addInstructions
 
-▸ **addInstructions**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[], [`Instruction`](../wiki/api.entities.Instruction.Instruction)[]\>\>
+▸ **addInstructions**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[], [`Instruction`](../wiki/api.entities.Instruction.Instruction)[]\>\>
 
 Creates a batch of settlement Instructions in this Venue
 
@@ -103,11 +103,11 @@ Creates a batch of settlement Instructions in this Venue
 | Name | Type |
 | :------ | :------ |
 | `args` | [`AddInstructionsParams`](../wiki/api.procedures.types.AddInstructionsParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[], [`Instruction`](../wiki/api.entities.Instruction.Instruction)[]\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction.Instruction)[], [`Instruction`](../wiki/api.entities.Instruction.Instruction)[]\>\>
 
 **`Note`**
 
@@ -116,12 +116,12 @@ required role:
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [addInstructions.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [addInstructions.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/Venue/index.ts:269](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Venue/index.ts#L269)
+[api/entities/Venue/index.ts:269](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Venue/index.ts#L269)
 
 ___
 
@@ -137,7 +137,7 @@ Retrieve information specific to this Venue
 
 #### Defined in
 
-[api/entities/Venue/index.ts:119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Venue/index.ts#L119)
+[api/entities/Venue/index.ts:119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Venue/index.ts#L119)
 
 ___
 
@@ -157,13 +157,13 @@ Determine whether this Venue exists on chain
 
 #### Defined in
 
-[api/entities/Venue/index.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Venue/index.ts#L100)
+[api/entities/Venue/index.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Venue/index.ts#L100)
 
 ___
 
 ### getHistoricalInstructions
 
-▸ **getHistoricalInstructions**(`opts?`): `Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`HistoricInstruction`](../wiki/api.entities.Venue.types#historicinstruction)\>\>
+▸ **getHistoricalInstructions**(`opts?`): `Promise`\<`ResultSet`\<[`HistoricInstruction`](../wiki/api.entities.Venue.types#historicinstruction)\>\>
 
 Retrieve all Instructions that have been associated with this Venue instance
 
@@ -177,7 +177,7 @@ Retrieve all Instructions that have been associated with this Venue instance
 
 #### Returns
 
-`Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`HistoricInstruction`](../wiki/api.entities.Venue.types#historicinstruction)\>\>
+`Promise`\<`ResultSet`\<[`HistoricInstruction`](../wiki/api.entities.Venue.types#historicinstruction)\>\>
 
 **`Note`**
 
@@ -189,23 +189,23 @@ supports pagination
 
 #### Defined in
 
-[api/entities/Venue/index.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Venue/index.ts#L208)
+[api/entities/Venue/index.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Venue/index.ts#L208)
 
 ___
 
 ### getInstructions
 
-▸ **getInstructions**(): `Promise`\<`Pick`\<[`GroupedInstructions`](../wiki/types.GroupedInstructions), ``"pending"`` \| ``"failed"``\>\>
+▸ **getInstructions**(): `Promise`\<`Pick`\<[`GroupedInstructions`](../wiki/api.entities.Instruction.types.GroupedInstructions), ``"pending"`` \| ``"failed"``\>\>
 
 Retrieve all pending and failed Instructions in this Venue
 
 #### Returns
 
-`Promise`\<`Pick`\<[`GroupedInstructions`](../wiki/types.GroupedInstructions), ``"pending"`` \| ``"failed"``\>\>
+`Promise`\<`Pick`\<[`GroupedInstructions`](../wiki/api.entities.Instruction.types.GroupedInstructions), ``"pending"`` \| ``"failed"``\>\>
 
 #### Defined in
 
-[api/entities/Venue/index.ts:148](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Venue/index.ts#L148)
+[api/entities/Venue/index.ts:148](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Venue/index.ts#L148)
 
 ___
 
@@ -231,13 +231,13 @@ Determine whether this Entity is the same as another one
 
 #### Defined in
 
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L61)
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L61)
 
 ___
 
 ### modify
 
-▸ **modify**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **modify**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Modify description and type
 
@@ -246,11 +246,11 @@ Modify description and type
 | Name | Type |
 | :------ | :------ |
 | `args` | [`ModifyVenueParams`](../wiki/api.procedures.types#modifyvenueparams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 **`Note`**
 
@@ -259,12 +259,12 @@ required role:
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [modify.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [modify.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/Venue/index.ts:282](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Venue/index.ts#L282)
+[api/entities/Venue/index.ts:282](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Venue/index.ts#L282)
 
 ___
 
@@ -284,7 +284,7 @@ Return the Venue's ID
 
 #### Defined in
 
-[api/entities/Venue/index.ts:289](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Venue/index.ts#L289)
+[api/entities/Venue/index.ts:289](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Venue/index.ts#L289)
 
 ___
 
@@ -316,7 +316,7 @@ Generate the Entity's UUID from its identifying properties
 
 #### Defined in
 
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L14)
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L14)
 
 ___
 
@@ -348,4 +348,4 @@ Unserialize a UUID into its Unique Identifiers
 
 #### Defined in
 
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L23)
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L23)

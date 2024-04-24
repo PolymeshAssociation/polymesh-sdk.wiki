@@ -15,6 +15,7 @@
   - [Network](../wiki/api.client.Network)
   - [Polymesh](../wiki/api.client.Polymesh)
   - [Settlements](../wiki/api.client.Settlements)
+  - [Types](../wiki/api.client.types)
 
 </details><details>
   <summary>

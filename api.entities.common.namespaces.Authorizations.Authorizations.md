@@ -8,7 +8,7 @@ Handles all Authorization related functionality
 
 | Name | Type |
 | :------ | :------ |
-| `Parent` | extends [`Signer`](../wiki/types#signer) |
+| `Parent` | extends `Signer` |
 
 ## Hierarchy
 
@@ -30,7 +30,7 @@ Handles all Authorization related functionality
 
 ### getHistoricalAuthorizations
 
-▸ **getHistoricalAuthorizations**(`opts?`): `Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+▸ **getHistoricalAuthorizations**(`opts?`): `Promise`\<`ResultSet`\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
 
 Fetch all historical Authorization Requests for which this Signer is the target
 
@@ -46,7 +46,7 @@ Fetch all historical Authorization Requests for which this Signer is the target
 
 #### Returns
 
-`Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+`Promise`\<`ResultSet`\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
 
 **`Note`**
 
@@ -58,7 +58,7 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/entities/common/namespaces/Authorizations.ts:147](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/common/namespaces/Authorizations.ts#L147)
+[api/entities/common/namespaces/Authorizations.ts:147](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/common/namespaces/Authorizations.ts#L147)
 
 ___
 
@@ -85,7 +85,7 @@ if there is no Authorization Request with the passed ID targeting this Signer
 
 #### Defined in
 
-[api/entities/common/namespaces/Authorizations.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/common/namespaces/Authorizations.ts#L77)
+[api/entities/common/namespaces/Authorizations.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/common/namespaces/Authorizations.ts#L77)
 
 ___
 
@@ -101,7 +101,7 @@ Fetch all pending Authorization Requests for which this Signer is the target
 | :------ | :------ | :------ |
 | `opts?` | `Object` | - |
 | `opts.includeExpired?` | `boolean` | whether to include expired authorizations. Defaults to true |
-| `opts.type?` | [`AuthorizationType`](../wiki/types.AuthorizationType) | fetch only authorizations of this type. Fetches all types if not passed |
+| `opts.type?` | `AuthorizationType` | fetch only authorizations of this type. Fetches all types if not passed |
 
 #### Returns
 
@@ -109,4 +109,4 @@ Fetch all pending Authorization Requests for which this Signer is the target
 
 #### Defined in
 
-[api/entities/common/namespaces/Authorizations.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/common/namespaces/Authorizations.ts#L41)
+[api/entities/common/namespaces/Authorizations.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/common/namespaces/Authorizations.ts#L41)

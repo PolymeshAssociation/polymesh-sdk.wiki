@@ -13,14 +13,27 @@
 
 ### Type Aliases
 
+- [AnyJson](../wiki/api.entities.MultiSigProposal.types#anyjson)
 - [MultiSigProposalVote](../wiki/api.entities.MultiSigProposal.types#multisigproposalvote)
 
 ## Type Aliases
 
-### MultiSigProposalVote
+### AnyJson
 
-Ƭ **MultiSigProposalVote**: [`EventIdentifier`](../wiki/types.EventIdentifier) & \{ `action`: [`MultiSigProposalVoteActionEnum`](../wiki/types.MultiSigProposalVoteActionEnum) ; `signer`: [`Signer`](../wiki/types#signer)  }
+Ƭ **AnyJson**: `string` \| `number` \| `boolean` \| ``null`` \| `undefined` \| [`AnyJson`](../wiki/api.entities.MultiSigProposal.types#anyjson)[] \| \{ `[index: string]`: [`AnyJson`](../wiki/api.entities.MultiSigProposal.types#anyjson);  }
+
+Represents JSON serializable data. Used for cases when the value can take on many types, like args for a MultiSig proposal.
 
 #### Defined in
 
-[api/entities/MultiSigProposal/types.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/MultiSigProposal/types.ts#L55)
+[api/entities/MultiSigProposal/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/MultiSigProposal/types.ts#L18)
+
+___
+
+### MultiSigProposalVote
+
+Ƭ **MultiSigProposalVote**: [`EventIdentifier`](../wiki/api.client.types.EventIdentifier) & \{ `action`: [`MultiSigProposalVoteActionEnum`](../wiki/types.MultiSigProposalVoteActionEnum) ; `signer`: `Signer`  }
+
+#### Defined in
+
+[api/entities/MultiSigProposal/types.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/MultiSigProposal/types.ts#L69)

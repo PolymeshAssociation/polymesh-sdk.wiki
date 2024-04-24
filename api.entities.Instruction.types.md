@@ -11,6 +11,8 @@
 ### Interfaces
 
 - [FungibleLeg](../wiki/api.entities.Instruction.types.FungibleLeg)
+- [GroupedInstructions](../wiki/api.entities.Instruction.types.GroupedInstructions)
+- [GroupedInvolvedInstructions](../wiki/api.entities.Instruction.types.GroupedInvolvedInstructions)
 - [InstructionAffirmation](../wiki/api.entities.Instruction.types.InstructionAffirmation)
 - [NftLeg](../wiki/api.entities.Instruction.types.NftLeg)
 
@@ -19,6 +21,7 @@
 - [InstructionDetails](../wiki/api.entities.Instruction.types#instructiondetails)
 - [InstructionEndCondition](../wiki/api.entities.Instruction.types#instructionendcondition)
 - [InstructionStatusResult](../wiki/api.entities.Instruction.types#instructionstatusresult)
+- [InstructionsByStatus](../wiki/api.entities.Instruction.types#instructionsbystatus)
 - [Leg](../wiki/api.entities.Instruction.types#leg)
 - [MediatorAffirmation](../wiki/api.entities.Instruction.types#mediatoraffirmation)
 
@@ -30,7 +33,7 @@
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Instruction/types.ts#L39)
+[api/entities/Instruction/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Instruction/types.ts#L40)
 
 ___
 
@@ -40,17 +43,27 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Instruction/types.ts#L26)
+[api/entities/Instruction/types.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Instruction/types.ts#L27)
 
 ___
 
 ### InstructionStatusResult
 
-Ƭ **InstructionStatusResult**: \{ `status`: [`Pending`](../wiki/api.entities.Instruction.types.InstructionStatus#pending)  } \| \{ `eventIdentifier`: [`EventIdentifier`](../wiki/types.EventIdentifier) ; `status`: `Exclude`\<[`InstructionStatus`](../wiki/api.entities.Instruction.types.InstructionStatus), [`Pending`](../wiki/api.entities.Instruction.types.InstructionStatus#pending)\>  }
+Ƭ **InstructionStatusResult**: \{ `status`: [`Pending`](../wiki/api.entities.Instruction.types.InstructionStatus#pending)  } \| \{ `eventIdentifier`: [`EventIdentifier`](../wiki/api.client.types.EventIdentifier) ; `status`: `Exclude`\<[`InstructionStatus`](../wiki/api.entities.Instruction.types.InstructionStatus), [`Pending`](../wiki/api.entities.Instruction.types.InstructionStatus#pending)\>  }
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Instruction/types.ts#L81)
+[api/entities/Instruction/types.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Instruction/types.ts#L82)
+
+___
+
+### InstructionsByStatus
+
+Ƭ **InstructionsByStatus**: [`GroupedInstructions`](../wiki/api.entities.Instruction.types.GroupedInstructions) & \{ `partiallyAffirmed`: [`Instruction`](../wiki/api.entities.Instruction.Instruction)[]  }
+
+#### Defined in
+
+[api/entities/Instruction/types.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Instruction/types.ts#L117)
 
 ___
 
@@ -60,7 +73,7 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Instruction/types.ts#L68)
+[api/entities/Instruction/types.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Instruction/types.ts#L69)
 
 ___
 
@@ -78,4 +91,4 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Instruction/types.ts#L90)
+[api/entities/Instruction/types.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Instruction/types.ts#L91)

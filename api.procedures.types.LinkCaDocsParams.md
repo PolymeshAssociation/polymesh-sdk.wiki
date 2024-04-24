@@ -12,10 +12,10 @@
 
 ### documents
 
-• **documents**: [`AssetDocument`](../wiki/types.AssetDocument)[]
+• **documents**: [`AssetDocument`](../wiki/api.entities.Asset.types.AssetDocument)[]
 
 list of documents
 
 #### Defined in
 
-[api/procedures/types.ts:975](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L975)
+[api/procedures/types.ts:1295](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L1295)

@@ -25,7 +25,7 @@ Handles all Asset Permissions related functionality
 
 ### createGroup
 
-▸ **createGroup**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup.CustomPermissionGroup), [`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup.CustomPermissionGroup)\>\>
+▸ **createGroup**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup.CustomPermissionGroup), [`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup.CustomPermissionGroup)\>\>
 
 Create a Permission Group for this Asset. Identities can be assigned to Permission Groups as agents. Agents assigned to a Permission Group have said group's permissions over the Asset
 
@@ -34,20 +34,20 @@ Create a Permission Group for this Asset. Identities can be assigned to Permissi
 | Name | Type |
 | :------ | :------ |
 | `args` | [`CreateGroupParams`](../wiki/api.procedures.types.CreateGroupParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup.CustomPermissionGroup), [`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup.CustomPermissionGroup)\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup.CustomPermissionGroup), [`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup.CustomPermissionGroup)\>\>
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [createGroup.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [createGroup.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/Asset/Base/Permissions/index.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Base/Permissions/index.ts#L69)
+[api/entities/Asset/Base/Permissions/index.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Permissions/index.ts#L69)
 
 ___
 
@@ -64,7 +64,7 @@ Retrieve a list of agents (Identities which have permissions over the Asset) and
 
 #### Defined in
 
-[api/entities/Asset/Base/Permissions/index.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Base/Permissions/index.ts#L170)
+[api/entities/Asset/Base/Permissions/index.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Permissions/index.ts#L170)
 
 ___
 
@@ -92,7 +92,7 @@ if there is no Permission Group with the passed ID
 
 #### Defined in
 
-[api/entities/Asset/Base/Permissions/index.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Base/Permissions/index.ts#L103)
+[api/entities/Asset/Base/Permissions/index.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Permissions/index.ts#L103)
 
 ▸ **getGroup**(`args`): `Promise`\<[`KnownPermissionGroup`](../wiki/api.entities.KnownPermissionGroup.KnownPermissionGroup)\>
 
@@ -101,7 +101,7 @@ if there is no Permission Group with the passed ID
 | Name | Type |
 | :------ | :------ |
 | `args` | `Object` |
-| `args.type` | [`PermissionGroupType`](../wiki/types.PermissionGroupType) |
+| `args.type` | `PermissionGroupType` |
 
 #### Returns
 
@@ -109,29 +109,29 @@ if there is no Permission Group with the passed ID
 
 #### Defined in
 
-[api/entities/Asset/Base/Permissions/index.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Base/Permissions/index.ts#L104)
+[api/entities/Asset/Base/Permissions/index.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Permissions/index.ts#L104)
 
 ___
 
 ### getGroups
 
-▸ **getGroups**(): `Promise`\<[`PermissionGroups`](../wiki/types.PermissionGroups)\>
+▸ **getGroups**(): `Promise`\<`PermissionGroups`\>
 
 Retrieve all Permission Groups of this Asset
 
 #### Returns
 
-`Promise`\<[`PermissionGroups`](../wiki/types.PermissionGroups)\>
+`Promise`\<`PermissionGroups`\>
 
 #### Defined in
 
-[api/entities/Asset/Base/Permissions/index.ts:136](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Base/Permissions/index.ts#L136)
+[api/entities/Asset/Base/Permissions/index.ts:136](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Permissions/index.ts#L136)
 
 ___
 
 ### inviteAgent
 
-▸ **inviteAgent**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+▸ **inviteAgent**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
 
 Invite an Identity to be an agent with permissions over this Asset
 
@@ -140,11 +140,11 @@ Invite an Identity to be an agent with permissions over this Asset
 | Name | Type |
 | :------ | :------ |
 | `args` | [`InviteExternalAgentParams`](../wiki/api.procedures.types.InviteExternalAgentParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
 
 **`Note`**
 
@@ -154,18 +154,18 @@ this will create an [Authorization Request](../wiki/api.entities.AuthorizationRe
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [inviteAgent.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [inviteAgent.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/Asset/Base/Permissions/index.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Base/Permissions/index.ts#L83)
+[api/entities/Asset/Base/Permissions/index.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Permissions/index.ts#L83)
 
 ___
 
 ### removeAgent
 
-▸ **removeAgent**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **removeAgent**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Revoke an agent's permissions over this Asset
 
@@ -174,17 +174,17 @@ Revoke an agent's permissions over this Asset
 | Name | Type |
 | :------ | :------ |
 | `args` | [`RemoveExternalAgentParams`](../wiki/api.procedures.types.RemoveExternalAgentParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [removeAgent.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [removeAgent.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/Asset/Base/Permissions/index.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Base/Permissions/index.ts#L93)
+[api/entities/Asset/Base/Permissions/index.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Permissions/index.ts#L93)

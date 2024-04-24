@@ -10,7 +10,7 @@
 
 ### processType
 
-▸ **processType**(`rawType`, `name`): [`TransactionArgument`](../wiki/types#transactionargument)
+▸ **processType**(`rawType`, `name`): [`TransactionArgument`](../wiki/base.types#transactionargument)
 
 #### Parameters
 
@@ -21,8 +21,8 @@
 
 #### Returns
 
-[`TransactionArgument`](../wiki/types#transactionargument)
+[`TransactionArgument`](../wiki/base.types#transactionargument)
 
 #### Defined in
 
-[base/utils.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/base/utils.ts#L59)
+[base/utils.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/base/utils.ts#L59)

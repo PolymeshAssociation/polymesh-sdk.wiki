@@ -18,8 +18,8 @@
 
 ### transactions
 
-• **transactions**: `Readonly`\<[`TransactionArray`](../wiki/types#transactionarray)\<`ReturnValues`\>\>
+• **transactions**: `Readonly`\<[`TransactionArray`](../wiki/api.procedures.types#transactionarray)\<`ReturnValues`\>\>
 
 #### Defined in
 
-[api/procedures/types.ts:1140](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L1140)
+[api/procedures/types.ts:1460](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L1460)

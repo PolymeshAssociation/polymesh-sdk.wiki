@@ -21,11 +21,11 @@ Wraps an error to give more information about its type
 
 ### code
 
-• **code**: [`ErrorCode`](../wiki/types.ErrorCode)
+• **code**: [`ErrorCode`](../wiki/api.client.types.ErrorCode)
 
 #### Defined in
 
-[base/PolymeshError.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/base/PolymeshError.ts#L16)
+[base/PolymeshError.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/base/PolymeshError.ts#L16)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[base/PolymeshError.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/base/PolymeshError.ts#L18)
+[base/PolymeshError.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/base/PolymeshError.ts#L18)

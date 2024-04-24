@@ -63,7 +63,7 @@ Asset affected by this Corporate Action
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/CorporateActionBase/index.ts#L75)
+[api/entities/CorporateActionBase/index.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CorporateActionBase/index.ts#L75)
 
 ___
 
@@ -75,7 +75,7 @@ ticker of the currency in which dividends are being distributed
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/DividendDistribution/index.ts#L97)
+[api/entities/DividendDistribution/index.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/DividendDistribution/index.ts#L97)
 
 ___
 
@@ -91,7 +91,7 @@ date at which the Corporate Action was created
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/CorporateActionBase/index.ts#L80)
+[api/entities/CorporateActionBase/index.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CorporateActionBase/index.ts#L80)
 
 ___
 
@@ -107,7 +107,7 @@ default percentage (0-100) of tax withholding for this Corporate Action
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/CorporateActionBase/index.ts#L96)
+[api/entities/CorporateActionBase/index.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CorporateActionBase/index.ts#L96)
 
 ___
 
@@ -123,7 +123,7 @@ brief text description of the Corporate Action
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/CorporateActionBase/index.ts#L85)
+[api/entities/CorporateActionBase/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CorporateActionBase/index.ts#L85)
 
 ___
 
@@ -135,7 +135,7 @@ date after which dividends can no longer be paid/reclaimed. A null value means t
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/DividendDistribution/index.ts#L113)
+[api/entities/DividendDistribution/index.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/DividendDistribution/index.ts#L113)
 
 ___
 
@@ -151,7 +151,7 @@ internal Corporate Action ID
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/CorporateActionBase/index.ts#L70)
+[api/entities/CorporateActionBase/index.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CorporateActionBase/index.ts#L70)
 
 ___
 
@@ -164,7 +164,7 @@ maximum amount of `currency` to be distributed. Distributions are "first come, f
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/DividendDistribution/index.ts#L108)
+[api/entities/DividendDistribution/index.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/DividendDistribution/index.ts#L108)
 
 ___
 
@@ -176,7 +176,7 @@ Portfolio from which the dividends will be distributed
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/DividendDistribution/index.ts#L92)
+[api/entities/DividendDistribution/index.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/DividendDistribution/index.ts#L92)
 
 ___
 
@@ -188,7 +188,7 @@ date starting from which dividends can be paid/reclaimed
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/DividendDistribution/index.ts#L118)
+[api/entities/DividendDistribution/index.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/DividendDistribution/index.ts#L118)
 
 ___
 
@@ -200,7 +200,7 @@ amount of `currency` to pay for each share held by the Asset Holders
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/DividendDistribution/index.ts#L102)
+[api/entities/DividendDistribution/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/DividendDistribution/index.ts#L102)
 
 ___
 
@@ -217,7 +217,7 @@ Asset Holder Identities related to this Corporate action. If the treatment is `E
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/CorporateActionBase/index.ts#L91)
+[api/entities/CorporateActionBase/index.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CorporateActionBase/index.ts#L91)
 
 ___
 
@@ -234,7 +234,7 @@ percentage (0-100) of tax withholding per Identity. Any Identity not present
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/CorporateActionBase/index.ts#L102)
+[api/entities/CorporateActionBase/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CorporateActionBase/index.ts#L102)
 
 ___
 
@@ -248,7 +248,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -269,13 +269,13 @@ Retrieve the Checkpoint associated with this Dividend Distribution. If the Check
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:252](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/DividendDistribution/index.ts#L252)
+[api/entities/DividendDistribution/index.ts:252](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/DividendDistribution/index.ts#L252)
 
 ___
 
 ### claim
 
-▸ **claim**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **claim**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Claim the Dividends corresponding to the signing Identity
 
@@ -283,11 +283,11 @@ Claim the Dividends corresponding to the signing Identity
 
 | Name | Type |
 | :------ | :------ |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 **`Note`**
 
@@ -295,12 +295,12 @@ if `currency` is indivisible, the Identity's share will be rounded down to the n
 
 **`Note`**
 
-this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [claim.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoArgsProcedureMethod), which means you can call [claim.checkAuthorization](../wiki/api.procedures.types.NoArgsProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:201](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/DividendDistribution/index.ts#L201)
+[api/entities/DividendDistribution/index.ts:201](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/DividendDistribution/index.ts#L201)
 
 ___
 
@@ -316,7 +316,7 @@ Retrieve details associated with this Dividend Distribution
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:280](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/DividendDistribution/index.ts#L280)
+[api/entities/DividendDistribution/index.ts:280](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/DividendDistribution/index.ts#L280)
 
 ___
 
@@ -336,7 +336,7 @@ Retrieve whether the Distribution exists
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:271](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/DividendDistribution/index.ts#L271)
+[api/entities/DividendDistribution/index.ts:271](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/DividendDistribution/index.ts#L271)
 
 ___
 
@@ -365,7 +365,7 @@ if the Distribution Checkpoint hasn't been created yet, the result will be null.
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:361](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/DividendDistribution/index.ts#L361)
+[api/entities/DividendDistribution/index.ts:361](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/DividendDistribution/index.ts#L361)
 
 ___
 
@@ -391,13 +391,13 @@ if the Distribution Checkpoint hasn't been created yet, the result will be an em
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:306](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/DividendDistribution/index.ts#L306)
+[api/entities/DividendDistribution/index.ts:306](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/DividendDistribution/index.ts#L306)
 
 ___
 
 ### getPaymentHistory
 
-▸ **getPaymentHistory**(`opts?`): `Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`DistributionPayment`](../wiki/types.DistributionPayment)\>\>
+▸ **getPaymentHistory**(`opts?`): `Promise`\<`ResultSet`\<`DistributionPayment`\>\>
 
 Retrieve the payment history for this Distribution
 
@@ -411,7 +411,7 @@ Retrieve the payment history for this Distribution
 
 #### Returns
 
-`Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`DistributionPayment`](../wiki/types.DistributionPayment)\>\>
+`Promise`\<`ResultSet`\<`DistributionPayment`\>\>
 
 **`Note`**
 
@@ -423,7 +423,7 @@ supports pagination
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:501](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/DividendDistribution/index.ts#L501)
+[api/entities/DividendDistribution/index.ts:501](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/DividendDistribution/index.ts#L501)
 
 ___
 
@@ -443,7 +443,7 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:463](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/DividendDistribution/index.ts#L463)
+[api/entities/DividendDistribution/index.ts:463](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/DividendDistribution/index.ts#L463)
 
 ___
 
@@ -469,13 +469,13 @@ Determine whether this Entity is the same as another one
 
 #### Defined in
 
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L61)
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L61)
 
 ___
 
 ### linkDocuments
 
-▸ **linkDocuments**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **linkDocuments**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Link a list of documents to this corporate action
 
@@ -484,11 +484,11 @@ Link a list of documents to this corporate action
 | Name | Type |
 | :------ | :------ |
 | `args` | [`LinkCaDocsParams`](../wiki/api.procedures.types.LinkCaDocsParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 **`Note`**
 
@@ -496,7 +496,7 @@ any previous links are removed in favor of the new list
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [linkDocuments.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [linkDocuments.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Inherited from
@@ -505,13 +505,13 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/CorporateActionBase/index.ts#L150)
+[api/entities/CorporateActionBase/index.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CorporateActionBase/index.ts#L150)
 
 ___
 
 ### modifyCheckpoint
 
-▸ **modifyCheckpoint**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **modifyCheckpoint**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Modify the Distribution's Checkpoint
 
@@ -520,15 +520,15 @@ Modify the Distribution's Checkpoint
 | Name | Type |
 | :------ | :------ |
 | `args` | [`Modify`](../wiki/types.utils#modify)\<[`ModifyCaCheckpointParams`](../wiki/api.procedures.types.ModifyCaCheckpointParams), \{ `checkpoint`: [`InputCaCheckpoint`](../wiki/api.entities.Asset.Fungible.Checkpoints.types#inputcacheckpoint)  }\> |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [modifyCheckpoint.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [modifyCheckpoint.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Overrides
@@ -537,13 +537,13 @@ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which m
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:211](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/DividendDistribution/index.ts#L211)
+[api/entities/DividendDistribution/index.ts:211](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/DividendDistribution/index.ts#L211)
 
 ___
 
 ### pay
 
-▸ **pay**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **pay**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Transfer the corresponding share of the dividends to a list of Identities
 
@@ -552,11 +552,11 @@ Transfer the corresponding share of the dividends to a list of Identities
 | Name | Type |
 | :------ | :------ |
 | `args` | [`PayDividendsParams`](../wiki/api.procedures.types.PayDividendsParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 **`Note`**
 
@@ -568,18 +568,18 @@ if `currency` is indivisible, the Identity's share will be rounded down to the n
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [pay.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [pay.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:229](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/DividendDistribution/index.ts#L229)
+[api/entities/DividendDistribution/index.ts:229](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/DividendDistribution/index.ts#L229)
 
 ___
 
 ### reclaimFunds
 
-▸ **reclaimFunds**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **reclaimFunds**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Reclaim any remaining funds back to the origin Portfolio. This can only be done after the Distribution has expired
 
@@ -587,11 +587,11 @@ Reclaim any remaining funds back to the origin Portfolio. This can only be done 
 
 | Name | Type |
 | :------ | :------ |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 **`Note`**
 
@@ -604,12 +604,12 @@ required roles:
 
 **`Note`**
 
-this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [reclaimFunds.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoArgsProcedureMethod), which means you can call [reclaimFunds.checkAuthorization](../wiki/api.procedures.types.NoArgsProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:244](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/DividendDistribution/index.ts#L244)
+[api/entities/DividendDistribution/index.ts:244](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/DividendDistribution/index.ts#L244)
 
 ___
 
@@ -629,7 +629,7 @@ Return the Dividend Distribution's static data
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:614](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/DividendDistribution/index.ts#L614)
+[api/entities/DividendDistribution/index.ts:614](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/DividendDistribution/index.ts#L614)
 
 ___
 
@@ -661,7 +661,7 @@ Generate the Entity's UUID from its identifying properties
 
 #### Defined in
 
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L14)
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L14)
 
 ___
 
@@ -693,4 +693,4 @@ Unserialize a UUID into its Unique Identifiers
 
 #### Defined in
 
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Entity.ts#L23)
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L23)

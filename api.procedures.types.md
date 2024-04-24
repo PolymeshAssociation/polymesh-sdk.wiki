@@ -7,7 +7,9 @@
 - [AllowanceOperation](../wiki/api.procedures.types.AllowanceOperation)
 - [ClaimOperation](../wiki/api.procedures.types.ClaimOperation)
 - [InstructionAffirmationOperation](../wiki/api.procedures.types.InstructionAffirmationOperation)
+- [RoleType](../wiki/api.procedures.types.RoleType)
 - [TransferRestrictionType](../wiki/api.procedures.types.TransferRestrictionType)
+- [TxGroup](../wiki/api.procedures.types.TxGroup)
 
 ### Interfaces
 
@@ -19,7 +21,10 @@
 - [AssetBase](../wiki/api.procedures.types.AssetBase)
 - [AssetMediatorParams](../wiki/api.procedures.types.AssetMediatorParams)
 - [AttestPrimaryKeyRotationParams](../wiki/api.procedures.types.AttestPrimaryKeyRotationParams)
+- [CddProviderRole](../wiki/api.procedures.types.CddProviderRole)
+- [ClaimCountRestrictionValue](../wiki/api.procedures.types.ClaimCountRestrictionValue)
 - [ClaimCountTransferRestrictionInput](../wiki/api.procedures.types.ClaimCountTransferRestrictionInput)
+- [ClaimPercentageRestrictionValue](../wiki/api.procedures.types.ClaimPercentageRestrictionValue)
 - [ClaimPercentageTransferRestrictionInput](../wiki/api.procedures.types.ClaimPercentageTransferRestrictionInput)
 - [ConfigureDividendDistributionParams](../wiki/api.procedures.types.ConfigureDividendDistributionParams)
 - [ControllerTransferParams](../wiki/api.procedures.types.ControllerTransferParams)
@@ -33,11 +38,14 @@
 - [CreateMultiSigParams](../wiki/api.procedures.types.CreateMultiSigParams)
 - [CreateNftCollectionParams](../wiki/api.procedures.types.CreateNftCollectionParams)
 - [CreateTransactionBatchParams](../wiki/api.procedures.types.CreateTransactionBatchParams)
+- [CreateTransactionBatchProcedureMethod](../wiki/api.procedures.types.CreateTransactionBatchProcedureMethod)
 - [CreateVenueParams](../wiki/api.procedures.types.CreateVenueParams)
 - [DecreaseAllowanceParams](../wiki/api.procedures.types.DecreaseAllowanceParams)
 - [EditClaimsParams](../wiki/api.procedures.types.EditClaimsParams)
 - [ExecuteManualInstructionParams](../wiki/api.procedures.types.ExecuteManualInstructionParams)
 - [GlobalCollectionKeyInput](../wiki/api.procedures.types.GlobalCollectionKeyInput)
+- [IdentityRole](../wiki/api.procedures.types.IdentityRole)
+- [ImmortalProcedureOptValue](../wiki/api.procedures.types.ImmortalProcedureOptValue)
 - [IncreaseAllowanceParams](../wiki/api.procedures.types.IncreaseAllowanceParams)
 - [InstructionFungibleLeg](../wiki/api.procedures.types.InstructionFungibleLeg)
 - [InstructionIdParams](../wiki/api.procedures.types.InstructionIdParams)
@@ -55,10 +63,18 @@
 - [ModifyMultiSigParams](../wiki/api.procedures.types.ModifyMultiSigParams)
 - [ModifyPrimaryIssuanceAgentParams](../wiki/api.procedures.types.ModifyPrimaryIssuanceAgentParams)
 - [ModifySignerPermissionsParams](../wiki/api.procedures.types.ModifySignerPermissionsParams)
+- [MortalProcedureOptValue](../wiki/api.procedures.types.MortalProcedureOptValue)
 - [MoveFundsParams](../wiki/api.procedures.types.MoveFundsParams)
 - [NftControllerTransferParams](../wiki/api.procedures.types.NftControllerTransferParams)
+- [NoArgsProcedureMethod](../wiki/api.procedures.types.NoArgsProcedureMethod)
+- [OptionalArgsProcedureMethod](../wiki/api.procedures.types.OptionalArgsProcedureMethod)
 - [PayDividendsParams](../wiki/api.procedures.types.PayDividendsParams)
 - [PercentageTransferRestrictionInput](../wiki/api.procedures.types.PercentageTransferRestrictionInput)
+- [PortfolioCustodianRole](../wiki/api.procedures.types.PortfolioCustodianRole)
+- [PortfolioId](../wiki/api.procedures.types.PortfolioId)
+- [ProcedureAuthorizationStatus](../wiki/api.procedures.types.ProcedureAuthorizationStatus)
+- [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod)
+- [ProcedureOpts](../wiki/api.procedures.types.ProcedureOpts)
 - [RedeemNftParams](../wiki/api.procedures.types.RedeemNftParams)
 - [RedeemTokensParams](../wiki/api.procedures.types.RedeemTokensParams)
 - [RegisterCustomClaimTypeParams](../wiki/api.procedures.types.RegisterCustomClaimTypeParams)
@@ -84,13 +100,15 @@
 - [SetPercentageTransferRestrictionsParams](../wiki/api.procedures.types.SetPercentageTransferRestrictionsParams)
 - [SetPermissionGroupParams](../wiki/api.procedures.types.SetPermissionGroupParams)
 - [SubsidizeAccountParams](../wiki/api.procedures.types.SubsidizeAccountParams)
+- [TickerOwnerRole](../wiki/api.procedures.types.TickerOwnerRole)
 - [TransactionsParams](../wiki/api.procedures.types.TransactionsParams)
 - [TransferAssetOwnershipParams](../wiki/api.procedures.types.TransferAssetOwnershipParams)
 - [TransferPolyxParams](../wiki/api.procedures.types.TransferPolyxParams)
-- [TransferRestriction](../wiki/api.procedures.types.TransferRestriction)
 - [TransferTickerOwnershipParams](../wiki/api.procedures.types.TransferTickerOwnershipParams)
+- [TxData](../wiki/api.procedures.types.TxData)
 - [TxGroupParams](../wiki/api.procedures.types.TxGroupParams)
 - [UnlinkChildParams](../wiki/api.procedures.types.UnlinkChildParams)
+- [VenueOwnerRole](../wiki/api.procedures.types.VenueOwnerRole)
 - [WaivePermissionsParams](../wiki/api.procedures.types.WaivePermissionsParams)
 
 ### Type Aliases
@@ -109,8 +127,12 @@
 - [AddRestrictionParams](../wiki/api.procedures.types#addrestrictionparams)
 - [AffirmAsMediatorParams](../wiki/api.procedures.types#affirmasmediatorparams)
 - [AffirmOrWithdrawInstructionParams](../wiki/api.procedures.types#affirmorwithdrawinstructionparams)
+- [AllowIdentityToCreatePortfoliosParams](../wiki/api.procedures.types#allowidentitytocreateportfoliosparams)
 - [CollectionKeyInput](../wiki/api.procedures.types#collectionkeyinput)
+- [GenericPolymeshTransaction](../wiki/api.procedures.types#genericpolymeshtransaction)
 - [GetTransferRestrictionReturnType](../wiki/api.procedures.types#gettransferrestrictionreturntype)
+- [InputCorporateActionTargets](../wiki/api.procedures.types#inputcorporateactiontargets)
+- [InputCorporateActionTaxWithholdings](../wiki/api.procedures.types#inputcorporateactiontaxwithholdings)
 - [InstructionLeg](../wiki/api.procedures.types#instructionleg)
 - [IssueNftParams](../wiki/api.procedures.types#issuenftparams)
 - [ModifyAssetParams](../wiki/api.procedures.types#modifyassetparams)
@@ -120,6 +142,7 @@
 - [ModifyInstructionAffirmationParams](../wiki/api.procedures.types#modifyinstructionaffirmationparams)
 - [ModifyOfferingTimesParams](../wiki/api.procedures.types#modifyofferingtimesparams)
 - [ModifyVenueParams](../wiki/api.procedures.types#modifyvenueparams)
+- [MortalityProcedureOpt](../wiki/api.procedures.types#mortalityprocedureopt)
 - [NftMetadataInput](../wiki/api.procedures.types#nftmetadatainput)
 - [RegisterMetadataParams](../wiki/api.procedures.types#registermetadataparams)
 - [RejectInstructionParams](../wiki/api.procedures.types#rejectinstructionparams)
@@ -128,11 +151,15 @@
 - [RemoveCountStatParams](../wiki/api.procedures.types#removecountstatparams)
 - [RemoveScopedBalanceParams](../wiki/api.procedures.types#removescopedbalanceparams)
 - [RemoveScopedCountParams](../wiki/api.procedures.types#removescopedcountparams)
+- [RevokeIdentityToCreatePortfoliosParams](../wiki/api.procedures.types#revokeidentitytocreateportfoliosparams)
+- [Role](../wiki/api.procedures.types#role)
 - [RotatePrimaryKeyToSecondaryParams](../wiki/api.procedures.types#rotateprimarykeytosecondaryparams)
 - [SetAssetStatParams](../wiki/api.procedures.types#setassetstatparams)
 - [SetMetadataParams](../wiki/api.procedures.types#setmetadataparams)
 - [SetRestrictionsParams](../wiki/api.procedures.types#setrestrictionsparams)
 - [SetVenueFilteringParams](../wiki/api.procedures.types#setvenuefilteringparams)
+- [TransactionArray](../wiki/api.procedures.types#transactionarray)
+- [TransferRestriction](../wiki/api.procedures.types#transferrestriction)
 
 ## Type Aliases
 
@@ -142,17 +169,17 @@
 
 #### Defined in
 
-[api/procedures/types.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L117)
+[api/procedures/types.ts:413](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L413)
 
 ___
 
 ### AddClaimCountStatParams
 
-Ƭ **AddClaimCountStatParams**: [`ClaimCountStatInput`](../wiki/types#claimcountstatinput) & \{ `type`: [`ScopedCount`](../wiki/types.StatType#scopedcount)  }
+Ƭ **AddClaimCountStatParams**: `ClaimCountStatInput` & \{ `type`: `StatType.ScopedCount`  }
 
 #### Defined in
 
-[api/procedures/types.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L109)
+[api/procedures/types.ts:405](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L405)
 
 ___
 
@@ -162,17 +189,17 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:205](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L205)
+[api/procedures/types.ts:525](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L525)
 
 ___
 
 ### AddClaimPercentageStatParams
 
-Ƭ **AddClaimPercentageStatParams**: [`StatClaimIssuer`](../wiki/types.StatClaimIssuer) & \{ `type`: [`ScopedBalance`](../wiki/types.StatType#scopedbalance)  }
+Ƭ **AddClaimPercentageStatParams**: `StatClaimIssuer` & \{ `type`: `StatType.ScopedBalance`  }
 
 #### Defined in
 
-[api/procedures/types.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L113)
+[api/procedures/types.ts:409](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L409)
 
 ___
 
@@ -182,17 +209,17 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:209](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L209)
+[api/procedures/types.ts:529](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L529)
 
 ___
 
 ### AddCountStatParams
 
-Ƭ **AddCountStatParams**: [`AddCountStatInput`](../wiki/types.AddCountStatInput) & \{ `type`: [`Count`](../wiki/types.StatType#count)  }
+Ƭ **AddCountStatParams**: `AddCountStatInput` & \{ `type`: `StatType.Count`  }
 
 #### Defined in
 
-[api/procedures/types.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L101)
+[api/procedures/types.ts:397](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L397)
 
 ___
 
@@ -202,7 +229,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:197](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L197)
+[api/procedures/types.ts:517](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L517)
 
 ___
 
@@ -212,7 +239,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:532](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L532)
+[api/procedures/types.ts:852](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L852)
 
 ___
 
@@ -222,7 +249,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:575](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L575)
+[api/procedures/types.ts:895](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L895)
 
 ___
 
@@ -234,11 +261,11 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `type` | [`Balance`](../wiki/types.StatType#balance) |
+| `type` | `StatType.Balance` |
 
 #### Defined in
 
-[api/procedures/types.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L105)
+[api/procedures/types.ts:401](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L401)
 
 ___
 
@@ -248,7 +275,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:201](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L201)
+[api/procedures/types.ts:521](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L521)
 
 ___
 
@@ -264,7 +291,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L62)
+[api/procedures/types.ts:358](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L358)
 
 ___
 
@@ -280,7 +307,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:608](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L608)
+[api/procedures/types.ts:928](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L928)
 
 ___
 
@@ -292,11 +319,27 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `portfolios?` | [`PortfolioLike`](../wiki/types#portfoliolike)[] | (optional) Portfolios that the signer controls and wants to affirm the instruction or withdraw affirmation **`Note`** if empty, all the legs containing any custodied Portfolios of the signer will be affirmed/affirmation will be withdrawn, based on the operation. |
+| `portfolios?` | `PortfolioLike`[] | (optional) Portfolios that the signer controls and wants to affirm the instruction or withdraw affirmation **`Note`** if empty, all the legs containing any custodied Portfolios of the signer will be affirmed/affirmation will be withdrawn, based on the operation. |
 
 #### Defined in
 
-[api/procedures/types.ts:599](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L599)
+[api/procedures/types.ts:919](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L919)
+
+___
+
+### AllowIdentityToCreatePortfoliosParams
+
+Ƭ **AllowIdentityToCreatePortfoliosParams**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `did` | [`Identity`](../wiki/api.entities.Identity.Identity) \| `string` |
+
+#### Defined in
+
+[api/procedures/types.ts:1531](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L1531)
 
 ___
 
@@ -308,13 +351,30 @@ Global key must be registered. local keys must provide a specification as they a
 
 #### Defined in
 
-[api/procedures/types.ts:345](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L345)
+[api/procedures/types.ts:665](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L665)
+
+___
+
+### GenericPolymeshTransaction
+
+Ƭ **GenericPolymeshTransaction**\<`ProcedureReturnValue`, `ReturnValue`\>: [`PolymeshTransaction`](../wiki/base.PolymeshTransaction.PolymeshTransaction)\<`ProcedureReturnValue`, `ReturnValue`\> \| [`PolymeshTransactionBatch`](../wiki/base.PolymeshTransactionBatch.PolymeshTransactionBatch)\<`ProcedureReturnValue`, `ReturnValue`\>
+
+#### Type parameters
+
+| Name |
+| :------ |
+| `ProcedureReturnValue` |
+| `ReturnValue` |
+
+#### Defined in
+
+[api/procedures/types.ts:200](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L200)
 
 ___
 
 ### GetTransferRestrictionReturnType
 
-Ƭ **GetTransferRestrictionReturnType**\<`T`\>: [`ActiveTransferRestrictions`](../wiki/types.ActiveTransferRestrictions)\<`T` extends [`Count`](../wiki/api.procedures.types.TransferRestrictionType#count) ? [`CountTransferRestriction`](../wiki/types.CountTransferRestriction) : `T` extends [`Percentage`](../wiki/api.procedures.types.TransferRestrictionType#percentage) ? [`PercentageTransferRestriction`](../wiki/types.PercentageTransferRestriction) : `T` extends [`ClaimCount`](../wiki/api.procedures.types.TransferRestrictionType#claimcount) ? [`ClaimCountTransferRestriction`](../wiki/types.ClaimCountTransferRestriction) : [`ClaimPercentageTransferRestriction`](../wiki/types.ClaimPercentageTransferRestriction)\>
+Ƭ **GetTransferRestrictionReturnType**\<`T`\>: `ActiveTransferRestrictions`\<`T` extends [`Count`](../wiki/api.procedures.types.TransferRestrictionType#count) ? `CountTransferRestriction` : `T` extends [`Percentage`](../wiki/api.procedures.types.TransferRestrictionType#percentage) ? `PercentageTransferRestriction` : `T` extends [`ClaimCount`](../wiki/api.procedures.types.TransferRestrictionType#claimcount) ? `ClaimCountTransferRestriction` : `ClaimPercentageTransferRestriction`\>
 
 #### Type parameters
 
@@ -324,7 +384,31 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:84](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L84)
+[api/procedures/types.ts:380](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L380)
+
+___
+
+### InputCorporateActionTargets
+
+Ƭ **InputCorporateActionTargets**: [`Modify`](../wiki/types.utils#modify)\<[`CorporateActionTargets`](../wiki/api.entities.CorporateActionBase.types.CorporateActionTargets), \{ `identities`: (`string` \| [`Identity`](../wiki/api.entities.Identity.Identity))[]  }\>
+
+Targets of a corporate action in a flexible structure for input purposes
+
+#### Defined in
+
+[api/procedures/types.ts:183](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L183)
+
+___
+
+### InputCorporateActionTaxWithholdings
+
+Ƭ **InputCorporateActionTaxWithholdings**: [`Modify`](../wiki/types.utils#modify)\<[`TaxWithholding`](../wiki/api.entities.CorporateActionBase.types.TaxWithholding), \{ `identity`: `string` \| [`Identity`](../wiki/api.entities.Identity.Identity)  }\>[]
+
+Per-Identity tax withholdings of a corporate action in a flexible structure for input purposes
+
+#### Defined in
+
+[api/procedures/types.ts:193](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L193)
 
 ___
 
@@ -334,7 +418,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:530](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L530)
+[api/procedures/types.ts:850](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L850)
 
 ___
 
@@ -347,21 +431,21 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `metadata` | [`NftMetadataInput`](../wiki/api.procedures.types#nftmetadatainput)[] |
-| `portfolio?` | [`PortfolioLike`](../wiki/types#portfoliolike) |
+| `portfolio?` | `PortfolioLike` |
 
 #### Defined in
 
-[api/procedures/types.ts:708](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L708)
+[api/procedures/types.ts:1028](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L1028)
 
 ___
 
 ### ModifyAssetParams
 
-Ƭ **ModifyAssetParams**: \{ `fundingRound?`: `string` ; `identifiers?`: [`SecurityIdentifier`](../wiki/types.SecurityIdentifier)[] ; `makeDivisible?`: ``true`` ; `name`: `string`  } \| \{ `fundingRound?`: `string` ; `identifiers?`: [`SecurityIdentifier`](../wiki/types.SecurityIdentifier)[] ; `makeDivisible`: ``true`` ; `name?`: `string`  } \| \{ `fundingRound`: `string` ; `identifiers?`: [`SecurityIdentifier`](../wiki/types.SecurityIdentifier)[] ; `makeDivisible?`: ``true`` ; `name?`: `string`  } \| \{ `fundingRound?`: `string` ; `identifiers`: [`SecurityIdentifier`](../wiki/types.SecurityIdentifier)[] ; `makeDivisible?`: ``true`` ; `name?`: `string`  }
+Ƭ **ModifyAssetParams**: \{ `fundingRound?`: `string` ; `identifiers?`: [`SecurityIdentifier`](../wiki/api.entities.Asset.types.SecurityIdentifier)[] ; `makeDivisible?`: ``true`` ; `name`: `string`  } \| \{ `fundingRound?`: `string` ; `identifiers?`: [`SecurityIdentifier`](../wiki/api.entities.Asset.types.SecurityIdentifier)[] ; `makeDivisible`: ``true`` ; `name?`: `string`  } \| \{ `fundingRound`: `string` ; `identifiers?`: [`SecurityIdentifier`](../wiki/api.entities.Asset.types.SecurityIdentifier)[] ; `makeDivisible?`: ``true`` ; `name?`: `string`  } \| \{ `fundingRound?`: `string` ; `identifiers`: [`SecurityIdentifier`](../wiki/api.entities.Asset.types.SecurityIdentifier)[] ; `makeDivisible?`: ``true`` ; `name?`: `string`  }
 
 #### Defined in
 
-[api/procedures/types.ts:673](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L673)
+[api/procedures/types.ts:993](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L993)
 
 ___
 
@@ -371,7 +455,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:821](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L821)
+[api/procedures/types.ts:1141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L1141)
 
 ___
 
@@ -381,7 +465,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:421](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L421)
+[api/procedures/types.ts:741](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L741)
 
 ___
 
@@ -393,12 +477,12 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `conditions` | [`InputCondition`](../wiki/types#inputcondition)[] | array of conditions to replace the existing array of conditions for the requirement (identified by `id`). Conditions within a requirement are *AND* between them. This means that in order for a transfer to comply with this requirement, it must fulfill *ALL* conditions |
+| `conditions` | `InputCondition`[] | array of conditions to replace the existing array of conditions for the requirement (identified by `id`). Conditions within a requirement are *AND* between them. This means that in order for a transfer to comply with this requirement, it must fulfill *ALL* conditions |
 | `id` | `BigNumber` | ID of the Compliance Requirement |
 
 #### Defined in
 
-[api/procedures/types.ts:770](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L770)
+[api/procedures/types.ts:1090](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L1090)
 
 ___
 
@@ -408,7 +492,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:612](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L612)
+[api/procedures/types.ts:932](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L932)
 
 ___
 
@@ -418,7 +502,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1044](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L1044)
+[api/procedures/types.ts:1364](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L1364)
 
 ___
 
@@ -428,7 +512,17 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:992](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L992)
+[api/procedures/types.ts:1312](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L1312)
+
+___
+
+### MortalityProcedureOpt
+
+Ƭ **MortalityProcedureOpt**: [`ImmortalProcedureOptValue`](../wiki/api.procedures.types.ImmortalProcedureOptValue) \| [`MortalProcedureOptValue`](../wiki/api.procedures.types.MortalProcedureOptValue)
+
+#### Defined in
+
+[api/procedures/types.ts:134](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L134)
 
 ___
 
@@ -446,7 +540,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:702](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L702)
+[api/procedures/types.ts:1022](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L1022)
 
 ___
 
@@ -456,7 +550,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1163](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L1163)
+[api/procedures/types.ts:1483](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L1483)
 
 ___
 
@@ -468,11 +562,11 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `portfolio?` | [`PortfolioLike`](../wiki/types#portfoliolike) | (optional) Portfolio that the signer controls and wants to reject the instruction |
+| `portfolio?` | `PortfolioLike` | (optional) Portfolio that the signer controls and wants to reject the instruction |
 
 #### Defined in
 
-[api/procedures/types.ts:592](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L592)
+[api/procedures/types.ts:912](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L912)
 
 ___
 
@@ -482,7 +576,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L94)
+[api/procedures/types.ts:390](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L390)
 
 ___
 
@@ -494,11 +588,11 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `type` | [`Balance`](../wiki/types.StatType#balance) |
+| `type` | `StatType.Balance` |
 
 #### Defined in
 
-[api/procedures/types.ts:128](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L128)
+[api/procedures/types.ts:424](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L424)
 
 ___
 
@@ -510,31 +604,57 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `type` | [`Count`](../wiki/types.StatType#count) |
+| `type` | `StatType.Count` |
 
 #### Defined in
 
-[api/procedures/types.ts:124](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L124)
+[api/procedures/types.ts:420](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L420)
 
 ___
 
 ### RemoveScopedBalanceParams
 
-Ƭ **RemoveScopedBalanceParams**: [`StatClaimIssuer`](../wiki/types.StatClaimIssuer) & \{ `type`: [`ScopedBalance`](../wiki/types.StatType#scopedbalance)  }
+Ƭ **RemoveScopedBalanceParams**: `StatClaimIssuer` & \{ `type`: `StatType.ScopedBalance`  }
 
 #### Defined in
 
-[api/procedures/types.ts:136](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L136)
+[api/procedures/types.ts:432](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L432)
 
 ___
 
 ### RemoveScopedCountParams
 
-Ƭ **RemoveScopedCountParams**: [`StatClaimIssuer`](../wiki/types.StatClaimIssuer) & \{ `type`: [`ScopedCount`](../wiki/types.StatType#scopedcount)  }
+Ƭ **RemoveScopedCountParams**: `StatClaimIssuer` & \{ `type`: `StatType.ScopedCount`  }
 
 #### Defined in
 
-[api/procedures/types.ts:132](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L132)
+[api/procedures/types.ts:428](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L428)
+
+___
+
+### RevokeIdentityToCreatePortfoliosParams
+
+Ƭ **RevokeIdentityToCreatePortfoliosParams**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `did` | [`Identity`](../wiki/api.entities.Identity.Identity) \| `string` |
+
+#### Defined in
+
+[api/procedures/types.ts:1535](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L1535)
+
+___
+
+### Role
+
+Ƭ **Role**: [`TickerOwnerRole`](../wiki/api.procedures.types.TickerOwnerRole) \| [`CddProviderRole`](../wiki/api.procedures.types.CddProviderRole) \| [`VenueOwnerRole`](../wiki/api.procedures.types.VenueOwnerRole) \| [`PortfolioCustodianRole`](../wiki/api.procedures.types.PortfolioCustodianRole) \| [`IdentityRole`](../wiki/api.procedures.types.IdentityRole)
+
+#### Defined in
+
+[api/procedures/types.ts:265](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L265)
 
 ___
 
@@ -547,12 +667,12 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `expiry?` | `Date` | (optional) when the generated authorization should expire |
-| `permissions` | [`PermissionsLike`](../wiki/types#permissionslike) | - |
+| `permissions` | `PermissionsLike` | - |
 | `targetAccount` | `string` \| [`Account`](../wiki/api.entities.Account.Account) | The Account that should function as the primary key of the newly created Identity. Can be ss58 encoded address or an instance of Account |
 
 #### Defined in
 
-[api/procedures/types.ts:489](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L489)
+[api/procedures/types.ts:809](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L809)
 
 ___
 
@@ -568,7 +688,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:140](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L140)
+[api/procedures/types.ts:436](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L436)
 
 ___
 
@@ -578,7 +698,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1159](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L1159)
+[api/procedures/types.ts:1479](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L1479)
 
 ___
 
@@ -594,7 +714,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L73)
+[api/procedures/types.ts:369](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L369)
 
 ___
 
@@ -612,4 +732,30 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1175](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L1175)
+[api/procedures/types.ts:1495](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L1495)
+
+___
+
+### TransactionArray
+
+Ƭ **TransactionArray**\<`ReturnValues`\>: \{ [K in keyof ReturnValues]: GenericPolymeshTransaction\<any, ReturnValues[K]\> }
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `ReturnValues` | extends readonly [...unknown[]] |
+
+#### Defined in
+
+[api/procedures/types.ts:204](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L204)
+
+___
+
+### TransferRestriction
+
+Ƭ **TransferRestriction**: \{ `type`: [`Count`](../wiki/api.procedures.types.TransferRestrictionType#count) ; `value`: `BigNumber`  } \| \{ `type`: [`Percentage`](../wiki/api.procedures.types.TransferRestrictionType#percentage) ; `value`: `BigNumber`  } \| \{ `type`: [`ClaimCount`](../wiki/api.procedures.types.TransferRestrictionType#claimcount) ; `value`: [`ClaimCountRestrictionValue`](../wiki/api.procedures.types.ClaimCountRestrictionValue)  } \| \{ `type`: [`ClaimPercentage`](../wiki/api.procedures.types.TransferRestrictionType#claimpercentage) ; `value`: [`ClaimPercentageRestrictionValue`](../wiki/api.procedures.types.ClaimPercentageRestrictionValue)  }
+
+#### Defined in
+
+[api/procedures/types.ts:468](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L468)

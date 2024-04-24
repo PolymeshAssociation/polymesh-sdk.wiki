@@ -12,8 +12,8 @@
 
 ### requirement
 
-• **requirement**: `BigNumber` \| [`Requirement`](../wiki/types.Requirement)
+• **requirement**: `BigNumber` \| `Requirement`
 
 #### Defined in
 
-[api/procedures/types.ts:784](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L784)
+[api/procedures/types.ts:1104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L1104)

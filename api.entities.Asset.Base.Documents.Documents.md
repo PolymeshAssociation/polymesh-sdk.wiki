@@ -21,7 +21,7 @@ Handles all Asset Document related functionality
 
 ### get
 
-▸ **get**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`AssetDocument`](../wiki/types.AssetDocument)\>\>
+▸ **get**(`paginationOpts?`): `Promise`\<`ResultSet`\<[`AssetDocument`](../wiki/api.entities.Asset.types.AssetDocument)\>\>
 
 Retrieve all documents linked to the Asset
 
@@ -29,11 +29,11 @@ Retrieve all documents linked to the Asset
 
 | Name | Type |
 | :------ | :------ |
-| `paginationOpts?` | [`PaginationOptions`](../wiki/types.PaginationOptions) |
+| `paginationOpts?` | `PaginationOptions` |
 
 #### Returns
 
-`Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`AssetDocument`](../wiki/types.AssetDocument)\>\>
+`Promise`\<`ResultSet`\<[`AssetDocument`](../wiki/api.entities.Asset.types.AssetDocument)\>\>
 
 **`Note`**
 
@@ -41,13 +41,13 @@ supports pagination
 
 #### Defined in
 
-[api/entities/Asset/Base/Documents/index.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Base/Documents/index.ts#L47)
+[api/entities/Asset/Base/Documents/index.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Documents/index.ts#L47)
 
 ___
 
 ### set
 
-▸ **set**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **set**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Assign a new list of documents to the Asset by replacing the existing list of documents with the ones passed in the parameters
 
@@ -56,17 +56,17 @@ Assign a new list of documents to the Asset by replacing the existing list of do
 | Name | Type |
 | :------ | :------ |
 | `args` | [`SetAssetDocumentsParams`](../wiki/api.procedures.types.SetAssetDocumentsParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [set.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [set.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/Asset/Base/Documents/index.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Base/Documents/index.ts#L38)
+[api/entities/Asset/Base/Documents/index.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Documents/index.ts#L38)

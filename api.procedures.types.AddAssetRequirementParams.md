@@ -12,7 +12,7 @@
 
 ### conditions
 
-• **conditions**: [`InputCondition`](../wiki/types#inputcondition)[]
+• **conditions**: `InputCondition`[]
 
 array of conditions that form the requirement that must be added.
   Conditions within a requirement are *AND* between them. This means that in order
@@ -20,4 +20,4 @@ array of conditions that form the requirement that must be added.
 
 #### Defined in
 
-[api/procedures/types.ts:767](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L767)
+[api/procedures/types.ts:1087](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L1087)

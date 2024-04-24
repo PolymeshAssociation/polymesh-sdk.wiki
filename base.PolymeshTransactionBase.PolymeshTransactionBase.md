@@ -56,7 +56,7 @@ hash of the block where this transaction resides (status: `Succeeded`, `Failed`)
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/base/PolymeshTransactionBase.ts#L92)
+[base/PolymeshTransactionBase.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/base/PolymeshTransactionBase.ts#L92)
 
 ___
 
@@ -68,7 +68,7 @@ number of the block where this transaction resides (status: `Succeeded`, `Failed
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/base/PolymeshTransactionBase.ts#L97)
+[base/PolymeshTransactionBase.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/base/PolymeshTransactionBase.ts#L97)
 
 ___
 
@@ -80,7 +80,7 @@ stores errors thrown while running the transaction (status: `Failed`, `Aborted`)
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/base/PolymeshTransactionBase.ts#L72)
+[base/PolymeshTransactionBase.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/base/PolymeshTransactionBase.ts#L72)
 
 ___
 
@@ -92,19 +92,19 @@ stores the transaction receipt (if successful)
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/base/PolymeshTransactionBase.ts#L77)
+[base/PolymeshTransactionBase.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/base/PolymeshTransactionBase.ts#L77)
 
 ___
 
 ### status
 
-• **status**: [`TransactionStatus`](../wiki/types.TransactionStatus) = `TransactionStatus.Idle`
+• **status**: [`TransactionStatus`](../wiki/base.types.TransactionStatus) = `TransactionStatus.Idle`
 
 current status of the transaction
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/base/PolymeshTransactionBase.ts#L67)
+[base/PolymeshTransactionBase.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/base/PolymeshTransactionBase.ts#L67)
 
 ___
 
@@ -116,7 +116,7 @@ transaction hash (status: `Running`, `Succeeded`, `Failed`)
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/base/PolymeshTransactionBase.ts#L82)
+[base/PolymeshTransactionBase.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/base/PolymeshTransactionBase.ts#L82)
 
 ___
 
@@ -128,7 +128,7 @@ transaction index within its block (status: `Succeeded`, `Failed`)
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/base/PolymeshTransactionBase.ts#L87)
+[base/PolymeshTransactionBase.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/base/PolymeshTransactionBase.ts#L87)
 
 ## Accessors
 
@@ -144,7 +144,7 @@ returns true if transaction has completed successfully
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:756](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/base/PolymeshTransactionBase.ts#L756)
+[base/PolymeshTransactionBase.ts:756](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/base/PolymeshTransactionBase.ts#L756)
 
 ___
 
@@ -168,7 +168,7 @@ if the [transaction.isSuccess](../wiki/base.PolymeshTransactionBase.PolymeshTran
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:673](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/base/PolymeshTransactionBase.ts#L673)
+[base/PolymeshTransactionBase.ts:673](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/base/PolymeshTransactionBase.ts#L673)
 
 ## Methods
 
@@ -187,19 +187,19 @@ Return this transaction's protocol fees. These are extra fees charged for
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:601](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/base/PolymeshTransactionBase.ts#L601)
+[base/PolymeshTransactionBase.ts:601](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/base/PolymeshTransactionBase.ts#L601)
 
 ___
 
 ### getTotalFees
 
-▸ **getTotalFees**(): `Promise`\<[`PayingAccountFees`](../wiki/types.PayingAccountFees)\>
+▸ **getTotalFees**(): `Promise`\<[`PayingAccountFees`](../wiki/base.types.PayingAccountFees)\>
 
 Retrieve a breakdown of the fees required to run this transaction, as well as the Account responsible for paying them
 
 #### Returns
 
-`Promise`\<[`PayingAccountFees`](../wiki/types.PayingAccountFees)\>
+`Promise`\<[`PayingAccountFees`](../wiki/base.types.PayingAccountFees)\>
 
 **`Note`**
 
@@ -208,13 +208,13 @@ these values might be inaccurate if the transaction is run at a later time. This
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:401](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/base/PolymeshTransactionBase.ts#L401)
+[base/PolymeshTransactionBase.ts:401](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/base/PolymeshTransactionBase.ts#L401)
 
 ___
 
 ### onProcessedByMiddleware
 
-▸ **onProcessedByMiddleware**(`listener`): [`UnsubCallback`](../wiki/types#unsubcallback)
+▸ **onProcessedByMiddleware**(`listener`): `UnsubCallback`
 
 Subscribe to the results of this transaction being processed by the indexing service (and as such, available to the middleware)
 
@@ -226,7 +226,7 @@ Subscribe to the results of this transaction being processed by the indexing ser
 
 #### Returns
 
-[`UnsubCallback`](../wiki/types#unsubcallback)
+`UnsubCallback`
 
 unsubscribe function
 
@@ -240,13 +240,13 @@ if the middleware wasn't enabled when instantiating the SDK client
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:441](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/base/PolymeshTransactionBase.ts#L441)
+[base/PolymeshTransactionBase.ts:441](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/base/PolymeshTransactionBase.ts#L441)
 
 ___
 
 ### onStatusChange
 
-▸ **onStatusChange**(`listener`): [`UnsubCallback`](../wiki/types#unsubcallback)
+▸ **onStatusChange**(`listener`): `UnsubCallback`
 
 Subscribe to status changes
 
@@ -254,17 +254,17 @@ Subscribe to status changes
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `listener` | (`transaction`: [`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`ReturnValue`, `TransformedReturnValue`\>) => `void` | callback function that will be called whenever the status changes |
+| `listener` | (`transaction`: [`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`ReturnValue`, `TransformedReturnValue`\>) => `void` | callback function that will be called whenever the status changes |
 
 #### Returns
 
-[`UnsubCallback`](../wiki/types#unsubcallback)
+`UnsubCallback`
 
 unsubscribe function
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:383](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/base/PolymeshTransactionBase.ts#L383)
+[base/PolymeshTransactionBase.ts:383](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/base/PolymeshTransactionBase.ts#L383)
 
 ___
 
@@ -283,7 +283,7 @@ Run the transaction, update its status and return a result if applicable.
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:191](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/base/PolymeshTransactionBase.ts#L191)
+[base/PolymeshTransactionBase.ts:191](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/base/PolymeshTransactionBase.ts#L191)
 
 ___
 
@@ -305,7 +305,7 @@ this depends on the type of transaction itself (e.g. `staking.bond` can't be sub
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:571](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/base/PolymeshTransactionBase.ts#L571)
+[base/PolymeshTransactionBase.ts:571](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/base/PolymeshTransactionBase.ts#L571)
 
 ___
 
@@ -335,4 +335,4 @@ When using this method, details like account nonces, and transaction mortality r
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:694](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/base/PolymeshTransactionBase.ts#L694)
+[base/PolymeshTransactionBase.ts:694](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/base/PolymeshTransactionBase.ts#L694)

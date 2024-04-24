@@ -24,7 +24,7 @@ Handles all Portfolio related functionality on the Identity side
 
 ### delete
 
-▸ **delete**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **delete**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 Delete a Portfolio by ID
 
@@ -34,11 +34,11 @@ Delete a Portfolio by ID
 | :------ | :------ |
 | `args` | `Object` |
 | `args.portfolio` | `BigNumber` \| [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)\<`void`, `void`\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
 **`Note`**
 
@@ -47,18 +47,18 @@ required role:
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [delete.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [delete.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Defined in
 
-[api/entities/Identity/Portfolios.ts:178](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Identity/Portfolios.ts#L178)
+[api/entities/Identity/Portfolios.ts:178](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Identity/Portfolios.ts#L178)
 
 ___
 
 ### getCustodiedPortfolios
 
-▸ **getCustodiedPortfolios**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio) \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio.DefaultPortfolio)\>\>
+▸ **getCustodiedPortfolios**(`paginationOpts?`): `Promise`\<`ResultSet`\<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio) \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio.DefaultPortfolio)\>\>
 
 Retrieve all Portfolios custodied by this Identity.
   This only includes portfolios owned by a different Identity but custodied by this one.
@@ -68,11 +68,11 @@ Retrieve all Portfolios custodied by this Identity.
 
 | Name | Type |
 | :------ | :------ |
-| `paginationOpts?` | [`PaginationOptions`](../wiki/types.PaginationOptions) |
+| `paginationOpts?` | `PaginationOptions` |
 
 #### Returns
 
-`Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio) \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio.DefaultPortfolio)\>\>
+`Promise`\<`ResultSet`\<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio) \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio.DefaultPortfolio)\>\>
 
 **`Note`**
 
@@ -80,7 +80,7 @@ supports pagination
 
 #### Defined in
 
-[api/entities/Identity/Portfolios.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Identity/Portfolios.ts#L91)
+[api/entities/Identity/Portfolios.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Identity/Portfolios.ts#L91)
 
 ___
 
@@ -96,7 +96,7 @@ Retrieve a Numbered Portfolio or the Default Portfolio if Portfolio ID is not pa
 
 #### Defined in
 
-[api/entities/Identity/Portfolios.ts:138](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Identity/Portfolios.ts#L138)
+[api/entities/Identity/Portfolios.ts:138](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Identity/Portfolios.ts#L138)
 
 ▸ **getPortfolio**(`args`): `Promise`\<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio)\>
 
@@ -113,7 +113,7 @@ Retrieve a Numbered Portfolio or the Default Portfolio if Portfolio ID is not pa
 
 #### Defined in
 
-[api/entities/Identity/Portfolios.ts:139](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Identity/Portfolios.ts#L139)
+[api/entities/Identity/Portfolios.ts:139](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Identity/Portfolios.ts#L139)
 
 ___
 
@@ -129,7 +129,7 @@ Retrieve all the Portfolios owned by this Identity
 
 #### Defined in
 
-[api/entities/Identity/Portfolios.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Identity/Portfolios.ts#L60)
+[api/entities/Identity/Portfolios.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Identity/Portfolios.ts#L60)
 
 ___
 
@@ -157,4 +157,4 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/entities/Identity/Portfolios.ts:190](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Identity/Portfolios.ts#L190)
+[api/entities/Identity/Portfolios.ts:190](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Identity/Portfolios.ts#L190)

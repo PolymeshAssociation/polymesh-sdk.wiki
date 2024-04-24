@@ -15,13 +15,13 @@
 
 ### fundingPortfolio
 
-• **fundingPortfolio**: [`PortfolioLike`](../wiki/types#portfoliolike)
+• **fundingPortfolio**: `PortfolioLike`
 
 portfolio from which funds will be withdrawn to pay for the Asset tokens
 
 #### Defined in
 
-[api/procedures/types.ts:1069](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L1069)
+[api/procedures/types.ts:1389](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L1389)
 
 ___
 
@@ -33,7 +33,7 @@ maximum average price to pay per Asset token (optional)
 
 #### Defined in
 
-[api/procedures/types.ts:1077](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L1077)
+[api/procedures/types.ts:1397](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L1397)
 
 ___
 
@@ -45,16 +45,16 @@ amount of Asset tokens to purchase
 
 #### Defined in
 
-[api/procedures/types.ts:1073](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L1073)
+[api/procedures/types.ts:1393](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L1393)
 
 ___
 
 ### purchasePortfolio
 
-• **purchasePortfolio**: [`PortfolioLike`](../wiki/types#portfoliolike)
+• **purchasePortfolio**: `PortfolioLike`
 
 portfolio in which the purchased Asset tokens will be stored
 
 #### Defined in
 
-[api/procedures/types.ts:1065](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/procedures/types.ts#L1065)
+[api/procedures/types.ts:1385](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L1385)

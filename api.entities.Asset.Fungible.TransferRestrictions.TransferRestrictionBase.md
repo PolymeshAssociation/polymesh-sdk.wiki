@@ -15,7 +15,7 @@
 
 ### RemoveAssetStatParamsBase
 
-Ƭ **RemoveAssetStatParamsBase**\<`T`\>: `Omit`\<`T` extends [`Count`](../wiki/types.TransferRestrictionType#count) ? [`RemoveCountStatParams`](../wiki/api.procedures.types#removecountstatparams) : `T` extends [`Percentage`](../wiki/types.TransferRestrictionType#percentage) ? [`RemoveBalanceStatParams`](../wiki/api.procedures.types#removebalancestatparams) : `T` extends [`ClaimCount`](../wiki/types.TransferRestrictionType#claimcount) ? [`RemoveScopedCountParams`](../wiki/api.procedures.types#removescopedcountparams) : [`RemoveScopedBalanceParams`](../wiki/api.procedures.types#removescopedbalanceparams), ``"type"``\>
+Ƭ **RemoveAssetStatParamsBase**\<`T`\>: `Omit`\<`T` extends [`Count`](../wiki/api.procedures.types.TransferRestrictionType#count) ? [`RemoveCountStatParams`](../wiki/api.procedures.types#removecountstatparams) : `T` extends [`Percentage`](../wiki/api.procedures.types.TransferRestrictionType#percentage) ? [`RemoveBalanceStatParams`](../wiki/api.procedures.types#removebalancestatparams) : `T` extends [`ClaimCount`](../wiki/api.procedures.types.TransferRestrictionType#claimcount) ? [`RemoveScopedCountParams`](../wiki/api.procedures.types#removescopedcountparams) : [`RemoveScopedBalanceParams`](../wiki/api.procedures.types#removescopedbalanceparams), ``"type"``\>
 
 #### Type parameters
 
@@ -25,7 +25,7 @@
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L51)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L51)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L44)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L44)

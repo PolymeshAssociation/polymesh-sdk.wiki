@@ -20,7 +20,7 @@ Handles all NFT Holders related functionality
 
 ### get
 
-▸ **get**(`opts`): `Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`IdentityHeldNfts`](../wiki/api.entities.Asset.types.IdentityHeldNfts)\>\>
+▸ **get**(`opts`): `Promise`\<`ResultSet`\<[`IdentityHeldNfts`](../wiki/api.entities.Asset.types.IdentityHeldNfts)\>\>
 
 Retrieve all the NFT Holders with their holdings
 
@@ -34,7 +34,7 @@ Retrieve all the NFT Holders with their holdings
 
 #### Returns
 
-`Promise`\<[`ResultSet`](../wiki/types.ResultSet)\<[`IdentityHeldNfts`](../wiki/api.entities.Asset.types.IdentityHeldNfts)\>\>
+`Promise`\<`ResultSet`\<[`IdentityHeldNfts`](../wiki/api.entities.Asset.types.IdentityHeldNfts)\>\>
 
 **`Note`**
 
@@ -42,4 +42,4 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/entities/Asset/NonFungible/AssetHolders/index.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/NonFungible/AssetHolders/index.ts#L19)
+[api/entities/Asset/NonFungible/AssetHolders/index.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/NonFungible/AssetHolders/index.ts#L19)

@@ -8,16 +8,29 @@
 - [CorporateActionDefaultConfig](../wiki/api.entities.Asset.types#corporateactiondefaultconfig)
 - [InputCaCheckpoint](../wiki/api.entities.Asset.types#inputcacheckpoint)
 
+### Enumerations
+
+- [KnownAssetType](../wiki/api.entities.Asset.types.KnownAssetType)
+- [KnownNftType](../wiki/api.entities.Asset.types.KnownNftType)
+- [SecurityIdentifierType](../wiki/api.entities.Asset.types.SecurityIdentifierType)
+- [TransferError](../wiki/api.entities.Asset.types.TransferError)
+- [TransferStatus](../wiki/api.entities.Asset.types.TransferStatus)
+
 ### Interfaces
 
 - [AgentWithGroup](../wiki/api.entities.Asset.types.AgentWithGroup)
 - [AssetDetails](../wiki/api.entities.Asset.types.AssetDetails)
+- [AssetDocument](../wiki/api.entities.Asset.types.AssetDocument)
+- [AssetWithGroup](../wiki/api.entities.Asset.types.AssetWithGroup)
 - [BaseHistoricAssetTransaction](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction)
+- [HeldNfts](../wiki/api.entities.Asset.types.HeldNfts)
+- [HistoricAgentOperation](../wiki/api.entities.Asset.types.HistoricAgentOperation)
 - [HistoricAssetTransaction](../wiki/api.entities.Asset.types.HistoricAssetTransaction)
 - [HistoricNftTransaction](../wiki/api.entities.Asset.types.HistoricNftTransaction)
 - [IdentityBalance](../wiki/api.entities.Asset.types.IdentityBalance)
 - [IdentityHeldNfts](../wiki/api.entities.Asset.types.IdentityHeldNfts)
 - [NftMetadata](../wiki/api.entities.Asset.types.NftMetadata)
+- [SecurityIdentifier](../wiki/api.entities.Asset.types.SecurityIdentifier)
 - [TransferBreakdown](../wiki/api.entities.Asset.types.TransferBreakdown)
 - [TransferRestrictionResult](../wiki/api.entities.Asset.types.TransferRestrictionResult)
 - [UniqueIdentifiers](../wiki/api.entities.Asset.types.UniqueIdentifiers)
@@ -58,7 +71,7 @@ be narrowed via `instanceof` operator, or by using a more specific getter
 
 #### Defined in
 
-[api/entities/Asset/types.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/types.ts#L28)
+[api/entities/Asset/types.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/types.ts#L27)
 
 ___
 
@@ -74,7 +87,7 @@ each NFT **must** have an entry for each metadata value, the entry **should** co
 
 #### Defined in
 
-[api/entities/Asset/types.ts:191](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/types.ts#L191)
+[api/entities/Asset/types.ts:242](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/types.ts#L242)
 
 ___
 
@@ -86,4 +99,4 @@ The data needed to uniquely identify a metadata specification
 
 #### Defined in
 
-[api/entities/Asset/types.ts:153](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/types.ts#L153)
+[api/entities/Asset/types.ts:204](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/types.ts#L204)

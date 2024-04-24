@@ -11,6 +11,7 @@
 - [api/client/Network](../wiki/api.client.Network)
 - [api/client/Polymesh](../wiki/api.client.Polymesh)
 - [api/client/Settlements](../wiki/api.client.Settlements)
+- [api/client/types](../wiki/api.client.types)
 - [api/entities/Account](../wiki/api.entities.Account)
 - [api/entities/Account/MultiSig](../wiki/api.entities.Account.MultiSig)
 - [api/entities/Account/MultiSig/types](../wiki/api.entities.Account.MultiSig.types)

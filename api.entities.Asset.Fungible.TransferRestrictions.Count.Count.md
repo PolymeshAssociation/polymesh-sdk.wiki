@@ -6,7 +6,7 @@ Handles all Count Transfer Restriction related functionality
 
 ## Hierarchy
 
-- [`TransferRestrictionBase`](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictionBase.TransferRestrictionBase)\<[`Count`](../wiki/types.TransferRestrictionType#count)\>
+- [`TransferRestrictionBase`](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictionBase.TransferRestrictionBase)\<[`Count`](../wiki/api.procedures.types.TransferRestrictionType#count)\>
 
   ↳ **`Count`**
 
@@ -26,7 +26,7 @@ Handles all Count Transfer Restriction related functionality
 
 ### addRestriction
 
-• **addRestriction**: [`ProcedureMethod`](../wiki/types.ProcedureMethod)\<`Omit`\<[`AddCountTransferRestrictionParams`](../wiki/api.procedures.types#addcounttransferrestrictionparams), ``"type"``\>, `BigNumber`, `BigNumber`\>
+• **addRestriction**: [`ProcedureMethod`](../wiki/api.procedures.types.ProcedureMethod)\<`Omit`\<[`AddCountTransferRestrictionParams`](../wiki/api.procedures.types#addcounttransferrestrictionparams), ``"type"``\>, `BigNumber`, `BigNumber`\>
 
 Add a Count Transfer Restriction to this Asset. This limits to total number of individual
 investors that may hold the Asset. In some jurisdictions once a threshold of investors is
@@ -42,13 +42,13 @@ if a count statistic is not enabled for the Asset. [Count.enableStat](../wiki/ap
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/Count.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/Count.ts#L38)
+[api/entities/Asset/Fungible/TransferRestrictions/Count.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/TransferRestrictions/Count.ts#L38)
 
 ___
 
 ### disableStat
 
-• **disableStat**: [`NoArgsProcedureMethod`](../wiki/types.NoArgsProcedureMethod)\<`void`, `void`\>
+• **disableStat**: [`NoArgsProcedureMethod`](../wiki/api.procedures.types.NoArgsProcedureMethod)\<`void`, `void`\>
 
 Disables the investor count statistic for the Asset. Since statistics introduce slight overhead to each transaction
 involving the Asset, disabling unused stats will reduce gas fees for investors when they transact with the Asset
@@ -63,13 +63,13 @@ if the stat is being used by a restriction or is not set
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/Count.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/Count.ts#L82)
+[api/entities/Asset/Fungible/TransferRestrictions/Count.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/TransferRestrictions/Count.ts#L82)
 
 ___
 
 ### enableStat
 
-• **enableStat**: [`ProcedureMethod`](../wiki/types.ProcedureMethod)\<`Pick`\<[`AddCountStatParams`](../wiki/api.procedures.types#addcountstatparams), ``"count"``\>, `void`, `void`\>
+• **enableStat**: [`ProcedureMethod`](../wiki/api.procedures.types.ProcedureMethod)\<`Pick`\<[`AddCountStatParams`](../wiki/api.procedures.types#addcountstatparams), ``"count"``\>, `void`, `void`\>
 
 Enables an investor count statistic for the Asset, which is required before creating restrictions
 
@@ -89,17 +89,17 @@ versions of the chain may expose a new extrinsic to avoid this issue
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/Count.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/Count.ts#L74)
+[api/entities/Asset/Fungible/TransferRestrictions/Count.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/TransferRestrictions/Count.ts#L74)
 
 ___
 
 ### get
 
-• **get**: () => `Promise`\<[`ActiveTransferRestrictions`](../wiki/types.ActiveTransferRestrictions)\<[`CountTransferRestriction`](../wiki/types.CountTransferRestriction)\>\>
+• **get**: () => `Promise`\<`ActiveTransferRestrictions`\<`CountTransferRestriction`\>\>
 
 #### Type declaration
 
-▸ (): `Promise`\<[`ActiveTransferRestrictions`](../wiki/types.ActiveTransferRestrictions)\<[`CountTransferRestriction`](../wiki/types.CountTransferRestriction)\>\>
+▸ (): `Promise`\<`ActiveTransferRestrictions`\<`CountTransferRestriction`\>\>
 
 /**
  * Retrieve all active Count Transfer Restrictions
@@ -108,7 +108,7 @@ ___
 
 ##### Returns
 
-`Promise`\<[`ActiveTransferRestrictions`](../wiki/types.ActiveTransferRestrictions)\<[`CountTransferRestriction`](../wiki/types.CountTransferRestriction)\>\>
+`Promise`\<`ActiveTransferRestrictions`\<`CountTransferRestriction`\>\>
 
 **`Note`**
 
@@ -122,7 +122,7 @@ there is a maximum number of restrictions allowed across all types.
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/Count.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/Count.ts#L93)
+[api/entities/Asset/Fungible/TransferRestrictions/Count.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/TransferRestrictions/Count.ts#L93)
 
 ___
 
@@ -148,13 +148,13 @@ creation and try again if a race occurred. Future versions of the chain should i
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/Count.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/Count.ts#L102)
+[api/entities/Asset/Fungible/TransferRestrictions/Count.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/TransferRestrictions/Count.ts#L102)
 
 ___
 
 ### removeRestrictions
 
-• **removeRestrictions**: [`NoArgsProcedureMethod`](../wiki/types.NoArgsProcedureMethod)\<`BigNumber`, `BigNumber`\>
+• **removeRestrictions**: [`NoArgsProcedureMethod`](../wiki/api.procedures.types.NoArgsProcedureMethod)\<`BigNumber`, `BigNumber`\>
 
 Removes all Count Transfer Restrictions from this Asset
 
@@ -168,13 +168,13 @@ the result is the total amount of restrictions after the procedure has run
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/Count.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/Count.ts#L61)
+[api/entities/Asset/Fungible/TransferRestrictions/Count.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/TransferRestrictions/Count.ts#L61)
 
 ___
 
 ### setRestrictions
 
-• **setRestrictions**: [`ProcedureMethod`](../wiki/types.ProcedureMethod)\<`Omit`\<[`SetCountTransferRestrictionsParams`](../wiki/api.procedures.types.SetCountTransferRestrictionsParams), ``"type"``\>, `BigNumber`, `BigNumber`\>
+• **setRestrictions**: [`ProcedureMethod`](../wiki/api.procedures.types.ProcedureMethod)\<`Omit`\<[`SetCountTransferRestrictionsParams`](../wiki/api.procedures.types.SetCountTransferRestrictionsParams), ``"type"``\>, `BigNumber`, `BigNumber`\>
 
 Sets all Count Transfer Restrictions on this Asset
 
@@ -193,4 +193,4 @@ the result is the total amount of restrictions after the procedure has run
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/Count.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/api/entities/Asset/Fungible/TransferRestrictions/Count.ts#L51)
+[api/entities/Asset/Fungible/TransferRestrictions/Count.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/TransferRestrictions/Count.ts#L51)
