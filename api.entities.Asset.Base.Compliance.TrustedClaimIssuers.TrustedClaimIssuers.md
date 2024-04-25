@@ -45,19 +45,19 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L95)
+[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L95)
 
 ___
 
 ### get
 
-▸ **get**(): `Promise`\<`TrustedClaimIssuer`\<``true``\>[]\>
+▸ **get**(): `Promise`\<[`TrustedClaimIssuer`](../wiki/api.entities.types.TrustedClaimIssuer)\<``true``\>[]\>
 
 Retrieve the current Default Trusted Claim Issuers of the Asset
 
 #### Returns
 
-`Promise`\<`TrustedClaimIssuer`\<``true``\>[]\>
+`Promise`\<[`TrustedClaimIssuer`](../wiki/api.entities.types.TrustedClaimIssuer)\<``true``\>[]\>
 
 **`Note`**
 
@@ -65,23 +65,23 @@ can be subscribed to
 
 #### Defined in
 
-[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L114)
+[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L114)
 
-▸ **get**(`callback`): `Promise`\<`UnsubCallback`\>
+▸ **get**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `callback` | `SubCallback`\<`TrustedClaimIssuer`\<``true``\>[]\> |
+| `callback` | [`SubCallback`](../wiki/api.entities.types#subcallback)\<[`TrustedClaimIssuer`](../wiki/api.entities.types.TrustedClaimIssuer)\<``true``\>[]\> |
 
 #### Returns
 
-`Promise`\<`UnsubCallback`\>
+`Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
 #### Defined in
 
-[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:115](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L115)
+[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:115](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L115)
 
 ___
 
@@ -109,7 +109,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L105)
+[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L105)
 
 ___
 
@@ -139,4 +139,4 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L85)
+[api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L85)

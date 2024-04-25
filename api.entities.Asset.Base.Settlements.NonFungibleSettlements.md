@@ -6,7 +6,7 @@ Handles all Asset Settlements related functionality
 
 ## Hierarchy
 
-- `BaseSettlements`\<`NftCollection`\>
+- `BaseSettlements`\<[`NftCollection`](../wiki/api.entities.types#nftcollection)\>
 
   ↳ **`NonFungibleSettlements`**
 
@@ -33,9 +33,9 @@ Check whether it is possible to create a settlement instruction to transfer an N
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `args` | `Object` | - |
-| `args.from?` | `PortfolioLike` | sender Portfolio (optional, defaults to the signing Identity's Default Portfolio) |
+| `args.from?` | [`PortfolioLike`](../wiki/api.entities.types#portfoliolike) | sender Portfolio (optional, defaults to the signing Identity's Default Portfolio) |
 | `args.nfts` | (`BigNumber` \| [`Nft`](../wiki/api.entities.Asset.NonFungible.Nft.Nft))[] | the NFTs to transfer |
-| `args.to` | `PortfolioLike` | receiver Portfolio |
+| `args.to` | [`PortfolioLike`](../wiki/api.entities.types#portfoliolike) | receiver Portfolio |
 
 #### Returns
 
@@ -50,7 +50,7 @@ this takes locked tokens into account. For example, if portfolio A has NFTs 1, 2
 
 #### Defined in
 
-[api/entities/Asset/Base/Settlements/index.ts:230](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Settlements/index.ts#L230)
+[api/entities/Asset/Base/Settlements/index.ts:230](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Base/Settlements/index.ts#L230)
 
 ___
 
@@ -81,7 +81,7 @@ BaseSettlements.preApprove
 
 #### Defined in
 
-[api/entities/Asset/Base/Settlements/index.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Settlements/index.ts#L37)
+[api/entities/Asset/Base/Settlements/index.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Base/Settlements/index.ts#L37)
 
 ___
 
@@ -112,4 +112,4 @@ BaseSettlements.removePreApproval
 
 #### Defined in
 
-[api/entities/Asset/Base/Settlements/index.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Settlements/index.ts#L47)
+[api/entities/Asset/Base/Settlements/index.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Base/Settlements/index.ts#L47)

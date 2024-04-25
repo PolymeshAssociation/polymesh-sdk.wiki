@@ -29,4 +29,4 @@
 
 #### Defined in
 
-[api/entities/Asset/NonFungible/Nft.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/NonFungible/Nft.ts#L31)
+[api/entities/Asset/NonFungible/Nft.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/NonFungible/Nft.ts#L31)

@@ -12,10 +12,10 @@
 
 ### secondaryAccounts
 
-• **secondaryAccounts**: [`Modify`](../wiki/types.utils#modify)\<`PermissionedAccount`, \{ `account`: `string` \| [`Account`](../wiki/api.entities.Account.Account) ; `permissions`: `PermissionsLike`  }\>[]
+• **secondaryAccounts**: [`Modify`](../wiki/types.utils#modify)\<[`PermissionedAccount`](../wiki/api.entities.types.PermissionedAccount), \{ `account`: `string` \| [`Account`](../wiki/api.entities.Account.Account) ; `permissions`: [`PermissionsLike`](../wiki/api.entities.types#permissionslike)  }\>[]
 
 list of secondary Accounts
 
 #### Defined in
 
-[api/procedures/types.ts:581](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L581)
+[api/procedures/types.ts:581](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/procedures/types.ts#L581)

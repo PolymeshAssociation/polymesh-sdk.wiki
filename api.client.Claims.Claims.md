@@ -52,7 +52,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Claims.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/client/Claims.ts#L127)
+[api/client/Claims.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/client/Claims.ts#L127)
 
 ___
 
@@ -85,13 +85,13 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Claims.ts:140](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/client/Claims.ts#L140)
+[api/client/Claims.ts:140](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/client/Claims.ts#L140)
 
 ___
 
 ### getAllCustomClaimTypes
 
-▸ **getAllCustomClaimTypes**(`opts?`): `Promise`\<`ResultSet`\<[`CustomClaimTypeWithDid`](../wiki/api.client.types#customclaimtypewithdid)\>\>
+▸ **getAllCustomClaimTypes**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`CustomClaimTypeWithDid`](../wiki/api.client.types#customclaimtypewithdid)\>\>
 
 Retrieve registered CustomClaimTypes
 
@@ -106,7 +106,7 @@ Retrieve registered CustomClaimTypes
 
 #### Returns
 
-`Promise`\<`ResultSet`\<[`CustomClaimTypeWithDid`](../wiki/api.client.types#customclaimtypewithdid)\>\>
+`Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`CustomClaimTypeWithDid`](../wiki/api.client.types#customclaimtypewithdid)\>\>
 
 **`Note`**
 
@@ -118,13 +118,13 @@ uses the middlewareV2 (Required)
 
 #### Defined in
 
-[api/client/Claims.ts:572](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/client/Claims.ts#L572)
+[api/client/Claims.ts:572](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/client/Claims.ts#L572)
 
 ___
 
 ### getCddClaims
 
-▸ **getCddClaims**(`opts?`): `Promise`\<`ClaimData`\<`CddClaim`\>[]\>
+▸ **getCddClaims**(`opts?`): `Promise`\<[`ClaimData`](../wiki/api.entities.types.ClaimData)\<[`CddClaim`](../wiki/api.entities.types.CddClaim)\>[]\>
 
 Retrieve the list of CDD claims for a target Identity
 
@@ -138,17 +138,17 @@ Retrieve the list of CDD claims for a target Identity
 
 #### Returns
 
-`Promise`\<`ClaimData`\<`CddClaim`\>[]\>
+`Promise`\<[`ClaimData`](../wiki/api.entities.types.ClaimData)\<[`CddClaim`](../wiki/api.entities.types.CddClaim)\>[]\>
 
 #### Defined in
 
-[api/client/Claims.ts:335](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/client/Claims.ts#L335)
+[api/client/Claims.ts:335](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/client/Claims.ts#L335)
 
 ___
 
 ### getClaimScopes
 
-▸ **getClaimScopes**(`opts?`): `Promise`\<`ClaimScope`[]\>
+▸ **getClaimScopes**(`opts?`): `Promise`\<[`ClaimScope`](../wiki/api.entities.types.ClaimScope)[]\>
 
 Retrieve all scopes in which claims have been made for the target Identity.
   If the scope is an asset DID, the corresponding ticker is returned as well
@@ -162,11 +162,11 @@ Retrieve all scopes in which claims have been made for the target Identity.
 
 #### Returns
 
-`Promise`\<`ClaimScope`[]\>
+`Promise`\<[`ClaimScope`](../wiki/api.entities.types.ClaimScope)[]\>
 
 #### Defined in
 
-[api/client/Claims.ts:286](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/client/Claims.ts#L286)
+[api/client/Claims.ts:286](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/client/Claims.ts#L286)
 
 ___
 
@@ -188,7 +188,7 @@ Retrieves a custom claim type based on its ID
 
 #### Defined in
 
-[api/client/Claims.ts:547](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/client/Claims.ts#L547)
+[api/client/Claims.ts:547](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/client/Claims.ts#L547)
 
 ___
 
@@ -210,13 +210,13 @@ Retrieves a custom claim type based on its name
 
 #### Defined in
 
-[api/client/Claims.ts:524](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/client/Claims.ts#L524)
+[api/client/Claims.ts:524](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/client/Claims.ts#L524)
 
 ___
 
 ### getIdentitiesWithClaims
 
-▸ **getIdentitiesWithClaims**(`opts?`): `Promise`\<`ResultSet`\<`IdentityWithClaims`\>\>
+▸ **getIdentitiesWithClaims**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`IdentityWithClaims`](../wiki/api.entities.types.IdentityWithClaims)\>\>
 
 Retrieve a list of Identities with claims associated to them. Can be filtered using parameters
 
@@ -225,9 +225,9 @@ Retrieve a list of Identities with claims associated to them. Can be filtered us
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `opts` | `Object` | - |
-| `opts.claimTypes?` | `ClaimType`[] | types of the claims to fetch. Defaults to any type |
+| `opts.claimTypes?` | [`ClaimType`](../wiki/api.entities.types.ClaimType)[] | types of the claims to fetch. Defaults to any type |
 | `opts.includeExpired?` | `boolean` | whether to include expired claims. Defaults to true |
-| `opts.scope?` | `Scope` | scope of the claims to fetch. Defaults to any scope |
+| `opts.scope?` | [`Scope`](../wiki/api.entities.types.Scope) | scope of the claims to fetch. Defaults to any scope |
 | `opts.size?` | `BigNumber` | page size |
 | `opts.start?` | `BigNumber` | page offset |
 | `opts.targets?` | (`string` \| [`Identity`](../wiki/api.entities.Identity.Identity))[] | Identities (or Identity IDs) for which to fetch targeting claims. Defaults to all targets |
@@ -235,7 +235,7 @@ Retrieve a list of Identities with claims associated to them. Can be filtered us
 
 #### Returns
 
-`Promise`\<`ResultSet`\<`IdentityWithClaims`\>\>
+`Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`IdentityWithClaims`](../wiki/api.entities.types.IdentityWithClaims)\>\>
 
 **`Note`**
 
@@ -247,13 +247,13 @@ uses the middleware V2
 
 #### Defined in
 
-[api/client/Claims.ts:201](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/client/Claims.ts#L201)
+[api/client/Claims.ts:201](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/client/Claims.ts#L201)
 
 ___
 
 ### getIssuedClaims
 
-▸ **getIssuedClaims**(`opts?`): `Promise`\<`ResultSet`\<`ClaimData`\<`Claim`\>\>\>
+▸ **getIssuedClaims**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`ClaimData`](../wiki/api.entities.types.ClaimData)\<[`Claim`](../wiki/api.entities.types#claim)\>\>\>
 
 Retrieve all claims issued by an Identity
 
@@ -269,7 +269,7 @@ Retrieve all claims issued by an Identity
 
 #### Returns
 
-`Promise`\<`ResultSet`\<`ClaimData`\<`Claim`\>\>\>
+`Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`ClaimData`](../wiki/api.entities.types.ClaimData)\<[`Claim`](../wiki/api.entities.types#claim)\>\>\>
 
 **`Note`**
 
@@ -281,13 +281,13 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/client/Claims.ts:166](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/client/Claims.ts#L166)
+[api/client/Claims.ts:166](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/client/Claims.ts#L166)
 
 ___
 
 ### getTargetingClaims
 
-▸ **getTargetingClaims**(`opts?`): `Promise`\<`ResultSet`\<`IdentityWithClaims`\>\>
+▸ **getTargetingClaims**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`IdentityWithClaims`](../wiki/api.entities.types.IdentityWithClaims)\>\>
 
 Retrieve all claims issued about an Identity, grouped by claim issuer
 
@@ -297,7 +297,7 @@ Retrieve all claims issued about an Identity, grouped by claim issuer
 | :------ | :------ | :------ |
 | `opts` | `Object` | - |
 | `opts.includeExpired?` | `boolean` | whether to include expired claims. Defaults to true |
-| `opts.scope?` | `Scope` | - |
+| `opts.scope?` | [`Scope`](../wiki/api.entities.types.Scope) | - |
 | `opts.size?` | `BigNumber` | - |
 | `opts.start?` | `BigNumber` | - |
 | `opts.target?` | `string` \| [`Identity`](../wiki/api.entities.Identity.Identity) | Identity for which to fetch targeting claims (optional, defaults to the signing Identity) |
@@ -305,7 +305,7 @@ Retrieve all claims issued about an Identity, grouped by claim issuer
 
 #### Returns
 
-`Promise`\<`ResultSet`\<`IdentityWithClaims`\>\>
+`Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`IdentityWithClaims`](../wiki/api.entities.types.IdentityWithClaims)\>\>
 
 **`Note`**
 
@@ -317,7 +317,7 @@ uses the middlewareV2 (optional)
 
 #### Defined in
 
-[api/client/Claims.ts:427](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/client/Claims.ts#L427)
+[api/client/Claims.ts:427](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/client/Claims.ts#L427)
 
 ___
 
@@ -351,7 +351,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Claims.ts:515](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/client/Claims.ts#L515)
+[api/client/Claims.ts:515](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/client/Claims.ts#L515)
 
 ___
 
@@ -384,4 +384,4 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Claims.ts:153](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/client/Claims.ts#L153)
+[api/client/Claims.ts:153](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/client/Claims.ts#L153)

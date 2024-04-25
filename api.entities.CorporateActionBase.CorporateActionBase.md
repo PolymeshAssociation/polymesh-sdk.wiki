@@ -49,7 +49,7 @@ Asset affected by this Corporate Action
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CorporateActionBase/index.ts#L75)
+[api/entities/CorporateActionBase/index.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/CorporateActionBase/index.ts#L75)
 
 ___
 
@@ -61,7 +61,7 @@ date at which the Corporate Action was created
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CorporateActionBase/index.ts#L80)
+[api/entities/CorporateActionBase/index.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/CorporateActionBase/index.ts#L80)
 
 ___
 
@@ -73,7 +73,7 @@ default percentage (0-100) of tax withholding for this Corporate Action
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CorporateActionBase/index.ts#L96)
+[api/entities/CorporateActionBase/index.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/CorporateActionBase/index.ts#L96)
 
 ___
 
@@ -85,7 +85,7 @@ brief text description of the Corporate Action
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CorporateActionBase/index.ts#L85)
+[api/entities/CorporateActionBase/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/CorporateActionBase/index.ts#L85)
 
 ___
 
@@ -97,7 +97,7 @@ internal Corporate Action ID
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CorporateActionBase/index.ts#L70)
+[api/entities/CorporateActionBase/index.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/CorporateActionBase/index.ts#L70)
 
 ___
 
@@ -110,7 +110,7 @@ Asset Holder Identities related to this Corporate action. If the treatment is `E
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CorporateActionBase/index.ts#L91)
+[api/entities/CorporateActionBase/index.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/CorporateActionBase/index.ts#L91)
 
 ___
 
@@ -123,7 +123,7 @@ percentage (0-100) of tax withholding per Identity. Any Identity not present
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CorporateActionBase/index.ts#L102)
+[api/entities/CorporateActionBase/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/CorporateActionBase/index.ts#L102)
 
 ___
 
@@ -137,7 +137,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -155,7 +155,7 @@ Retrieve the Checkpoint associated with this Corporate Action. If the Checkpoint
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CorporateActionBase/index.ts#L181)
+[api/entities/CorporateActionBase/index.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/CorporateActionBase/index.ts#L181)
 
 ___
 
@@ -175,7 +175,7 @@ Determine whether this Corporate Action exists on chain
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CorporateActionBase/index.ts#L170)
+[api/entities/CorporateActionBase/index.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/CorporateActionBase/index.ts#L170)
 
 ___
 
@@ -201,7 +201,7 @@ Determine whether this Entity is the same as another one
 
 #### Defined in
 
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L61)
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Entity.ts#L61)
 
 ___
 
@@ -233,7 +233,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CorporateActionBase/index.ts#L150)
+[api/entities/CorporateActionBase/index.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/CorporateActionBase/index.ts#L150)
 
 ___
 
@@ -261,7 +261,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:160](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CorporateActionBase/index.ts#L160)
+[api/entities/CorporateActionBase/index.ts:160](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/CorporateActionBase/index.ts#L160)
 
 ___
 
@@ -281,7 +281,7 @@ Return the Corporate Action's static data
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:260](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/CorporateActionBase/index.ts#L260)
+[api/entities/CorporateActionBase/index.ts:260](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/CorporateActionBase/index.ts#L260)
 
 ___
 
@@ -313,7 +313,7 @@ Generate the Entity's UUID from its identifying properties
 
 #### Defined in
 
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L14)
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Entity.ts#L14)
 
 ___
 
@@ -345,4 +345,4 @@ Unserialize a UUID into its Unique Identifiers
 
 #### Defined in
 
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L23)
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Entity.ts#L23)

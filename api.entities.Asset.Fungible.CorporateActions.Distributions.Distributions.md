@@ -49,29 +49,29 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/Distributions.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/CorporateActions/Distributions.ts#L42)
+[api/entities/Asset/Fungible/CorporateActions/Distributions.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/CorporateActions/Distributions.ts#L42)
 
 ___
 
 ### get
 
-▸ **get**(): `Promise`\<`DistributionWithDetails`[]\>
+▸ **get**(): `Promise`\<[`DistributionWithDetails`](../wiki/api.entities.types.DistributionWithDetails)[]\>
 
 Retrieve all Dividend Distributions associated to this Asset, along with their details
 
 #### Returns
 
-`Promise`\<`DistributionWithDetails`[]\>
+`Promise`\<[`DistributionWithDetails`](../wiki/api.entities.types.DistributionWithDetails)[]\>
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/Distributions.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/CorporateActions/Distributions.ts#L117)
+[api/entities/Asset/Fungible/CorporateActions/Distributions.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/CorporateActions/Distributions.ts#L117)
 
 ___
 
 ### getOne
 
-▸ **getOne**(`args`): `Promise`\<`DistributionWithDetails`\>
+▸ **getOne**(`args`): `Promise`\<[`DistributionWithDetails`](../wiki/api.entities.types.DistributionWithDetails)\>
 
 Retrieve a single Dividend Distribution associated to this Asset by its ID
 
@@ -84,7 +84,7 @@ Retrieve a single Dividend Distribution associated to this Asset by its ID
 
 #### Returns
 
-`Promise`\<`DistributionWithDetails`\>
+`Promise`\<[`DistributionWithDetails`](../wiki/api.entities.types.DistributionWithDetails)\>
 
 **`Throws`**
 
@@ -92,4 +92,4 @@ if there is no Distribution with the passed ID
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/Distributions.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/CorporateActions/Distributions.ts#L65)
+[api/entities/Asset/Fungible/CorporateActions/Distributions.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/CorporateActions/Distributions.ts#L65)

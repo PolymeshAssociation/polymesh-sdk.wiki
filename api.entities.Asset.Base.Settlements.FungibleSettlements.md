@@ -34,8 +34,8 @@ Check whether it is possible to create a settlement instruction to transfer a ce
 | :------ | :------ | :------ |
 | `args` | `Object` | - |
 | `args.amount` | `BigNumber` | amount of tokens to transfer |
-| `args.from?` | `PortfolioLike` | sender Portfolio (optional, defaults to the signing Identity's Default Portfolio) |
-| `args.to` | `PortfolioLike` | receiver Portfolio |
+| `args.from?` | [`PortfolioLike`](../wiki/api.entities.types#portfoliolike) | sender Portfolio (optional, defaults to the signing Identity's Default Portfolio) |
+| `args.to` | [`PortfolioLike`](../wiki/api.entities.types#portfoliolike) | receiver Portfolio |
 
 #### Returns
 
@@ -50,7 +50,7 @@ this takes locked tokens into account. For example, if portfolio A has 1000 toke
 
 #### Defined in
 
-[api/entities/Asset/Base/Settlements/index.ts:202](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Settlements/index.ts#L202)
+[api/entities/Asset/Base/Settlements/index.ts:202](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Base/Settlements/index.ts#L202)
 
 ___
 
@@ -81,7 +81,7 @@ BaseSettlements.preApprove
 
 #### Defined in
 
-[api/entities/Asset/Base/Settlements/index.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Settlements/index.ts#L37)
+[api/entities/Asset/Base/Settlements/index.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Base/Settlements/index.ts#L37)
 
 ___
 
@@ -112,4 +112,4 @@ BaseSettlements.removePreApproval
 
 #### Defined in
 
-[api/entities/Asset/Base/Settlements/index.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Settlements/index.ts#L47)
+[api/entities/Asset/Base/Settlements/index.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Base/Settlements/index.ts#L47)

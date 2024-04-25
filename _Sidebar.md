@@ -97,6 +97,7 @@
   - [Venue](../wiki/api.entities.Venue)
     - [Types](../wiki/api.entities.Venue.types)
   - [Authorizations](../wiki/api.entities.common.namespaces.Authorizations)
+  - [Types](../wiki/api.entities.types)
 
 </details><details>
   <summary>
@@ -132,5 +133,4 @@
   - [Types](../wiki/types)
     - [Utils](../wiki/types.utils)
 
-</details>- [Utils](../wiki/utils)
-
+</details>

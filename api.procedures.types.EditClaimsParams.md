@@ -13,13 +13,13 @@
 
 ### claims
 
-• **claims**: `ClaimTarget`[]
+• **claims**: [`ClaimTarget`](../wiki/api.entities.types.ClaimTarget)[]
 
 array of claims to be edited
 
 #### Defined in
 
-[api/procedures/types.ts:729](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L729)
+[api/procedures/types.ts:729](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/procedures/types.ts#L729)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:730](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L730)
+[api/procedures/types.ts:730](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/procedures/types.ts#L730)

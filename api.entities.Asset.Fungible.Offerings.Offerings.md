@@ -22,7 +22,7 @@ Handles all Asset Offering related functionality
 
 ### get
 
-▸ **get**(`opts?`): `Promise`\<`OfferingWithDetails`[]\>
+▸ **get**(`opts?`): `Promise`\<[`OfferingWithDetails`](../wiki/api.entities.types.OfferingWithDetails)[]\>
 
 Retrieve all of the Asset's Offerings and their details. Can be filtered using parameters
 
@@ -35,11 +35,11 @@ Retrieve all of the Asset's Offerings and their details. Can be filtered using p
 
 #### Returns
 
-`Promise`\<`OfferingWithDetails`[]\>
+`Promise`\<[`OfferingWithDetails`](../wiki/api.entities.types.OfferingWithDetails)[]\>
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Offerings/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/Offerings/index.ts#L85)
+[api/entities/Asset/Fungible/Offerings/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/Offerings/index.ts#L85)
 
 ___
 
@@ -66,7 +66,7 @@ if there is no Offering with the passed ID
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Offerings/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/Offerings/index.ts#L60)
+[api/entities/Asset/Fungible/Offerings/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/Offerings/index.ts#L60)
 
 ___
 
@@ -100,4 +100,4 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Offerings/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/Offerings/index.ts#L51)
+[api/entities/Asset/Fungible/Offerings/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/Offerings/index.ts#L51)

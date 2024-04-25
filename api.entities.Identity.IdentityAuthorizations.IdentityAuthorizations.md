@@ -23,7 +23,7 @@ Handles all Identity Authorization related functionality
 
 ### getHistoricalAuthorizations
 
-▸ **getHistoricalAuthorizations**(`opts?`): `Promise`\<`ResultSet`\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+▸ **getHistoricalAuthorizations**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
 
 Fetch all historical Authorization Requests for which this Signer is the target
 
@@ -39,7 +39,7 @@ Fetch all historical Authorization Requests for which this Signer is the target
 
 #### Returns
 
-`Promise`\<`ResultSet`\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+`Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
 
 **`Note`**
 
@@ -55,7 +55,7 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/entities/common/namespaces/Authorizations.ts:147](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/common/namespaces/Authorizations.ts#L147)
+[api/entities/common/namespaces/Authorizations.ts:147](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/common/namespaces/Authorizations.ts#L147)
 
 ___
 
@@ -86,7 +86,7 @@ if there is no Authorization Request with the passed ID targeting or issued by t
 
 #### Defined in
 
-[api/entities/Identity/IdentityAuthorizations.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Identity/IdentityAuthorizations.ts#L60)
+[api/entities/Identity/IdentityAuthorizations.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Identity/IdentityAuthorizations.ts#L60)
 
 ___
 
@@ -102,7 +102,7 @@ Fetch all pending Authorization Requests for which this Signer is the target
 | :------ | :------ | :------ |
 | `opts?` | `Object` | - |
 | `opts.includeExpired?` | `boolean` | whether to include expired authorizations. Defaults to true |
-| `opts.type?` | `AuthorizationType` | fetch only authorizations of this type. Fetches all types if not passed |
+| `opts.type?` | [`AuthorizationType`](../wiki/api.entities.types.AuthorizationType) | fetch only authorizations of this type. Fetches all types if not passed |
 
 #### Returns
 
@@ -114,13 +114,13 @@ Fetch all pending Authorization Requests for which this Signer is the target
 
 #### Defined in
 
-[api/entities/common/namespaces/Authorizations.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/common/namespaces/Authorizations.ts#L41)
+[api/entities/common/namespaces/Authorizations.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/common/namespaces/Authorizations.ts#L41)
 
 ___
 
 ### getSent
 
-▸ **getSent**(`paginationOpts?`): `Promise`\<`ResultSet`\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+▸ **getSent**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
 
 Fetch all pending authorization requests issued by this Identity
 
@@ -128,11 +128,11 @@ Fetch all pending authorization requests issued by this Identity
 
 | Name | Type |
 | :------ | :------ |
-| `paginationOpts?` | `PaginationOptions` |
+| `paginationOpts?` | [`PaginationOptions`](../wiki/api.entities.types.PaginationOptions) |
 
 #### Returns
 
-`Promise`\<`ResultSet`\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+`Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
 
 **`Note`**
 
@@ -140,4 +140,4 @@ supports pagination
 
 #### Defined in
 
-[api/entities/Identity/IdentityAuthorizations.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Identity/IdentityAuthorizations.ts#L18)
+[api/entities/Identity/IdentityAuthorizations.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Identity/IdentityAuthorizations.ts#L18)

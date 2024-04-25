@@ -21,7 +21,7 @@ Handles all Asset Document related functionality
 
 ### get
 
-▸ **get**(`paginationOpts?`): `Promise`\<`ResultSet`\<[`AssetDocument`](../wiki/api.entities.Asset.types.AssetDocument)\>\>
+▸ **get**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`AssetDocument`](../wiki/api.entities.Asset.types.AssetDocument)\>\>
 
 Retrieve all documents linked to the Asset
 
@@ -29,11 +29,11 @@ Retrieve all documents linked to the Asset
 
 | Name | Type |
 | :------ | :------ |
-| `paginationOpts?` | `PaginationOptions` |
+| `paginationOpts?` | [`PaginationOptions`](../wiki/api.entities.types.PaginationOptions) |
 
 #### Returns
 
-`Promise`\<`ResultSet`\<[`AssetDocument`](../wiki/api.entities.Asset.types.AssetDocument)\>\>
+`Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`AssetDocument`](../wiki/api.entities.Asset.types.AssetDocument)\>\>
 
 **`Note`**
 
@@ -41,7 +41,7 @@ supports pagination
 
 #### Defined in
 
-[api/entities/Asset/Base/Documents/index.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Documents/index.ts#L47)
+[api/entities/Asset/Base/Documents/index.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Base/Documents/index.ts#L47)
 
 ___
 
@@ -69,4 +69,4 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/Documents/index.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Base/Documents/index.ts#L38)
+[api/entities/Asset/Base/Documents/index.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Base/Documents/index.ts#L38)

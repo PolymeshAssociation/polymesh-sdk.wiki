@@ -43,7 +43,7 @@ Asset being offered
 
 #### Defined in
 
-[api/entities/Offering/index.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L65)
+[api/entities/Offering/index.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Offering/index.ts#L65)
 
 ___
 
@@ -55,7 +55,7 @@ identifier number of the Offering
 
 #### Defined in
 
-[api/entities/Offering/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L60)
+[api/entities/Offering/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Offering/index.ts#L60)
 
 ___
 
@@ -69,7 +69,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -96,7 +96,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/Offering/index.ts:160](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L160)
+[api/entities/Offering/index.ts:160](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Offering/index.ts#L160)
 
 ___
 
@@ -116,23 +116,23 @@ can be subscribed to
 
 #### Defined in
 
-[api/entities/Offering/index.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L111)
+[api/entities/Offering/index.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Offering/index.ts#L111)
 
-▸ **details**(`callback`): `Promise`\<`UnsubCallback`\>
+▸ **details**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `callback` | `SubCallback`\<[`OfferingDetails`](../wiki/api.entities.Offering.types.OfferingDetails)\> |
+| `callback` | [`SubCallback`](../wiki/api.entities.types#subcallback)\<[`OfferingDetails`](../wiki/api.entities.Offering.types.OfferingDetails)\> |
 
 #### Returns
 
-`Promise`\<`UnsubCallback`\>
+`Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
 #### Defined in
 
-[api/entities/Offering/index.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L112)
+[api/entities/Offering/index.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Offering/index.ts#L112)
 
 ___
 
@@ -152,7 +152,7 @@ Determine whether this Offering exists on chain
 
 #### Defined in
 
-[api/entities/Offering/index.ts:271](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L271)
+[api/entities/Offering/index.ts:271](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Offering/index.ts#L271)
 
 ___
 
@@ -179,13 +179,13 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/Offering/index.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L170)
+[api/entities/Offering/index.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Offering/index.ts#L170)
 
 ___
 
 ### getInvestments
 
-▸ **getInvestments**(`opts?`): `Promise`\<`ResultSet`\<[`Investment`](../wiki/api.entities.Offering.types.Investment)\>\>
+▸ **getInvestments**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`Investment`](../wiki/api.entities.Offering.types.Investment)\>\>
 
 Retrieve all investments made on this Offering
 
@@ -199,7 +199,7 @@ Retrieve all investments made on this Offering
 
 #### Returns
 
-`Promise`\<`ResultSet`\<[`Investment`](../wiki/api.entities.Offering.types.Investment)\>\>
+`Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`Investment`](../wiki/api.entities.Offering.types.Investment)\>\>
 
 **`Note`**
 
@@ -211,7 +211,7 @@ uses the middleware V2
 
 #### Defined in
 
-[api/entities/Offering/index.ts:222](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L222)
+[api/entities/Offering/index.ts:222](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Offering/index.ts#L222)
 
 ___
 
@@ -245,7 +245,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Offering/index.ts:209](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L209)
+[api/entities/Offering/index.ts:209](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Offering/index.ts#L209)
 
 ___
 
@@ -271,7 +271,7 @@ Determine whether this Entity is the same as another one
 
 #### Defined in
 
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L61)
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Entity.ts#L61)
 
 ___
 
@@ -306,7 +306,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Offering/index.ts:195](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L195)
+[api/entities/Offering/index.ts:195](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Offering/index.ts#L195)
 
 ___
 
@@ -326,7 +326,7 @@ Return the Offering's ID and Asset ticker
 
 #### Defined in
 
-[api/entities/Offering/index.ts:289](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L289)
+[api/entities/Offering/index.ts:289](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Offering/index.ts#L289)
 
 ___
 
@@ -353,7 +353,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/Offering/index.ts:180](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Offering/index.ts#L180)
+[api/entities/Offering/index.ts:180](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Offering/index.ts#L180)
 
 ___
 
@@ -385,7 +385,7 @@ Generate the Entity's UUID from its identifying properties
 
 #### Defined in
 
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L14)
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Entity.ts#L14)
 
 ___
 
@@ -417,4 +417,4 @@ Unserialize a UUID into its Unique Identifiers
 
 #### Defined in
 
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Entity.ts#L23)
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Entity.ts#L23)

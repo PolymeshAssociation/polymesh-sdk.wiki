@@ -14,13 +14,13 @@
 
 ### destinationPortfolio
 
-• `Optional` **destinationPortfolio**: `PortfolioLike`
+• `Optional` **destinationPortfolio**: [`PortfolioLike`](../wiki/api.entities.types#portfoliolike)
 
 Optional portfolio (or portfolio ID) to which NFTs will be transferred to. Defaults to default. If specified it must be one of the callers own portfolios
 
 #### Defined in
 
-[api/procedures/types.ts:990](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L990)
+[api/procedures/types.ts:990](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/procedures/types.ts#L990)
 
 ___
 
@@ -32,16 +32,16 @@ The NFTs to transfer
 
 #### Defined in
 
-[api/procedures/types.ts:985](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L985)
+[api/procedures/types.ts:985](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/procedures/types.ts#L985)
 
 ___
 
 ### originPortfolio
 
-• **originPortfolio**: `PortfolioLike`
+• **originPortfolio**: [`PortfolioLike`](../wiki/api.entities.types#portfoliolike)
 
 portfolio (or portfolio ID) from which NFTs will be transferred from
 
 #### Defined in
 
-[api/procedures/types.ts:981](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/procedures/types.ts#L981)
+[api/procedures/types.ts:981](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/procedures/types.ts#L981)

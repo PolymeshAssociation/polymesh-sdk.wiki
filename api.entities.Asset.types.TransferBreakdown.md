@@ -17,13 +17,13 @@ Object containing every reason why a specific Asset transfer would fail
 
 ### compliance
 
-• **compliance**: `Compliance`
+• **compliance**: [`Compliance`](../wiki/api.entities.types.Compliance)
 
 how the transfer adheres to the asset's compliance rules
 
 #### Defined in
 
-[api/entities/Asset/types.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/types.ts#L133)
+[api/entities/Asset/types.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/types.ts#L133)
 
 ___
 
@@ -35,7 +35,7 @@ list of general transfer errors
 
 #### Defined in
 
-[api/entities/Asset/types.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/types.ts#L129)
+[api/entities/Asset/types.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/types.ts#L129)
 
 ___
 
@@ -47,7 +47,7 @@ list of transfer restrictions and whether the transfer satisfies each one
 
 #### Defined in
 
-[api/entities/Asset/types.ts:137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/types.ts#L137)
+[api/entities/Asset/types.ts:137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/types.ts#L137)
 
 ___
 
@@ -59,4 +59,4 @@ true if the transfer is possible
 
 #### Defined in
 
-[api/entities/Asset/types.ts:141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/types.ts#L141)
+[api/entities/Asset/types.ts:141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/types.ts#L141)

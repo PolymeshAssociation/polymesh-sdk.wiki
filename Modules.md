@@ -87,6 +87,7 @@
 - [api/entities/Venue](../wiki/api.entities.Venue)
 - [api/entities/Venue/types](../wiki/api.entities.Venue.types)
 - [api/entities/common/namespaces/Authorizations](../wiki/api.entities.common.namespaces.Authorizations)
+- [api/entities/types](../wiki/api.entities.types)
 - [api/procedures/types](../wiki/api.procedures.types)
 - [base/PolymeshError](../wiki/base.PolymeshError)
 - [base/PolymeshTransaction](../wiki/base.PolymeshTransaction)
@@ -97,4 +98,3 @@
 - [generated/types](../wiki/generated.types)
 - [types](../wiki/types)
 - [types/utils](../wiki/types.utils)
-- [utils](../wiki/utils)

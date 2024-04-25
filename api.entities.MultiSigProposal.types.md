@@ -26,14 +26,14 @@ Represents JSON serializable data. Used for cases when the value can take on man
 
 #### Defined in
 
-[api/entities/MultiSigProposal/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/MultiSigProposal/types.ts#L18)
+[api/entities/MultiSigProposal/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/MultiSigProposal/types.ts#L18)
 
 ___
 
 ### MultiSigProposalVote
 
-Ƭ **MultiSigProposalVote**: [`EventIdentifier`](../wiki/api.client.types.EventIdentifier) & \{ `action`: [`MultiSigProposalVoteActionEnum`](../wiki/types.MultiSigProposalVoteActionEnum) ; `signer`: `Signer`  }
+Ƭ **MultiSigProposalVote**: [`EventIdentifier`](../wiki/api.client.types.EventIdentifier) & \{ `action`: [`MultiSigProposalVoteActionEnum`](../wiki/types.MultiSigProposalVoteActionEnum) ; `signer`: [`Signer`](../wiki/api.entities.types#signer)  }
 
 #### Defined in
 
-[api/entities/MultiSigProposal/types.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/MultiSigProposal/types.ts#L69)
+[api/entities/MultiSigProposal/types.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/MultiSigProposal/types.ts#L69)

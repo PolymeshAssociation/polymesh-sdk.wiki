@@ -30,7 +30,7 @@ Handles all Asset Checkpoints related functionality
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Checkpoints/index.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L36)
+[api/entities/Asset/Fungible/Checkpoints/index.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L36)
 
 ## Methods
 
@@ -57,13 +57,13 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Checkpoints/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L60)
+[api/entities/Asset/Fungible/Checkpoints/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L60)
 
 ___
 
 ### get
 
-▸ **get**(`paginationOpts?`): `Promise`\<`ResultSet`\<`CheckpointWithData`\>\>
+▸ **get**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`CheckpointWithData`](../wiki/api.entities.types.CheckpointWithData)\>\>
 
 Retrieve all Checkpoints created on this Asset, together with their corresponding creation Date and Total Supply
 
@@ -71,11 +71,11 @@ Retrieve all Checkpoints created on this Asset, together with their correspondin
 
 | Name | Type |
 | :------ | :------ |
-| `paginationOpts?` | `PaginationOptions` |
+| `paginationOpts?` | [`PaginationOptions`](../wiki/api.entities.types.PaginationOptions) |
 
 #### Returns
 
-`Promise`\<`ResultSet`\<`CheckpointWithData`\>\>
+`Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`CheckpointWithData`](../wiki/api.entities.types.CheckpointWithData)\>\>
 
 **`Note`**
 
@@ -83,7 +83,7 @@ supports pagination
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Checkpoints/index.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L94)
+[api/entities/Asset/Fungible/Checkpoints/index.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L94)
 
 ___
 
@@ -110,4 +110,4 @@ if there is no Checkpoint with the passed ID
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Checkpoints/index.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/4866ced7/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L69)
+[api/entities/Asset/Fungible/Checkpoints/index.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L69)
