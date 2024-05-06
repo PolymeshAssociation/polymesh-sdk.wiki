@@ -4,9 +4,30 @@
 
 ### Functions
 
+- [handleTransactionSubmissionError](../wiki/base.utils#handletransactionsubmissionerror)
 - [processType](../wiki/base.utils#processtype)
 
 ## Functions
+
+### handleTransactionSubmissionError
+
+▸ **handleTransactionSubmissionError**(`err`): [`PolymeshError`](../wiki/base.PolymeshError.PolymeshError)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `err` | `Error` |
+
+#### Returns
+
+[`PolymeshError`](../wiki/base.PolymeshError.PolymeshError)
+
+#### Defined in
+
+[base/utils.ts:178](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/base/utils.ts#L178)
+
+___
 
 ### processType
 
@@ -25,4 +46,4 @@
 
 #### Defined in
 
-[base/utils.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/base/utils.ts#L59)
+[base/utils.ts:64](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/base/utils.ts#L64)

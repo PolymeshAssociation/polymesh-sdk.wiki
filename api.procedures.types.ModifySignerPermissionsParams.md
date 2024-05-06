@@ -18,4 +18,4 @@ list of secondary Accounts
 
 #### Defined in
 
-[api/procedures/types.ts:581](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/procedures/types.ts#L581)
+[api/procedures/types.ts:581](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/procedures/types.ts#L581)

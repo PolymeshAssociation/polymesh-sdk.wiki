@@ -17,6 +17,7 @@
 - [GlobalMetadataKey](../wiki/api.entities.MetadataEntry.types#globalmetadatakey)
 - [MetadataValue](../wiki/api.entities.MetadataEntry.types#metadatavalue)
 - [MetadataValueDetails](../wiki/api.entities.MetadataEntry.types#metadatavaluedetails)
+- [MetadataWithValue](../wiki/api.entities.MetadataEntry.types#metadatawithvalue)
 
 ## Type Aliases
 
@@ -26,7 +27,7 @@
 
 #### Defined in
 
-[api/entities/MetadataEntry/types.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/MetadataEntry/types.ts#L53)
+[api/entities/MetadataEntry/types.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/MetadataEntry/types.ts#L55)
 
 ___
 
@@ -36,7 +37,7 @@ ___
 
 #### Defined in
 
-[api/entities/MetadataEntry/types.ts:49](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/MetadataEntry/types.ts#L49)
+[api/entities/MetadataEntry/types.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/MetadataEntry/types.ts#L51)
 
 ___
 
@@ -46,4 +47,14 @@ ___
 
 #### Defined in
 
-[api/entities/MetadataEntry/types.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/MetadataEntry/types.ts#L25)
+[api/entities/MetadataEntry/types.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/MetadataEntry/types.ts#L27)
+
+___
+
+### MetadataWithValue
+
+Ƭ **MetadataWithValue**: \{ `metadataEntry`: [`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)  } & [`MetadataDetails`](../wiki/api.entities.MetadataEntry.types.MetadataDetails) & [`MetadataValue`](../wiki/api.entities.MetadataEntry.types#metadatavalue)
+
+#### Defined in
+
+[api/entities/MetadataEntry/types.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/MetadataEntry/types.ts#L59)

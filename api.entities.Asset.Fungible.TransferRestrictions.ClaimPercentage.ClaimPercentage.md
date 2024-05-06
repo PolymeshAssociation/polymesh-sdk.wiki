@@ -41,7 +41,7 @@ if the appropriately scoped Balance statistic (by ClaimType and issuer) is not e
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L31)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L31)
 
 ___
 
@@ -62,7 +62,7 @@ if the stat is being used by a restriction or is not set
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L68)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L68)
 
 ___
 
@@ -79,7 +79,7 @@ that limit the total ownership the Asset's supply
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L60)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L60)
 
 ___
 
@@ -109,7 +109,7 @@ there is a maximum number of restrictions allowed across all types.
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L77)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L77)
 
 ___
 
@@ -129,7 +129,7 @@ the result is the total amount of restrictions after the procedure has run
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L54)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L54)
 
 ___
 
@@ -154,4 +154,4 @@ the result is the total amount of restrictions after the procedure has run
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L44)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimPercentage.ts#L44)

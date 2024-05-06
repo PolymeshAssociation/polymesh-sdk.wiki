@@ -40,7 +40,7 @@ if the Balance statistic is not enabled for this Asset. [enableStat](../wiki/api
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L28)
+[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L28)
 
 ___
 
@@ -61,7 +61,7 @@ if the stat is being used by a restriction or is not set
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L65)
+[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L65)
 
 ___
 
@@ -78,7 +78,7 @@ that limit the total ownership of the Assets' supply
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L57)
+[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L57)
 
 ___
 
@@ -108,7 +108,7 @@ there is a maximum number of restrictions allowed across all types.
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L74)
+[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L74)
 
 ___
 
@@ -128,7 +128,7 @@ the result is the total amount of restrictions after the procedure has run
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L51)
+[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L51)
 
 ___
 
@@ -153,4 +153,4 @@ the result is the total amount of restrictions after the procedure has run
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L41)
+[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L41)

@@ -27,4 +27,4 @@ Calculate the difference between the required Transaction permissions and the cu
 
 #### Defined in
 
-[api/entities/Account/helpers.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Account/helpers.ts#L30)
+[api/entities/Account/helpers.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Account/helpers.ts#L30)

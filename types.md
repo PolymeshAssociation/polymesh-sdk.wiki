@@ -225,6 +225,7 @@
 - [MetadataType](../wiki/types#metadatatype)
 - [MetadataValue](../wiki/types#metadatavalue)
 - [MetadataValueDetails](../wiki/types#metadatavaluedetails)
+- [MetadataWithValue](../wiki/types#metadatawithvalue)
 - [MiddlewareConfig](../wiki/types#middlewareconfig)
 - [MiddlewareMetadata](../wiki/types#middlewaremetadata)
 - [ModifyAssetParams](../wiki/types#modifyassetparams)
@@ -251,6 +252,7 @@
 - [MultiSigProposalAction](../wiki/types#multisigproposalaction)
 - [MultiSigProposalDetails](../wiki/types#multisigproposaldetails)
 - [MultiSigProposalVote](../wiki/types#multisigproposalvote)
+- [MultiSigSigners](../wiki/types#multisigsigners)
 - [MultiSigTx](../wiki/types#multisigtx)
 - [NetworkProperties](../wiki/types#networkproperties)
 - [NextKey](../wiki/types#nextkey)
@@ -1789,6 +1791,12 @@ Re-exports [MetadataValueDetails](../wiki/api.entities.MetadataEntry.types#metad
 
 ___
 
+### MetadataWithValue
+
+Re-exports [MetadataWithValue](../wiki/api.entities.MetadataEntry.types#metadatawithvalue)
+
+___
+
 ### MiddlewareConfig
 
 Re-exports [MiddlewareConfig](../wiki/api.client.types.MiddlewareConfig)
@@ -1942,6 +1950,12 @@ ___
 ### MultiSigProposalVote
 
 Re-exports [MultiSigProposalVote](../wiki/api.entities.MultiSigProposal.types#multisigproposalvote)
+
+___
+
+### MultiSigSigners
+
+Re-exports [MultiSigSigners](../wiki/api.entities.Account.MultiSig.types.MultiSigSigners)
 
 ___
 
@@ -3073,7 +3087,7 @@ Re-exports [WaivePermissionsParams](../wiki/api.procedures.types.WaivePermission
 
 #### Defined in
 
-[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/middleware/typesV1.ts#L9)
+[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/middleware/typesV1.ts#L9)
 
 ___
 
@@ -3120,4 +3134,4 @@ All built-in and custom scalars, mapped to their actual values
 
 #### Defined in
 
-[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/middleware/types.ts#L13)
+[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/middleware/types.ts#L13)

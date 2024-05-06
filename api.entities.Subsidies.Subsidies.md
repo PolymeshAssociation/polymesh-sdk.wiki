@@ -31,7 +31,7 @@ Get the list of Subsidy relationship along with their subsidized amount for whic
 
 #### Defined in
 
-[api/entities/Subsidies.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Subsidies.ts#L12)
+[api/entities/Subsidies.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Subsidies.ts#L12)
 
 ___
 
@@ -48,11 +48,11 @@ If this Account isn't being subsidized, return null
 
 **`Note`**
 
-can be subscribed to
+can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Subsidies.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Subsidies.ts#L61)
+[api/entities/Subsidies.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Subsidies.ts#L61)
 
 ▸ **getSubsidizer**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -68,4 +68,4 @@ can be subscribed to
 
 #### Defined in
 
-[api/entities/Subsidies.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Subsidies.ts#L62)
+[api/entities/Subsidies.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Subsidies.ts#L62)

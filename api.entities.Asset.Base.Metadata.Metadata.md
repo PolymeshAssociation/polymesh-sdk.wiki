@@ -15,6 +15,7 @@ Handles all Asset Metadata related functionality
 ### Methods
 
 - [get](../wiki/api.entities.Asset.Base.Metadata.Metadata#get)
+- [getDetails](../wiki/api.entities.Asset.Base.Metadata.Metadata#getdetails)
 - [getOne](../wiki/api.entities.Asset.Base.Metadata.Metadata#getone)
 - [register](../wiki/api.entities.Asset.Base.Metadata.Metadata#register)
 
@@ -24,15 +25,35 @@ Handles all Asset Metadata related functionality
 
 ▸ **get**(): `Promise`\<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)[]\>
 
-Retrieve all the MetadataEntry for this Asset
+Retrieve all (global + local) the MetadataEntry for this Asset
 
 #### Returns
 
 `Promise`\<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)[]\>
 
+**`Note`**
+
+this returns all available metadata entries for this Asset, with or without any value being associated with the metadata
+
 #### Defined in
 
-[api/entities/Asset/Base/Metadata/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Base/Metadata/index.ts#L51)
+[api/entities/Asset/Base/Metadata/index.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Asset/Base/Metadata/index.ts#L71)
+
+___
+
+### getDetails
+
+▸ **getDetails**(): `Promise`\<[`MetadataWithValue`](../wiki/api.entities.MetadataEntry.types#metadatawithvalue)[]\>
+
+Retrieve all (local + global) the MetadataEntry details whose value is set for this Asset
+
+#### Returns
+
+`Promise`\<[`MetadataWithValue`](../wiki/api.entities.MetadataEntry.types#metadatawithvalue)[]\>
+
+#### Defined in
+
+[api/entities/Asset/Base/Metadata/index.ts:178](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Asset/Base/Metadata/index.ts#L178)
 
 ___
 
@@ -60,7 +81,7 @@ if there is no MetadataEntry with the passed ID and specified type
 
 #### Defined in
 
-[api/entities/Asset/Base/Metadata/index.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Base/Metadata/index.ts#L97)
+[api/entities/Asset/Base/Metadata/index.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Asset/Base/Metadata/index.ts#L117)
 
 ___
 
@@ -93,4 +114,4 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/Metadata/index.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/Asset/Base/Metadata/index.ts#L44)
+[api/entities/Asset/Base/Metadata/index.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Asset/Base/Metadata/index.ts#L62)

@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/CorporateActionBase/index.ts#L29)
+[api/entities/CorporateActionBase/index.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/CorporateActionBase/index.ts#L29)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fedc4714/src/api/entities/CorporateActionBase/index.ts#L30)
+[api/entities/CorporateActionBase/index.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/CorporateActionBase/index.ts#L30)
