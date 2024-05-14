@@ -34,7 +34,7 @@ public key of the signer. Unsigned transactions have no signer, in which case th
 
 #### Defined in
 
-[api/client/types.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/types.ts#L14)
+[api/client/types.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/types.ts#L14)
 
 ___
 
@@ -44,7 +44,7 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/types.ts#L9)
+[api/client/types.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/types.ts#L9)
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/types.ts#L7)
+[api/client/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/types.ts#L7)
 
 ___
 
@@ -64,7 +64,7 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/types.ts#L8)
+[api/client/types.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/types.ts#L8)
 
 ___
 
@@ -74,7 +74,7 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/types.ts#L23)
+[api/client/types.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/types.ts#L23)
 
 ___
 
@@ -84,7 +84,7 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/types.ts#L10)
+[api/client/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/types.ts#L10)
 
 ___
 
@@ -96,7 +96,7 @@ nonce of the transaction. Null for unsigned transactions where address is null
 
 #### Defined in
 
-[api/client/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/types.ts#L18)
+[api/client/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/types.ts#L18)
 
 ___
 
@@ -106,7 +106,7 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/types.ts#L20)
+[api/client/types.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/types.ts#L20)
 
 ___
 
@@ -116,7 +116,7 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/types.ts#L22)
+[api/client/types.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/types.ts#L22)
 
 ___
 
@@ -126,7 +126,7 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/types.ts#L21)
+[api/client/types.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/types.ts#L21)
 
 ___
 
@@ -136,4 +136,4 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/types.ts#L19)
+[api/client/types.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/types.ts#L19)

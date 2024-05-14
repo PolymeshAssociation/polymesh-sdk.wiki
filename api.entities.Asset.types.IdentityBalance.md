@@ -19,7 +19,7 @@ Represents the balance of an Asset Holder
 
 #### Defined in
 
-[api/entities/Asset/types.ts:106](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Asset/types.ts#L106)
+[api/entities/Asset/types.ts:106](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/entities/Asset/types.ts#L106)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Asset/types.ts#L105)
+[api/entities/Asset/types.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/entities/Asset/types.ts#L105)

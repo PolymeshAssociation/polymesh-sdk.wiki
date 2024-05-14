@@ -55,7 +55,7 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/entities/common/namespaces/Authorizations.ts:147](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/common/namespaces/Authorizations.ts#L147)
+[api/entities/common/namespaces/Authorizations.ts:147](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/entities/common/namespaces/Authorizations.ts#L147)
 
 ___
 
@@ -86,7 +86,7 @@ if there is no Authorization Request with the passed ID targeting or issued by t
 
 #### Defined in
 
-[api/entities/Identity/IdentityAuthorizations.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Identity/IdentityAuthorizations.ts#L60)
+[api/entities/Identity/IdentityAuthorizations.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/entities/Identity/IdentityAuthorizations.ts#L60)
 
 ___
 
@@ -114,7 +114,7 @@ Fetch all pending Authorization Requests for which this Signer is the target
 
 #### Defined in
 
-[api/entities/common/namespaces/Authorizations.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/common/namespaces/Authorizations.ts#L41)
+[api/entities/common/namespaces/Authorizations.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/entities/common/namespaces/Authorizations.ts#L41)
 
 ___
 
@@ -140,4 +140,4 @@ supports pagination
 
 #### Defined in
 
-[api/entities/Identity/IdentityAuthorizations.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Identity/IdentityAuthorizations.ts#L18)
+[api/entities/Identity/IdentityAuthorizations.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/entities/Identity/IdentityAuthorizations.ts#L18)

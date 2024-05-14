@@ -54,7 +54,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Identities.ts:247](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/Identities.ts#L247)
+[api/client/Identities.ts:247](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/Identities.ts#L247)
 
 ___
 
@@ -97,7 +97,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Identities.ts:136](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/Identities.ts#L136)
+[api/client/Identities.ts:136](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/Identities.ts#L136)
 
 ___
 
@@ -137,7 +137,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Identities.ts:233](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/Identities.ts#L233)
+[api/client/Identities.ts:233](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/Identities.ts#L233)
 
 ___
 
@@ -171,7 +171,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Identities.ts:179](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/Identities.ts#L179)
+[api/client/Identities.ts:179](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/Identities.ts#L179)
 
 ___
 
@@ -205,7 +205,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Identities.ts:190](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/Identities.ts#L190)
+[api/client/Identities.ts:190](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/Identities.ts#L190)
 
 ___
 
@@ -232,7 +232,7 @@ if
 
 #### Defined in
 
-[api/client/Identities.ts:270](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/Identities.ts#L270)
+[api/client/Identities.ts:270](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/Identities.ts#L270)
 
 ___
 
@@ -259,7 +259,7 @@ if there is no ChildIdentity with the passed DID
 
 #### Defined in
 
-[api/client/Identities.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/Identities.ts#L208)
+[api/client/Identities.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/Identities.ts#L208)
 
 ___
 
@@ -286,7 +286,7 @@ if there is no Identity with the passed DID
 
 #### Defined in
 
-[api/client/Identities.ts:199](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/Identities.ts#L199)
+[api/client/Identities.ts:199](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/Identities.ts#L199)
 
 ___
 
@@ -309,7 +309,7 @@ Return whether the supplied Identity/DID exists
 
 #### Defined in
 
-[api/client/Identities.ts:215](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/Identities.ts#L215)
+[api/client/Identities.ts:215](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/Identities.ts#L215)
 
 ___
 
@@ -352,7 +352,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Identities.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/Identities.ts#L118)
+[api/client/Identities.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/Identities.ts#L118)
 
 ___
 
@@ -386,7 +386,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Identities.ts:261](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/Identities.ts#L261)
+[api/client/Identities.ts:261](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/Identities.ts#L261)
 
 ___
 
@@ -420,7 +420,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Identities.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/Identities.ts#L150)
+[api/client/Identities.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/Identities.ts#L150)
 
 ___
 
@@ -470,4 +470,4 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Identities.ts:168](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/client/Identities.ts#L168)
+[api/client/Identities.ts:168](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/client/Identities.ts#L168)

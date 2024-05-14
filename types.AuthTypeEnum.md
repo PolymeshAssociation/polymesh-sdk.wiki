@@ -30,7 +30,7 @@ Represents all possible authorization types
 
 #### Defined in
 
-[middleware/types.ts:5481](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/middleware/types.ts#L5481)
+[middleware/types.ts:5481](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/middleware/types.ts#L5481)
 
 ___
 
@@ -40,7 +40,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:5482](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/middleware/types.ts#L5482)
+[middleware/types.ts:5482](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/middleware/types.ts#L5482)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:5483](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/middleware/types.ts#L5483)
+[middleware/types.ts:5483](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/middleware/types.ts#L5483)
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:5484](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/middleware/types.ts#L5484)
+[middleware/types.ts:5484](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/middleware/types.ts#L5484)
 
 ___
 
@@ -70,7 +70,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:5485](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/middleware/types.ts#L5485)
+[middleware/types.ts:5485](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/middleware/types.ts#L5485)
 
 ___
 
@@ -80,7 +80,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:5486](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/middleware/types.ts#L5486)
+[middleware/types.ts:5486](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/middleware/types.ts#L5486)
 
 ___
 
@@ -90,7 +90,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:5487](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/middleware/types.ts#L5487)
+[middleware/types.ts:5487](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/middleware/types.ts#L5487)
 
 ___
 
@@ -100,7 +100,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:5488](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/middleware/types.ts#L5488)
+[middleware/types.ts:5488](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/middleware/types.ts#L5488)
 
 ___
 
@@ -110,7 +110,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:5489](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/middleware/types.ts#L5489)
+[middleware/types.ts:5489](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/middleware/types.ts#L5489)
 
 ___
 
@@ -120,7 +120,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:5490](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/middleware/types.ts#L5490)
+[middleware/types.ts:5490](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/middleware/types.ts#L5490)
 
 ___
 
@@ -130,7 +130,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:5491](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/middleware/types.ts#L5491)
+[middleware/types.ts:5491](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/middleware/types.ts#L5491)
 
 ___
 
@@ -140,7 +140,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:5492](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/middleware/types.ts#L5492)
+[middleware/types.ts:5492](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/middleware/types.ts#L5492)
 
 ___
 
@@ -150,4 +150,4 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:5493](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/middleware/types.ts#L5493)
+[middleware/types.ts:5493](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/middleware/types.ts#L5493)

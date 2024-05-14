@@ -42,7 +42,7 @@ Apply the [TxData](../wiki/api.procedures.types.TxData) type to all args in an a
 
 #### Defined in
 
-[base/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/base/types.ts#L17)
+[base/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/base/types.ts#L17)
 
 ___
 
@@ -54,7 +54,7 @@ Data representing the Account responsible for paying fees for a transaction
 
 #### Defined in
 
-[base/types.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/base/types.ts#L133)
+[base/types.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/base/types.ts#L133)
 
 ___
 
@@ -64,7 +64,7 @@ ___
 
 #### Defined in
 
-[base/types.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/base/types.ts#L208)
+[base/types.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/base/types.ts#L208)
 
 ___
 
@@ -82,7 +82,7 @@ ___
 
 #### Defined in
 
-[base/types.ts:198](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/base/types.ts#L198)
+[base/types.ts:198](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/base/types.ts#L198)
 
 ___
 
@@ -100,7 +100,7 @@ ___
 
 #### Defined in
 
-[base/types.ts:203](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/base/types.ts#L203)
+[base/types.ts:203](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/base/types.ts#L203)
 
 ___
 
@@ -110,4 +110,4 @@ ___
 
 #### Defined in
 
-[base/types.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/base/types.ts#L99)
+[base/types.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/base/types.ts#L99)

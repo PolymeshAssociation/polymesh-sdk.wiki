@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9c92713a/src/api/entities/Instruction/index.ts#L70)
+[api/entities/Instruction/index.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/entities/Instruction/index.ts#L70)
