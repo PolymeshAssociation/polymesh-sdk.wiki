@@ -22,7 +22,7 @@ More information can be found [here](https://wiki.polkadot.network/docs/build-pr
 
 #### Defined in
 
-[api/procedures/types.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/procedures/types.ts#L110)
+[api/procedures/types.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/procedures/types.ts#L110)
 
 ___
 
@@ -40,7 +40,7 @@ the passed value can be either the nonce itself or a function that returns the n
 
 #### Defined in
 
-[api/procedures/types.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/procedures/types.ts#L103)
+[api/procedures/types.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/procedures/types.ts#L103)
 
 ___
 
@@ -52,4 +52,4 @@ Account or address of a signing key to replace the current one (for this procedu
 
 #### Defined in
 
-[api/procedures/types.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/procedures/types.ts#L94)
+[api/procedures/types.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/procedures/types.ts#L94)

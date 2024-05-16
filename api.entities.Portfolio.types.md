@@ -20,4 +20,4 @@
 
 #### Defined in
 
-[api/entities/Portfolio/types.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/entities/Portfolio/types.ts#L28)
+[api/entities/Portfolio/types.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Portfolio/types.ts#L28)

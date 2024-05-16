@@ -47,7 +47,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/Permissions/index.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/entities/Asset/Base/Permissions/index.ts#L69)
+[api/entities/Asset/Base/Permissions/index.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Asset/Base/Permissions/index.ts#L69)
 
 ___
 
@@ -64,7 +64,7 @@ Retrieve a list of agents (Identities which have permissions over the Asset) and
 
 #### Defined in
 
-[api/entities/Asset/Base/Permissions/index.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/entities/Asset/Base/Permissions/index.ts#L170)
+[api/entities/Asset/Base/Permissions/index.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Asset/Base/Permissions/index.ts#L170)
 
 ___
 
@@ -92,7 +92,7 @@ if there is no Permission Group with the passed ID
 
 #### Defined in
 
-[api/entities/Asset/Base/Permissions/index.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/entities/Asset/Base/Permissions/index.ts#L103)
+[api/entities/Asset/Base/Permissions/index.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Asset/Base/Permissions/index.ts#L103)
 
 ▸ **getGroup**(`args`): `Promise`\<[`KnownPermissionGroup`](../wiki/api.entities.KnownPermissionGroup.KnownPermissionGroup)\>
 
@@ -109,7 +109,7 @@ if there is no Permission Group with the passed ID
 
 #### Defined in
 
-[api/entities/Asset/Base/Permissions/index.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/entities/Asset/Base/Permissions/index.ts#L104)
+[api/entities/Asset/Base/Permissions/index.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Asset/Base/Permissions/index.ts#L104)
 
 ___
 
@@ -125,7 +125,7 @@ Retrieve all Permission Groups of this Asset
 
 #### Defined in
 
-[api/entities/Asset/Base/Permissions/index.ts:136](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/entities/Asset/Base/Permissions/index.ts#L136)
+[api/entities/Asset/Base/Permissions/index.ts:136](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Asset/Base/Permissions/index.ts#L136)
 
 ___
 
@@ -159,7 +159,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/Permissions/index.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/entities/Asset/Base/Permissions/index.ts#L83)
+[api/entities/Asset/Base/Permissions/index.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Asset/Base/Permissions/index.ts#L83)
 
 ___
 
@@ -187,4 +187,4 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/Permissions/index.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cfc87a1e/src/api/entities/Asset/Base/Permissions/index.ts#L93)
+[api/entities/Asset/Base/Permissions/index.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Asset/Base/Permissions/index.ts#L93)
