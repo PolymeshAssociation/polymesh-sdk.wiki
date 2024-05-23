@@ -205,6 +205,7 @@
 - [InviteAccountParams](../wiki/types#inviteaccountparams)
 - [InviteExternalAgentParams](../wiki/types#inviteexternalagentparams)
 - [IssueNftParams](../wiki/types#issuenftparams)
+- [IssueTokensParams](../wiki/types#issuetokensparams)
 - [JoinIdentityAuthorizationData](../wiki/types#joinidentityauthorizationdata)
 - [JurisdictionClaim](../wiki/types#jurisdictionclaim)
 - [KnownAssetType](../wiki/types#knownassettype)
@@ -383,6 +384,7 @@
 - [StatClaimType](../wiki/types#statclaimtype)
 - [StatJurisdictionClaimInput](../wiki/types#statjurisdictionclaiminput)
 - [StatType](../wiki/types#stattype)
+- [StateTrieMigrationTx](../wiki/types#statetriemigrationtx)
 - [StatisticsTx](../wiki/types#statisticstx)
 - [StoTx](../wiki/types#stotx)
 - [SubCallback](../wiki/types#subcallback)
@@ -1671,6 +1673,12 @@ Re-exports [IssueNftParams](../wiki/api.procedures.types#issuenftparams)
 
 ___
 
+### IssueTokensParams
+
+Re-exports [IssueTokensParams](../wiki/api.procedures.types.IssueTokensParams)
+
+___
+
 ### JoinIdentityAuthorizationData
 
 Re-exports [JoinIdentityAuthorizationData](../wiki/api.entities.types#joinidentityauthorizationdata)
@@ -2739,6 +2747,12 @@ Re-exports [StatType](../wiki/api.entities.types.StatType)
 
 ___
 
+### StateTrieMigrationTx
+
+Re-exports [StateTrieMigrationTx](../wiki/generated.types.StateTrieMigrationTx)
+
+___
+
 ### StatisticsTx
 
 Re-exports [StatisticsTx](../wiki/generated.types.StatisticsTx)
@@ -3087,7 +3101,7 @@ Re-exports [WaivePermissionsParams](../wiki/api.procedures.types.WaivePermission
 
 #### Defined in
 
-[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/middleware/typesV1.ts#L9)
+[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/middleware/typesV1.ts#L9)
 
 ___
 
@@ -3134,4 +3148,4 @@ All built-in and custom scalars, mapped to their actual values
 
 #### Defined in
 
-[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/middleware/types.ts#L13)
+[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/middleware/types.ts#L13)

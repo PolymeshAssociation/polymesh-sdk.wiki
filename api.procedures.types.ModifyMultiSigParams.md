@@ -19,7 +19,7 @@ The MultiSig to be modified
 
 #### Defined in
 
-[api/procedures/types.ts:1472](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/procedures/types.ts#L1472)
+[api/procedures/types.ts:1489](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/procedures/types.ts#L1489)
 
 ___
 
@@ -31,4 +31,4 @@ The signers to set for the MultiSig
 
 #### Defined in
 
-[api/procedures/types.ts:1476](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/procedures/types.ts#L1476)
+[api/procedures/types.ts:1493](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/procedures/types.ts#L1493)

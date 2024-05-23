@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[api/entities/types.ts:588](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/types.ts#L588)
+[api/entities/types.ts:588](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/types.ts#L588)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:585](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/types.ts#L585)
+[api/entities/types.ts:585](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/types.ts#L585)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:584](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/types.ts#L584)
+[api/entities/types.ts:584](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/types.ts#L584)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:586](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/types.ts#L586)
+[api/entities/types.ts:586](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/types.ts#L586)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:587](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/types.ts#L587)
+[api/entities/types.ts:587](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/types.ts#L587)
 
 ___
 
@@ -73,4 +73,4 @@ percentage (0-100) of tax withholding for the `target` identity
 
 #### Defined in
 
-[api/entities/types.ts:592](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/types.ts#L592)
+[api/entities/types.ts:592](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/types.ts#L592)

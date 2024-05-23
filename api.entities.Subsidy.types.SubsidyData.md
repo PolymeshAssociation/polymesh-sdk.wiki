@@ -20,7 +20,7 @@ amount of POLYX to be subsidized. This can be increased/decreased later on
 
 #### Defined in
 
-[api/entities/Subsidy/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Subsidy/types.ts#L17)
+[api/entities/Subsidy/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/Subsidy/types.ts#L17)
 
 ___
 
@@ -32,7 +32,7 @@ Account whose transactions are being paid for
 
 #### Defined in
 
-[api/entities/Subsidy/types.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Subsidy/types.ts#L9)
+[api/entities/Subsidy/types.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/Subsidy/types.ts#L9)
 
 ___
 
@@ -44,4 +44,4 @@ Account that is paying for the transactions
 
 #### Defined in
 
-[api/entities/Subsidy/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Subsidy/types.ts#L13)
+[api/entities/Subsidy/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/Subsidy/types.ts#L13)

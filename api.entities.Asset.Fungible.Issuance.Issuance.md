@@ -26,11 +26,10 @@ Issue a certain amount of Asset tokens to the caller's default portfolio
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `args` | `Object` | - |
-| `args.amount` | `BigNumber` | amount of Asset tokens to be issued |
-| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) | - |
+| Name | Type |
+| :------ | :------ |
+| `args` | [`IssueTokensParams`](../wiki/api.procedures.types.IssueTokensParams) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
@@ -43,4 +42,4 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Issuance/index.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Asset/Fungible/Issuance/index.ts#L34)
+[api/entities/Asset/Fungible/Issuance/index.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/Asset/Fungible/Issuance/index.ts#L30)

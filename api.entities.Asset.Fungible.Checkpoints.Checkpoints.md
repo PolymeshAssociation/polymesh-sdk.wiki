@@ -30,7 +30,7 @@ Handles all Asset Checkpoints related functionality
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Checkpoints/index.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L36)
+[api/entities/Asset/Fungible/Checkpoints/index.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L36)
 
 ## Methods
 
@@ -57,7 +57,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Checkpoints/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L60)
+[api/entities/Asset/Fungible/Checkpoints/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L60)
 
 ___
 
@@ -83,7 +83,7 @@ supports pagination
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Checkpoints/index.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L94)
+[api/entities/Asset/Fungible/Checkpoints/index.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L94)
 
 ___
 
@@ -110,4 +110,4 @@ if there is no Checkpoint with the passed ID
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Checkpoints/index.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L69)
+[api/entities/Asset/Fungible/Checkpoints/index.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L69)

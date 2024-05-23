@@ -39,7 +39,7 @@ Retrieve all of the Asset's Offerings and their details. Can be filtered using p
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Offerings/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Asset/Fungible/Offerings/index.ts#L85)
+[api/entities/Asset/Fungible/Offerings/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/Asset/Fungible/Offerings/index.ts#L85)
 
 ___
 
@@ -66,7 +66,7 @@ if there is no Offering with the passed ID
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Offerings/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Asset/Fungible/Offerings/index.ts#L60)
+[api/entities/Asset/Fungible/Offerings/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/Asset/Fungible/Offerings/index.ts#L60)
 
 ___
 
@@ -100,4 +100,4 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Offerings/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Asset/Fungible/Offerings/index.ts#L51)
+[api/entities/Asset/Fungible/Offerings/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/Asset/Fungible/Offerings/index.ts#L51)

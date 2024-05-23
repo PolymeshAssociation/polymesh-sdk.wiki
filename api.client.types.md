@@ -41,7 +41,7 @@ CustomClaimType
 
 #### Defined in
 
-[api/client/types.ts:197](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/client/types.ts#L197)
+[api/client/types.ts:197](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/client/types.ts#L197)
 
 ___
 
@@ -53,4 +53,4 @@ CustomClaimType with DID that registered the CustomClaimType
 
 #### Defined in
 
-[api/client/types.ts:205](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/client/types.ts#L205)
+[api/client/types.ts:205](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/client/types.ts#L205)

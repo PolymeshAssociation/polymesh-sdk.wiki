@@ -44,7 +44,7 @@ Check whether this Identity has specific transaction Permissions over an Asset
 
 #### Defined in
 
-[api/entities/Identity/AssetPermissions.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Identity/AssetPermissions.ts#L129)
+[api/entities/Identity/AssetPermissions.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/Identity/AssetPermissions.ts#L129)
 
 ___
 
@@ -76,7 +76,7 @@ there is a possibility that the data is not ready by the time it is requested. I
 
 #### Defined in
 
-[api/entities/Identity/AssetPermissions.ts:319](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Identity/AssetPermissions.ts#L319)
+[api/entities/Identity/AssetPermissions.ts:319](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/Identity/AssetPermissions.ts#L319)
 
 ___
 
@@ -92,7 +92,7 @@ Retrieve all the Assets over which this Identity has permissions, with the corre
 
 #### Defined in
 
-[api/entities/Identity/AssetPermissions.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Identity/AssetPermissions.ts#L100)
+[api/entities/Identity/AssetPermissions.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/Identity/AssetPermissions.ts#L100)
 
 ___
 
@@ -115,7 +115,7 @@ Retrieve this Identity's Permission Group for a specific Asset
 
 #### Defined in
 
-[api/entities/Identity/AssetPermissions.ts:279](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Identity/AssetPermissions.ts#L279)
+[api/entities/Identity/AssetPermissions.ts:279](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/Identity/AssetPermissions.ts#L279)
 
 ___
 
@@ -150,7 +150,7 @@ supports pagination
 
 #### Defined in
 
-[api/entities/Identity/AssetPermissions.ts:369](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Identity/AssetPermissions.ts#L369)
+[api/entities/Identity/AssetPermissions.ts:369](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/Identity/AssetPermissions.ts#L369)
 
 ___
 
@@ -178,7 +178,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Identity/AssetPermissions.ts:354](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Identity/AssetPermissions.ts#L354)
+[api/entities/Identity/AssetPermissions.ts:354](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/Identity/AssetPermissions.ts#L354)
 
 ___
 
@@ -206,4 +206,4 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Identity/AssetPermissions.ts:344](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2717b0df/src/api/entities/Identity/AssetPermissions.ts#L344)
+[api/entities/Identity/AssetPermissions.ts:344](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/Identity/AssetPermissions.ts#L344)
