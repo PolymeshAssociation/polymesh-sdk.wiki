@@ -3101,7 +3101,7 @@ Re-exports [WaivePermissionsParams](../wiki/api.procedures.types.WaivePermission
 
 #### Defined in
 
-[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/middleware/typesV1.ts#L9)
+[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/middleware/typesV1.ts#L9)
 
 ___
 
@@ -3148,4 +3148,4 @@ All built-in and custom scalars, mapped to their actual values
 
 #### Defined in
 
-[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/middleware/types.ts#L13)
+[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/middleware/types.ts#L13)

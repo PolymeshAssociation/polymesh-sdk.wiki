@@ -22,7 +22,7 @@ optional message explaining the reason for failure in special cases
 
 #### Defined in
 
-[api/entities/types.ts:701](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/types.ts#L701)
+[api/entities/types.ts:701](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/types.ts#L701)
 
 ___
 
@@ -34,7 +34,7 @@ required roles which the Identity *DOESN'T* have. Only present if `result` is `f
 
 #### Defined in
 
-[api/entities/types.ts:693](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/types.ts#L693)
+[api/entities/types.ts:693](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/types.ts#L693)
 
 ___
 
@@ -46,4 +46,4 @@ whether the signer possesses all the required roles or not
 
 #### Defined in
 
-[api/entities/types.ts:697](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a12eb8d7/src/api/entities/types.ts#L697)
+[api/entities/types.ts:697](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/types.ts#L697)
