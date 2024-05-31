@@ -21,18 +21,18 @@ Wraps an error to give more information about its type
 
 ### code
 
-• **code**: [`ErrorCode`](../wiki/api.client.types.ErrorCode)
+• **code**: [`ErrorCode`](../wiki/types.ErrorCode)
 
 #### Defined in
 
-[base/PolymeshError.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/base/PolymeshError.ts#L16)
+[base/PolymeshError.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/base/PolymeshError.ts#L16)
 
 ___
 
 ### data
 
-• `Optional` **data**: `Record`\<`string`, `unknown`\>
+• `Optional` **data**: `Record`<`string`, `unknown`\>
 
 #### Defined in
 
-[base/PolymeshError.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/base/PolymeshError.ts#L18)
+[base/PolymeshError.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/base/PolymeshError.ts#L18)

@@ -25,75 +25,75 @@ Handles all Claims related functionality
 
 ### addClaims
 
-▸ **addClaims**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **addClaims**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Add claims to Identities
+
+**`Note`**
+
+ required roles:
+  - Customer Due Diligence Provider: if there is at least one CDD claim in the arguments
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [addClaims.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `args` | `Pick`\<[`ModifyClaimsParams`](../wiki/api.procedures.types#modifyclaimsparams), ``"claims"``\> |
-| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
+| `args` | `Pick`<[`ModifyClaimsParams`](../wiki/api.procedures.types#modifyclaimsparams), ``"claims"``\> |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-**`Note`**
-
-required roles:
-  - Customer Due Diligence Provider: if there is at least one CDD claim in the arguments
-
-**`Note`**
-
-this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [addClaims.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/client/Claims.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/client/Claims.ts#L129)
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
 ### editClaims
 
-▸ **editClaims**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **editClaims**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Edit claims associated to Identities (only the expiry date can be modified)
+
+**`Note`**
+
+ required roles:
+  - Customer Due Diligence Provider: if there is at least one CDD claim in the arguments
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [editClaims.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `args` | `Pick`\<[`ModifyClaimsParams`](../wiki/api.procedures.types#modifyclaimsparams), ``"claims"``\> |
-| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
+| `args` | `Pick`<[`ModifyClaimsParams`](../wiki/api.procedures.types#modifyclaimsparams), ``"claims"``\> |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-**`Note`**
-
-required roles:
-  - Customer Due Diligence Provider: if there is at least one CDD claim in the arguments
-
-**`Note`**
-
-this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [editClaims.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/client/Claims.ts:142](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/client/Claims.ts#L142)
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
 ### getAllCustomClaimTypes
 
-▸ **getAllCustomClaimTypes**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`CustomClaimTypeWithDid`](../wiki/api.client.types#customclaimtypewithdid)\>\>
+▸ **getAllCustomClaimTypes**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`CustomClaimTypeWithDid`](../wiki/types#customclaimtypewithdid)\>\>
 
 Retrieve registered CustomClaimTypes
+
+**`Note`**
+
+ supports pagination
+
+**`Note`**
+
+ uses the middlewareV2 (Required)
 
 #### Parameters
 
@@ -106,25 +106,13 @@ Retrieve registered CustomClaimTypes
 
 #### Returns
 
-`Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`CustomClaimTypeWithDid`](../wiki/api.client.types#customclaimtypewithdid)\>\>
-
-**`Note`**
-
-supports pagination
-
-**`Note`**
-
-uses the middlewareV2 (Required)
-
-#### Defined in
-
-[api/client/Claims.ts:574](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/client/Claims.ts#L574)
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`CustomClaimTypeWithDid`](../wiki/types#customclaimtypewithdid)\>\>
 
 ___
 
 ### getCddClaims
 
-▸ **getCddClaims**(`opts?`): `Promise`\<[`ClaimData`](../wiki/api.entities.types.ClaimData)\<[`CddClaim`](../wiki/api.entities.types.CddClaim)\>[]\>
+▸ **getCddClaims**(`opts?`): `Promise`<[`ClaimData`](../wiki/types.ClaimData)<[`CddClaim`](../wiki/types.CddClaim)\>[]\>
 
 Retrieve the list of CDD claims for a target Identity
 
@@ -138,17 +126,13 @@ Retrieve the list of CDD claims for a target Identity
 
 #### Returns
 
-`Promise`\<[`ClaimData`](../wiki/api.entities.types.ClaimData)\<[`CddClaim`](../wiki/api.entities.types.CddClaim)\>[]\>
-
-#### Defined in
-
-[api/client/Claims.ts:337](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/client/Claims.ts#L337)
+`Promise`<[`ClaimData`](../wiki/types.ClaimData)<[`CddClaim`](../wiki/types.CddClaim)\>[]\>
 
 ___
 
 ### getClaimScopes
 
-▸ **getClaimScopes**(`opts?`): `Promise`\<[`ClaimScope`](../wiki/api.entities.types.ClaimScope)[]\>
+▸ **getClaimScopes**(`opts?`): `Promise`<[`ClaimScope`](../wiki/types.ClaimScope)[]\>
 
 Retrieve all scopes in which claims have been made for the target Identity.
   If the scope is an asset DID, the corresponding ticker is returned as well
@@ -162,17 +146,13 @@ Retrieve all scopes in which claims have been made for the target Identity.
 
 #### Returns
 
-`Promise`\<[`ClaimScope`](../wiki/api.entities.types.ClaimScope)[]\>
-
-#### Defined in
-
-[api/client/Claims.ts:288](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/client/Claims.ts#L288)
+`Promise`<[`ClaimScope`](../wiki/types.ClaimScope)[]\>
 
 ___
 
 ### getCustomClaimTypeById
 
-▸ **getCustomClaimTypeById**(`id`): `Promise`\<``null`` \| [`CustomClaimType`](../wiki/api.client.types#customclaimtype)\>
+▸ **getCustomClaimTypeById**(`id`): `Promise`<``null`` \| [`CustomClaimType`](../wiki/types#customclaimtype)\>
 
 Retrieves a custom claim type based on its ID
 
@@ -184,17 +164,13 @@ Retrieves a custom claim type based on its ID
 
 #### Returns
 
-`Promise`\<``null`` \| [`CustomClaimType`](../wiki/api.client.types#customclaimtype)\>
-
-#### Defined in
-
-[api/client/Claims.ts:549](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/client/Claims.ts#L549)
+`Promise`<``null`` \| [`CustomClaimType`](../wiki/types#customclaimtype)\>
 
 ___
 
 ### getCustomClaimTypeByName
 
-▸ **getCustomClaimTypeByName**(`name`): `Promise`\<``null`` \| [`CustomClaimType`](../wiki/api.client.types#customclaimtype)\>
+▸ **getCustomClaimTypeByName**(`name`): `Promise`<``null`` \| [`CustomClaimType`](../wiki/types#customclaimtype)\>
 
 Retrieves a custom claim type based on its name
 
@@ -206,28 +182,32 @@ Retrieves a custom claim type based on its name
 
 #### Returns
 
-`Promise`\<``null`` \| [`CustomClaimType`](../wiki/api.client.types#customclaimtype)\>
-
-#### Defined in
-
-[api/client/Claims.ts:526](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/client/Claims.ts#L526)
+`Promise`<``null`` \| [`CustomClaimType`](../wiki/types#customclaimtype)\>
 
 ___
 
 ### getIdentitiesWithClaims
 
-▸ **getIdentitiesWithClaims**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`IdentityWithClaims`](../wiki/api.entities.types.IdentityWithClaims)\>\>
+▸ **getIdentitiesWithClaims**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`IdentityWithClaims`](../wiki/types.IdentityWithClaims)\>\>
 
 Retrieve a list of Identities with claims associated to them. Can be filtered using parameters
+
+**`Note`**
+
+ supports pagination
+
+**`Note`**
+
+ uses the middleware V2
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `opts` | `Object` | - |
-| `opts.claimTypes?` | [`ClaimType`](../wiki/api.entities.types.ClaimType)[] | types of the claims to fetch. Defaults to any type |
+| `opts.claimTypes?` | [`ClaimType`](../wiki/types.ClaimType)[] | types of the claims to fetch. Defaults to any type |
 | `opts.includeExpired?` | `boolean` | whether to include expired claims. Defaults to true |
-| `opts.scope?` | [`Scope`](../wiki/api.entities.types.Scope) | scope of the claims to fetch. Defaults to any scope |
+| `opts.scope?` | [`Scope`](../wiki/types.Scope) | scope of the claims to fetch. Defaults to any scope |
 | `opts.size?` | `BigNumber` | page size |
 | `opts.start?` | `BigNumber` | page offset |
 | `opts.targets?` | (`string` \| [`Identity`](../wiki/api.entities.Identity.Identity))[] | Identities (or Identity IDs) for which to fetch targeting claims. Defaults to all targets |
@@ -235,27 +215,23 @@ Retrieve a list of Identities with claims associated to them. Can be filtered us
 
 #### Returns
 
-`Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`IdentityWithClaims`](../wiki/api.entities.types.IdentityWithClaims)\>\>
-
-**`Note`**
-
-supports pagination
-
-**`Note`**
-
-uses the middleware V2
-
-#### Defined in
-
-[api/client/Claims.ts:203](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/client/Claims.ts#L203)
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`IdentityWithClaims`](../wiki/types.IdentityWithClaims)\>\>
 
 ___
 
 ### getIssuedClaims
 
-▸ **getIssuedClaims**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`ClaimData`](../wiki/api.entities.types.ClaimData)\<[`Claim`](../wiki/api.entities.types#claim)\>\>\>
+▸ **getIssuedClaims**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`ClaimData`](../wiki/types.ClaimData)<[`Claim`](../wiki/types#claim)\>\>\>
 
 Retrieve all claims issued by an Identity
+
+**`Note`**
+
+ supports pagination
+
+**`Note`**
+
+ uses the middlewareV2
 
 #### Parameters
 
@@ -269,27 +245,23 @@ Retrieve all claims issued by an Identity
 
 #### Returns
 
-`Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`ClaimData`](../wiki/api.entities.types.ClaimData)\<[`Claim`](../wiki/api.entities.types#claim)\>\>\>
-
-**`Note`**
-
-supports pagination
-
-**`Note`**
-
-uses the middlewareV2
-
-#### Defined in
-
-[api/client/Claims.ts:168](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/client/Claims.ts#L168)
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`ClaimData`](../wiki/types.ClaimData)<[`Claim`](../wiki/types#claim)\>\>\>
 
 ___
 
 ### getTargetingClaims
 
-▸ **getTargetingClaims**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`IdentityWithClaims`](../wiki/api.entities.types.IdentityWithClaims)\>\>
+▸ **getTargetingClaims**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`IdentityWithClaims`](../wiki/types.IdentityWithClaims)\>\>
 
 Retrieve all claims issued about an Identity, grouped by claim issuer
+
+**`Note`**
+
+ supports pagination
+
+**`Note`**
+
+ uses the middlewareV2 (optional)
 
 #### Parameters
 
@@ -297,7 +269,7 @@ Retrieve all claims issued about an Identity, grouped by claim issuer
 | :------ | :------ | :------ |
 | `opts` | `Object` | - |
 | `opts.includeExpired?` | `boolean` | whether to include expired claims. Defaults to true |
-| `opts.scope?` | [`Scope`](../wiki/api.entities.types.Scope) | - |
+| `opts.scope?` | [`Scope`](../wiki/types.Scope) | - |
 | `opts.size?` | `BigNumber` | - |
 | `opts.start?` | `BigNumber` | - |
 | `opts.target?` | `string` \| [`Identity`](../wiki/api.entities.Identity.Identity) | Identity for which to fetch targeting claims (optional, defaults to the signing Identity) |
@@ -305,83 +277,63 @@ Retrieve all claims issued about an Identity, grouped by claim issuer
 
 #### Returns
 
-`Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`IdentityWithClaims`](../wiki/api.entities.types.IdentityWithClaims)\>\>
-
-**`Note`**
-
-supports pagination
-
-**`Note`**
-
-uses the middlewareV2 (optional)
-
-#### Defined in
-
-[api/client/Claims.ts:429](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/client/Claims.ts#L429)
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`IdentityWithClaims`](../wiki/types.IdentityWithClaims)\>\>
 
 ___
 
 ### registerCustomClaimType
 
-▸ **registerCustomClaimType**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`BigNumber`, `BigNumber`\>\>
+▸ **registerCustomClaimType**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`BigNumber`, `BigNumber`\>\>
 
 Creates a custom claim type using the `name` and returns the `id` of the created claim type
+
+**`Throws`**
+
+ if
+ - the `name` is longer than allowed
+ - a custom claim type with the same `name` already exists
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [registerCustomClaimType.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `args` | [`RegisterCustomClaimTypeParams`](../wiki/api.procedures.types.RegisterCustomClaimTypeParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`BigNumber`, `BigNumber`\>\>
-
-**`Throws`**
-
-if
- - the `name` is longer than allowed
- - a custom claim type with the same `name` already exists
-
-**`Note`**
-
-this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [registerCustomClaimType.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/client/Claims.ts:517](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/client/Claims.ts#L517)
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`BigNumber`, `BigNumber`\>\>
 
 ___
 
 ### revokeClaims
 
-▸ **revokeClaims**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **revokeClaims**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Revoke claims from Identities
+
+**`Note`**
+
+ required roles:
+  - Customer Due Diligence Provider: if there is at least one CDD claim in the arguments
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [revokeClaims.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `args` | `Pick`\<[`ModifyClaimsParams`](../wiki/api.procedures.types#modifyclaimsparams), ``"claims"``\> |
-| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
+| `args` | `Pick`<[`ModifyClaimsParams`](../wiki/api.procedures.types#modifyclaimsparams), ``"claims"``\> |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-**`Note`**
-
-required roles:
-  - Customer Due Diligence Provider: if there is at least one CDD claim in the arguments
-
-**`Note`**
-
-this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [revokeClaims.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/client/Claims.ts:155](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/client/Claims.ts#L155)
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>

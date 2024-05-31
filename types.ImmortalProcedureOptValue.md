@@ -18,4 +18,4 @@ This transaction will never expire
 
 #### Defined in
 
-[types/index.ts:1526](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/types/index.ts#L1526)
+[types/index.ts:1524](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1524)

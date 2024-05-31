@@ -8,7 +8,7 @@
 
   ↳ [`HistoricPolyxTransaction`](../wiki/api.entities.Account.types.HistoricPolyxTransaction)
 
-  ↳ [`BaseHistoricAssetTransaction`](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction)
+  ↳ [`HistoricAssetTransaction`](../wiki/api.entities.Asset.types.HistoricAssetTransaction)
 
 ## Table of contents
 
@@ -27,7 +27,7 @@
 
 #### Defined in
 
-[types/index.ts:761](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/types/index.ts#L761)
+[types/index.ts:755](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L755)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:760](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/types/index.ts#L760)
+[types/index.ts:754](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L754)
 
 ___
 
@@ -47,7 +47,7 @@ ___
 
 #### Defined in
 
-[types/index.ts:759](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/types/index.ts#L759)
+[types/index.ts:753](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L753)
 
 ___
 
@@ -57,4 +57,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:762](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/types/index.ts#L762)
+[types/index.ts:756](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L756)

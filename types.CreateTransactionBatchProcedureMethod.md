@@ -6,7 +6,7 @@
 
 ### CreateTransactionBatchProcedureMethod
 
-▸ **CreateTransactionBatchProcedureMethod**\<`ReturnValues`\>(`args`, `opts?`): `Promise`\<[`PolymeshTransactionBatch`](../wiki/base.PolymeshTransactionBatch.PolymeshTransactionBatch)\<`ReturnValues`, `ReturnValues`, `unknown`[][]\>\>
+▸ **CreateTransactionBatchProcedureMethod**<`ReturnValues`\>(`args`, `opts?`): `Promise`<[`PolymeshTransactionBatch`](../wiki/base.PolymeshTransactionBatch.PolymeshTransactionBatch)<`ReturnValues`, `ReturnValues`, `unknown`[][]\>\>
 
 #### Type parameters
 
@@ -18,16 +18,12 @@
 
 | Name | Type |
 | :------ | :------ |
-| `args` | [`CreateTransactionBatchParams`](../wiki/api.procedures.types.CreateTransactionBatchParams)\<`ReturnValues`\> |
+| `args` | [`CreateTransactionBatchParams`](../wiki/api.procedures.types.CreateTransactionBatchParams)<`ReturnValues`\> |
 | `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`PolymeshTransactionBatch`](../wiki/base.PolymeshTransactionBatch.PolymeshTransactionBatch)\<`ReturnValues`, `ReturnValues`, `unknown`[][]\>\>
-
-#### Defined in
-
-[types/index.ts:1546](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/types/index.ts#L1546)
+`Promise`<[`PolymeshTransactionBatch`](../wiki/base.PolymeshTransactionBatch.PolymeshTransactionBatch)<`ReturnValues`, `ReturnValues`, `unknown`[][]\>\>
 
 ## Table of contents
 
@@ -39,11 +35,11 @@
 
 ### checkAuthorization
 
-• **checkAuthorization**: \<ReturnValues\>(`args`: [`CreateTransactionBatchParams`](../wiki/api.procedures.types.CreateTransactionBatchParams)\<`ReturnValues`\>, `opts?`: [`ProcedureOpts`](../wiki/types.ProcedureOpts)) => `Promise`\<[`ProcedureAuthorizationStatus`](../wiki/types.ProcedureAuthorizationStatus)\>
+• **checkAuthorization**: <ReturnValues\>(`args`: [`CreateTransactionBatchParams`](../wiki/api.procedures.types.CreateTransactionBatchParams)<`ReturnValues`\>, `opts?`: [`ProcedureOpts`](../wiki/types.ProcedureOpts)) => `Promise`<[`ProcedureAuthorizationStatus`](../wiki/types.ProcedureAuthorizationStatus)\>
 
 #### Type declaration
 
-▸ \<`ReturnValues`\>(`args`, `opts?`): `Promise`\<[`ProcedureAuthorizationStatus`](../wiki/types.ProcedureAuthorizationStatus)\>
+▸ <`ReturnValues`\>(`args`, `opts?`): `Promise`<[`ProcedureAuthorizationStatus`](../wiki/types.ProcedureAuthorizationStatus)\>
 
 ##### Type parameters
 
@@ -55,13 +51,13 @@
 
 | Name | Type |
 | :------ | :------ |
-| `args` | [`CreateTransactionBatchParams`](../wiki/api.procedures.types.CreateTransactionBatchParams)\<`ReturnValues`\> |
+| `args` | [`CreateTransactionBatchParams`](../wiki/api.procedures.types.CreateTransactionBatchParams)<`ReturnValues`\> |
 | `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 ##### Returns
 
-`Promise`\<[`ProcedureAuthorizationStatus`](../wiki/types.ProcedureAuthorizationStatus)\>
+`Promise`<[`ProcedureAuthorizationStatus`](../wiki/types.ProcedureAuthorizationStatus)\>
 
 #### Defined in
 
-[types/index.ts:1550](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/types/index.ts#L1550)
+[types/index.ts:1548](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1548)

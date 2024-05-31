@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Checkpoints/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L6)
+[api/entities/Asset/Fungible/Checkpoints/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L6)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Checkpoints/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L7)
+[api/entities/Asset/Fungible/Checkpoints/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L7)

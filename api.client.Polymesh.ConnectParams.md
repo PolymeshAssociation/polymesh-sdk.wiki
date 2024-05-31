@@ -15,13 +15,13 @@
 
 ### middlewareV2
 
-• `Optional` **middlewareV2**: [`MiddlewareConfig`](../wiki/api.client.types.MiddlewareConfig)
+• `Optional` **middlewareV2**: [`MiddlewareConfig`](../wiki/types.MiddlewareConfig)
 
 Allows for historical data to be queried. Required for some methods to work
 
 #### Defined in
 
-[api/client/Polymesh.ts:50](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/client/Polymesh.ts#L50)
+[api/client/Polymesh.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/client/Polymesh.ts#L47)
 
 ___
 
@@ -29,27 +29,23 @@ ___
 
 • **nodeUrl**: `string`
 
-The websocket or http URL for the Polymesh node to connect to
-
-**`Note`**
-
-subscription features are not available if an http URL is provided
+The websocket URL for the Polymesh node to connect to
 
 #### Defined in
 
-[api/client/Polymesh.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/client/Polymesh.ts#L42)
+[api/client/Polymesh.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/client/Polymesh.ts#L39)
 
 ___
 
 ### polkadot
 
-• `Optional` **polkadot**: [`PolkadotConfig`](../wiki/api.client.types.PolkadotConfig)
+• `Optional` **polkadot**: [`PolkadotConfig`](../wiki/types.PolkadotConfig)
 
 Advanced options that will be used with the underling polkadot.js instance
 
 #### Defined in
 
-[api/client/Polymesh.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/client/Polymesh.ts#L54)
+[api/client/Polymesh.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/client/Polymesh.ts#L51)
 
 ___
 
@@ -61,4 +57,4 @@ Handles signing of transactions. Required to be set before submitting transactio
 
 #### Defined in
 
-[api/client/Polymesh.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/client/Polymesh.ts#L46)
+[api/client/Polymesh.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/client/Polymesh.ts#L43)

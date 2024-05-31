@@ -22,16 +22,16 @@ fees that will be paid by the Account
 
 #### Defined in
 
-[types/index.ts:866](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/types/index.ts#L866)
+[types/index.ts:860](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L860)
 
 ___
 
 ### payingAccountData
 
-• **payingAccountData**: `Object`
+• **payingAccountData**: { `account`: [`Account`](../wiki/api.entities.Account.Account) ; `allowance`: `BigNumber` ; `type`: [`Subsidy`](../wiki/types.PayingAccountType#subsidy)  } & { `balance`: `BigNumber`  } & { `account`: [`Account`](../wiki/api.entities.Account.Account) ; `type`: [`Other`](../wiki/types.PayingAccountType#other) \| [`Caller`](../wiki/types.PayingAccountType#caller)  } & { `balance`: `BigNumber`  }
 
 data related to the Account responsible of paying for the transaction
 
 #### Defined in
 
-[types/index.ts:870](https://github.com/PolymeshAssociation/polymesh-sdk/blob/968f8d70/src/types/index.ts#L870)
+[types/index.ts:864](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L864)

@@ -22,7 +22,7 @@
 
 #### Defined in
 
-[api/entities/Asset/types.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/types.ts#L92)
+[api/entities/Asset/types.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/types.ts#L39)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:98](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/types.ts#L98)
+[api/entities/Asset/types.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/types.ts#L45)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/types.ts#L94)
+[api/entities/Asset/types.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/types.ts#L41)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/types.ts#L95)
+[api/entities/Asset/types.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/types.ts#L42)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/types.ts#L93)
+[api/entities/Asset/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/types.ts#L40)
 
 ___
 
@@ -72,7 +72,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/types.ts#L96)
+[api/entities/Asset/types.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/types.ts#L43)
 
 ___
 
@@ -82,4 +82,4 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/types.ts#L97)
+[api/entities/Asset/types.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/types.ts#L44)

@@ -6,7 +6,7 @@ Represents an Identity in the Polymesh blockchain
 
 ## Hierarchy
 
-- [`Entity`](../wiki/api.entities.Entity.Entity)\<[`UniqueIdentifiers`](../wiki/api.entities.Identity.UniqueIdentifiers), `string`\>
+- [`Entity`](../wiki/api.entities.Entity.Entity)<[`UniqueIdentifiers`](../wiki/api.entities.Identity.UniqueIdentifiers), `string`\>
 
   ↳ **`Identity`**
 
@@ -36,7 +36,6 @@ Represents an Identity in the Polymesh blockchain
 - [getHistoricalInstructions](../wiki/api.entities.Identity.Identity#gethistoricalinstructions)
 - [getInstructions](../wiki/api.entities.Identity.Identity#getinstructions)
 - [getInvolvedInstructions](../wiki/api.entities.Identity.Identity#getinvolvedinstructions)
-- [getMultiSigSigners](../wiki/api.entities.Identity.Identity#getmultisigsigners)
 - [getPendingDistributions](../wiki/api.entities.Identity.Identity#getpendingdistributions)
 - [getPrimaryAccount](../wiki/api.entities.Identity.Identity#getprimaryaccount)
 - [getSecondaryAccounts](../wiki/api.entities.Identity.Identity#getsecondaryaccounts)
@@ -44,12 +43,10 @@ Represents an Identity in the Polymesh blockchain
 - [getVenues](../wiki/api.entities.Identity.Identity#getvenues)
 - [hasRole](../wiki/api.entities.Identity.Identity#hasrole)
 - [hasValidCdd](../wiki/api.entities.Identity.Identity#hasvalidcdd)
-- [isAssetPreApproved](../wiki/api.entities.Identity.Identity#isassetpreapproved)
 - [isCddProvider](../wiki/api.entities.Identity.Identity#iscddprovider)
 - [isChild](../wiki/api.entities.Identity.Identity#ischild)
 - [isEqual](../wiki/api.entities.Identity.Identity#isequal)
 - [isGcMember](../wiki/api.entities.Identity.Identity#isgcmember)
-- [preApprovedAssets](../wiki/api.entities.Identity.Identity#preapprovedassets)
 - [toHuman](../wiki/api.entities.Identity.Identity#tohuman)
 - [unlinkChild](../wiki/api.entities.Identity.Identity#unlinkchild)
 - [generateUuid](../wiki/api.entities.Identity.Identity#generateuuid)
@@ -63,7 +60,7 @@ Represents an Identity in the Polymesh blockchain
 
 #### Defined in
 
-[api/entities/Identity/index.ts:131](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L131)
+[api/entities/Identity/index.ts:119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Identity/index.ts#L119)
 
 ___
 
@@ -73,7 +70,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L129)
+[api/entities/Identity/index.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Identity/index.ts#L117)
 
 ___
 
@@ -85,7 +82,7 @@ Identity ID as stored in the blockchain
 
 #### Defined in
 
-[api/entities/Identity/index.ts:126](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L126)
+[api/entities/Identity/index.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Identity/index.ts#L114)
 
 ___
 
@@ -95,7 +92,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:130](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L130)
+[api/entities/Identity/index.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Identity/index.ts#L118)
 
 ___
 
@@ -109,49 +106,41 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
 ### areSecondaryAccountsFrozen
 
-▸ **areSecondaryAccountsFrozen**(): `Promise`\<`boolean`\>
+▸ **areSecondaryAccountsFrozen**(): `Promise`<`boolean`\>
 
 Check whether secondary Accounts are frozen
 
-#### Returns
-
-`Promise`\<`boolean`\>
-
 **`Note`**
 
-can be subscribed to, if connected to node using a web socket
+ can be subscribed to
 
-#### Defined in
+#### Returns
 
-[api/entities/Identity/index.ts:681](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L681)
+`Promise`<`boolean`\>
 
-▸ **areSecondaryAccountsFrozen**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
+▸ **areSecondaryAccountsFrozen**(`callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `callback` | [`SubCallback`](../wiki/api.entities.types#subcallback)\<`boolean`\> |
+| `callback` | [`SubCallback`](../wiki/types#subcallback)<`boolean`\> |
 
 #### Returns
 
-`Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:682](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L682)
+`Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 ___
 
 ### checkRoles
 
-▸ **checkRoles**(`roles`): `Promise`\<[`CheckRolesResult`](../wiki/api.entities.types.CheckRolesResult)\>
+▸ **checkRoles**(`roles`): `Promise`<[`CheckRolesResult`](../wiki/types.CheckRolesResult)\>
 
 Check whether this Identity possesses all specified roles
 
@@ -159,68 +148,43 @@ Check whether this Identity possesses all specified roles
 
 | Name | Type |
 | :------ | :------ |
-| `roles` | [`Role`](../wiki/api.procedures.types#role)[] |
+| `roles` | [`Role`](../wiki/types#role)[] |
 
 #### Returns
 
-`Promise`\<[`CheckRolesResult`](../wiki/api.entities.types.CheckRolesResult)\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:466](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L466)
+`Promise`<[`CheckRolesResult`](../wiki/types.CheckRolesResult)\>
 
 ___
 
 ### exists
 
-▸ **exists**(): `Promise`\<`boolean`\>
+▸ **exists**(): `Promise`<`boolean`\>
 
 Determine whether this Identity exists on chain
 
-#### Returns
-
-`Promise`\<`boolean`\>
-
 **`Note`**
 
-asset Identities aren't considered to exist for this check
+ asset Identities aren't considered to exist for this check
+
+#### Returns
+
+`Promise`<`boolean`\>
 
 #### Overrides
 
 [Entity](../wiki/api.entities.Entity.Entity).[exists](../wiki/api.entities.Entity.Entity#exists)
 
-#### Defined in
-
-[api/entities/Identity/index.ts:858](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L858)
-
 ___
 
 ### getAssetBalance
 
-▸ **getAssetBalance**(`args`): `Promise`\<`BigNumber`\>
+▸ **getAssetBalance**(`args`): `Promise`<`BigNumber`\>
 
 Retrieve the balance of a particular Asset
 
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `args` | `Object` |
-| `args.ticker` | `string` |
-
-#### Returns
-
-`Promise`\<`BigNumber`\>
-
 **`Note`**
 
-can be subscribed to, if connected to node using a web socket
-
-#### Defined in
-
-[api/entities/Identity/index.ts:207](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L207)
-
-▸ **getAssetBalance**(`args`, `callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
+ can be subscribed to
 
 #### Parameters
 
@@ -228,43 +192,56 @@ can be subscribed to, if connected to node using a web socket
 | :------ | :------ |
 | `args` | `Object` |
 | `args.ticker` | `string` |
-| `callback` | [`SubCallback`](../wiki/api.entities.types#subcallback)\<`BigNumber`\> |
 
 #### Returns
 
-`Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
+`Promise`<`BigNumber`\>
 
-#### Defined in
+▸ **getAssetBalance**(`args`, `callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
-[api/entities/Identity/index.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L208)
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `args` | `Object` |
+| `args.ticker` | `string` |
+| `callback` | [`SubCallback`](../wiki/types#subcallback)<`BigNumber`\> |
+
+#### Returns
+
+`Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 ___
 
 ### getChildIdentities
 
-▸ **getChildIdentities**(): `Promise`\<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)[]\>
+▸ **getChildIdentities**(): `Promise`<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)[]\>
 
 Returns the list of all child identities
 
-#### Returns
-
-`Promise`\<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)[]\>
-
 **`Note`**
 
-this query can be potentially **SLOW** depending on the number of parent Identities present on the chain
+ this query can be potentially **SLOW** depending on the number of parent Identities present on the chain
 
-#### Defined in
+#### Returns
 
-[api/entities/Identity/index.ts:910](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L910)
+`Promise`<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)[]\>
 
 ___
 
 ### getHeldAssets
 
-▸ **getHeldAssets**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>\>
+▸ **getHeldAssets**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>\>
 
 Retrieve a list of all Assets which were held at one point by this Identity
+
+**`Note`**
+
+ uses the middlewareV2
+
+**`Note`**
+
+ supports pagination
 
 #### Parameters
 
@@ -277,27 +254,23 @@ Retrieve a list of all Assets which were held at one point by this Identity
 
 #### Returns
 
-`Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>\>
-
-**`Note`**
-
-uses the middlewareV2
-
-**`Note`**
-
-supports pagination
-
-#### Defined in
-
-[api/entities/Identity/index.ts:374](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L374)
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>\>
 
 ___
 
 ### getHeldNfts
 
-▸ **getHeldNfts**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`HeldNfts`](../wiki/api.entities.Asset.types.HeldNfts)\>\>
+▸ **getHeldNfts**(`opts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`HeldNfts`](../wiki/types.HeldNfts)\>\>
 
 Retrieve a list of all NftCollections which were held at one point by this Identity
+
+**`Note`**
+
+ uses the middlewareV2
+
+**`Note`**
+
+ supports pagination
 
 #### Parameters
 
@@ -310,258 +283,186 @@ Retrieve a list of all NftCollections which were held at one point by this Ident
 
 #### Returns
 
-`Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`HeldNfts`](../wiki/api.entities.Asset.types.HeldNfts)\>\>
-
-**`Note`**
-
-uses the middlewareV2
-
-**`Note`**
-
-supports pagination
-
-#### Defined in
-
-[api/entities/Identity/index.ts:419](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L419)
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`HeldNfts`](../wiki/types.HeldNfts)\>\>
 
 ___
 
 ### getHistoricalInstructions
 
-▸ **getHistoricalInstructions**(): `Promise`\<[`HistoricInstruction`](../wiki/api.entities.Venue.types#historicinstruction)[]\>
+▸ **getHistoricalInstructions**(): `Promise`<[`HistoricInstruction`](../wiki/api.entities.Venue.types#historicinstruction)[]\>
 
 Retrieve all Instructions that have been associated with this Identity's DID
 
-#### Returns
-
-`Promise`\<[`HistoricInstruction`](../wiki/api.entities.Venue.types#historicinstruction)[]\>
-
 **`Note`**
 
-uses the middleware V2
+ uses the middleware V2
 
-#### Defined in
+#### Returns
 
-[api/entities/Identity/index.ts:890](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L890)
+`Promise`<[`HistoricInstruction`](../wiki/api.entities.Venue.types#historicinstruction)[]\>
 
 ___
 
 ### getInstructions
 
-▸ **getInstructions**(): `Promise`\<[`GroupedInstructions`](../wiki/api.entities.Instruction.types.GroupedInstructions)\>
+▸ **getInstructions**(): `Promise`<[`GroupedInstructions`](../wiki/types.GroupedInstructions)\>
 
 Retrieve all Instructions where this Identity is a custodian of one or more portfolios in the legs,
   grouped by status
 
 #### Returns
 
-`Promise`\<[`GroupedInstructions`](../wiki/api.entities.Instruction.types.GroupedInstructions)\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:535](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L535)
+`Promise`<[`GroupedInstructions`](../wiki/types.GroupedInstructions)\>
 
 ___
 
 ### getInvolvedInstructions
 
-▸ **getInvolvedInstructions**(): `Promise`\<[`GroupedInvolvedInstructions`](../wiki/api.entities.Instruction.types.GroupedInvolvedInstructions)\>
+▸ **getInvolvedInstructions**(): `Promise`<[`GroupedInvolvedInstructions`](../wiki/types.GroupedInvolvedInstructions)\>
 
 Retrieve all Instructions where this Identity is a participant (owner/custodian),
   grouped by the role of the Identity and Instruction status
 
 #### Returns
 
-`Promise`\<[`GroupedInvolvedInstructions`](../wiki/api.entities.Instruction.types.GroupedInvolvedInstructions)\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:622](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L622)
-
-___
-
-### getMultiSigSigners
-
-▸ **getMultiSigSigners**(): `Promise`\<[`MultiSigSigners`](../wiki/api.entities.Account.MultiSig.types.MultiSigSigners)[]\>
-
-Returns the list of MultiSig accounts linked with this Identity along with the signatories
-
-#### Returns
-
-`Promise`\<[`MultiSigSigners`](../wiki/api.entities.Account.MultiSig.types.MultiSigSigners)[]\>
-
-**`Note`**
-
-this query can be potentially **SLOW** depending on the number of MultiSigs present on the chain
-
-#### Defined in
-
-[api/entities/Identity/index.ts:1025](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L1025)
+`Promise`<[`GroupedInvolvedInstructions`](../wiki/types.GroupedInvolvedInstructions)\>
 
 ___
 
 ### getPendingDistributions
 
-▸ **getPendingDistributions**(): `Promise`\<[`DistributionWithDetails`](../wiki/api.entities.types.DistributionWithDetails)[]\>
+▸ **getPendingDistributions**(): `Promise`<[`DistributionWithDetails`](../wiki/types.DistributionWithDetails)[]\>
 
 Retrieve every Dividend Distribution for which this Identity is eligible and hasn't been paid
 
+**`Note`**
+
+ uses the middleware
+
+**`Note`**
+
+ this query can be potentially **SLOW** depending on which Assets this Identity has held
+
 #### Returns
 
-`Promise`\<[`DistributionWithDetails`](../wiki/api.entities.types.DistributionWithDetails)[]\>
-
-**`Note`**
-
-uses the middleware
-
-**`Note`**
-
-this query can be potentially **SLOW** depending on which Assets this Identity has held
-
-#### Defined in
-
-[api/entities/Identity/index.ts:720](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L720)
+`Promise`<[`DistributionWithDetails`](../wiki/types.DistributionWithDetails)[]\>
 
 ___
 
 ### getPrimaryAccount
 
-▸ **getPrimaryAccount**(): `Promise`\<[`PermissionedAccount`](../wiki/api.entities.types.PermissionedAccount)\>
+▸ **getPrimaryAccount**(): `Promise`<[`PermissionedAccount`](../wiki/types.PermissionedAccount)\>
 
 Retrieve the primary Account associated with the Identity
 
-#### Returns
-
-`Promise`\<[`PermissionedAccount`](../wiki/api.entities.types.PermissionedAccount)\>
-
 **`Note`**
 
-can be subscribed to, if connected to node using a web socket
+ can be subscribed to
 
-#### Defined in
+#### Returns
 
-[api/entities/Identity/index.ts:310](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L310)
+`Promise`<[`PermissionedAccount`](../wiki/types.PermissionedAccount)\>
 
-▸ **getPrimaryAccount**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
+▸ **getPrimaryAccount**(`callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `callback` | [`SubCallback`](../wiki/api.entities.types#subcallback)\<[`PermissionedAccount`](../wiki/api.entities.types.PermissionedAccount)\> |
+| `callback` | [`SubCallback`](../wiki/types#subcallback)<[`PermissionedAccount`](../wiki/types.PermissionedAccount)\> |
 
 #### Returns
 
-`Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:311](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L311)
+`Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 ___
 
 ### getSecondaryAccounts
 
-▸ **getSecondaryAccounts**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`PermissionedAccount`](../wiki/api.entities.types.PermissionedAccount)\>\>
+▸ **getSecondaryAccounts**(`paginationOpts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`PermissionedAccount`](../wiki/types.PermissionedAccount)\>\>
 
 Get the list of secondary Accounts related to the Identity
 
-#### Parameters
+**`Note`**
 
-| Name | Type |
-| :------ | :------ |
-| `paginationOpts?` | [`PaginationOptions`](../wiki/api.entities.types.PaginationOptions) |
-
-#### Returns
-
-`Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`PermissionedAccount`](../wiki/api.entities.types.PermissionedAccount)\>\>
+ supports pagination
 
 **`Note`**
 
-supports pagination
-
-**`Note`**
-
-can be subscribed to, if connected to node using a web socket
-
-#### Defined in
-
-[api/entities/Identity/index.ts:775](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L775)
-
-▸ **getSecondaryAccounts**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
+ can be subscribed to
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `callback` | [`SubCallback`](../wiki/api.entities.types#subcallback)\<[`PermissionedAccount`](../wiki/api.entities.types.PermissionedAccount)[]\> |
+| `paginationOpts?` | [`PaginationOptions`](../wiki/types.PaginationOptions) |
 
 #### Returns
 
-`Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`PermissionedAccount`](../wiki/types.PermissionedAccount)\>\>
 
-#### Defined in
-
-[api/entities/Identity/index.ts:779](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L779)
-
-▸ **getSecondaryAccounts**(`paginationOpts`, `callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
+▸ **getSecondaryAccounts**(`callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `paginationOpts` | [`PaginationOptions`](../wiki/api.entities.types.PaginationOptions) |
-| `callback` | [`SubCallback`](../wiki/api.entities.types#subcallback)\<[`PermissionedAccount`](../wiki/api.entities.types.PermissionedAccount)[]\> |
+| `callback` | [`SubCallback`](../wiki/types#subcallback)<[`PermissionedAccount`](../wiki/types.PermissionedAccount)[]\> |
 
 #### Returns
 
-`Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
+`Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
-#### Defined in
+▸ **getSecondaryAccounts**(`paginationOpts`, `callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
-[api/entities/Identity/index.ts:783](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L783)
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `paginationOpts` | [`PaginationOptions`](../wiki/types.PaginationOptions) |
+| `callback` | [`SubCallback`](../wiki/types#subcallback)<[`PermissionedAccount`](../wiki/types.PermissionedAccount)[]\> |
+
+#### Returns
+
+`Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 ___
 
 ### getTrustingAssets
 
-▸ **getTrustingAssets**(): `Promise`\<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)[]\>
+▸ **getTrustingAssets**(): `Promise`<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)[]\>
 
 Get the list of Assets for which this Identity is a trusted claim issuer
 
-#### Returns
-
-`Promise`\<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)[]\>
-
 **`Note`**
 
-uses the middlewareV2
+ uses the middlewareV2
 
-#### Defined in
+#### Returns
 
-[api/entities/Identity/index.ts:490](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L490)
+`Promise`<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)[]\>
 
 ___
 
 ### getVenues
 
-▸ **getVenues**(): `Promise`\<[`Venue`](../wiki/api.entities.Venue.Venue)[]\>
+▸ **getVenues**(): `Promise`<[`Venue`](../wiki/api.entities.Venue.Venue)[]\>
 
 Retrieve all Venues created by this Identity
 
+**`Note`**
+
+ can be subscribed to
+
 #### Returns
 
-`Promise`\<[`Venue`](../wiki/api.entities.Venue.Venue)[]\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:507](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L507)
+`Promise`<[`Venue`](../wiki/api.entities.Venue.Venue)[]\>
 
 ___
 
 ### hasRole
 
-▸ **hasRole**(`role`): `Promise`\<`boolean`\>
+▸ **hasRole**(`role`): `Promise`<`boolean`\>
 
 Check whether this Identity possesses the specified Role
 
@@ -569,85 +470,47 @@ Check whether this Identity possesses the specified Role
 
 | Name | Type |
 | :------ | :------ |
-| `role` | [`Role`](../wiki/api.procedures.types#role) |
+| `role` | [`Role`](../wiki/types#role) |
 
 #### Returns
 
-`Promise`\<`boolean`\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:159](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L159)
+`Promise`<`boolean`\>
 
 ___
 
 ### hasValidCdd
 
-▸ **hasValidCdd**(): `Promise`\<`boolean`\>
+▸ **hasValidCdd**(): `Promise`<`boolean`\>
 
 Check whether this Identity has a valid CDD claim
 
 #### Returns
 
-`Promise`\<`boolean`\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:258](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L258)
-
-___
-
-### isAssetPreApproved
-
-▸ **isAssetPreApproved**(`asset`): `Promise`\<`boolean`\>
-
-Returns whether or not this Identity has pre-approved a particular asset
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `asset` | `string` \| [`BaseAsset`](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset) |
-
-#### Returns
-
-`Promise`\<`boolean`\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:998](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L998)
+`Promise`<`boolean`\>
 
 ___
 
 ### isCddProvider
 
-▸ **isCddProvider**(): `Promise`\<`boolean`\>
+▸ **isCddProvider**(): `Promise`<`boolean`\>
 
 Check whether this Identity is a CDD provider
 
 #### Returns
 
-`Promise`\<`boolean`\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:291](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L291)
+`Promise`<`boolean`\>
 
 ___
 
 ### isChild
 
-▸ **isChild**(): `Promise`\<`boolean`\>
+▸ **isChild**(): `Promise`<`boolean`\>
 
 Check whether this Identity is a child Identity
 
 #### Returns
 
-`Promise`\<`boolean`\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:951](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L951)
+`Promise`<`boolean`\>
 
 ___
 
@@ -661,7 +524,7 @@ Determine whether this Entity is the same as another one
 
 | Name | Type |
 | :------ | :------ |
-| `entity` | [`Entity`](../wiki/api.entities.Entity.Entity)\<`unknown`, `unknown`\> |
+| `entity` | [`Entity`](../wiki/api.entities.Entity.Entity)<`unknown`, `unknown`\> |
 
 #### Returns
 
@@ -671,47 +534,17 @@ Determine whether this Entity is the same as another one
 
 [Entity](../wiki/api.entities.Entity.Entity).[isEqual](../wiki/api.entities.Entity.Entity#isequal)
 
-#### Defined in
-
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Entity.ts#L61)
-
 ___
 
 ### isGcMember
 
-▸ **isGcMember**(): `Promise`\<`boolean`\>
+▸ **isGcMember**(): `Promise`<`boolean`\>
 
 Check whether this Identity is Governance Committee member
 
 #### Returns
 
-`Promise`\<`boolean`\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:274](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L274)
-
-___
-
-### preApprovedAssets
-
-▸ **preApprovedAssets**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`Asset`](../wiki/api.entities.Asset.types#asset)\>\>
-
-Returns a list of all assets this Identity has pre-approved. These assets will not require affirmation when being received in settlements
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `paginationOpts?` | [`PaginationOptions`](../wiki/api.entities.types.PaginationOptions) |
-
-#### Returns
-
-`Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`Asset`](../wiki/api.entities.Asset.types#asset)\>\>
-
-#### Defined in
-
-[api/entities/Identity/index.ts:962](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L962)
+`Promise`<`boolean`\>
 
 ___
 
@@ -729,49 +562,41 @@ Return the Identity's DID
 
 [Entity](../wiki/api.entities.Entity.Entity).[toHuman](../wiki/api.entities.Entity.Entity#tohuman)
 
-#### Defined in
-
-[api/entities/Identity/index.ts:881](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L881)
-
 ___
 
 ### unlinkChild
 
-▸ **unlinkChild**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **unlinkChild**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Unlinks a child identity
+
+**`Throws`**
+
+ if
+ - the `child` is not a child of this identity
+ - the transaction signer is not the primary key of the parent identity
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [unlinkChild.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `args` | [`UnlinkChildParams`](../wiki/api.procedures.types.UnlinkChildParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-**`Throws`**
-
-if
- - the `child` is not a child of this identity
- - the transaction signer is not the primary key of the parent identity
-
-**`Note`**
-
-this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [unlinkChild.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/entities/Identity/index.ts:944](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Identity/index.ts#L944)
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
 ### generateUuid
 
-▸ `Static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
+▸ `Static` **generateUuid**<`Identifiers`\>(`identifiers`): `string`
 
 Generate the Entity's UUID from its identifying properties
 
@@ -795,15 +620,11 @@ Generate the Entity's UUID from its identifying properties
 
 [Entity](../wiki/api.entities.Entity.Entity).[generateUuid](../wiki/api.entities.Entity.Entity#generateuuid)
 
-#### Defined in
-
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Entity.ts#L14)
-
 ___
 
 ### unserialize
 
-▸ `Static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
+▸ `Static` **unserialize**<`Identifiers`\>(`serialized`): `Identifiers`
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -826,7 +647,3 @@ Unserialize a UUID into its Unique Identifiers
 #### Inherited from
 
 [Entity](../wiki/api.entities.Entity.Entity).[unserialize](../wiki/api.entities.Entity.Entity#unserialize)
-
-#### Defined in
-
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Entity.ts#L23)

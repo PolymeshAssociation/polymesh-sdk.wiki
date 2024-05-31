@@ -31,7 +31,6 @@ Class used to manage all Fungible Asset functionality
 
 ### Methods
 
-- [addRequiredMediators](../wiki/api.entities.Asset.Fungible.FungibleAsset#addrequiredmediators)
 - [controllerTransfer](../wiki/api.entities.Asset.Fungible.FungibleAsset#controllertransfer)
 - [createdAt](../wiki/api.entities.Asset.Fungible.FungibleAsset#createdat)
 - [currentFundingRound](../wiki/api.entities.Asset.Fungible.FungibleAsset#currentfundinground)
@@ -40,15 +39,12 @@ Class used to manage all Fungible Asset functionality
 - [freeze](../wiki/api.entities.Asset.Fungible.FungibleAsset#freeze)
 - [getIdentifiers](../wiki/api.entities.Asset.Fungible.FungibleAsset#getidentifiers)
 - [getOperationHistory](../wiki/api.entities.Asset.Fungible.FungibleAsset#getoperationhistory)
-- [getRequiredMediators](../wiki/api.entities.Asset.Fungible.FungibleAsset#getrequiredmediators)
 - [getTransactionHistory](../wiki/api.entities.Asset.Fungible.FungibleAsset#gettransactionhistory)
-- [getVenueFilteringDetails](../wiki/api.entities.Asset.Fungible.FungibleAsset#getvenuefilteringdetails)
 - [investorCount](../wiki/api.entities.Asset.Fungible.FungibleAsset#investorcount)
 - [isEqual](../wiki/api.entities.Asset.Fungible.FungibleAsset#isequal)
 - [isFrozen](../wiki/api.entities.Asset.Fungible.FungibleAsset#isfrozen)
 - [modify](../wiki/api.entities.Asset.Fungible.FungibleAsset#modify)
 - [redeem](../wiki/api.entities.Asset.Fungible.FungibleAsset#redeem)
-- [removeRequiredMediators](../wiki/api.entities.Asset.Fungible.FungibleAsset#removerequiredmediators)
 - [setVenueFiltering](../wiki/api.entities.Asset.Fungible.FungibleAsset#setvenuefiltering)
 - [toHuman](../wiki/api.entities.Asset.Fungible.FungibleAsset#tohuman)
 - [transferOwnership](../wiki/api.entities.Asset.Fungible.FungibleAsset#transferownership)
@@ -64,7 +60,7 @@ Class used to manage all Fungible Asset functionality
 
 #### Defined in
 
-[api/entities/Asset/Fungible/index.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Fungible/index.ts#L46)
+[api/entities/Asset/Fungible/index.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/Fungible/index.ts#L59)
 
 ___
 
@@ -74,7 +70,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Fungible/index.ts:50](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Fungible/index.ts#L50)
+[api/entities/Asset/Fungible/index.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/Fungible/index.ts#L63)
 
 ___
 
@@ -88,7 +84,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L66)
+[api/entities/Asset/Base/BaseAsset.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/Base/BaseAsset.ts#L54)
 
 ___
 
@@ -98,7 +94,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Fungible/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Fungible/index.ts#L51)
+[api/entities/Asset/Fungible/index.ts:64](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/Fungible/index.ts#L64)
 
 ___
 
@@ -114,7 +110,7 @@ Identity ID of the Asset (used for Claims)
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L74)
+[api/entities/Asset/Base/BaseAsset.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/Base/BaseAsset.ts#L62)
 
 ___
 
@@ -128,7 +124,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L67)
+[api/entities/Asset/Base/BaseAsset.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/Base/BaseAsset.ts#L55)
 
 ___
 
@@ -138,7 +134,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Fungible/index.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Fungible/index.ts#L47)
+[api/entities/Asset/Fungible/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/Fungible/index.ts#L60)
 
 ___
 
@@ -152,7 +148,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L68)
+[api/entities/Asset/Base/BaseAsset.ts:56](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/Base/BaseAsset.ts#L56)
 
 ___
 
@@ -162,7 +158,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Fungible/index.ts:49](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Fungible/index.ts#L49)
+[api/entities/Asset/Fungible/index.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/Fungible/index.ts#L62)
 
 ___
 
@@ -176,7 +172,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L69)
+[api/entities/Asset/Base/BaseAsset.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/Base/BaseAsset.ts#L57)
 
 ___
 
@@ -186,7 +182,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Fungible/index.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Fungible/index.ts#L45)
+[api/entities/Asset/Fungible/index.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/Fungible/index.ts#L58)
 
 ___
 
@@ -202,7 +198,7 @@ ticker of the Asset
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L79)
+[api/entities/Asset/Base/BaseAsset.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/Base/BaseAsset.ts#L67)
 
 ___
 
@@ -212,7 +208,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Fungible/index.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Fungible/index.ts#L48)
+[api/entities/Asset/Fungible/index.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Asset/Fungible/index.ts#L61)
 
 ___
 
@@ -226,326 +222,226 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
-### addRequiredMediators
+### controllerTransfer
 
-▸ **addRequiredMediators**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **controllerTransfer**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
-Add required mediators. Mediators must approve any trades involving the asset
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `args` | [`AssetMediatorParams`](../wiki/api.procedures.types.AssetMediatorParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
-
-#### Returns
-
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+Force a transfer from a given Portfolio to the caller’s default Portfolio
 
 **`Note`**
 
-this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [addRequiredMediators.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [controllerTransfer.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Inherited from
-
-[BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[addRequiredMediators](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#addrequiredmediators)
-
-#### Defined in
-
-[api/entities/Asset/Base/BaseAsset.ts:218](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L218)
-
-___
-
-### controllerTransfer
-
-▸ **controllerTransfer**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-Force a transfer from a given Portfolio to the caller’s default Portfolio
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `args` | [`ControllerTransferParams`](../wiki/api.procedures.types.ControllerTransferParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-**`Note`**
-
-this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [controllerTransfer.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/entities/Asset/Fungible/index.ts:149](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Fungible/index.ts#L149)
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
 ### createdAt
 
-▸ **createdAt**(): `Promise`\<``null`` \| [`EventIdentifier`](../wiki/api.client.types.EventIdentifier)\>
+▸ **createdAt**(): `Promise`<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)\>
 
 Retrieve the identifier data (block number, date and event index) of the event that was emitted when the token was created
 
+**`Note`**
+
+ uses the middlewareV2
+
+**`Note`**
+
+ there is a possibility that the data is not ready by the time it is requested. In that case, `null` is returned
+
 #### Returns
 
-`Promise`\<``null`` \| [`EventIdentifier`](../wiki/api.client.types.EventIdentifier)\>
-
-**`Note`**
-
-uses the middlewareV2
-
-**`Note`**
-
-there is a possibility that the data is not ready by the time it is requested. In that case, `null` is returned
-
-#### Defined in
-
-[api/entities/Asset/Fungible/index.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Fungible/index.ts#L88)
+`Promise`<``null`` \| [`EventIdentifier`](../wiki/types.EventIdentifier)\>
 
 ___
 
 ### currentFundingRound
 
-▸ **currentFundingRound**(): `Promise`\<``null`` \| `string`\>
+▸ **currentFundingRound**(): `Promise`<``null`` \| `string`\>
 
 Retrieve the Asset's funding round
 
-#### Returns
-
-`Promise`\<``null`` \| `string`\>
-
 **`Note`**
 
-can be subscribed to, if connected to node using a web socket
+ can be subscribed to
 
-#### Inherited from
+#### Returns
 
-[BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[currentFundingRound](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#currentfundinground)
+`Promise`<``null`` \| `string`\>
 
-#### Defined in
-
-[api/entities/Asset/Base/BaseAsset.ts:457](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L457)
-
-▸ **currentFundingRound**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
+▸ **currentFundingRound**(`callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `callback` | [`SubCallback`](../wiki/api.entities.types#subcallback)\<``null`` \| `string`\> |
+| `callback` | [`SubCallback`](../wiki/types#subcallback)<``null`` \| `string`\> |
 
 #### Returns
 
-`Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
-
-#### Inherited from
-
-[BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[currentFundingRound](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#currentfundinground)
-
-#### Defined in
-
-[api/entities/Asset/Base/BaseAsset.ts:458](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L458)
+`Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 ___
 
 ### details
 
-▸ **details**(): `Promise`\<[`AssetDetails`](../wiki/api.entities.Asset.types.AssetDetails)\>
+▸ **details**(): `Promise`<[`AssetDetails`](../wiki/api.entities.Asset.types.AssetDetails)\>
 
 Retrieve the Asset's data
 
-#### Returns
-
-`Promise`\<[`AssetDetails`](../wiki/api.entities.Asset.types.AssetDetails)\>
-
 **`Note`**
 
-can be subscribed to, if connected to node using a web socket
+ can be subscribed to
+
+#### Returns
+
+`Promise`<[`AssetDetails`](../wiki/api.entities.Asset.types.AssetDetails)\>
 
 #### Inherited from
 
 [BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[details](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#details)
 
-#### Defined in
-
-[api/entities/Asset/Base/BaseAsset.ts:309](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L309)
-
-▸ **details**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
+▸ **details**(`callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `callback` | [`SubCallback`](../wiki/api.entities.types#subcallback)\<[`AssetDetails`](../wiki/api.entities.Asset.types.AssetDetails)\> |
+| `callback` | [`SubCallback`](../wiki/types#subcallback)<[`AssetDetails`](../wiki/api.entities.Asset.types.AssetDetails)\> |
 
 #### Returns
 
-`Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
+`Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 #### Inherited from
 
 [BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[details](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#details)
-
-#### Defined in
-
-[api/entities/Asset/Base/BaseAsset.ts:310](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L310)
 
 ___
 
 ### exists
 
-▸ **exists**(): `Promise`\<`boolean`\>
+▸ **exists**(): `Promise`<`boolean`\>
 
 Determine whether this FungibleAsset exists on chain
 
 #### Returns
 
-`Promise`\<`boolean`\>
+`Promise`<`boolean`\>
 
 #### Overrides
 
 BaseAsset.exists
 
-#### Defined in
-
-[api/entities/Asset/Fungible/index.ts:252](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Fungible/index.ts#L252)
-
 ___
 
 ### freeze
 
-▸ **freeze**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **freeze**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Freeze transfers of the Asset
+
+**`Note`**
+
+ this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [freeze.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-**`Note`**
-
-this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoArgsProcedureMethod), which means you can call [freeze.checkAuthorization](../wiki/api.procedures.types.NoArgsProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 #### Inherited from
 
 [BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[freeze](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#freeze)
 
-#### Defined in
-
-[api/entities/Asset/Base/BaseAsset.ts:198](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L198)
-
 ___
 
 ### getIdentifiers
 
-▸ **getIdentifiers**(): `Promise`\<[`SecurityIdentifier`](../wiki/api.entities.Asset.types.SecurityIdentifier)[]\>
+▸ **getIdentifiers**(): `Promise`<[`SecurityIdentifier`](../wiki/types.SecurityIdentifier)[]\>
 
 Retrieve the Asset's identifiers list
 
-#### Returns
-
-`Promise`\<[`SecurityIdentifier`](../wiki/api.entities.Asset.types.SecurityIdentifier)[]\>
-
 **`Note`**
 
-can be subscribed to, if connected to node using a web socket
+ can be subscribed to
+
+#### Returns
+
+`Promise`<[`SecurityIdentifier`](../wiki/types.SecurityIdentifier)[]\>
 
 #### Inherited from
 
 [BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[getIdentifiers](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#getidentifiers)
 
-#### Defined in
-
-[api/entities/Asset/Base/BaseAsset.ts:237](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L237)
-
-▸ **getIdentifiers**(`callback?`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
+▸ **getIdentifiers**(`callback?`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `callback?` | [`SubCallback`](../wiki/api.entities.types#subcallback)\<[`SecurityIdentifier`](../wiki/api.entities.Asset.types.SecurityIdentifier)[]\> |
+| `callback?` | [`SubCallback`](../wiki/types#subcallback)<[`SecurityIdentifier`](../wiki/types.SecurityIdentifier)[]\> |
 
 #### Returns
 
-`Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
+`Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 #### Inherited from
 
 [BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[getIdentifiers](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#getidentifiers)
 
-#### Defined in
-
-[api/entities/Asset/Base/BaseAsset.ts:238](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L238)
-
 ___
 
 ### getOperationHistory
 
-▸ **getOperationHistory**(): `Promise`\<[`HistoricAgentOperation`](../wiki/api.entities.Asset.types.HistoricAgentOperation)[]\>
+▸ **getOperationHistory**(): `Promise`<[`HistoricAgentOperation`](../wiki/types.HistoricAgentOperation)[]\>
 
 Retrieve this Asset's Operation History
 
-#### Returns
+**`Note`**
 
-`Promise`\<[`HistoricAgentOperation`](../wiki/api.entities.Asset.types.HistoricAgentOperation)[]\>
+ Operations are grouped by the agent Identity who performed them
 
 **`Note`**
 
-Operations are grouped by the agent Identity who performed them
-
-**`Note`**
-
-uses the middlewareV2
-
-#### Defined in
-
-[api/entities/Asset/Fungible/index.ts:160](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Fungible/index.ts#L160)
-
-___
-
-### getRequiredMediators
-
-▸ **getRequiredMediators**(): `Promise`\<[`Identity`](../wiki/api.entities.Identity.Identity)[]\>
-
-Get required Asset mediators. These Identities must approve any Instruction involving the asset
+ uses the middlewareV2
 
 #### Returns
 
-`Promise`\<[`Identity`](../wiki/api.entities.Identity.Identity)[]\>
-
-#### Inherited from
-
-[BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[getRequiredMediators](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#getrequiredmediators)
-
-#### Defined in
-
-[api/entities/Asset/Base/BaseAsset.ts:403](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L403)
+`Promise`<[`HistoricAgentOperation`](../wiki/types.HistoricAgentOperation)[]\>
 
 ___
 
 ### getTransactionHistory
 
-▸ **getTransactionHistory**(`opts`): `Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`HistoricAssetTransaction`](../wiki/api.entities.Asset.types.HistoricAssetTransaction)\>\>
+▸ **getTransactionHistory**(`opts`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`HistoricAssetTransaction`](../wiki/api.entities.Asset.types.HistoricAssetTransaction)\>\>
 
 Retrieve this Asset's transaction History
+
+**`Note`**
+
+ uses the middlewareV2
 
 #### Parameters
 
@@ -557,51 +453,19 @@ Retrieve this Asset's transaction History
 
 #### Returns
 
-`Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`HistoricAssetTransaction`](../wiki/api.entities.Asset.types.HistoricAssetTransaction)\>\>
-
-**`Note`**
-
-uses the middlewareV2
-
-#### Defined in
-
-[api/entities/Asset/Fungible/index.ts:189](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Fungible/index.ts#L189)
-
-___
-
-### getVenueFilteringDetails
-
-▸ **getVenueFilteringDetails**(): `Promise`\<[`VenueFilteringDetails`](../wiki/api.entities.Asset.types.VenueFilteringDetails)\>
-
-Get venue filtering details
-
-#### Returns
-
-`Promise`\<[`VenueFilteringDetails`](../wiki/api.entities.Asset.types.VenueFilteringDetails)\>
-
-#### Inherited from
-
-[BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[getVenueFilteringDetails](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#getvenuefilteringdetails)
-
-#### Defined in
-
-[api/entities/Asset/Base/BaseAsset.ts:422](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L422)
+`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`HistoricAssetTransaction`](../wiki/api.entities.Asset.types.HistoricAssetTransaction)\>\>
 
 ___
 
 ### investorCount
 
-▸ **investorCount**(): `Promise`\<`BigNumber`\>
+▸ **investorCount**(): `Promise`<`BigNumber`\>
 
 Retrieve the amount of unique investors that hold this Asset
 
 #### Returns
 
-`Promise`\<`BigNumber`\>
-
-#### Defined in
-
-[api/entities/Asset/Fungible/index.ts:119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Fungible/index.ts#L119)
+`Promise`<`BigNumber`\>
 
 ___
 
@@ -615,7 +479,7 @@ Determine whether this Entity is the same as another one
 
 | Name | Type |
 | :------ | :------ |
-| `entity` | [`Entity`](../wiki/api.entities.Entity.Entity)\<`unknown`, `unknown`\> |
+| `entity` | [`Entity`](../wiki/api.entities.Entity.Entity)<`unknown`, `unknown`\> |
 
 #### Returns
 
@@ -625,181 +489,121 @@ Determine whether this Entity is the same as another one
 
 [BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[isEqual](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#isequal)
 
-#### Defined in
-
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Entity.ts#L61)
-
 ___
 
 ### isFrozen
 
-▸ **isFrozen**(): `Promise`\<`boolean`\>
+▸ **isFrozen**(): `Promise`<`boolean`\>
 
 Check whether transfers are frozen for the Asset
 
-#### Returns
-
-`Promise`\<`boolean`\>
-
 **`Note`**
 
-can be subscribed to, if connected to node using a web socket
+ can be subscribed to
+
+#### Returns
+
+`Promise`<`boolean`\>
 
 #### Inherited from
 
 [BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[isFrozen](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#isfrozen)
 
-#### Defined in
-
-[api/entities/Asset/Base/BaseAsset.ts:274](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L274)
-
-▸ **isFrozen**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
+▸ **isFrozen**(`callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `callback` | [`SubCallback`](../wiki/api.entities.types#subcallback)\<`boolean`\> |
+| `callback` | [`SubCallback`](../wiki/types#subcallback)<`boolean`\> |
 
 #### Returns
 
-`Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
+`Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
 
 #### Inherited from
 
 [BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[isFrozen](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#isfrozen)
 
-#### Defined in
-
-[api/entities/Asset/Base/BaseAsset.ts:275](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L275)
-
 ___
 
 ### modify
 
-▸ **modify**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Asset`](../wiki/api.entities.Asset.types#asset), [`Asset`](../wiki/api.entities.Asset.types#asset)\>\>
+▸ **modify**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset), [`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>\>
 
 Modify some properties of the Asset
+
+**`Throws`**
+
+ if the passed values result in no changes being made to the Asset
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [modify.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `args` | [`ModifyAssetParams`](../wiki/api.procedures.types#modifyassetparams) |
-| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Asset`](../wiki/api.entities.Asset.types#asset), [`Asset`](../wiki/api.entities.Asset.types#asset)\>\>
-
-**`Throws`**
-
-if the passed values result in no changes being made to the Asset
-
-**`Note`**
-
-this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [modify.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Inherited from
-
-[BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[modify](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#modify)
-
-#### Defined in
-
-[api/entities/Asset/Base/BaseAsset.ts:124](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L124)
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset), [`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>\>
 
 ___
 
 ### redeem
 
-▸ **redeem**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **redeem**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Redeem (burn) an amount of this Asset's tokens
+
+**`Note`**
+
+ tokens are removed from the caller's Default Portfolio
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [redeem.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `args` | [`RedeemTokensParams`](../wiki/api.procedures.types.RedeemTokensParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-**`Note`**
-
-this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [redeem.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/entities/Asset/Fungible/index.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Fungible/index.ts#L112)
-
-___
-
-### removeRequiredMediators
-
-▸ **removeRequiredMediators**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-Remove required mediators
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `args` | [`AssetMediatorParams`](../wiki/api.procedures.types.AssetMediatorParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
-
-#### Returns
-
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-**`Note`**
-
-this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [removeRequiredMediators.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Inherited from
-
-[BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[removeRequiredMediators](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#removerequiredmediators)
-
-#### Defined in
-
-[api/entities/Asset/Base/BaseAsset.ts:228](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L228)
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
 ### setVenueFiltering
 
-▸ **setVenueFiltering**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **setVenueFiltering**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Enable/disable venue filtering for this Asset and/or set allowed/disallowed venues
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [setVenueFiltering.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `args` | [`SetVenueFilteringParams`](../wiki/api.procedures.types#setvenuefilteringparams) |
-| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-**`Note`**
-
-this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [setVenueFiltering.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Inherited from
-
-[BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[setVenueFiltering](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#setvenuefiltering)
-
-#### Defined in
-
-[api/entities/Asset/Base/BaseAsset.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L102)
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 ___
 
@@ -817,85 +621,73 @@ Return the NftCollection's ticker
 
 [BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[toHuman](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#tohuman)
 
-#### Defined in
-
-[api/entities/Asset/Base/BaseAsset.ts:514](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L514)
-
 ___
 
 ### transferOwnership
 
-▸ **transferOwnership**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
+▸ **transferOwnership**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
 
 Transfer ownership of the Asset to another Identity. This generates an authorization request that must be accepted
   by the recipient
+
+**`Note`**
+
+ this will create [Authorization Request](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest) which has to be accepted by the `target` Identity.
+  An [Account](../wiki/api.entities.Account.Account) or [Identity](../wiki/api.entities.Identity.Identity) can fetch its pending Authorization Requests by calling [authorizations.getReceived](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getreceived).
+  Also, an Account or Identity can directly fetch the details of an Authorization Request by calling [authorizations.getOne](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getone)
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [transferOwnership.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `args` | [`TransferAssetOwnershipParams`](../wiki/api.procedures.types.TransferAssetOwnershipParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
-
-**`Note`**
-
-this will create [Authorization Request](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest) which has to be accepted by the `target` Identity.
-  An [Account](../wiki/api.entities.Account.Account) or [Identity](../wiki/api.entities.Identity.Identity) can fetch its pending Authorization Requests by calling [authorizations.getReceived](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getreceived).
-  Also, an Account or Identity can directly fetch the details of an Authorization Request by calling [authorizations.getOne](../wiki/api.entities.common.namespaces.Authorizations.Authorizations#getone)
-
-**`Note`**
-
-this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [transferOwnership.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest.AuthorizationRequest)\>\>
 
 #### Inherited from
 
 [BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[transferOwnership](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#transferownership)
 
-#### Defined in
-
-[api/entities/Asset/Base/BaseAsset.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L92)
-
 ___
 
 ### unfreeze
 
-▸ **unfreeze**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **unfreeze**(`opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Unfreeze transfers of the Asset
+
+**`Note`**
+
+ this method is of type [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod), which means you can call [unfreeze.checkAuthorization](../wiki/types.NoArgsProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-**`Note`**
-
-this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoArgsProcedureMethod), which means you can call [unfreeze.checkAuthorization](../wiki/api.procedures.types.NoArgsProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 #### Inherited from
 
 [BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[unfreeze](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#unfreeze)
 
-#### Defined in
-
-[api/entities/Asset/Base/BaseAsset.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/Base/BaseAsset.ts#L208)
-
 ___
 
 ### generateUuid
 
-▸ `Static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
+▸ `Static` **generateUuid**<`Identifiers`\>(`identifiers`): `string`
 
 Generate the Entity's UUID from its identifying properties
 
@@ -919,15 +711,11 @@ Generate the Entity's UUID from its identifying properties
 
 [BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[generateUuid](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#generateuuid)
 
-#### Defined in
-
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Entity.ts#L14)
-
 ___
 
 ### unserialize
 
-▸ `Static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
+▸ `Static` **unserialize**<`Identifiers`\>(`serialized`): `Identifiers`
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -950,7 +738,3 @@ Unserialize a UUID into its Unique Identifiers
 #### Inherited from
 
 [BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[unserialize](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#unserialize)
-
-#### Defined in
-
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Entity.ts#L23)

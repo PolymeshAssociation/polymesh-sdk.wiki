@@ -49,7 +49,7 @@ Asset affected by this Corporate Action
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/CorporateActionBase/index.ts#L75)
+[api/entities/CorporateActionBase/index.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/CorporateActionBase/index.ts#L75)
 
 ___
 
@@ -65,7 +65,7 @@ date at which the Corporate Action was created
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/CorporateActionBase/index.ts#L80)
+[api/entities/CorporateActionBase/index.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/CorporateActionBase/index.ts#L80)
 
 ___
 
@@ -81,7 +81,7 @@ default percentage (0-100) of tax withholding for this Corporate Action
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/CorporateActionBase/index.ts#L96)
+[api/entities/CorporateActionBase/index.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/CorporateActionBase/index.ts#L96)
 
 ___
 
@@ -97,7 +97,7 @@ brief text description of the Corporate Action
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/CorporateActionBase/index.ts#L85)
+[api/entities/CorporateActionBase/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/CorporateActionBase/index.ts#L85)
 
 ___
 
@@ -113,7 +113,7 @@ internal Corporate Action ID
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/CorporateActionBase/index.ts#L70)
+[api/entities/CorporateActionBase/index.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/CorporateActionBase/index.ts#L70)
 
 ___
 
@@ -130,7 +130,7 @@ Asset Holder Identities related to this Corporate action. If the treatment is `E
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/CorporateActionBase/index.ts#L91)
+[api/entities/CorporateActionBase/index.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/CorporateActionBase/index.ts#L91)
 
 ___
 
@@ -147,7 +147,7 @@ percentage (0-100) of tax withholding per Identity. Any Identity not present
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/CorporateActionBase/index.ts#L102)
+[api/entities/CorporateActionBase/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/CorporateActionBase/index.ts#L102)
 
 ___
 
@@ -161,13 +161,13 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
 ### checkpoint
 
-▸ **checkpoint**(): `Promise`\<``null`` \| [`CheckpointSchedule`](../wiki/api.entities.CheckpointSchedule.CheckpointSchedule) \| [`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint)\>
+▸ **checkpoint**(): `Promise`<``null`` \| [`CheckpointSchedule`](../wiki/api.entities.CheckpointSchedule.CheckpointSchedule) \| [`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint)\>
 
 Retrieve the Checkpoint associated with this Corporate Action. If the Checkpoint is scheduled and has
   not been created yet, the corresponding CheckpointSchedule is returned instead. A null value means
@@ -175,35 +175,27 @@ Retrieve the Checkpoint associated with this Corporate Action. If the Checkpoint
 
 #### Returns
 
-`Promise`\<``null`` \| [`CheckpointSchedule`](../wiki/api.entities.CheckpointSchedule.CheckpointSchedule) \| [`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint)\>
+`Promise`<``null`` \| [`CheckpointSchedule`](../wiki/api.entities.CheckpointSchedule.CheckpointSchedule) \| [`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint)\>
 
 #### Inherited from
 
 [CorporateActionBase](../wiki/api.entities.CorporateActionBase.CorporateActionBase).[checkpoint](../wiki/api.entities.CorporateActionBase.CorporateActionBase#checkpoint)
 
-#### Defined in
-
-[api/entities/CorporateActionBase/index.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/CorporateActionBase/index.ts#L181)
-
 ___
 
 ### exists
 
-▸ **exists**(): `Promise`\<`boolean`\>
+▸ **exists**(): `Promise`<`boolean`\>
 
 Determine whether this Corporate Action exists on chain
 
 #### Returns
 
-`Promise`\<`boolean`\>
+`Promise`<`boolean`\>
 
 #### Inherited from
 
 [CorporateActionBase](../wiki/api.entities.CorporateActionBase.CorporateActionBase).[exists](../wiki/api.entities.CorporateActionBase.CorporateActionBase#exists)
-
-#### Defined in
-
-[api/entities/CorporateActionBase/index.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/CorporateActionBase/index.ts#L170)
 
 ___
 
@@ -217,7 +209,7 @@ Determine whether this Entity is the same as another one
 
 | Name | Type |
 | :------ | :------ |
-| `entity` | [`Entity`](../wiki/api.entities.Entity.Entity)\<`unknown`, `unknown`\> |
+| `entity` | [`Entity`](../wiki/api.entities.Entity.Entity)<`unknown`, `unknown`\> |
 
 #### Returns
 
@@ -227,77 +219,65 @@ Determine whether this Entity is the same as another one
 
 [CorporateActionBase](../wiki/api.entities.CorporateActionBase.CorporateActionBase).[isEqual](../wiki/api.entities.CorporateActionBase.CorporateActionBase#isequal)
 
-#### Defined in
-
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Entity.ts#L61)
-
 ___
 
 ### linkDocuments
 
-▸ **linkDocuments**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **linkDocuments**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Link a list of documents to this corporate action
+
+**`Note`**
+
+ any previous links are removed in favor of the new list
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [linkDocuments.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `args` | [`LinkCaDocsParams`](../wiki/api.procedures.types.LinkCaDocsParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-**`Note`**
-
-any previous links are removed in favor of the new list
-
-**`Note`**
-
-this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [linkDocuments.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 #### Inherited from
 
 [CorporateActionBase](../wiki/api.entities.CorporateActionBase.CorporateActionBase).[linkDocuments](../wiki/api.entities.CorporateActionBase.CorporateActionBase#linkdocuments)
 
-#### Defined in
-
-[api/entities/CorporateActionBase/index.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/CorporateActionBase/index.ts#L150)
-
 ___
 
 ### modifyCheckpoint
 
-▸ **modifyCheckpoint**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+▸ **modifyCheckpoint**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 Modify the Corporate Action's Checkpoint
+
+**`Note`**
+
+ this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [modifyCheckpoint.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `args` | [`ModifyCaCheckpointParams`](../wiki/api.procedures.types.ModifyCaCheckpointParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-**`Note`**
-
-this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [modifyCheckpoint.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`void`, `void`\>\>
 
 #### Overrides
 
 [CorporateActionBase](../wiki/api.entities.CorporateActionBase.CorporateActionBase).[modifyCheckpoint](../wiki/api.entities.CorporateActionBase.CorporateActionBase#modifycheckpoint)
-
-#### Defined in
-
-[api/entities/CorporateAction.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/CorporateAction.ts#L67)
 
 ___
 
@@ -315,15 +295,11 @@ Return the Corporate Action's static data
 
 [CorporateActionBase](../wiki/api.entities.CorporateActionBase.CorporateActionBase).[toHuman](../wiki/api.entities.CorporateActionBase.CorporateActionBase#tohuman)
 
-#### Defined in
-
-[api/entities/CorporateActionBase/index.ts:260](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/CorporateActionBase/index.ts#L260)
-
 ___
 
 ### generateUuid
 
-▸ `Static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
+▸ `Static` **generateUuid**<`Identifiers`\>(`identifiers`): `string`
 
 Generate the Entity's UUID from its identifying properties
 
@@ -347,15 +323,11 @@ Generate the Entity's UUID from its identifying properties
 
 [CorporateActionBase](../wiki/api.entities.CorporateActionBase.CorporateActionBase).[generateUuid](../wiki/api.entities.CorporateActionBase.CorporateActionBase#generateuuid)
 
-#### Defined in
-
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Entity.ts#L14)
-
 ___
 
 ### unserialize
 
-▸ `Static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
+▸ `Static` **unserialize**<`Identifiers`\>(`serialized`): `Identifiers`
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -378,7 +350,3 @@ Unserialize a UUID into its Unique Identifiers
 #### Inherited from
 
 [CorporateActionBase](../wiki/api.entities.CorporateActionBase.CorporateActionBase).[unserialize](../wiki/api.entities.CorporateActionBase.CorporateActionBase#unserialize)
-
-#### Defined in
-
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Entity.ts#L23)

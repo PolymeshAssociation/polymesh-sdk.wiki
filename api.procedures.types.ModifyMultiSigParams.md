@@ -19,16 +19,16 @@ The MultiSig to be modified
 
 #### Defined in
 
-[api/procedures/types.ts:1489](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/procedures/types.ts#L1489)
+[api/procedures/types.ts:1109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/procedures/types.ts#L1109)
 
 ___
 
 ### signers
 
-• **signers**: [`Signer`](../wiki/api.entities.types#signer)[]
+• **signers**: [`Signer`](../wiki/types#signer)[]
 
 The signers to set for the MultiSig
 
 #### Defined in
 
-[api/procedures/types.ts:1493](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/procedures/types.ts#L1493)
+[api/procedures/types.ts:1113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/procedures/types.ts#L1113)

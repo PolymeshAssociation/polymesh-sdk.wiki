@@ -7,11 +7,8 @@
 ### Enumeration Members
 
 - [Affirm](../wiki/api.procedures.types.InstructionAffirmationOperation#affirm)
-- [AffirmAsMediator](../wiki/api.procedures.types.InstructionAffirmationOperation#affirmasmediator)
 - [Reject](../wiki/api.procedures.types.InstructionAffirmationOperation#reject)
-- [RejectAsMediator](../wiki/api.procedures.types.InstructionAffirmationOperation#rejectasmediator)
 - [Withdraw](../wiki/api.procedures.types.InstructionAffirmationOperation#withdraw)
-- [WithdrawAsMediator](../wiki/api.procedures.types.InstructionAffirmationOperation#withdrawasmediator)
 
 ## Enumeration Members
 
@@ -21,17 +18,7 @@
 
 #### Defined in
 
-[api/procedures/types.ts:915](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/procedures/types.ts#L915)
-
-___
-
-### AffirmAsMediator
-
-• **AffirmAsMediator** = ``"AffirmAsMediator"``
-
-#### Defined in
-
-[api/procedures/types.ts:918](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/procedures/types.ts#L918)
+[api/procedures/types.ts:571](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/procedures/types.ts#L571)
 
 ___
 
@@ -41,17 +28,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:917](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/procedures/types.ts#L917)
-
-___
-
-### RejectAsMediator
-
-• **RejectAsMediator** = ``"RejectAsMediator"``
-
-#### Defined in
-
-[api/procedures/types.ts:920](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/procedures/types.ts#L920)
+[api/procedures/types.ts:573](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/procedures/types.ts#L573)
 
 ___
 
@@ -61,14 +38,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:916](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/procedures/types.ts#L916)
-
-___
-
-### WithdrawAsMediator
-
-• **WithdrawAsMediator** = ``"WithdrawAsMediator"``
-
-#### Defined in
-
-[api/procedures/types.ts:919](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/procedures/types.ts#L919)
+[api/procedures/types.ts:572](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/procedures/types.ts#L572)

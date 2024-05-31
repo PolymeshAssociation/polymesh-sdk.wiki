@@ -5,13 +5,6 @@
 ### References
 
 - [AcceptPrimaryKeyRotationParams](../wiki/types#acceptprimarykeyrotationparams)
-- [Account](../wiki/types#account)
-- [AccountBalance](../wiki/types#accountbalance)
-- [AccountIdentityRelation](../wiki/types#accountidentityrelation)
-- [AccountKeyType](../wiki/types#accountkeytype)
-- [AccountTypeInfo](../wiki/types#accounttypeinfo)
-- [AccreditedClaim](../wiki/types#accreditedclaim)
-- [ActiveTransferRestrictions](../wiki/types#activetransferrestrictions)
 - [AddAssetRequirementParams](../wiki/types#addassetrequirementparams)
 - [AddAssetStatParams](../wiki/types#addassetstatparams)
 - [AddClaimCountStatParams](../wiki/types#addclaimcountstatparams)
@@ -19,7 +12,6 @@
 - [AddClaimPercentageStatParams](../wiki/types#addclaimpercentagestatparams)
 - [AddClaimPercentageTransferRestrictionParams](../wiki/types#addclaimpercentagetransferrestrictionparams)
 - [AddClaimsParams](../wiki/types#addclaimsparams)
-- [AddCountStatInput](../wiki/types#addcountstatinput)
 - [AddCountStatParams](../wiki/types#addcountstatparams)
 - [AddCountTransferRestrictionParams](../wiki/types#addcounttransferrestrictionparams)
 - [AddInstructionParams](../wiki/types#addinstructionparams)
@@ -28,88 +20,42 @@
 - [AddInvestorUniquenessClaimParams](../wiki/types#addinvestoruniquenessclaimparams)
 - [AddPercentageStatParams](../wiki/types#addpercentagestatparams)
 - [AddPercentageTransferRestrictionParams](../wiki/types#addpercentagetransferrestrictionparams)
-- [AddRelayerPayingKeyAuthorizationData](../wiki/types#addrelayerpayingkeyauthorizationdata)
 - [AddRestrictionParams](../wiki/types#addrestrictionparams)
-- [AffiliateClaim](../wiki/types#affiliateclaim)
-- [AffirmAsMediatorParams](../wiki/types#affirmasmediatorparams)
 - [AffirmOrWithdrawInstructionParams](../wiki/types#affirmorwithdrawinstructionparams)
 - [AffirmationStatus](../wiki/types#affirmationstatus)
 - [AgentWithGroup](../wiki/types#agentwithgroup)
-- [AllowIdentityToCreatePortfoliosParams](../wiki/types#allowidentitytocreateportfoliosparams)
 - [AllowanceOperation](../wiki/types#allowanceoperation)
-- [AnyJson](../wiki/types#anyjson)
-- [ArrayTransactionArgument](../wiki/types#arraytransactionargument)
 - [Asset](../wiki/types#asset)
 - [AssetBase](../wiki/types#assetbase)
 - [AssetDetails](../wiki/types#assetdetails)
-- [AssetDocument](../wiki/types#assetdocument)
-- [AssetMediatorParams](../wiki/types#assetmediatorparams)
 - [AssetTx](../wiki/types#assettx)
-- [AssetWithGroup](../wiki/types#assetwithgroup)
-- [AttestPrimaryKeyRotationAuthorizationData](../wiki/types#attestprimarykeyrotationauthorizationdata)
 - [AttestPrimaryKeyRotationParams](../wiki/types#attestprimarykeyrotationparams)
-- [Authorization](../wiki/types#authorization)
-- [AuthorizationRequest](../wiki/types#authorizationrequest)
-- [AuthorizationType](../wiki/types#authorizationtype)
 - [AuthorshipTx](../wiki/types#authorshiptx)
 - [BabeTx](../wiki/types#babetx)
-- [Balance](../wiki/types#balance)
 - [BalancesTx](../wiki/types#balancestx)
-- [BaseHistoricAssetTransaction](../wiki/types#basehistoricassettransaction)
-- [BecomeAgentAuthorizationData](../wiki/types#becomeagentauthorizationdata)
-- [BlockedClaim](../wiki/types#blockedclaim)
 - [BridgeTx](../wiki/types#bridgetx)
-- [BuyLockupClaim](../wiki/types#buylockupclaim)
 - [CaCheckpointType](../wiki/types#cacheckpointtype)
 - [CapitalDistributionTx](../wiki/types#capitaldistributiontx)
-- [CddClaim](../wiki/types#cddclaim)
-- [CddProviderRole](../wiki/types#cddproviderrole)
 - [CddServiceProvidersTx](../wiki/types#cddserviceproviderstx)
-- [CheckPermissionsResult](../wiki/types#checkpermissionsresult)
-- [CheckRolesResult](../wiki/types#checkrolesresult)
-- [Checkpoint](../wiki/types#checkpoint)
-- [CheckpointSchedule](../wiki/types#checkpointschedule)
 - [CheckpointScheduleParams](../wiki/types#checkpointscheduleparams)
 - [CheckpointTx](../wiki/types#checkpointtx)
-- [CheckpointWithData](../wiki/types#checkpointwithdata)
-- [ChildIdentity](../wiki/types#childidentity)
-- [Claim](../wiki/types#claim)
-- [ClaimCountRestrictionValue](../wiki/types#claimcountrestrictionvalue)
-- [ClaimCountStatInput](../wiki/types#claimcountstatinput)
-- [ClaimCountTransferRestriction](../wiki/types#claimcounttransferrestriction)
 - [ClaimCountTransferRestrictionInput](../wiki/types#claimcounttransferrestrictioninput)
-- [ClaimData](../wiki/types#claimdata)
 - [ClaimOperation](../wiki/types#claimoperation)
-- [ClaimPercentageRestrictionValue](../wiki/types#claimpercentagerestrictionvalue)
-- [ClaimPercentageTransferRestriction](../wiki/types#claimpercentagetransferrestriction)
 - [ClaimPercentageTransferRestrictionInput](../wiki/types#claimpercentagetransferrestrictioninput)
-- [ClaimScope](../wiki/types#claimscope)
-- [ClaimTarget](../wiki/types#claimtarget)
-- [ClaimType](../wiki/types#claimtype)
 - [CollectionKey](../wiki/types#collectionkey)
 - [CollectionKeyInput](../wiki/types#collectionkeyinput)
 - [CommitteeMembershipTx](../wiki/types#committeemembershiptx)
-- [ComplexTransactionArgument](../wiki/types#complextransactionargument)
-- [Compliance](../wiki/types#compliance)
 - [ComplianceManagerTx](../wiki/types#compliancemanagertx)
-- [ComplianceRequirements](../wiki/types#compliancerequirements)
-- [Condition](../wiki/types#condition)
-- [ConditionBase](../wiki/types#conditionbase)
-- [ConditionCompliance](../wiki/types#conditioncompliance)
-- [ConditionTarget](../wiki/types#conditiontarget)
-- [ConditionType](../wiki/types#conditiontype)
 - [ConfigureDividendDistributionParams](../wiki/types#configuredividenddistributionparams)
 - [ConnectParams](../wiki/types#connectparams)
 - [ContractsTx](../wiki/types#contractstx)
 - [ControllerTransferParams](../wiki/types#controllertransferparams)
-- [CorporateAction](../wiki/types#corporateaction)
 - [CorporateActionDefaultConfig](../wiki/types#corporateactiondefaultconfig)
 - [CorporateActionKind](../wiki/types#corporateactionkind)
 - [CorporateActionParams](../wiki/types#corporateactionparams)
 - [CorporateActionTargets](../wiki/types#corporateactiontargets)
 - [CorporateActionTx](../wiki/types#corporateactiontx)
 - [CorporateBallotTx](../wiki/types#corporateballottx)
-- [CountTransferRestriction](../wiki/types#counttransferrestriction)
 - [CountTransferRestrictionInput](../wiki/types#counttransferrestrictioninput)
 - [CountryCode](../wiki/types#countrycode)
 - [CreateAssetParams](../wiki/types#createassetparams)
@@ -121,73 +67,30 @@
 - [CreateMultiSigParams](../wiki/types#createmultisigparams)
 - [CreateNftCollectionParams](../wiki/types#createnftcollectionparams)
 - [CreateTransactionBatchParams](../wiki/types#createtransactionbatchparams)
-- [CreateTransactionBatchProcedureMethod](../wiki/types#createtransactionbatchproceduremethod)
 - [CreateVenueParams](../wiki/types#createvenueparams)
-- [CustomClaim](../wiki/types#customclaim)
-- [CustomClaimType](../wiki/types#customclaimtype)
-- [CustomClaimTypeWithDid](../wiki/types#customclaimtypewithdid)
-- [CustomPermissionGroup](../wiki/types#custompermissiongroup)
 - [DecreaseAllowanceParams](../wiki/types#decreaseallowanceparams)
-- [DefaultPortfolio](../wiki/types#defaultportfolio)
-- [DefaultTrustedClaimIssuer](../wiki/types#defaulttrustedclaimissuer)
 - [DistributionParticipant](../wiki/types#distributionparticipant)
-- [DistributionPayment](../wiki/types#distributionpayment)
-- [DistributionWithDetails](../wiki/types#distributionwithdetails)
-- [DividendDistribution](../wiki/types#dividenddistribution)
 - [DividendDistributionDetails](../wiki/types#dividenddistributiondetails)
 - [DividendDistributionParams](../wiki/types#dividenddistributionparams)
 - [EditClaimsParams](../wiki/types#editclaimsparams)
-- [ErrorCode](../wiki/types#errorcode)
-- [EventIdentifier](../wiki/types#eventidentifier)
 - [ExecuteManualInstructionParams](../wiki/types#executemanualinstructionparams)
-- [ExemptedClaim](../wiki/types#exemptedclaim)
-- [ExternalAgentCondition](../wiki/types#externalagentcondition)
 - [ExternalAgentsTx](../wiki/types#externalagentstx)
-- [ExtrinsicData](../wiki/types#extrinsicdata)
-- [ExtrinsicDataWithFees](../wiki/types#extrinsicdatawithfees)
-- [Fees](../wiki/types#fees)
-- [FungibleAsset](../wiki/types#fungibleasset)
 - [FungibleLeg](../wiki/types#fungibleleg)
-- [FungiblePortfolioMovement](../wiki/types#fungibleportfoliomovement)
-- [GenericAuthorizationData](../wiki/types#genericauthorizationdata)
-- [GenericPolymeshTransaction](../wiki/types#genericpolymeshtransaction)
 - [GetTransferRestrictionReturnType](../wiki/types#gettransferrestrictionreturntype)
 - [GlobalCollectionKeyInput](../wiki/types#globalcollectionkeyinput)
 - [GlobalMetadataKey](../wiki/types#globalmetadatakey)
 - [GrandpaTx](../wiki/types#grandpatx)
-- [GroupPermissions](../wiki/types#grouppermissions)
-- [GroupedInstructions](../wiki/types#groupedinstructions)
-- [GroupedInvolvedInstructions](../wiki/types#groupedinvolvedinstructions)
-- [HeldNfts](../wiki/types#heldnfts)
-- [HistoricAgentOperation](../wiki/types#historicagentoperation)
 - [HistoricAssetTransaction](../wiki/types#historicassettransaction)
 - [HistoricInstruction](../wiki/types#historicinstruction)
-- [HistoricNftTransaction](../wiki/types#historicnfttransaction)
-- [HistoricPolyxTransaction](../wiki/types#historicpolyxtransaction)
 - [HistoricSettlement](../wiki/types#historicsettlement)
-- [Identity](../wiki/types#identity)
 - [IdentityBalance](../wiki/types#identitybalance)
-- [IdentityCondition](../wiki/types#identitycondition)
-- [IdentityHeldNfts](../wiki/types#identityheldnfts)
-- [IdentityRole](../wiki/types#identityrole)
 - [IdentityTx](../wiki/types#identitytx)
-- [IdentityWithClaims](../wiki/types#identitywithclaims)
 - [ImOnlineTx](../wiki/types#imonlinetx)
-- [ImmortalProcedureOptValue](../wiki/types#immortalprocedureoptvalue)
 - [IncreaseAllowanceParams](../wiki/types#increaseallowanceparams)
 - [IndicesTx](../wiki/types#indicestx)
 - [InputCaCheckpoint](../wiki/types#inputcacheckpoint)
-- [InputCondition](../wiki/types#inputcondition)
-- [InputConditionBase](../wiki/types#inputconditionbase)
-- [InputCorporateActionTargets](../wiki/types#inputcorporateactiontargets)
-- [InputCorporateActionTaxWithholdings](../wiki/types#inputcorporateactiontaxwithholdings)
-- [InputRequirement](../wiki/types#inputrequirement)
-- [InputStatClaim](../wiki/types#inputstatclaim)
-- [InputStatType](../wiki/types#inputstattype)
 - [InputTargets](../wiki/types#inputtargets)
 - [InputTaxWithholding](../wiki/types#inputtaxwithholding)
-- [InputTrustedClaimIssuer](../wiki/types#inputtrustedclaimissuer)
-- [Instruction](../wiki/types#instruction)
 - [InstructionAffirmation](../wiki/types#instructionaffirmation)
 - [InstructionAffirmationOperation](../wiki/types#instructionaffirmationoperation)
 - [InstructionDetails](../wiki/types#instructiondetails)
@@ -199,36 +102,23 @@
 - [InstructionStatus](../wiki/types#instructionstatus)
 - [InstructionStatusResult](../wiki/types#instructionstatusresult)
 - [InstructionType](../wiki/types#instructiontype)
-- [InstructionsByStatus](../wiki/types#instructionsbystatus)
 - [InvestInOfferingParams](../wiki/types#investinofferingparams)
 - [Investment](../wiki/types#investment)
 - [InviteAccountParams](../wiki/types#inviteaccountparams)
 - [InviteExternalAgentParams](../wiki/types#inviteexternalagentparams)
 - [IssueNftParams](../wiki/types#issuenftparams)
 - [IssueTokensParams](../wiki/types#issuetokensparams)
-- [JoinIdentityAuthorizationData](../wiki/types#joinidentityauthorizationdata)
-- [JurisdictionClaim](../wiki/types#jurisdictionclaim)
-- [KnownAssetType](../wiki/types#knownassettype)
-- [KnownNftType](../wiki/types#knownnfttype)
-- [KnownPermissionGroup](../wiki/types#knownpermissiongroup)
-- [KycClaim](../wiki/types#kycclaim)
 - [LaunchOfferingParams](../wiki/types#launchofferingparams)
 - [Leg](../wiki/types#leg)
 - [LinkCaDocsParams](../wiki/types#linkcadocsparams)
 - [LocalCollectionKeyInput](../wiki/types#localcollectionkeyinput)
-- [MapTxData](../wiki/types#maptxdata)
-- [MediatorAffirmation](../wiki/types#mediatoraffirmation)
 - [MetadataDetails](../wiki/types#metadatadetails)
-- [MetadataEntry](../wiki/types#metadataentry)
 - [MetadataKeyId](../wiki/types#metadatakeyid)
 - [MetadataLockStatus](../wiki/types#metadatalockstatus)
 - [MetadataSpec](../wiki/types#metadataspec)
 - [MetadataType](../wiki/types#metadatatype)
 - [MetadataValue](../wiki/types#metadatavalue)
 - [MetadataValueDetails](../wiki/types#metadatavaluedetails)
-- [MetadataWithValue](../wiki/types#metadatawithvalue)
-- [MiddlewareConfig](../wiki/types#middlewareconfig)
-- [MiddlewareMetadata](../wiki/types#middlewaremetadata)
 - [ModifyAssetParams](../wiki/types#modifyassetparams)
 - [ModifyAssetTrustedClaimIssuersAddSetParams](../wiki/types#modifyassettrustedclaimissuersaddsetparams)
 - [ModifyAssetTrustedClaimIssuersRemoveParams](../wiki/types#modifyassettrustedclaimissuersremoveparams)
@@ -244,54 +134,25 @@
 - [ModifySignerPermissionsParams](../wiki/types#modifysignerpermissionsparams)
 - [ModifyVenueParams](../wiki/types#modifyvenueparams)
 - [ModuleName](../wiki/types#modulename)
-- [MortalProcedureOptValue](../wiki/types#mortalprocedureoptvalue)
-- [MortalityProcedureOpt](../wiki/types#mortalityprocedureopt)
 - [MoveFundsParams](../wiki/types#movefundsparams)
-- [MultiClaimCondition](../wiki/types#multiclaimcondition)
-- [MultiSig](../wiki/types#multisig)
 - [MultiSigDetails](../wiki/types#multisigdetails)
 - [MultiSigProposalAction](../wiki/types#multisigproposalaction)
 - [MultiSigProposalDetails](../wiki/types#multisigproposaldetails)
 - [MultiSigProposalVote](../wiki/types#multisigproposalvote)
-- [MultiSigSigners](../wiki/types#multisigsigners)
 - [MultiSigTx](../wiki/types#multisigtx)
-- [NetworkProperties](../wiki/types#networkproperties)
-- [NextKey](../wiki/types#nextkey)
-- [Nft](../wiki/types#nft)
-- [NftCollection](../wiki/types#nftcollection)
-- [NftControllerTransferParams](../wiki/types#nftcontrollertransferparams)
 - [NftLeg](../wiki/types#nftleg)
 - [NftMetadata](../wiki/types#nftmetadata)
 - [NftMetadataInput](../wiki/types#nftmetadatainput)
 - [NftTx](../wiki/types#nfttx)
-- [NoArgsProcedureMethod](../wiki/types#noargsproceduremethod)
-- [NonFungiblePortfolioMovement](../wiki/types#nonfungibleportfoliomovement)
-- [NumberedPortfolio](../wiki/types#numberedportfolio)
-- [Offering](../wiki/types#offering)
 - [OfferingBalanceStatus](../wiki/types#offeringbalancestatus)
 - [OfferingDetails](../wiki/types#offeringdetails)
 - [OfferingSaleStatus](../wiki/types#offeringsalestatus)
 - [OfferingStatus](../wiki/types#offeringstatus)
 - [OfferingTier](../wiki/types#offeringtier)
 - [OfferingTimingStatus](../wiki/types#offeringtimingstatus)
-- [OfferingWithDetails](../wiki/types#offeringwithdetails)
-- [OptionalArgsProcedureMethod](../wiki/types#optionalargsproceduremethod)
-- [PaginationOptions](../wiki/types#paginationoptions)
 - [PayDividendsParams](../wiki/types#paydividendsparams)
-- [PayingAccount](../wiki/types#payingaccount)
-- [PayingAccountFees](../wiki/types#payingaccountfees)
-- [PayingAccountType](../wiki/types#payingaccounttype)
-- [PercentageTransferRestriction](../wiki/types#percentagetransferrestriction)
 - [PercentageTransferRestrictionInput](../wiki/types#percentagetransferrestrictioninput)
-- [PermissionGroupType](../wiki/types#permissiongrouptype)
-- [PermissionGroups](../wiki/types#permissiongroups)
-- [PermissionType](../wiki/types#permissiontype)
-- [PermissionedAccount](../wiki/types#permissionedaccount)
-- [Permissions](../wiki/types#permissions)
-- [PermissionsLike](../wiki/types#permissionslike)
 - [PipsTx](../wiki/types#pipstx)
-- [PlainTransactionArgument](../wiki/types#plaintransactionargument)
-- [PolkadotConfig](../wiki/types#polkadotconfig)
 - [PolymeshCommitteeTx](../wiki/types#polymeshcommitteetx)
 - [PolymeshContractsTx](../wiki/types#polymeshcontractstx)
 - [PolymeshError](../wiki/types#polymesherror)
@@ -299,19 +160,10 @@
 - [PolymeshTransactionBatch](../wiki/types#polymeshtransactionbatch)
 - [PortfolioBalance](../wiki/types#portfoliobalance)
 - [PortfolioCollection](../wiki/types#portfoliocollection)
-- [PortfolioCustodianRole](../wiki/types#portfoliocustodianrole)
-- [PortfolioCustodyAuthorizationData](../wiki/types#portfoliocustodyauthorizationdata)
-- [PortfolioId](../wiki/types#portfolioid)
-- [PortfolioLike](../wiki/types#portfoliolike)
-- [PortfolioMovement](../wiki/types#portfoliomovement)
 - [PortfolioTx](../wiki/types#portfoliotx)
 - [PreimageTx](../wiki/types#preimagetx)
-- [ProcedureAuthorizationStatus](../wiki/types#procedureauthorizationstatus)
-- [ProcedureMethod](../wiki/types#proceduremethod)
-- [ProcedureOpts](../wiki/types#procedureopts)
 - [ProposalStatus](../wiki/types#proposalstatus)
 - [ProtocolFeeTx](../wiki/types#protocolfeetx)
-- [ProtocolFees](../wiki/types#protocolfees)
 - [RedeemNftParams](../wiki/types#redeemnftparams)
 - [RedeemTokensParams](../wiki/types#redeemtokensparams)
 - [RegisterCustomClaimTypeParams](../wiki/types#registercustomclaimtypeparams)
@@ -330,30 +182,13 @@
 - [RemoveScopedCountParams](../wiki/types#removescopedcountparams)
 - [RemoveSecondaryAccountsParams](../wiki/types#removesecondaryaccountsparams)
 - [RenamePortfolioParams](../wiki/types#renameportfolioparams)
-- [Requirement](../wiki/types#requirement)
-- [RequirementCompliance](../wiki/types#requirementcompliance)
 - [ReserveTickerParams](../wiki/types#reservetickerparams)
-- [ResultSet](../wiki/types#resultset)
 - [RevokeClaimsParams](../wiki/types#revokeclaimsparams)
-- [RevokeIdentityToCreatePortfoliosParams](../wiki/types#revokeidentitytocreateportfoliosparams)
 - [RewardsTx](../wiki/types#rewardstx)
-- [Role](../wiki/types#role)
-- [RoleType](../wiki/types#roletype)
-- [RotatePrimaryKeyAuthorizationData](../wiki/types#rotateprimarykeyauthorizationdata)
 - [RotatePrimaryKeyParams](../wiki/types#rotateprimarykeyparams)
-- [RotatePrimaryKeyToSecondaryData](../wiki/types#rotateprimarykeytosecondarydata)
-- [RotatePrimaryKeyToSecondaryParams](../wiki/types#rotateprimarykeytosecondaryparams)
 - [ScheduleDetails](../wiki/types#scheduledetails)
-- [ScheduleWithDetails](../wiki/types#schedulewithdetails)
 - [SchedulerTx](../wiki/types#schedulertx)
-- [Scope](../wiki/types#scope)
 - [ScopeClaimProof](../wiki/types#scopeclaimproof)
-- [ScopeType](../wiki/types#scopetype)
-- [ScopedClaim](../wiki/types#scopedclaim)
-- [SectionPermissions](../wiki/types#sectionpermissions)
-- [SecurityIdentifier](../wiki/types#securityidentifier)
-- [SecurityIdentifierType](../wiki/types#securityidentifiertype)
-- [SellLockupClaim](../wiki/types#selllockupclaim)
 - [SessionTx](../wiki/types#sessiontx)
 - [SetAllowanceParams](../wiki/types#setallowanceparams)
 - [SetAssetDocumentsParams](../wiki/types#setassetdocumentsparams)
@@ -371,26 +206,10 @@
 - [SetVenueFilteringParams](../wiki/types#setvenuefilteringparams)
 - [SettlementLeg](../wiki/types#settlementleg)
 - [SettlementTx](../wiki/types#settlementtx)
-- [Signer](../wiki/types#signer)
-- [SignerType](../wiki/types#signertype)
-- [SignerValue](../wiki/types#signervalue)
-- [SimpleEnumTransactionArgument](../wiki/types#simpleenumtransactionargument)
-- [SimplePermissions](../wiki/types#simplepermissions)
-- [SingleClaimCondition](../wiki/types#singleclaimcondition)
 - [StakingTx](../wiki/types#stakingtx)
-- [StatAccreditedClaimInput](../wiki/types#stataccreditedclaiminput)
-- [StatAffiliateClaimInput](../wiki/types#stataffiliateclaiminput)
-- [StatClaimIssuer](../wiki/types#statclaimissuer)
-- [StatClaimType](../wiki/types#statclaimtype)
-- [StatJurisdictionClaimInput](../wiki/types#statjurisdictionclaiminput)
-- [StatType](../wiki/types#stattype)
-- [StateTrieMigrationTx](../wiki/types#statetriemigrationtx)
 - [StatisticsTx](../wiki/types#statisticstx)
 - [StoTx](../wiki/types#stotx)
-- [SubCallback](../wiki/types#subcallback)
-- [SubmissionDetails](../wiki/types#submissiondetails)
 - [SubsidizeAccountParams](../wiki/types#subsidizeaccountparams)
-- [Subsidy](../wiki/types#subsidy)
 - [SubsidyData](../wiki/types#subsidydata)
 - [SubsidyWithAllowance](../wiki/types#subsidywithallowance)
 - [SudoTx](../wiki/types#sudotx)
@@ -400,46 +219,26 @@
 - [TechnicalCommitteeMembershipTx](../wiki/types#technicalcommitteemembershiptx)
 - [TechnicalCommitteeTx](../wiki/types#technicalcommitteetx)
 - [TestUtilsTx](../wiki/types#testutilstx)
-- [TickerOwnerRole](../wiki/types#tickerownerrole)
-- [TickerReservation](../wiki/types#tickerreservation)
 - [TickerReservationDetails](../wiki/types#tickerreservationdetails)
 - [TickerReservationStatus](../wiki/types#tickerreservationstatus)
 - [Tier](../wiki/types#tier)
 - [TimestampTx](../wiki/types#timestamptx)
-- [TransactionArgument](../wiki/types#transactionargument)
-- [TransactionArgumentType](../wiki/types#transactionargumenttype)
-- [TransactionArray](../wiki/types#transactionarray)
-- [TransactionPayload](../wiki/types#transactionpayload)
-- [TransactionPermissions](../wiki/types#transactionpermissions)
-- [TransactionStatus](../wiki/types#transactionstatus)
 - [TransactionsParams](../wiki/types#transactionsparams)
 - [TransferAssetOwnershipParams](../wiki/types#transferassetownershipparams)
 - [TransferBreakdown](../wiki/types#transferbreakdown)
-- [TransferError](../wiki/types#transfererror)
 - [TransferPolyxParams](../wiki/types#transferpolyxparams)
-- [TransferRestriction](../wiki/types#transferrestriction)
 - [TransferRestrictionResult](../wiki/types#transferrestrictionresult)
-- [TransferRestrictionType](../wiki/types#transferrestrictiontype)
-- [TransferStatus](../wiki/types#transferstatus)
 - [TransferTickerOwnershipParams](../wiki/types#transfertickerownershipparams)
 - [TreasuryTx](../wiki/types#treasurytx)
-- [TrustedClaimIssuer](../wiki/types#trustedclaimissuer)
-- [TxData](../wiki/types#txdata)
-- [TxGroup](../wiki/types#txgroup)
 - [TxGroupParams](../wiki/types#txgroupparams)
 - [TxTag](../wiki/types#txtag)
 - [TxTags](../wiki/types#txtags)
 - [UniqueIdentifiers](../wiki/types#uniqueidentifiers)
 - [UnlinkChildParams](../wiki/types#unlinkchildparams)
-- [UnscopedClaim](../wiki/types#unscopedclaim)
-- [UnsubCallback](../wiki/types#unsubcallback)
 - [UpgradeCommitteeMembershipTx](../wiki/types#upgradecommitteemembershiptx)
 - [UpgradeCommitteeTx](../wiki/types#upgradecommitteetx)
 - [UtilityTx](../wiki/types#utilitytx)
-- [Venue](../wiki/types#venue)
 - [VenueDetails](../wiki/types#venuedetails)
-- [VenueFilteringDetails](../wiki/types#venuefilteringdetails)
-- [VenueOwnerRole](../wiki/types#venueownerrole)
 - [VenueType](../wiki/types#venuetype)
 - [WaivePermissionsParams](../wiki/types#waivepermissionsparams)
 
@@ -448,70 +247,191 @@
 - [AssetHoldersOrderBy](../wiki/types.AssetHoldersOrderBy)
 - [AuthTypeEnum](../wiki/types.AuthTypeEnum)
 - [AuthorizationStatusEnum](../wiki/types.AuthorizationStatusEnum)
+- [AuthorizationType](../wiki/types.AuthorizationType)
 - [BalanceTypeEnum](../wiki/types.BalanceTypeEnum)
 - [CallIdEnum](../wiki/types.CallIdEnum)
 - [ClaimScopeTypeEnum](../wiki/types.ClaimScopeTypeEnum)
+- [ClaimType](../wiki/types.ClaimType)
+- [ConditionTarget](../wiki/types.ConditionTarget)
+- [ConditionType](../wiki/types.ConditionType)
+- [ErrorCode](../wiki/types.ErrorCode)
 - [EventIdEnum](../wiki/types.EventIdEnum)
 - [ExtrinsicsOrderBy](../wiki/types.ExtrinsicsOrderBy)
 - [InstructionStatusEnum](../wiki/types.InstructionStatusEnum)
+- [KnownAssetType](../wiki/types.KnownAssetType)
+- [KnownNftType](../wiki/types.KnownNftType)
 - [ModuleIdEnum](../wiki/types.ModuleIdEnum)
 - [MultiSigProposalVoteActionEnum](../wiki/types.MultiSigProposalVoteActionEnum)
 - [NftHoldersOrderBy](../wiki/types.NftHoldersOrderBy)
+- [PayingAccountType](../wiki/types.PayingAccountType)
+- [PermissionGroupType](../wiki/types.PermissionGroupType)
+- [PermissionType](../wiki/types.PermissionType)
+- [RoleType](../wiki/types.RoleType)
+- [ScopeType](../wiki/types.ScopeType)
+- [SecurityIdentifierType](../wiki/types.SecurityIdentifierType)
 - [SettlementDirectionEnum](../wiki/types.SettlementDirectionEnum)
 - [SettlementResultEnum](../wiki/types.SettlementResultEnum)
+- [SignerType](../wiki/types.SignerType)
+- [StatType](../wiki/types.StatType)
+- [TransactionArgumentType](../wiki/types.TransactionArgumentType)
+- [TransactionStatus](../wiki/types.TransactionStatus)
+- [TransferError](../wiki/types.TransferError)
+- [TransferRestrictionType](../wiki/types.TransferRestrictionType)
+- [TransferStatus](../wiki/types.TransferStatus)
+- [TxGroup](../wiki/types.TxGroup)
+
+### Interfaces
+
+- [AccreditedClaim](../wiki/types.AccreditedClaim)
+- [ActiveTransferRestrictions](../wiki/types.ActiveTransferRestrictions)
+- [AddCountStatInput](../wiki/types.AddCountStatInput)
+- [AffiliateClaim](../wiki/types.AffiliateClaim)
+- [ArrayTransactionArgument](../wiki/types.ArrayTransactionArgument)
+- [AssetDocument](../wiki/types.AssetDocument)
+- [AssetWithGroup](../wiki/types.AssetWithGroup)
+- [Balance](../wiki/types.Balance)
+- [BlockedClaim](../wiki/types.BlockedClaim)
+- [BuyLockupClaim](../wiki/types.BuyLockupClaim)
+- [CddClaim](../wiki/types.CddClaim)
+- [CddProviderRole](../wiki/types.CddProviderRole)
+- [CheckPermissionsResult](../wiki/types.CheckPermissionsResult)
+- [CheckRolesResult](../wiki/types.CheckRolesResult)
+- [CheckpointWithData](../wiki/types.CheckpointWithData)
+- [ClaimCountRestrictionValue](../wiki/types.ClaimCountRestrictionValue)
+- [ClaimCountTransferRestriction](../wiki/types.ClaimCountTransferRestriction)
+- [ClaimData](../wiki/types.ClaimData)
+- [ClaimPercentageRestrictionValue](../wiki/types.ClaimPercentageRestrictionValue)
+- [ClaimPercentageTransferRestriction](../wiki/types.ClaimPercentageTransferRestriction)
+- [ClaimScope](../wiki/types.ClaimScope)
+- [ClaimTarget](../wiki/types.ClaimTarget)
+- [ComplexTransactionArgument](../wiki/types.ComplexTransactionArgument)
+- [Compliance](../wiki/types.Compliance)
+- [ComplianceRequirements](../wiki/types.ComplianceRequirements)
+- [ConditionBase](../wiki/types.ConditionBase)
+- [ConditionCompliance](../wiki/types.ConditionCompliance)
+- [CountTransferRestriction](../wiki/types.CountTransferRestriction)
+- [CreateTransactionBatchProcedureMethod](../wiki/types.CreateTransactionBatchProcedureMethod)
+- [CustomClaim](../wiki/types.CustomClaim)
+- [DistributionPayment](../wiki/types.DistributionPayment)
+- [DistributionWithDetails](../wiki/types.DistributionWithDetails)
+- [EventIdentifier](../wiki/types.EventIdentifier)
+- [ExemptedClaim](../wiki/types.ExemptedClaim)
+- [ExternalAgentCondition](../wiki/types.ExternalAgentCondition)
+- [ExtrinsicData](../wiki/types.ExtrinsicData)
+- [ExtrinsicDataWithFees](../wiki/types.ExtrinsicDataWithFees)
+- [Fees](../wiki/types.Fees)
+- [FungiblePortfolioMovement](../wiki/types.FungiblePortfolioMovement)
+- [GroupedInstructions](../wiki/types.GroupedInstructions)
+- [GroupedInvolvedInstructions](../wiki/types.GroupedInvolvedInstructions)
+- [HeldNfts](../wiki/types.HeldNfts)
+- [HistoricAgentOperation](../wiki/types.HistoricAgentOperation)
+- [IdentityCondition](../wiki/types.IdentityCondition)
+- [IdentityRole](../wiki/types.IdentityRole)
+- [IdentityWithClaims](../wiki/types.IdentityWithClaims)
+- [ImmortalProcedureOptValue](../wiki/types.ImmortalProcedureOptValue)
+- [JurisdictionClaim](../wiki/types.JurisdictionClaim)
+- [KycClaim](../wiki/types.KycClaim)
+- [MiddlewareConfig](../wiki/types.MiddlewareConfig)
+- [MiddlewareMetadata](../wiki/types.MiddlewareMetadata)
+- [MortalProcedureOptValue](../wiki/types.MortalProcedureOptValue)
+- [MultiClaimCondition](../wiki/types.MultiClaimCondition)
+- [NetworkProperties](../wiki/types.NetworkProperties)
+- [NoArgsProcedureMethod](../wiki/types.NoArgsProcedureMethod)
+- [OfferingWithDetails](../wiki/types.OfferingWithDetails)
+- [OptionalArgsProcedureMethod](../wiki/types.OptionalArgsProcedureMethod)
+- [PaginationOptions](../wiki/types.PaginationOptions)
+- [PayingAccountFees](../wiki/types.PayingAccountFees)
+- [PercentageTransferRestriction](../wiki/types.PercentageTransferRestriction)
+- [PermissionGroups](../wiki/types.PermissionGroups)
+- [PermissionedAccount](../wiki/types.PermissionedAccount)
+- [Permissions](../wiki/types.Permissions)
+- [PlainTransactionArgument](../wiki/types.PlainTransactionArgument)
+- [PolkadotConfig](../wiki/types.PolkadotConfig)
+- [PortfolioCustodianRole](../wiki/types.PortfolioCustodianRole)
+- [PortfolioId](../wiki/types.PortfolioId)
+- [ProcedureAuthorizationStatus](../wiki/types.ProcedureAuthorizationStatus)
+- [ProcedureMethod](../wiki/types.ProcedureMethod)
+- [ProcedureOpts](../wiki/types.ProcedureOpts)
+- [ProtocolFees](../wiki/types.ProtocolFees)
+- [Requirement](../wiki/types.Requirement)
+- [RequirementCompliance](../wiki/types.RequirementCompliance)
+- [ResultSet](../wiki/types.ResultSet)
+- [ScheduleWithDetails](../wiki/types.ScheduleWithDetails)
+- [Scope](../wiki/types.Scope)
+- [SectionPermissions](../wiki/types.SectionPermissions)
+- [SecurityIdentifier](../wiki/types.SecurityIdentifier)
+- [SellLockupClaim](../wiki/types.SellLockupClaim)
+- [SignerValue](../wiki/types.SignerValue)
+- [SimpleEnumTransactionArgument](../wiki/types.SimpleEnumTransactionArgument)
+- [SimplePermissions](../wiki/types.SimplePermissions)
+- [SingleClaimCondition](../wiki/types.SingleClaimCondition)
+- [SpWeightV2](../wiki/types.SpWeightV2)
+- [StatAccreditedClaimInput](../wiki/types.StatAccreditedClaimInput)
+- [StatAffiliateClaimInput](../wiki/types.StatAffiliateClaimInput)
+- [StatClaimIssuer](../wiki/types.StatClaimIssuer)
+- [StatJurisdictionClaimInput](../wiki/types.StatJurisdictionClaimInput)
+- [TickerOwnerRole](../wiki/types.TickerOwnerRole)
+- [TransactionPermissions](../wiki/types.TransactionPermissions)
+- [TrustedClaimIssuer](../wiki/types.TrustedClaimIssuer)
+- [TxData](../wiki/types.TxData)
+- [VenueOwnerRole](../wiki/types.VenueOwnerRole)
 
 ### Type Aliases
 
+- [AccountBalance](../wiki/types#accountbalance)
+- [AddRelayerPayingKeyAuthorizationData](../wiki/types#addrelayerpayingkeyauthorizationdata)
+- [AnyJson](../wiki/types#anyjson)
+- [AttestPrimaryKeyRotationAuthorizationData](../wiki/types#attestprimarykeyrotationauthorizationdata)
+- [Authorization](../wiki/types#authorization)
+- [BecomeAgentAuthorizationData](../wiki/types#becomeagentauthorizationdata)
+- [Claim](../wiki/types#claim)
+- [ClaimCountStatInput](../wiki/types#claimcountstatinput)
+- [Condition](../wiki/types#condition)
+- [CustomClaimType](../wiki/types#customclaimtype)
+- [CustomClaimTypeWithDid](../wiki/types#customclaimtypewithdid)
+- [GenericAuthorizationData](../wiki/types#genericauthorizationdata)
+- [GenericPolymeshTransaction](../wiki/types#genericpolymeshtransaction)
+- [GroupPermissions](../wiki/types#grouppermissions)
+- [InputCondition](../wiki/types#inputcondition)
+- [InputConditionBase](../wiki/types#inputconditionbase)
+- [InputCorporateActionTargets](../wiki/types#inputcorporateactiontargets)
+- [InputCorporateActionTaxWithholdings](../wiki/types#inputcorporateactiontaxwithholdings)
+- [InputRequirement](../wiki/types#inputrequirement)
+- [InputStatClaim](../wiki/types#inputstatclaim)
+- [InputStatType](../wiki/types#inputstattype)
+- [InputTrustedClaimIssuer](../wiki/types#inputtrustedclaimissuer)
+- [InstructionsByStatus](../wiki/types#instructionsbystatus)
+- [JoinIdentityAuthorizationData](../wiki/types#joinidentityauthorizationdata)
+- [MapTxData](../wiki/types#maptxdata)
 - [MiddlewareScope](../wiki/types#middlewarescope)
+- [MortalityProcedureOpt](../wiki/types#mortalityprocedureopt)
+- [NextKey](../wiki/types#nextkey)
+- [NonFungiblePortfolioMovement](../wiki/types#nonfungibleportfoliomovement)
+- [PayingAccount](../wiki/types#payingaccount)
+- [PermissionsLike](../wiki/types#permissionslike)
+- [PortfolioCustodyAuthorizationData](../wiki/types#portfoliocustodyauthorizationdata)
+- [PortfolioLike](../wiki/types#portfoliolike)
+- [PortfolioMovement](../wiki/types#portfoliomovement)
+- [PrivateKey](../wiki/types#privatekey)
+- [Role](../wiki/types#role)
+- [RotatePrimaryKeyAuthorizationData](../wiki/types#rotateprimarykeyauthorizationdata)
+- [RotatePrimaryKeyToSecondaryData](../wiki/types#rotateprimarykeytosecondarydata)
 - [Scalars](../wiki/types#scalars)
+- [ScopedClaim](../wiki/types#scopedclaim)
+- [Signer](../wiki/types#signer)
+- [StatClaimType](../wiki/types#statclaimtype)
+- [SubCallback](../wiki/types#subcallback)
+- [TransactionArgument](../wiki/types#transactionargument)
+- [TransactionArray](../wiki/types#transactionarray)
+- [TransferRestriction](../wiki/types#transferrestriction)
+- [UnscopedClaim](../wiki/types#unscopedclaim)
+- [UnsubCallback](../wiki/types#unsubcallback)
 
 ## References
 
 ### AcceptPrimaryKeyRotationParams
 
 Re-exports [AcceptPrimaryKeyRotationParams](../wiki/api.procedures.types.AcceptPrimaryKeyRotationParams)
-
-___
-
-### Account
-
-Re-exports [Account](../wiki/api.entities.types#account)
-
-___
-
-### AccountBalance
-
-Re-exports [AccountBalance](../wiki/api.entities.Account.types#accountbalance)
-
-___
-
-### AccountIdentityRelation
-
-Re-exports [AccountIdentityRelation](../wiki/api.entities.Account.types.AccountIdentityRelation)
-
-___
-
-### AccountKeyType
-
-Re-exports [AccountKeyType](../wiki/api.entities.Account.types.AccountKeyType)
-
-___
-
-### AccountTypeInfo
-
-Re-exports [AccountTypeInfo](../wiki/api.entities.Account.types.AccountTypeInfo)
-
-___
-
-### AccreditedClaim
-
-Re-exports [AccreditedClaim](../wiki/api.entities.types.AccreditedClaim)
-
-___
-
-### ActiveTransferRestrictions
-
-Re-exports [ActiveTransferRestrictions](../wiki/api.entities.types.ActiveTransferRestrictions)
 
 ___
 
@@ -554,12 +474,6 @@ ___
 ### AddClaimsParams
 
 Re-exports [AddClaimsParams](../wiki/api.procedures.types.AddClaimsParams)
-
-___
-
-### AddCountStatInput
-
-Re-exports [AddCountStatInput](../wiki/api.entities.types.AddCountStatInput)
 
 ___
 
@@ -611,27 +525,9 @@ Re-exports [AddPercentageTransferRestrictionParams](../wiki/api.procedures.types
 
 ___
 
-### AddRelayerPayingKeyAuthorizationData
-
-Re-exports [AddRelayerPayingKeyAuthorizationData](../wiki/api.entities.types#addrelayerpayingkeyauthorizationdata)
-
-___
-
 ### AddRestrictionParams
 
 Re-exports [AddRestrictionParams](../wiki/api.procedures.types#addrestrictionparams)
-
-___
-
-### AffiliateClaim
-
-Re-exports [AffiliateClaim](../wiki/api.entities.types.AffiliateClaim)
-
-___
-
-### AffirmAsMediatorParams
-
-Re-exports [AffirmAsMediatorParams](../wiki/api.procedures.types#affirmasmediatorparams)
 
 ___
 
@@ -653,27 +549,9 @@ Re-exports [AgentWithGroup](../wiki/api.entities.Asset.types.AgentWithGroup)
 
 ___
 
-### AllowIdentityToCreatePortfoliosParams
-
-Re-exports [AllowIdentityToCreatePortfoliosParams](../wiki/api.procedures.types#allowidentitytocreateportfoliosparams)
-
-___
-
 ### AllowanceOperation
 
 Re-exports [AllowanceOperation](../wiki/api.procedures.types.AllowanceOperation)
-
-___
-
-### AnyJson
-
-Re-exports [AnyJson](../wiki/api.entities.MultiSigProposal.types#anyjson)
-
-___
-
-### ArrayTransactionArgument
-
-Re-exports [ArrayTransactionArgument](../wiki/base.types.ArrayTransactionArgument)
 
 ___
 
@@ -695,57 +573,15 @@ Re-exports [AssetDetails](../wiki/api.entities.Asset.types.AssetDetails)
 
 ___
 
-### AssetDocument
-
-Re-exports [AssetDocument](../wiki/api.entities.Asset.types.AssetDocument)
-
-___
-
-### AssetMediatorParams
-
-Re-exports [AssetMediatorParams](../wiki/api.procedures.types.AssetMediatorParams)
-
-___
-
 ### AssetTx
 
 Re-exports [AssetTx](../wiki/generated.types.AssetTx)
 
 ___
 
-### AssetWithGroup
-
-Re-exports [AssetWithGroup](../wiki/api.entities.Asset.types.AssetWithGroup)
-
-___
-
-### AttestPrimaryKeyRotationAuthorizationData
-
-Re-exports [AttestPrimaryKeyRotationAuthorizationData](../wiki/api.entities.types#attestprimarykeyrotationauthorizationdata)
-
-___
-
 ### AttestPrimaryKeyRotationParams
 
 Re-exports [AttestPrimaryKeyRotationParams](../wiki/api.procedures.types.AttestPrimaryKeyRotationParams)
-
-___
-
-### Authorization
-
-Re-exports [Authorization](../wiki/api.entities.types#authorization)
-
-___
-
-### AuthorizationRequest
-
-Re-exports [AuthorizationRequest](../wiki/api.entities.types#authorizationrequest)
-
-___
-
-### AuthorizationType
-
-Re-exports [AuthorizationType](../wiki/api.entities.types.AuthorizationType)
 
 ___
 
@@ -761,45 +597,15 @@ Re-exports [BabeTx](../wiki/generated.types.BabeTx)
 
 ___
 
-### Balance
-
-Re-exports [Balance](../wiki/api.entities.Account.types.Balance)
-
-___
-
 ### BalancesTx
 
 Re-exports [BalancesTx](../wiki/generated.types.BalancesTx)
 
 ___
 
-### BaseHistoricAssetTransaction
-
-Re-exports [BaseHistoricAssetTransaction](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction)
-
-___
-
-### BecomeAgentAuthorizationData
-
-Re-exports [BecomeAgentAuthorizationData](../wiki/api.entities.types#becomeagentauthorizationdata)
-
-___
-
-### BlockedClaim
-
-Re-exports [BlockedClaim](../wiki/api.entities.types.BlockedClaim)
-
-___
-
 ### BridgeTx
 
 Re-exports [BridgeTx](../wiki/generated.types.BridgeTx)
-
-___
-
-### BuyLockupClaim
-
-Re-exports [BuyLockupClaim](../wiki/api.entities.types.BuyLockupClaim)
 
 ___
 
@@ -815,45 +621,9 @@ Re-exports [CapitalDistributionTx](../wiki/generated.types.CapitalDistributionTx
 
 ___
 
-### CddClaim
-
-Re-exports [CddClaim](../wiki/api.entities.types.CddClaim)
-
-___
-
-### CddProviderRole
-
-Re-exports [CddProviderRole](../wiki/api.procedures.types.CddProviderRole)
-
-___
-
 ### CddServiceProvidersTx
 
 Re-exports [CddServiceProvidersTx](../wiki/generated.types.CddServiceProvidersTx)
-
-___
-
-### CheckPermissionsResult
-
-Re-exports [CheckPermissionsResult](../wiki/api.entities.types.CheckPermissionsResult)
-
-___
-
-### CheckRolesResult
-
-Re-exports [CheckRolesResult](../wiki/api.entities.types.CheckRolesResult)
-
-___
-
-### Checkpoint
-
-Re-exports [Checkpoint](../wiki/api.entities.types#checkpoint)
-
-___
-
-### CheckpointSchedule
-
-Re-exports [CheckpointSchedule](../wiki/api.entities.types#checkpointschedule)
 
 ___
 
@@ -869,51 +639,9 @@ Re-exports [CheckpointTx](../wiki/generated.types.CheckpointTx)
 
 ___
 
-### CheckpointWithData
-
-Re-exports [CheckpointWithData](../wiki/api.entities.types.CheckpointWithData)
-
-___
-
-### ChildIdentity
-
-Re-exports [ChildIdentity](../wiki/api.entities.types#childidentity)
-
-___
-
-### Claim
-
-Re-exports [Claim](../wiki/api.entities.types#claim)
-
-___
-
-### ClaimCountRestrictionValue
-
-Re-exports [ClaimCountRestrictionValue](../wiki/api.procedures.types.ClaimCountRestrictionValue)
-
-___
-
-### ClaimCountStatInput
-
-Re-exports [ClaimCountStatInput](../wiki/api.entities.types#claimcountstatinput)
-
-___
-
-### ClaimCountTransferRestriction
-
-Re-exports [ClaimCountTransferRestriction](../wiki/api.entities.types.ClaimCountTransferRestriction)
-
-___
-
 ### ClaimCountTransferRestrictionInput
 
 Re-exports [ClaimCountTransferRestrictionInput](../wiki/api.procedures.types.ClaimCountTransferRestrictionInput)
-
-___
-
-### ClaimData
-
-Re-exports [ClaimData](../wiki/api.entities.types.ClaimData)
 
 ___
 
@@ -923,39 +651,9 @@ Re-exports [ClaimOperation](../wiki/api.procedures.types.ClaimOperation)
 
 ___
 
-### ClaimPercentageRestrictionValue
-
-Re-exports [ClaimPercentageRestrictionValue](../wiki/api.procedures.types.ClaimPercentageRestrictionValue)
-
-___
-
-### ClaimPercentageTransferRestriction
-
-Re-exports [ClaimPercentageTransferRestriction](../wiki/api.entities.types.ClaimPercentageTransferRestriction)
-
-___
-
 ### ClaimPercentageTransferRestrictionInput
 
 Re-exports [ClaimPercentageTransferRestrictionInput](../wiki/api.procedures.types.ClaimPercentageTransferRestrictionInput)
-
-___
-
-### ClaimScope
-
-Re-exports [ClaimScope](../wiki/api.entities.types.ClaimScope)
-
-___
-
-### ClaimTarget
-
-Re-exports [ClaimTarget](../wiki/api.entities.types.ClaimTarget)
-
-___
-
-### ClaimType
-
-Re-exports [ClaimType](../wiki/api.entities.types.ClaimType)
 
 ___
 
@@ -977,57 +675,9 @@ Re-exports [CommitteeMembershipTx](../wiki/generated.types.CommitteeMembershipTx
 
 ___
 
-### ComplexTransactionArgument
-
-Re-exports [ComplexTransactionArgument](../wiki/base.types.ComplexTransactionArgument)
-
-___
-
-### Compliance
-
-Re-exports [Compliance](../wiki/api.entities.types.Compliance)
-
-___
-
 ### ComplianceManagerTx
 
 Re-exports [ComplianceManagerTx](../wiki/generated.types.ComplianceManagerTx)
-
-___
-
-### ComplianceRequirements
-
-Re-exports [ComplianceRequirements](../wiki/api.entities.types.ComplianceRequirements)
-
-___
-
-### Condition
-
-Re-exports [Condition](../wiki/api.entities.types#condition)
-
-___
-
-### ConditionBase
-
-Re-exports [ConditionBase](../wiki/api.entities.types.ConditionBase)
-
-___
-
-### ConditionCompliance
-
-Re-exports [ConditionCompliance](../wiki/api.entities.types.ConditionCompliance)
-
-___
-
-### ConditionTarget
-
-Re-exports [ConditionTarget](../wiki/api.entities.types.ConditionTarget)
-
-___
-
-### ConditionType
-
-Re-exports [ConditionType](../wiki/api.entities.types.ConditionType)
 
 ___
 
@@ -1052,12 +702,6 @@ ___
 ### ControllerTransferParams
 
 Re-exports [ControllerTransferParams](../wiki/api.procedures.types.ControllerTransferParams)
-
-___
-
-### CorporateAction
-
-Re-exports [CorporateAction](../wiki/api.entities.types#corporateaction)
 
 ___
 
@@ -1094,12 +738,6 @@ ___
 ### CorporateBallotTx
 
 Re-exports [CorporateBallotTx](../wiki/generated.types.CorporateBallotTx)
-
-___
-
-### CountTransferRestriction
-
-Re-exports [CountTransferRestriction](../wiki/api.entities.types.CountTransferRestriction)
 
 ___
 
@@ -1169,39 +807,9 @@ Re-exports [CreateTransactionBatchParams](../wiki/api.procedures.types.CreateTra
 
 ___
 
-### CreateTransactionBatchProcedureMethod
-
-Re-exports [CreateTransactionBatchProcedureMethod](../wiki/api.procedures.types.CreateTransactionBatchProcedureMethod)
-
-___
-
 ### CreateVenueParams
 
 Re-exports [CreateVenueParams](../wiki/api.procedures.types.CreateVenueParams)
-
-___
-
-### CustomClaim
-
-Re-exports [CustomClaim](../wiki/api.entities.types.CustomClaim)
-
-___
-
-### CustomClaimType
-
-Re-exports [CustomClaimType](../wiki/api.client.types#customclaimtype)
-
-___
-
-### CustomClaimTypeWithDid
-
-Re-exports [CustomClaimTypeWithDid](../wiki/api.client.types#customclaimtypewithdid)
-
-___
-
-### CustomPermissionGroup
-
-Re-exports [CustomPermissionGroup](../wiki/api.entities.types#custompermissiongroup)
 
 ___
 
@@ -1211,39 +819,9 @@ Re-exports [DecreaseAllowanceParams](../wiki/api.procedures.types.DecreaseAllowa
 
 ___
 
-### DefaultPortfolio
-
-Re-exports [DefaultPortfolio](../wiki/api.entities.types#defaultportfolio)
-
-___
-
-### DefaultTrustedClaimIssuer
-
-Re-exports [DefaultTrustedClaimIssuer](../wiki/api.entities.types#defaulttrustedclaimissuer)
-
-___
-
 ### DistributionParticipant
 
 Re-exports [DistributionParticipant](../wiki/api.entities.DividendDistribution.types.DistributionParticipant)
-
-___
-
-### DistributionPayment
-
-Re-exports [DistributionPayment](../wiki/api.entities.types.DistributionPayment)
-
-___
-
-### DistributionWithDetails
-
-Re-exports [DistributionWithDetails](../wiki/api.entities.types.DistributionWithDetails)
-
-___
-
-### DividendDistribution
-
-Re-exports [DividendDistribution](../wiki/api.entities.types#dividenddistribution)
 
 ___
 
@@ -1265,33 +843,9 @@ Re-exports [EditClaimsParams](../wiki/api.procedures.types.EditClaimsParams)
 
 ___
 
-### ErrorCode
-
-Re-exports [ErrorCode](../wiki/api.client.types.ErrorCode)
-
-___
-
-### EventIdentifier
-
-Re-exports [EventIdentifier](../wiki/api.client.types.EventIdentifier)
-
-___
-
 ### ExecuteManualInstructionParams
 
 Re-exports [ExecuteManualInstructionParams](../wiki/api.procedures.types.ExecuteManualInstructionParams)
-
-___
-
-### ExemptedClaim
-
-Re-exports [ExemptedClaim](../wiki/api.entities.types.ExemptedClaim)
-
-___
-
-### ExternalAgentCondition
-
-Re-exports [ExternalAgentCondition](../wiki/api.entities.types.ExternalAgentCondition)
 
 ___
 
@@ -1301,51 +855,9 @@ Re-exports [ExternalAgentsTx](../wiki/generated.types.ExternalAgentsTx)
 
 ___
 
-### ExtrinsicData
-
-Re-exports [ExtrinsicData](../wiki/api.client.types.ExtrinsicData)
-
-___
-
-### ExtrinsicDataWithFees
-
-Re-exports [ExtrinsicDataWithFees](../wiki/api.client.types.ExtrinsicDataWithFees)
-
-___
-
-### Fees
-
-Re-exports [Fees](../wiki/api.client.types.Fees)
-
-___
-
-### FungibleAsset
-
-Re-exports [FungibleAsset](../wiki/api.entities.types#fungibleasset)
-
-___
-
 ### FungibleLeg
 
 Re-exports [FungibleLeg](../wiki/api.entities.Instruction.types.FungibleLeg)
-
-___
-
-### FungiblePortfolioMovement
-
-Re-exports [FungiblePortfolioMovement](../wiki/api.entities.types.FungiblePortfolioMovement)
-
-___
-
-### GenericAuthorizationData
-
-Re-exports [GenericAuthorizationData](../wiki/api.entities.types#genericauthorizationdata)
-
-___
-
-### GenericPolymeshTransaction
-
-Re-exports [GenericPolymeshTransaction](../wiki/api.procedures.types#genericpolymeshtransaction)
 
 ___
 
@@ -1373,36 +885,6 @@ Re-exports [GrandpaTx](../wiki/generated.types.GrandpaTx)
 
 ___
 
-### GroupPermissions
-
-Re-exports [GroupPermissions](../wiki/api.entities.types#grouppermissions)
-
-___
-
-### GroupedInstructions
-
-Re-exports [GroupedInstructions](../wiki/api.entities.Instruction.types.GroupedInstructions)
-
-___
-
-### GroupedInvolvedInstructions
-
-Re-exports [GroupedInvolvedInstructions](../wiki/api.entities.Instruction.types.GroupedInvolvedInstructions)
-
-___
-
-### HeldNfts
-
-Re-exports [HeldNfts](../wiki/api.entities.Asset.types.HeldNfts)
-
-___
-
-### HistoricAgentOperation
-
-Re-exports [HistoricAgentOperation](../wiki/api.entities.Asset.types.HistoricAgentOperation)
-
-___
-
 ### HistoricAssetTransaction
 
 Re-exports [HistoricAssetTransaction](../wiki/api.entities.Asset.types.HistoricAssetTransaction)
@@ -1415,27 +897,9 @@ Re-exports [HistoricInstruction](../wiki/api.entities.Venue.types#historicinstru
 
 ___
 
-### HistoricNftTransaction
-
-Re-exports [HistoricNftTransaction](../wiki/api.entities.Asset.types.HistoricNftTransaction)
-
-___
-
-### HistoricPolyxTransaction
-
-Re-exports [HistoricPolyxTransaction](../wiki/api.entities.Account.types.HistoricPolyxTransaction)
-
-___
-
 ### HistoricSettlement
 
 Re-exports [HistoricSettlement](../wiki/api.entities.Portfolio.types.HistoricSettlement)
-
-___
-
-### Identity
-
-Re-exports [Identity](../wiki/api.entities.types#identity)
 
 ___
 
@@ -1445,45 +909,15 @@ Re-exports [IdentityBalance](../wiki/api.entities.Asset.types.IdentityBalance)
 
 ___
 
-### IdentityCondition
-
-Re-exports [IdentityCondition](../wiki/api.entities.types.IdentityCondition)
-
-___
-
-### IdentityHeldNfts
-
-Re-exports [IdentityHeldNfts](../wiki/api.entities.Asset.types.IdentityHeldNfts)
-
-___
-
-### IdentityRole
-
-Re-exports [IdentityRole](../wiki/api.procedures.types.IdentityRole)
-
-___
-
 ### IdentityTx
 
 Re-exports [IdentityTx](../wiki/generated.types.IdentityTx)
 
 ___
 
-### IdentityWithClaims
-
-Re-exports [IdentityWithClaims](../wiki/api.entities.types.IdentityWithClaims)
-
-___
-
 ### ImOnlineTx
 
 Re-exports [ImOnlineTx](../wiki/generated.types.ImOnlineTx)
-
-___
-
-### ImmortalProcedureOptValue
-
-Re-exports [ImmortalProcedureOptValue](../wiki/api.procedures.types.ImmortalProcedureOptValue)
 
 ___
 
@@ -1505,48 +939,6 @@ Re-exports [InputCaCheckpoint](../wiki/api.entities.Asset.Fungible.Checkpoints.t
 
 ___
 
-### InputCondition
-
-Re-exports [InputCondition](../wiki/api.entities.types#inputcondition)
-
-___
-
-### InputConditionBase
-
-Re-exports [InputConditionBase](../wiki/api.entities.types#inputconditionbase)
-
-___
-
-### InputCorporateActionTargets
-
-Re-exports [InputCorporateActionTargets](../wiki/api.procedures.types#inputcorporateactiontargets)
-
-___
-
-### InputCorporateActionTaxWithholdings
-
-Re-exports [InputCorporateActionTaxWithholdings](../wiki/api.procedures.types#inputcorporateactiontaxwithholdings)
-
-___
-
-### InputRequirement
-
-Re-exports [InputRequirement](../wiki/api.entities.types#inputrequirement)
-
-___
-
-### InputStatClaim
-
-Re-exports [InputStatClaim](../wiki/api.entities.types#inputstatclaim)
-
-___
-
-### InputStatType
-
-Re-exports [InputStatType](../wiki/api.entities.types#inputstattype)
-
-___
-
 ### InputTargets
 
 Re-exports [InputTargets](../wiki/api.entities.CorporateActionBase.types#inputtargets)
@@ -1556,18 +948,6 @@ ___
 ### InputTaxWithholding
 
 Re-exports [InputTaxWithholding](../wiki/api.entities.CorporateActionBase.types#inputtaxwithholding)
-
-___
-
-### InputTrustedClaimIssuer
-
-Re-exports [InputTrustedClaimIssuer](../wiki/api.entities.types#inputtrustedclaimissuer)
-
-___
-
-### Instruction
-
-Re-exports [Instruction](../wiki/api.entities.types#instruction)
 
 ___
 
@@ -1637,12 +1017,6 @@ Re-exports [InstructionType](../wiki/api.entities.Instruction.types.InstructionT
 
 ___
 
-### InstructionsByStatus
-
-Re-exports [InstructionsByStatus](../wiki/api.entities.Instruction.types#instructionsbystatus)
-
-___
-
 ### InvestInOfferingParams
 
 Re-exports [InvestInOfferingParams](../wiki/api.procedures.types.InvestInOfferingParams)
@@ -1679,42 +1053,6 @@ Re-exports [IssueTokensParams](../wiki/api.procedures.types.IssueTokensParams)
 
 ___
 
-### JoinIdentityAuthorizationData
-
-Re-exports [JoinIdentityAuthorizationData](../wiki/api.entities.types#joinidentityauthorizationdata)
-
-___
-
-### JurisdictionClaim
-
-Re-exports [JurisdictionClaim](../wiki/api.entities.types.JurisdictionClaim)
-
-___
-
-### KnownAssetType
-
-Re-exports [KnownAssetType](../wiki/api.entities.Asset.types.KnownAssetType)
-
-___
-
-### KnownNftType
-
-Re-exports [KnownNftType](../wiki/api.entities.Asset.types.KnownNftType)
-
-___
-
-### KnownPermissionGroup
-
-Re-exports [KnownPermissionGroup](../wiki/api.entities.types#knownpermissiongroup)
-
-___
-
-### KycClaim
-
-Re-exports [KycClaim](../wiki/api.entities.types.KycClaim)
-
-___
-
 ### LaunchOfferingParams
 
 Re-exports [LaunchOfferingParams](../wiki/api.procedures.types.LaunchOfferingParams)
@@ -1739,27 +1077,9 @@ Re-exports [LocalCollectionKeyInput](../wiki/api.procedures.types.LocalCollectio
 
 ___
 
-### MapTxData
-
-Re-exports [MapTxData](../wiki/base.types#maptxdata)
-
-___
-
-### MediatorAffirmation
-
-Re-exports [MediatorAffirmation](../wiki/api.entities.Instruction.types#mediatoraffirmation)
-
-___
-
 ### MetadataDetails
 
 Re-exports [MetadataDetails](../wiki/api.entities.MetadataEntry.types.MetadataDetails)
-
-___
-
-### MetadataEntry
-
-Re-exports [MetadataEntry](../wiki/api.entities.types#metadataentry)
 
 ___
 
@@ -1796,24 +1116,6 @@ ___
 ### MetadataValueDetails
 
 Re-exports [MetadataValueDetails](../wiki/api.entities.MetadataEntry.types#metadatavaluedetails)
-
-___
-
-### MetadataWithValue
-
-Re-exports [MetadataWithValue](../wiki/api.entities.MetadataEntry.types#metadatawithvalue)
-
-___
-
-### MiddlewareConfig
-
-Re-exports [MiddlewareConfig](../wiki/api.client.types.MiddlewareConfig)
-
-___
-
-### MiddlewareMetadata
-
-Re-exports [MiddlewareMetadata](../wiki/api.client.types.MiddlewareMetadata)
 
 ___
 
@@ -1907,33 +1209,9 @@ Re-exports [ModuleName](../wiki/generated.types.ModuleName)
 
 ___
 
-### MortalProcedureOptValue
-
-Re-exports [MortalProcedureOptValue](../wiki/api.procedures.types.MortalProcedureOptValue)
-
-___
-
-### MortalityProcedureOpt
-
-Re-exports [MortalityProcedureOpt](../wiki/api.procedures.types#mortalityprocedureopt)
-
-___
-
 ### MoveFundsParams
 
 Re-exports [MoveFundsParams](../wiki/api.procedures.types.MoveFundsParams)
-
-___
-
-### MultiClaimCondition
-
-Re-exports [MultiClaimCondition](../wiki/api.entities.types.MultiClaimCondition)
-
-___
-
-### MultiSig
-
-Re-exports [MultiSig](../wiki/api.entities.types#multisig)
 
 ___
 
@@ -1961,45 +1239,9 @@ Re-exports [MultiSigProposalVote](../wiki/api.entities.MultiSigProposal.types#mu
 
 ___
 
-### MultiSigSigners
-
-Re-exports [MultiSigSigners](../wiki/api.entities.Account.MultiSig.types.MultiSigSigners)
-
-___
-
 ### MultiSigTx
 
 Re-exports [MultiSigTx](../wiki/generated.types.MultiSigTx)
-
-___
-
-### NetworkProperties
-
-Re-exports [NetworkProperties](../wiki/api.client.types.NetworkProperties)
-
-___
-
-### NextKey
-
-Re-exports [NextKey](../wiki/api.entities.types#nextkey)
-
-___
-
-### Nft
-
-Re-exports [Nft](../wiki/api.entities.types#nft)
-
-___
-
-### NftCollection
-
-Re-exports [NftCollection](../wiki/api.entities.types#nftcollection)
-
-___
-
-### NftControllerTransferParams
-
-Re-exports [NftControllerTransferParams](../wiki/api.procedures.types.NftControllerTransferParams)
 
 ___
 
@@ -2024,30 +1266,6 @@ ___
 ### NftTx
 
 Re-exports [NftTx](../wiki/generated.types.NftTx)
-
-___
-
-### NoArgsProcedureMethod
-
-Re-exports [NoArgsProcedureMethod](../wiki/api.procedures.types.NoArgsProcedureMethod)
-
-___
-
-### NonFungiblePortfolioMovement
-
-Re-exports [NonFungiblePortfolioMovement](../wiki/api.entities.types#nonfungibleportfoliomovement)
-
-___
-
-### NumberedPortfolio
-
-Re-exports [NumberedPortfolio](../wiki/api.entities.types#numberedportfolio)
-
-___
-
-### Offering
-
-Re-exports [Offering](../wiki/api.entities.types#offering)
 
 ___
 
@@ -2087,51 +1305,9 @@ Re-exports [OfferingTimingStatus](../wiki/api.entities.Offering.types.OfferingTi
 
 ___
 
-### OfferingWithDetails
-
-Re-exports [OfferingWithDetails](../wiki/api.entities.types.OfferingWithDetails)
-
-___
-
-### OptionalArgsProcedureMethod
-
-Re-exports [OptionalArgsProcedureMethod](../wiki/api.procedures.types.OptionalArgsProcedureMethod)
-
-___
-
-### PaginationOptions
-
-Re-exports [PaginationOptions](../wiki/api.entities.types.PaginationOptions)
-
-___
-
 ### PayDividendsParams
 
 Re-exports [PayDividendsParams](../wiki/api.procedures.types.PayDividendsParams)
-
-___
-
-### PayingAccount
-
-Re-exports [PayingAccount](../wiki/base.types#payingaccount)
-
-___
-
-### PayingAccountFees
-
-Re-exports [PayingAccountFees](../wiki/base.types.PayingAccountFees)
-
-___
-
-### PayingAccountType
-
-Re-exports [PayingAccountType](../wiki/base.types.PayingAccountType)
-
-___
-
-### PercentageTransferRestriction
-
-Re-exports [PercentageTransferRestriction](../wiki/api.entities.types.PercentageTransferRestriction)
 
 ___
 
@@ -2141,57 +1317,9 @@ Re-exports [PercentageTransferRestrictionInput](../wiki/api.procedures.types.Per
 
 ___
 
-### PermissionGroupType
-
-Re-exports [PermissionGroupType](../wiki/api.entities.types.PermissionGroupType)
-
-___
-
-### PermissionGroups
-
-Re-exports [PermissionGroups](../wiki/api.entities.types.PermissionGroups)
-
-___
-
-### PermissionType
-
-Re-exports [PermissionType](../wiki/api.entities.types.PermissionType)
-
-___
-
-### PermissionedAccount
-
-Re-exports [PermissionedAccount](../wiki/api.entities.types.PermissionedAccount)
-
-___
-
-### Permissions
-
-Re-exports [Permissions](../wiki/api.entities.types.Permissions)
-
-___
-
-### PermissionsLike
-
-Re-exports [PermissionsLike](../wiki/api.entities.types#permissionslike)
-
-___
-
 ### PipsTx
 
 Re-exports [PipsTx](../wiki/generated.types.PipsTx)
-
-___
-
-### PlainTransactionArgument
-
-Re-exports [PlainTransactionArgument](../wiki/base.types.PlainTransactionArgument)
-
-___
-
-### PolkadotConfig
-
-Re-exports [PolkadotConfig](../wiki/api.client.types.PolkadotConfig)
 
 ___
 
@@ -2237,36 +1365,6 @@ Re-exports [PortfolioCollection](../wiki/api.entities.Portfolio.types.PortfolioC
 
 ___
 
-### PortfolioCustodianRole
-
-Re-exports [PortfolioCustodianRole](../wiki/api.procedures.types.PortfolioCustodianRole)
-
-___
-
-### PortfolioCustodyAuthorizationData
-
-Re-exports [PortfolioCustodyAuthorizationData](../wiki/api.entities.types#portfoliocustodyauthorizationdata)
-
-___
-
-### PortfolioId
-
-Re-exports [PortfolioId](../wiki/api.procedures.types.PortfolioId)
-
-___
-
-### PortfolioLike
-
-Re-exports [PortfolioLike](../wiki/api.entities.types#portfoliolike)
-
-___
-
-### PortfolioMovement
-
-Re-exports [PortfolioMovement](../wiki/api.entities.types#portfoliomovement)
-
-___
-
 ### PortfolioTx
 
 Re-exports [PortfolioTx](../wiki/generated.types.PortfolioTx)
@@ -2279,24 +1377,6 @@ Re-exports [PreimageTx](../wiki/generated.types.PreimageTx)
 
 ___
 
-### ProcedureAuthorizationStatus
-
-Re-exports [ProcedureAuthorizationStatus](../wiki/api.procedures.types.ProcedureAuthorizationStatus)
-
-___
-
-### ProcedureMethod
-
-Re-exports [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod)
-
-___
-
-### ProcedureOpts
-
-Re-exports [ProcedureOpts](../wiki/api.procedures.types.ProcedureOpts)
-
-___
-
 ### ProposalStatus
 
 Re-exports [ProposalStatus](../wiki/api.entities.MultiSigProposal.types.ProposalStatus)
@@ -2306,12 +1386,6 @@ ___
 ### ProtocolFeeTx
 
 Re-exports [ProtocolFeeTx](../wiki/generated.types.ProtocolFeeTx)
-
-___
-
-### ProtocolFees
-
-Re-exports [ProtocolFees](../wiki/api.client.types.ProtocolFees)
 
 ___
 
@@ -2423,27 +1497,9 @@ Re-exports [RenamePortfolioParams](../wiki/api.procedures.types.RenamePortfolioP
 
 ___
 
-### Requirement
-
-Re-exports [Requirement](../wiki/api.entities.types.Requirement)
-
-___
-
-### RequirementCompliance
-
-Re-exports [RequirementCompliance](../wiki/api.entities.types.RequirementCompliance)
-
-___
-
 ### ReserveTickerParams
 
 Re-exports [ReserveTickerParams](../wiki/api.procedures.types.ReserveTickerParams)
-
-___
-
-### ResultSet
-
-Re-exports [ResultSet](../wiki/api.entities.types.ResultSet)
 
 ___
 
@@ -2453,33 +1509,9 @@ Re-exports [RevokeClaimsParams](../wiki/api.procedures.types.RevokeClaimsParams)
 
 ___
 
-### RevokeIdentityToCreatePortfoliosParams
-
-Re-exports [RevokeIdentityToCreatePortfoliosParams](../wiki/api.procedures.types#revokeidentitytocreateportfoliosparams)
-
-___
-
 ### RewardsTx
 
 Re-exports [RewardsTx](../wiki/generated.types.RewardsTx)
-
-___
-
-### Role
-
-Re-exports [Role](../wiki/api.procedures.types#role)
-
-___
-
-### RoleType
-
-Re-exports [RoleType](../wiki/api.procedures.types.RoleType)
-
-___
-
-### RotatePrimaryKeyAuthorizationData
-
-Re-exports [RotatePrimaryKeyAuthorizationData](../wiki/api.entities.types#rotateprimarykeyauthorizationdata)
 
 ___
 
@@ -2489,27 +1521,9 @@ Re-exports [RotatePrimaryKeyParams](../wiki/api.procedures.types.RotatePrimaryKe
 
 ___
 
-### RotatePrimaryKeyToSecondaryData
-
-Re-exports [RotatePrimaryKeyToSecondaryData](../wiki/api.entities.types#rotateprimarykeytosecondarydata)
-
-___
-
-### RotatePrimaryKeyToSecondaryParams
-
-Re-exports [RotatePrimaryKeyToSecondaryParams](../wiki/api.procedures.types#rotateprimarykeytosecondaryparams)
-
-___
-
 ### ScheduleDetails
 
 Re-exports [ScheduleDetails](../wiki/api.entities.CheckpointSchedule.types.ScheduleDetails)
-
-___
-
-### ScheduleWithDetails
-
-Re-exports [ScheduleWithDetails](../wiki/api.entities.types.ScheduleWithDetails)
 
 ___
 
@@ -2519,51 +1533,9 @@ Re-exports [SchedulerTx](../wiki/generated.types.SchedulerTx)
 
 ___
 
-### Scope
-
-Re-exports [Scope](../wiki/api.entities.types.Scope)
-
-___
-
 ### ScopeClaimProof
 
 Re-exports [ScopeClaimProof](../wiki/api.procedures.types.ScopeClaimProof)
-
-___
-
-### ScopeType
-
-Re-exports [ScopeType](../wiki/api.entities.types.ScopeType)
-
-___
-
-### ScopedClaim
-
-Re-exports [ScopedClaim](../wiki/api.entities.types#scopedclaim)
-
-___
-
-### SectionPermissions
-
-Re-exports [SectionPermissions](../wiki/api.entities.types.SectionPermissions)
-
-___
-
-### SecurityIdentifier
-
-Re-exports [SecurityIdentifier](../wiki/api.entities.Asset.types.SecurityIdentifier)
-
-___
-
-### SecurityIdentifierType
-
-Re-exports [SecurityIdentifierType](../wiki/api.entities.Asset.types.SecurityIdentifierType)
-
-___
-
-### SellLockupClaim
-
-Re-exports [SellLockupClaim](../wiki/api.entities.types.SellLockupClaim)
 
 ___
 
@@ -2669,87 +1641,9 @@ Re-exports [SettlementTx](../wiki/generated.types.SettlementTx)
 
 ___
 
-### Signer
-
-Re-exports [Signer](../wiki/api.entities.types#signer)
-
-___
-
-### SignerType
-
-Re-exports [SignerType](../wiki/api.entities.types.SignerType)
-
-___
-
-### SignerValue
-
-Re-exports [SignerValue](../wiki/api.entities.types.SignerValue)
-
-___
-
-### SimpleEnumTransactionArgument
-
-Re-exports [SimpleEnumTransactionArgument](../wiki/base.types.SimpleEnumTransactionArgument)
-
-___
-
-### SimplePermissions
-
-Re-exports [SimplePermissions](../wiki/api.entities.types.SimplePermissions)
-
-___
-
-### SingleClaimCondition
-
-Re-exports [SingleClaimCondition](../wiki/api.entities.types.SingleClaimCondition)
-
-___
-
 ### StakingTx
 
 Re-exports [StakingTx](../wiki/generated.types.StakingTx)
-
-___
-
-### StatAccreditedClaimInput
-
-Re-exports [StatAccreditedClaimInput](../wiki/api.entities.types.StatAccreditedClaimInput)
-
-___
-
-### StatAffiliateClaimInput
-
-Re-exports [StatAffiliateClaimInput](../wiki/api.entities.types.StatAffiliateClaimInput)
-
-___
-
-### StatClaimIssuer
-
-Re-exports [StatClaimIssuer](../wiki/api.entities.types.StatClaimIssuer)
-
-___
-
-### StatClaimType
-
-Re-exports [StatClaimType](../wiki/api.entities.types#statclaimtype)
-
-___
-
-### StatJurisdictionClaimInput
-
-Re-exports [StatJurisdictionClaimInput](../wiki/api.entities.types.StatJurisdictionClaimInput)
-
-___
-
-### StatType
-
-Re-exports [StatType](../wiki/api.entities.types.StatType)
-
-___
-
-### StateTrieMigrationTx
-
-Re-exports [StateTrieMigrationTx](../wiki/generated.types.StateTrieMigrationTx)
 
 ___
 
@@ -2765,27 +1659,9 @@ Re-exports [StoTx](../wiki/generated.types.StoTx)
 
 ___
 
-### SubCallback
-
-Re-exports [SubCallback](../wiki/api.entities.types#subcallback)
-
-___
-
-### SubmissionDetails
-
-Re-exports [SubmissionDetails](../wiki/api.client.types.SubmissionDetails)
-
-___
-
 ### SubsidizeAccountParams
 
 Re-exports [SubsidizeAccountParams](../wiki/api.procedures.types.SubsidizeAccountParams)
-
-___
-
-### Subsidy
-
-Re-exports [Subsidy](../wiki/api.entities.types#subsidy)
 
 ___
 
@@ -2843,18 +1719,6 @@ Re-exports [TestUtilsTx](../wiki/generated.types.TestUtilsTx)
 
 ___
 
-### TickerOwnerRole
-
-Re-exports [TickerOwnerRole](../wiki/api.procedures.types.TickerOwnerRole)
-
-___
-
-### TickerReservation
-
-Re-exports [TickerReservation](../wiki/api.entities.types#tickerreservation)
-
-___
-
 ### TickerReservationDetails
 
 Re-exports [TickerReservationDetails](../wiki/api.entities.TickerReservation.types.TickerReservationDetails)
@@ -2879,42 +1743,6 @@ Re-exports [TimestampTx](../wiki/generated.types.TimestampTx)
 
 ___
 
-### TransactionArgument
-
-Re-exports [TransactionArgument](../wiki/base.types#transactionargument)
-
-___
-
-### TransactionArgumentType
-
-Re-exports [TransactionArgumentType](../wiki/base.types.TransactionArgumentType)
-
-___
-
-### TransactionArray
-
-Re-exports [TransactionArray](../wiki/api.procedures.types#transactionarray)
-
-___
-
-### TransactionPayload
-
-Re-exports [TransactionPayload](../wiki/base.types.TransactionPayload)
-
-___
-
-### TransactionPermissions
-
-Re-exports [TransactionPermissions](../wiki/api.entities.types.TransactionPermissions)
-
-___
-
-### TransactionStatus
-
-Re-exports [TransactionStatus](../wiki/base.types.TransactionStatus)
-
-___
-
 ### TransactionsParams
 
 Re-exports [TransactionsParams](../wiki/api.procedures.types.TransactionsParams)
@@ -2933,39 +1761,15 @@ Re-exports [TransferBreakdown](../wiki/api.entities.Asset.types.TransferBreakdow
 
 ___
 
-### TransferError
-
-Re-exports [TransferError](../wiki/api.entities.Asset.types.TransferError)
-
-___
-
 ### TransferPolyxParams
 
 Re-exports [TransferPolyxParams](../wiki/api.procedures.types.TransferPolyxParams)
 
 ___
 
-### TransferRestriction
-
-Re-exports [TransferRestriction](../wiki/api.procedures.types#transferrestriction)
-
-___
-
 ### TransferRestrictionResult
 
 Re-exports [TransferRestrictionResult](../wiki/api.entities.Asset.types.TransferRestrictionResult)
-
-___
-
-### TransferRestrictionType
-
-Re-exports [TransferRestrictionType](../wiki/api.procedures.types.TransferRestrictionType)
-
-___
-
-### TransferStatus
-
-Re-exports [TransferStatus](../wiki/api.entities.Asset.types.TransferStatus)
 
 ___
 
@@ -2978,24 +1782,6 @@ ___
 ### TreasuryTx
 
 Re-exports [TreasuryTx](../wiki/generated.types.TreasuryTx)
-
-___
-
-### TrustedClaimIssuer
-
-Re-exports [TrustedClaimIssuer](../wiki/api.entities.types.TrustedClaimIssuer)
-
-___
-
-### TxData
-
-Re-exports [TxData](../wiki/api.procedures.types.TxData)
-
-___
-
-### TxGroup
-
-Re-exports [TxGroup](../wiki/api.procedures.types.TxGroup)
 
 ___
 
@@ -3029,18 +1815,6 @@ Re-exports [UnlinkChildParams](../wiki/api.procedures.types.UnlinkChildParams)
 
 ___
 
-### UnscopedClaim
-
-Re-exports [UnscopedClaim](../wiki/api.entities.types#unscopedclaim)
-
-___
-
-### UnsubCallback
-
-Re-exports [UnsubCallback](../wiki/api.entities.types#unsubcallback)
-
-___
-
 ### UpgradeCommitteeMembershipTx
 
 Re-exports [UpgradeCommitteeMembershipTx](../wiki/generated.types.UpgradeCommitteeMembershipTx)
@@ -3059,27 +1833,9 @@ Re-exports [UtilityTx](../wiki/generated.types.UtilityTx)
 
 ___
 
-### Venue
-
-Re-exports [Venue](../wiki/api.entities.types#venue)
-
-___
-
 ### VenueDetails
 
 Re-exports [VenueDetails](../wiki/api.entities.Venue.types.VenueDetails)
-
-___
-
-### VenueFilteringDetails
-
-Re-exports [VenueFilteringDetails](../wiki/api.entities.Asset.types.VenueFilteringDetails)
-
-___
-
-### VenueOwnerRole
-
-Re-exports [VenueOwnerRole](../wiki/api.procedures.types.VenueOwnerRole)
 
 ___
 
@@ -3095,13 +1851,494 @@ Re-exports [WaivePermissionsParams](../wiki/api.procedures.types.WaivePermission
 
 ## Type Aliases
 
+### AccountBalance
+
+Ƭ **AccountBalance**: [`Balance`](../wiki/types.Balance)
+
+#### Defined in
+
+[types/index.ts:774](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L774)
+
+___
+
+### AddRelayerPayingKeyAuthorizationData
+
+Ƭ **AddRelayerPayingKeyAuthorizationData**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `type` | [`AddRelayerPayingKey`](../wiki/types.AuthorizationType#addrelayerpayingkey) |
+| `value` | [`SubsidyData`](../wiki/api.entities.Subsidy.types.SubsidyData) |
+
+#### Defined in
+
+[types/index.ts:1161](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1161)
+
+___
+
+### AnyJson
+
+Ƭ **AnyJson**: `string` \| `number` \| `boolean` \| ``null`` \| `undefined` \| [`AnyJson`](../wiki/types#anyjson)[] \| { `[index: string]`: [`AnyJson`](../wiki/types#anyjson);  }
+
+Represents JSON serializable data. Used for cases when the value can take on many types, like args for a MultiSig proposal.
+
+#### Defined in
+
+[types/index.ts:1738](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1738)
+
+___
+
+### AttestPrimaryKeyRotationAuthorizationData
+
+Ƭ **AttestPrimaryKeyRotationAuthorizationData**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `type` | [`AttestPrimaryKeyRotation`](../wiki/types.AuthorizationType#attestprimarykeyrotation) |
+| `value` | [`Identity`](../wiki/api.entities.Identity.Identity) |
+
+#### Defined in
+
+[types/index.ts:1132](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1132)
+
+___
+
+### Authorization
+
+Ƭ **Authorization**: [`AttestPrimaryKeyRotationAuthorizationData`](../wiki/types#attestprimarykeyrotationauthorizationdata) \| [`RotatePrimaryKeyAuthorizationData`](../wiki/types#rotateprimarykeyauthorizationdata) \| [`JoinIdentityAuthorizationData`](../wiki/types#joinidentityauthorizationdata) \| [`PortfolioCustodyAuthorizationData`](../wiki/types#portfoliocustodyauthorizationdata) \| [`BecomeAgentAuthorizationData`](../wiki/types#becomeagentauthorizationdata) \| [`AddRelayerPayingKeyAuthorizationData`](../wiki/types#addrelayerpayingkeyauthorizationdata) \| [`RotatePrimaryKeyToSecondaryData`](../wiki/types#rotateprimarykeytosecondarydata) \| [`GenericAuthorizationData`](../wiki/types#genericauthorizationdata)
+
+Authorization request data corresponding to type
+
+#### Defined in
+
+[types/index.ts:1182](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1182)
+
+___
+
+### BecomeAgentAuthorizationData
+
+Ƭ **BecomeAgentAuthorizationData**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `type` | [`BecomeAgent`](../wiki/types.AuthorizationType#becomeagent) |
+| `value` | [`KnownPermissionGroup`](../wiki/api.entities.KnownPermissionGroup.KnownPermissionGroup) \| [`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup.CustomPermissionGroup) |
+
+#### Defined in
+
+[types/index.ts:1156](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1156)
+
+___
+
+### Claim
+
+Ƭ **Claim**: [`ScopedClaim`](../wiki/types#scopedclaim) \| [`UnscopedClaim`](../wiki/types#unscopedclaim)
+
+#### Defined in
+
+[types/index.ts:308](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L308)
+
+___
+
+### ClaimCountStatInput
+
+Ƭ **ClaimCountStatInput**: { `claimType`: [`Accredited`](../wiki/types.ClaimType#accredited) ; `issuer`: [`Identity`](../wiki/api.entities.Identity.Identity) ; `value`: { `accredited`: `BigNumber` ; `nonAccredited`: `BigNumber`  }  } \| { `claimType`: [`Affiliate`](../wiki/types.ClaimType#affiliate) ; `issuer`: [`Identity`](../wiki/api.entities.Identity.Identity) ; `value`: { `affiliate`: `BigNumber` ; `nonAffiliate`: `BigNumber`  }  } \| { `claimType`: [`Jurisdiction`](../wiki/types.ClaimType#jurisdiction) ; `issuer`: [`Identity`](../wiki/api.entities.Identity.Identity) ; `value`: { `count`: `BigNumber` ; `countryCode`: [`CountryCode`](../wiki/generated.types.CountryCode)  }[]  }
+
+#### Defined in
+
+[types/index.ts:1458](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1458)
+
+___
+
+### Condition
+
+Ƭ **Condition**: [`SingleClaimCondition`](../wiki/types.SingleClaimCondition) \| [`MultiClaimCondition`](../wiki/types.MultiClaimCondition) \| [`IdentityCondition`](../wiki/types.IdentityCondition) \| [`ExternalAgentCondition`](../wiki/types.ExternalAgentCondition) & [`ConditionBase`](../wiki/types.ConditionBase)
+
+#### Defined in
+
+[types/index.ts:471](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L471)
+
+___
+
+### CustomClaimType
+
+Ƭ **CustomClaimType**: `Object`
+
+CustomClaimType
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `id` | `BigNumber` |
+| `name` | `string` |
+
+#### Defined in
+
+[types/index.ts:1730](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1730)
+
+___
+
+### CustomClaimTypeWithDid
+
+Ƭ **CustomClaimTypeWithDid**: [`CustomClaimType`](../wiki/types#customclaimtype) & { `did?`: `string`  }
+
+CustomClaimType with DID that registered the CustomClaimType
+
+#### Defined in
+
+[types/index.ts:1760](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1760)
+
+___
+
+### GenericAuthorizationData
+
+Ƭ **GenericAuthorizationData**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `type` | `Exclude`<[`AuthorizationType`](../wiki/types.AuthorizationType), [`RotatePrimaryKey`](../wiki/types.AuthorizationType#rotateprimarykey) \| [`JoinIdentity`](../wiki/types.AuthorizationType#joinidentity) \| [`PortfolioCustody`](../wiki/types.AuthorizationType#portfoliocustody) \| [`BecomeAgent`](../wiki/types.AuthorizationType#becomeagent) \| [`AddRelayerPayingKey`](../wiki/types.AuthorizationType#addrelayerpayingkey) \| [`RotatePrimaryKeyToSecondary`](../wiki/types.AuthorizationType#rotateprimarykeytosecondary) \| [`AttestPrimaryKeyRotation`](../wiki/types.AuthorizationType#attestprimarykeyrotation)\> |
+| `value` | `string` |
+
+#### Defined in
+
+[types/index.ts:1166](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1166)
+
+___
+
+### GenericPolymeshTransaction
+
+Ƭ **GenericPolymeshTransaction**<`ProcedureReturnValue`, `ReturnValue`\>: [`PolymeshTransaction`](../wiki/base.PolymeshTransaction.PolymeshTransaction)<`ProcedureReturnValue`, `ReturnValue`\> \| [`PolymeshTransactionBatch`](../wiki/base.PolymeshTransactionBatch.PolymeshTransactionBatch)<`ProcedureReturnValue`, `ReturnValue`\>
+
+#### Type parameters
+
+| Name |
+| :------ |
+| `ProcedureReturnValue` |
+| `ReturnValue` |
+
+#### Defined in
+
+[types/index.ts:1678](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1678)
+
+___
+
+### GroupPermissions
+
+Ƭ **GroupPermissions**: `Pick`<[`Permissions`](../wiki/types.Permissions), ``"transactions"`` \| ``"transactionGroups"``\>
+
+Asset permissions shared by agents in a group
+
+#### Defined in
+
+[types/index.ts:1039](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1039)
+
+___
+
+### InputCondition
+
+Ƭ **InputCondition**: [`SingleClaimCondition`](../wiki/types.SingleClaimCondition) \| [`MultiClaimCondition`](../wiki/types.MultiClaimCondition) \| [`Modify`](../wiki/types.utils#modify)<[`IdentityCondition`](../wiki/types.IdentityCondition), { `identity`: `string` \| [`Identity`](../wiki/api.entities.Identity.Identity)  }\> \| [`ExternalAgentCondition`](../wiki/types.ExternalAgentCondition) & [`InputConditionBase`](../wiki/types#inputconditionbase)
+
+#### Defined in
+
+[types/index.ts:479](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L479)
+
+___
+
+### InputConditionBase
+
+Ƭ **InputConditionBase**: [`Modify`](../wiki/types.utils#modify)<[`ConditionBase`](../wiki/types.ConditionBase), { `trustedClaimIssuers?`: [`InputTrustedClaimIssuer`](../wiki/types#inputtrustedclaimissuer)[]  }\>
+
+#### Defined in
+
+[types/index.ts:442](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L442)
+
+___
+
+### InputCorporateActionTargets
+
+Ƭ **InputCorporateActionTargets**: [`Modify`](../wiki/types.utils#modify)<[`CorporateActionTargets`](../wiki/api.entities.CorporateActionBase.types.CorporateActionTargets), { `identities`: (`string` \| [`Identity`](../wiki/api.entities.Identity.Identity))[]  }\>
+
+Targets of a corporate action in a flexible structure for input purposes
+
+#### Defined in
+
+[types/index.ts:1661](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1661)
+
+___
+
+### InputCorporateActionTaxWithholdings
+
+Ƭ **InputCorporateActionTaxWithholdings**: [`Modify`](../wiki/types.utils#modify)<[`TaxWithholding`](../wiki/api.entities.CorporateActionBase.types.TaxWithholding), { `identity`: `string` \| [`Identity`](../wiki/api.entities.Identity.Identity)  }\>[]
+
+Per-Identity tax withholdings of a corporate action in a flexible structure for input purposes
+
+#### Defined in
+
+[types/index.ts:1671](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1671)
+
+___
+
+### InputRequirement
+
+Ƭ **InputRequirement**: [`Modify`](../wiki/types.utils#modify)<[`Requirement`](../wiki/types.Requirement), { `conditions`: [`InputCondition`](../wiki/types#inputcondition)[]  }\>
+
+#### Defined in
+
+[types/index.ts:505](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L505)
+
+___
+
+### InputStatClaim
+
+Ƭ **InputStatClaim**: [`StatJurisdictionClaimInput`](../wiki/types.StatJurisdictionClaimInput) \| [`StatAccreditedClaimInput`](../wiki/types.StatAccreditedClaimInput) \| [`StatAffiliateClaimInput`](../wiki/types.StatAffiliateClaimInput)
+
+#### Defined in
+
+[types/index.ts:336](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L336)
+
+___
+
+### InputStatType
+
+Ƭ **InputStatType**: { `type`: [`Count`](../wiki/types.StatType#count) \| [`Balance`](../wiki/types.StatType#balance)  } \| { `claimIssuer`: [`StatClaimIssuer`](../wiki/types.StatClaimIssuer) ; `type`: [`ScopedCount`](../wiki/types.StatType#scopedcount) \| [`ScopedBalance`](../wiki/types.StatType#scopedbalance)  }
+
+#### Defined in
+
+[types/index.ts:341](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L341)
+
+___
+
+### InputTrustedClaimIssuer
+
+Ƭ **InputTrustedClaimIssuer**: [`Modify`](../wiki/types.utils#modify)<[`TrustedClaimIssuer`](../wiki/types.TrustedClaimIssuer), { `identity`: `string` \| [`Identity`](../wiki/api.entities.Identity.Identity)  }\>
+
+#### Defined in
+
+[types/index.ts:418](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L418)
+
+___
+
+### InstructionsByStatus
+
+Ƭ **InstructionsByStatus**: [`GroupedInstructions`](../wiki/types.GroupedInstructions) & { `partiallyAffirmed`: [`Instruction`](../wiki/api.entities.Instruction.Instruction)[]  }
+
+#### Defined in
+
+[types/index.ts:1604](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1604)
+
+___
+
+### JoinIdentityAuthorizationData
+
+Ƭ **JoinIdentityAuthorizationData**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `type` | [`JoinIdentity`](../wiki/types.AuthorizationType#joinidentity) |
+| `value` | [`Permissions`](../wiki/types.Permissions) |
+
+#### Defined in
+
+[types/index.ts:1146](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1146)
+
+___
+
+### MapTxData
+
+Ƭ **MapTxData**<`ArgsArray`\>: { [K in keyof ArgsArray]: ArgsArray[K] extends unknown[] ? TxData<ArgsArray[K]\> : never }
+
+Apply the [TxData](../wiki/types.TxData) type to all args in an array
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `ArgsArray` | extends `unknown`[][] |
+
+#### Defined in
+
+[types/index.ts:1715](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1715)
+
+___
+
 ### MiddlewareScope
 
 Ƭ **MiddlewareScope**: [`Scalars`](../wiki/types#scalars)[``"JSON"``][``"input"``]
 
 #### Defined in
 
-[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/middleware/typesV1.ts#L9)
+[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/middleware/typesV1.ts#L9)
+
+___
+
+### MortalityProcedureOpt
+
+Ƭ **MortalityProcedureOpt**: [`ImmortalProcedureOptValue`](../wiki/types.ImmortalProcedureOptValue) \| [`MortalProcedureOptValue`](../wiki/types.MortalProcedureOptValue)
+
+#### Defined in
+
+[types/index.ts:1541](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1541)
+
+___
+
+### NextKey
+
+Ƭ **NextKey**: `string` \| `BigNumber` \| ``null``
+
+#### Defined in
+
+[types/index.ts:781](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L781)
+
+___
+
+### NonFungiblePortfolioMovement
+
+Ƭ **NonFungiblePortfolioMovement**: `Object`
+
+#### Type declaration
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `asset` | [`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection) \| `string` | - |
+| `memo?` | `string` | identifier string to help differentiate transfers |
+| `nfts` | ([`Nft`](../wiki/api.entities.Asset.NonFungible.Nft.Nft) \| `BigNumber`)[] | - |
+
+#### Defined in
+
+[types/index.ts:1311](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1311)
+
+___
+
+### PayingAccount
+
+Ƭ **PayingAccount**: { `account`: [`Account`](../wiki/api.entities.Account.Account) ; `allowance`: `BigNumber` ; `type`: [`Subsidy`](../wiki/types.PayingAccountType#subsidy)  } \| { `account`: [`Account`](../wiki/api.entities.Account.Account) ; `type`: [`Caller`](../wiki/types.PayingAccountType#caller) \| [`Other`](../wiki/types.PayingAccountType#other)  }
+
+Data representing the Account responsible for paying fees for a transaction
+
+#### Defined in
+
+[types/index.ts:835](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L835)
+
+___
+
+### PermissionsLike
+
+Ƭ **PermissionsLike**: { `assets?`: [`SectionPermissions`](../wiki/types.SectionPermissions)<`string` \| [`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\> \| ``null`` ; `portfolios?`: [`SectionPermissions`](../wiki/types.SectionPermissions)<[`PortfolioLike`](../wiki/types#portfoliolike)\> \| ``null``  } & { `transactions?`: [`TransactionPermissions`](../wiki/types.TransactionPermissions) \| ``null``  } \| { `transactionGroups?`: [`TxGroup`](../wiki/types.TxGroup)[]  }
+
+Permissions to grant to a Signer over an Identity
+
+[Permissions](../wiki/types.Permissions)
+
+**`Note`**
+
+ TxGroups in the `transactionGroups` array will be transformed into their corresponding `TxTag`s
+
+#### Defined in
+
+[types/index.ts:1281](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1281)
+
+___
+
+### PortfolioCustodyAuthorizationData
+
+Ƭ **PortfolioCustodyAuthorizationData**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `type` | [`PortfolioCustody`](../wiki/types.AuthorizationType#portfoliocustody) |
+| `value` | [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio) \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio.DefaultPortfolio) |
+
+#### Defined in
+
+[types/index.ts:1151](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1151)
+
+___
+
+### PortfolioLike
+
+Ƭ **PortfolioLike**: `string` \| [`Identity`](../wiki/api.entities.Identity.Identity) \| [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio) \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio.DefaultPortfolio) \| { `id`: `BigNumber` ; `identity`: `string` \| [`Identity`](../wiki/api.entities.Identity.Identity)  }
+
+#### Defined in
+
+[types/index.ts:1267](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1267)
+
+___
+
+### PortfolioMovement
+
+Ƭ **PortfolioMovement**: [`FungiblePortfolioMovement`](../wiki/types.FungiblePortfolioMovement) \| [`NonFungiblePortfolioMovement`](../wiki/types#nonfungibleportfoliomovement)
+
+#### Defined in
+
+[types/index.ts:1320](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1320)
+
+___
+
+### PrivateKey
+
+Ƭ **PrivateKey**: { `uri`: `string`  } \| { `mnemonic`: `string`  } \| { `seed`: `string`  }
+
+URI|mnemonic|hex representation of a private key
+
+#### Defined in
+
+[types/index.ts:1647](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1647)
+
+___
+
+### Role
+
+Ƭ **Role**: [`TickerOwnerRole`](../wiki/types.TickerOwnerRole) \| [`CddProviderRole`](../wiki/types.CddProviderRole) \| [`VenueOwnerRole`](../wiki/types.VenueOwnerRole) \| [`PortfolioCustodianRole`](../wiki/types.PortfolioCustodianRole) \| [`IdentityRole`](../wiki/types.IdentityRole)
+
+#### Defined in
+
+[types/index.ts:137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L137)
+
+___
+
+### RotatePrimaryKeyAuthorizationData
+
+Ƭ **RotatePrimaryKeyAuthorizationData**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `type` | [`RotatePrimaryKey`](../wiki/types.AuthorizationType#rotateprimarykey) |
+
+#### Defined in
+
+[types/index.ts:1137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1137)
+
+___
+
+### RotatePrimaryKeyToSecondaryData
+
+Ƭ **RotatePrimaryKeyToSecondaryData**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `type` | [`RotatePrimaryKeyToSecondary`](../wiki/types.AuthorizationType#rotateprimarykeytosecondary) |
+| `value` | [`Permissions`](../wiki/types.Permissions) |
+
+#### Defined in
+
+[types/index.ts:1141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1141)
 
 ___
 
@@ -3115,37 +2352,164 @@ All built-in and custom scalars, mapped to their actual values
 
 | Name | Type |
 | :------ | :------ |
-| `BigFloat` | \{ `input`: `any` ; `output`: `any`  } |
+| `BigFloat` | { `input`: `any` ; `output`: `any`  } |
 | `BigFloat.input` | `any` |
 | `BigFloat.output` | `any` |
-| `Boolean` | \{ `input`: `boolean` ; `output`: `boolean`  } |
+| `BigInt` | { `input`: `any` ; `output`: `any`  } |
+| `BigInt.input` | `any` |
+| `BigInt.output` | `any` |
+| `Boolean` | { `input`: `boolean` ; `output`: `boolean`  } |
 | `Boolean.input` | `boolean` |
 | `Boolean.output` | `boolean` |
-| `Cursor` | \{ `input`: `any` ; `output`: `any`  } |
+| `Cursor` | { `input`: `any` ; `output`: `any`  } |
 | `Cursor.input` | `any` |
 | `Cursor.output` | `any` |
-| `Date` | \{ `input`: `any` ; `output`: `any`  } |
+| `Date` | { `input`: `any` ; `output`: `any`  } |
 | `Date.input` | `any` |
 | `Date.output` | `any` |
-| `Datetime` | \{ `input`: `any` ; `output`: `any`  } |
+| `Datetime` | { `input`: `any` ; `output`: `any`  } |
 | `Datetime.input` | `any` |
 | `Datetime.output` | `any` |
-| `Float` | \{ `input`: `number` ; `output`: `number`  } |
+| `Float` | { `input`: `number` ; `output`: `number`  } |
 | `Float.input` | `number` |
 | `Float.output` | `number` |
-| `ID` | \{ `input`: `string` ; `output`: `string`  } |
+| `ID` | { `input`: `string` ; `output`: `string`  } |
 | `ID.input` | `string` |
 | `ID.output` | `string` |
-| `Int` | \{ `input`: `number` ; `output`: `number`  } |
+| `Int` | { `input`: `number` ; `output`: `number`  } |
 | `Int.input` | `number` |
 | `Int.output` | `number` |
-| `JSON` | \{ `input`: `any` ; `output`: `any`  } |
+| `JSON` | { `input`: `any` ; `output`: `any`  } |
 | `JSON.input` | `any` |
 | `JSON.output` | `any` |
-| `String` | \{ `input`: `string` ; `output`: `string`  } |
+| `String` | { `input`: `string` ; `output`: `string`  } |
 | `String.input` | `string` |
 | `String.output` | `string` |
 
 #### Defined in
 
-[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/middleware/types.ts#L13)
+[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/middleware/types.ts#L13)
+
+___
+
+### ScopedClaim
+
+Ƭ **ScopedClaim**: [`JurisdictionClaim`](../wiki/types.JurisdictionClaim) \| [`AccreditedClaim`](../wiki/types.AccreditedClaim) \| [`AffiliateClaim`](../wiki/types.AffiliateClaim) \| [`BuyLockupClaim`](../wiki/types.BuyLockupClaim) \| [`SellLockupClaim`](../wiki/types.SellLockupClaim) \| [`KycClaim`](../wiki/types.KycClaim) \| [`ExemptedClaim`](../wiki/types.ExemptedClaim) \| [`BlockedClaim`](../wiki/types.BlockedClaim) \| [`CustomClaim`](../wiki/types.CustomClaim)
+
+#### Defined in
+
+[types/index.ts:295](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L295)
+
+___
+
+### Signer
+
+Ƭ **Signer**: [`Identity`](../wiki/api.entities.Identity.Identity) \| [`Account`](../wiki/api.entities.Account.Account)
+
+#### Defined in
+
+[types/index.ts:1249](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1249)
+
+___
+
+### StatClaimType
+
+Ƭ **StatClaimType**: [`Accredited`](../wiki/types.ClaimType#accredited) \| [`Affiliate`](../wiki/types.ClaimType#affiliate) \| [`Jurisdiction`](../wiki/types.ClaimType#jurisdiction)
+
+#### Defined in
+
+[types/index.ts:319](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L319)
+
+___
+
+### SubCallback
+
+Ƭ **SubCallback**<`T`\>: (`result`: `T`) => `void` \| `Promise`<`void`\>
+
+#### Type parameters
+
+| Name |
+| :------ |
+| `T` |
+
+#### Type declaration
+
+▸ (`result`): `void` \| `Promise`<`void`\>
+
+##### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `result` | `T` |
+
+##### Returns
+
+`void` \| `Promise`<`void`\>
+
+#### Defined in
+
+[types/index.ts:709](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L709)
+
+___
+
+### TransactionArgument
+
+Ƭ **TransactionArgument**: { `_rawType`: `TypeDef` ; `name`: `string` ; `optional`: `boolean`  } & [`PlainTransactionArgument`](../wiki/types.PlainTransactionArgument) \| [`ArrayTransactionArgument`](../wiki/types.ArrayTransactionArgument) \| [`SimpleEnumTransactionArgument`](../wiki/types.SimpleEnumTransactionArgument) \| [`ComplexTransactionArgument`](../wiki/types.ComplexTransactionArgument)
+
+#### Defined in
+
+[types/index.ts:1238](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1238)
+
+___
+
+### TransactionArray
+
+Ƭ **TransactionArray**<`ReturnValues`\>: { [K in keyof ReturnValues]: GenericPolymeshTransaction<any, ReturnValues[K]\> }
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `ReturnValues` | extends readonly [...unknown[]] |
+
+#### Defined in
+
+[types/index.ts:1682](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1682)
+
+___
+
+### TransferRestriction
+
+Ƭ **TransferRestriction**: { `type`: [`Count`](../wiki/types.TransferRestrictionType#count) ; `value`: `BigNumber`  } \| { `type`: [`Percentage`](../wiki/types.TransferRestrictionType#percentage) ; `value`: `BigNumber`  } \| { `type`: [`ClaimCount`](../wiki/types.TransferRestrictionType#claimcount) ; `value`: [`ClaimCountRestrictionValue`](../wiki/types.ClaimCountRestrictionValue)  } \| { `type`: [`ClaimPercentage`](../wiki/types.TransferRestrictionType#claimpercentage) ; `value`: [`ClaimPercentageRestrictionValue`](../wiki/types.ClaimPercentageRestrictionValue)  }
+
+#### Defined in
+
+[types/index.ts:1420](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L1420)
+
+___
+
+### UnscopedClaim
+
+Ƭ **UnscopedClaim**: [`CddClaim`](../wiki/types.CddClaim)
+
+#### Defined in
+
+[types/index.ts:306](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L306)
+
+___
+
+### UnsubCallback
+
+Ƭ **UnsubCallback**: () => `void`
+
+#### Type declaration
+
+▸ (): `void`
+
+##### Returns
+
+`void`
+
+#### Defined in
+
+[types/index.ts:711](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/types/index.ts#L711)
