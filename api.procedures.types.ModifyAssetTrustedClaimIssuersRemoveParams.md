@@ -18,4 +18,4 @@ array of Identities (or DIDs) of the default claim issuers
 
 #### Defined in
 
-[api/procedures/types.ts:760](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/procedures/types.ts#L760)
+[api/procedures/types.ts:1140](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/procedures/types.ts#L1140)

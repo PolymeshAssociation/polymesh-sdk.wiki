@@ -12,8 +12,8 @@
 
 ### claimIssuers
 
-• **claimIssuers**: [`InputTrustedClaimIssuer`](../wiki/types#inputtrustedclaimissuer)[]
+• **claimIssuers**: [`InputTrustedClaimIssuer`](../wiki/api.entities.types#inputtrustedclaimissuer)[]
 
 #### Defined in
 
-[api/procedures/types.ts:753](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/procedures/types.ts#L753)
+[api/procedures/types.ts:1133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/procedures/types.ts#L1133)

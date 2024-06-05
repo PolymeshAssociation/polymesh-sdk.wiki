@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Instruction/types.ts#L57)
+[api/entities/Instruction/types.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Instruction/types.ts#L58)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Instruction/types.ts#L58)
+[api/entities/Instruction/types.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Instruction/types.ts#L59)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Instruction/types.ts#L55)
+[api/entities/Instruction/types.ts:56](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Instruction/types.ts#L56)
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:56](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Instruction/types.ts#L56)
+[api/entities/Instruction/types.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Instruction/types.ts#L57)

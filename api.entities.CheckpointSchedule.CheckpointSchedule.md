@@ -6,7 +6,7 @@ Represents a Checkpoint Schedule for an Asset. Schedules can be set up to create
 
 ## Hierarchy
 
-- [`Entity`](../wiki/api.entities.Entity.Entity)<[`UniqueIdentifiers`](../wiki/api.entities.CheckpointSchedule.UniqueIdentifiers), [`HumanReadable`](../wiki/api.entities.CheckpointSchedule.HumanReadable)\>
+- [`Entity`](../wiki/api.entities.Entity.Entity)\<[`UniqueIdentifiers`](../wiki/api.entities.CheckpointSchedule.UniqueIdentifiers), [`HumanReadable`](../wiki/api.entities.CheckpointSchedule.HumanReadable)\>
 
   ↳ **`CheckpointSchedule`**
 
@@ -40,7 +40,7 @@ Asset for which Checkpoints are scheduled
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/CheckpointSchedule/index.ts#L48)
+[api/entities/CheckpointSchedule/index.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/CheckpointSchedule/index.ts#L48)
 
 ___
 
@@ -52,7 +52,7 @@ date at which the last Checkpoint will be created with this Schedule.
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/CheckpointSchedule/index.ts#L58)
+[api/entities/CheckpointSchedule/index.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/CheckpointSchedule/index.ts#L58)
 
 ___
 
@@ -64,7 +64,7 @@ schedule identifier number
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/CheckpointSchedule/index.ts#L43)
+[api/entities/CheckpointSchedule/index.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/CheckpointSchedule/index.ts#L43)
 
 ___
 
@@ -76,7 +76,7 @@ dates in the future where checkpoints are schedule to be created
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/CheckpointSchedule/index.ts#L53)
+[api/entities/CheckpointSchedule/index.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/CheckpointSchedule/index.ts#L53)
 
 ___
 
@@ -90,47 +90,59 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
 ### details
 
-▸ **details**(): `Promise`<[`ScheduleDetails`](../wiki/api.entities.CheckpointSchedule.types.ScheduleDetails)\>
+▸ **details**(): `Promise`\<[`ScheduleDetails`](../wiki/api.entities.CheckpointSchedule.types.ScheduleDetails)\>
 
 Retrieve information specific to this Schedule
 
 #### Returns
 
-`Promise`<[`ScheduleDetails`](../wiki/api.entities.CheckpointSchedule.types.ScheduleDetails)\>
+`Promise`\<[`ScheduleDetails`](../wiki/api.entities.CheckpointSchedule.types.ScheduleDetails)\>
+
+#### Defined in
+
+[api/entities/CheckpointSchedule/index.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/CheckpointSchedule/index.ts#L80)
 
 ___
 
 ### exists
 
-▸ **exists**(): `Promise`<`boolean`\>
+▸ **exists**(): `Promise`\<`boolean`\>
 
 Determine whether this Checkpoint Schedule exists on chain
 
 #### Returns
 
-`Promise`<`boolean`\>
+`Promise`\<`boolean`\>
 
 #### Overrides
 
 [Entity](../wiki/api.entities.Entity.Entity).[exists](../wiki/api.entities.Entity.Entity#exists)
 
+#### Defined in
+
+[api/entities/CheckpointSchedule/index.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/CheckpointSchedule/index.ts#L150)
+
 ___
 
 ### getCheckpoints
 
-▸ **getCheckpoints**(): `Promise`<[`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint)[]\>
+▸ **getCheckpoints**(): `Promise`\<[`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint)[]\>
 
 Retrieve all Checkpoints created by this Schedule
 
 #### Returns
 
-`Promise`<[`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint)[]\>
+`Promise`\<[`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint)[]\>
+
+#### Defined in
+
+[api/entities/CheckpointSchedule/index.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/CheckpointSchedule/index.ts#L118)
 
 ___
 
@@ -144,7 +156,7 @@ Determine whether this Entity is the same as another one
 
 | Name | Type |
 | :------ | :------ |
-| `entity` | [`Entity`](../wiki/api.entities.Entity.Entity)<`unknown`, `unknown`\> |
+| `entity` | [`Entity`](../wiki/api.entities.Entity.Entity)\<`unknown`, `unknown`\> |
 
 #### Returns
 
@@ -153,6 +165,10 @@ Determine whether this Entity is the same as another one
 #### Inherited from
 
 [Entity](../wiki/api.entities.Entity.Entity).[isEqual](../wiki/api.entities.Entity.Entity#isequal)
+
+#### Defined in
+
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Entity.ts#L61)
 
 ___
 
@@ -170,11 +186,15 @@ Return the Schedule's static data
 
 [Entity](../wiki/api.entities.Entity.Entity).[toHuman](../wiki/api.entities.Entity.Entity#tohuman)
 
+#### Defined in
+
+[api/entities/CheckpointSchedule/index.ts:175](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/CheckpointSchedule/index.ts#L175)
+
 ___
 
 ### generateUuid
 
-▸ `Static` **generateUuid**<`Identifiers`\>(`identifiers`): `string`
+▸ `Static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
 
 Generate the Entity's UUID from its identifying properties
 
@@ -198,11 +218,15 @@ Generate the Entity's UUID from its identifying properties
 
 [Entity](../wiki/api.entities.Entity.Entity).[generateUuid](../wiki/api.entities.Entity.Entity#generateuuid)
 
+#### Defined in
+
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Entity.ts#L14)
+
 ___
 
 ### unserialize
 
-▸ `Static` **unserialize**<`Identifiers`\>(`serialized`): `Identifiers`
+▸ `Static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -225,3 +249,7 @@ Unserialize a UUID into its Unique Identifiers
 #### Inherited from
 
 [Entity](../wiki/api.entities.Entity.Entity).[unserialize](../wiki/api.entities.Entity.Entity#unserialize)
+
+#### Defined in
+
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Entity.ts#L23)

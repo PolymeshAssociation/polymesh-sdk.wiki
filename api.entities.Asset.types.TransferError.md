@@ -34,7 +34,7 @@ occurs if some compliance rule would prevent the transfer
 
 #### Defined in
 
-[api/entities/Asset/types.ts:347](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/types.ts#L347)
+[api/entities/Asset/types.ts:347](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Asset/types.ts#L347)
 
 ___
 
@@ -48,7 +48,7 @@ occurs if the sender Identity does not have enough balance to cover the amount
 
 #### Defined in
 
-[api/entities/Asset/types.ts:316](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/types.ts#L316)
+[api/entities/Asset/types.ts:316](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Asset/types.ts#L316)
 
 ___
 
@@ -62,7 +62,7 @@ occurs if the sender Portfolio does not have enough balance to cover the amount
 
 #### Defined in
 
-[api/entities/Asset/types.ts:340](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/types.ts#L340)
+[api/entities/Asset/types.ts:340](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Asset/types.ts#L340)
 
 ___
 
@@ -76,7 +76,7 @@ occurs if attempting to transfer decimal amounts of a non-divisible token
 
 #### Defined in
 
-[api/entities/Asset/types.ts:285](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/types.ts#L285)
+[api/entities/Asset/types.ts:285](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Asset/types.ts#L285)
 
 ___
 
@@ -90,7 +90,7 @@ occurs if the receiver Identity doesn't have a valid CDD claim
 
 #### Defined in
 
-[api/entities/Asset/types.ts:297](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/types.ts#L297)
+[api/entities/Asset/types.ts:297](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Asset/types.ts#L297)
 
 ___
 
@@ -104,7 +104,7 @@ occurs if the receiver Portfolio doesn't exist
 
 #### Defined in
 
-[api/entities/Asset/types.ts:334](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/types.ts#L334)
+[api/entities/Asset/types.ts:334](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Asset/types.ts#L334)
 
 ___
 
@@ -118,7 +118,7 @@ occurs if the receiver Identity doesn't have a valid CDD claim
 
 #### Defined in
 
-[api/entities/Asset/types.ts:303](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/types.ts#L303)
+[api/entities/Asset/types.ts:303](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Asset/types.ts#L303)
 
 ___
 
@@ -132,7 +132,7 @@ occurs if the sender Portfolio doesn't exist
 
 #### Defined in
 
-[api/entities/Asset/types.ts:328](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/types.ts#L328)
+[api/entities/Asset/types.ts:328](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Asset/types.ts#L328)
 
 ___
 
@@ -147,7 +147,7 @@ occurs if one of the participants doesn't have a valid Investor Uniqueness Claim
 
 #### Defined in
 
-[api/entities/Asset/types.ts:310](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/types.ts#L310)
+[api/entities/Asset/types.ts:310](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Asset/types.ts#L310)
 
 ___
 
@@ -161,7 +161,7 @@ occurs if the origin and destination Identities are the same
 
 #### Defined in
 
-[api/entities/Asset/types.ts:291](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/types.ts#L291)
+[api/entities/Asset/types.ts:291](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Asset/types.ts#L291)
 
 ___
 
@@ -175,4 +175,4 @@ occurs if the Asset's transfers are frozen
 
 #### Defined in
 
-[api/entities/Asset/types.ts:322](https://github.com/PolymeshAssociation/polymesh-sdk/blob/15b60158/src/api/entities/Asset/types.ts#L322)
+[api/entities/Asset/types.ts:322](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Asset/types.ts#L322)

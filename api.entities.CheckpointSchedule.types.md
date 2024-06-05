@@ -14,8 +14,8 @@
 
 ### CheckpointScheduleParams
 
-Ƭ **CheckpointScheduleParams**: `Omit`<[`UniqueIdentifiers`](../wiki/api.entities.CheckpointSchedule.UniqueIdentifiers) & [`Params`](../wiki/api.entities.CheckpointSchedule.Params), ``"ticker"``\>
+Ƭ **CheckpointScheduleParams**: `Omit`\<[`UniqueIdentifiers`](../wiki/api.entities.CheckpointSchedule.UniqueIdentifiers) & [`Params`](../wiki/api.entities.CheckpointSchedule.Params), ``"ticker"``\>
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/daafaa68/src/api/entities/CheckpointSchedule/types.ts#L10)
+[api/entities/CheckpointSchedule/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/CheckpointSchedule/types.ts#L10)

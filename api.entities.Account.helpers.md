@@ -10,7 +10,7 @@
 
 ### getMissingPortfolioPermissions
 
-▸ **getMissingPortfolioPermissions**(`requiredPermissions`, `currentPermissions`): [`SimplePermissions`](../wiki/types.SimplePermissions)[``"portfolios"``]
+▸ **getMissingPortfolioPermissions**(`requiredPermissions`, `currentPermissions`): [`SimplePermissions`](../wiki/api.entities.types.SimplePermissions)[``"portfolios"``]
 
 Calculate the difference between the required Transaction permissions and the current ones
 
@@ -19,8 +19,12 @@ Calculate the difference between the required Transaction permissions and the cu
 | Name | Type |
 | :------ | :------ |
 | `requiredPermissions` | `undefined` \| ``null`` \| ([`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio) \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio.DefaultPortfolio))[] |
-| `currentPermissions` | ``null`` \| [`SectionPermissions`](../wiki/types.SectionPermissions)<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio) \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio.DefaultPortfolio)\> |
+| `currentPermissions` | ``null`` \| [`SectionPermissions`](../wiki/api.entities.types.SectionPermissions)\<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio) \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio.DefaultPortfolio)\> |
 
 #### Returns
 
-[`SimplePermissions`](../wiki/types.SimplePermissions)[``"portfolios"``]
+[`SimplePermissions`](../wiki/api.entities.types.SimplePermissions)[``"portfolios"``]
+
+#### Defined in
+
+[api/entities/Account/helpers.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Account/helpers.ts#L30)
