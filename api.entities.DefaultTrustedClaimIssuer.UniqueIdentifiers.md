@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[api/entities/DefaultTrustedClaimIssuer.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/DefaultTrustedClaimIssuer.ts#L14)
+[api/entities/DefaultTrustedClaimIssuer.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/entities/DefaultTrustedClaimIssuer.ts#L14)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[api/entities/DefaultTrustedClaimIssuer.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/DefaultTrustedClaimIssuer.ts#L15)
+[api/entities/DefaultTrustedClaimIssuer.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/entities/DefaultTrustedClaimIssuer.ts#L15)

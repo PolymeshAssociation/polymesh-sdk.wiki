@@ -29,7 +29,7 @@ Asset over which the Identity will be granted permissions
 
 #### Defined in
 
-[api/procedures/types.ts:1429](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/procedures/types.ts#L1429)
+[api/procedures/types.ts:1429](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/procedures/types.ts#L1429)
 
 ___
 
@@ -39,4 +39,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1440](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/procedures/types.ts#L1440)
+[api/procedures/types.ts:1440](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/procedures/types.ts#L1440)

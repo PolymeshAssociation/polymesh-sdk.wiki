@@ -58,7 +58,7 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/entities/common/namespaces/Authorizations.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/common/namespaces/Authorizations.ts#L150)
+[api/entities/common/namespaces/Authorizations.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/entities/common/namespaces/Authorizations.ts#L150)
 
 ___
 
@@ -85,7 +85,7 @@ if there is no Authorization Request with the passed ID targeting this Signer
 
 #### Defined in
 
-[api/entities/common/namespaces/Authorizations.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/common/namespaces/Authorizations.ts#L80)
+[api/entities/common/namespaces/Authorizations.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/entities/common/namespaces/Authorizations.ts#L80)
 
 ___
 
@@ -109,4 +109,4 @@ Fetch all pending Authorization Requests for which this Signer is the target
 
 #### Defined in
 
-[api/entities/common/namespaces/Authorizations.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/common/namespaces/Authorizations.ts#L42)
+[api/entities/common/namespaces/Authorizations.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/entities/common/namespaces/Authorizations.ts#L42)

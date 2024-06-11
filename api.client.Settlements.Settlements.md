@@ -40,7 +40,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Settlements.ts:121](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/client/Settlements.ts#L121)
+[api/client/Settlements.ts:121](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Settlements.ts#L121)
 
 ___
 
@@ -68,7 +68,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Settlements.ts:131](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/client/Settlements.ts#L131)
+[api/client/Settlements.ts:131](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Settlements.ts#L131)
 
 ___
 
@@ -96,7 +96,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Settlements.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/client/Settlements.ts#L111)
+[api/client/Settlements.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Settlements.ts#L111)
 
 ___
 
@@ -119,7 +119,7 @@ Retrieve an Instruction by its ID
 
 #### Defined in
 
-[api/client/Settlements.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/client/Settlements.ts#L89)
+[api/client/Settlements.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Settlements.ts#L89)
 
 ___
 
@@ -142,4 +142,4 @@ Retrieve a Venue by its ID
 
 #### Defined in
 
-[api/client/Settlements.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/client/Settlements.ts#L68)
+[api/client/Settlements.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Settlements.ts#L68)

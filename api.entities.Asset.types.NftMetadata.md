@@ -19,7 +19,7 @@ The metadata key this value is intended for
 
 #### Defined in
 
-[api/entities/Asset/types.ts:219](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Asset/types.ts#L219)
+[api/entities/Asset/types.ts:219](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/entities/Asset/types.ts#L219)
 
 ___
 
@@ -31,4 +31,4 @@ The value the particular NFT has for the metadata
 
 #### Defined in
 
-[api/entities/Asset/types.ts:223](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/entities/Asset/types.ts#L223)
+[api/entities/Asset/types.ts:223](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/entities/Asset/types.ts#L223)

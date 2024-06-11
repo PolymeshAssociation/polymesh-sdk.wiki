@@ -21,7 +21,7 @@ Represents all possible states of a Settlement
 
 #### Defined in
 
-[middleware/types.ts:49800](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/middleware/types.ts#L49800)
+[middleware/types.ts:49800](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/middleware/types.ts#L49800)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:49801](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/middleware/types.ts#L49801)
+[middleware/types.ts:49801](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/middleware/types.ts#L49801)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:49802](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/middleware/types.ts#L49802)
+[middleware/types.ts:49802](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/middleware/types.ts#L49802)
 
 ___
 
@@ -51,4 +51,4 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:49803](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/middleware/types.ts#L49803)
+[middleware/types.ts:49803](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/middleware/types.ts#L49803)

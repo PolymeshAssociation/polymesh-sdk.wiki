@@ -19,7 +19,7 @@ Expiry date of the signed authorization
 
 #### Defined in
 
-[api/procedures/types.ts:1533](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/procedures/types.ts#L1533)
+[api/procedures/types.ts:1533](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/procedures/types.ts#L1533)
 
 ___
 
@@ -31,4 +31,4 @@ The secondary keys that will become the primary keys of the new child Identities
 
 #### Defined in
 
-[api/procedures/types.ts:1529](https://github.com/PolymeshAssociation/polymesh-sdk/blob/7edc369e/src/api/procedures/types.ts#L1529)
+[api/procedures/types.ts:1529](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/procedures/types.ts#L1529)
