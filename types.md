@@ -10,7 +10,9 @@
 - [AccountIdentityRelation](../wiki/types#accountidentityrelation)
 - [AccountKeyType](../wiki/types#accountkeytype)
 - [AccountTypeInfo](../wiki/types#accounttypeinfo)
+- [AccountWithSignature](../wiki/types#accountwithsignature)
 - [AccreditedClaim](../wiki/types#accreditedclaim)
+- [ActiveStats](../wiki/types#activestats)
 - [ActiveTransferRestrictions](../wiki/types#activetransferrestrictions)
 - [AddAssetRequirementParams](../wiki/types#addassetrequirementparams)
 - [AddAssetStatParams](../wiki/types#addassetstatparams)
@@ -30,9 +32,10 @@
 - [AddPercentageTransferRestrictionParams](../wiki/types#addpercentagetransferrestrictionparams)
 - [AddRelayerPayingKeyAuthorizationData](../wiki/types#addrelayerpayingkeyauthorizationdata)
 - [AddRestrictionParams](../wiki/types#addrestrictionparams)
+- [AddSecondaryAccountsParams](../wiki/types#addsecondaryaccountsparams)
 - [AffiliateClaim](../wiki/types#affiliateclaim)
 - [AffirmAsMediatorParams](../wiki/types#affirmasmediatorparams)
-- [AffirmOrWithdrawInstructionParams](../wiki/types#affirmorwithdrawinstructionparams)
+- [AffirmInstructionParams](../wiki/types#affirminstructionparams)
 - [AffirmationStatus](../wiki/types#affirmationstatus)
 - [AgentWithGroup](../wiki/types#agentwithgroup)
 - [AllowIdentityToCreatePortfoliosParams](../wiki/types#allowidentitytocreateportfoliosparams)
@@ -73,6 +76,7 @@
 - [CheckpointTx](../wiki/types#checkpointtx)
 - [CheckpointWithData](../wiki/types#checkpointwithdata)
 - [ChildIdentity](../wiki/types#childidentity)
+- [ChildKeyWithAuth](../wiki/types#childkeywithauth)
 - [Claim](../wiki/types#claim)
 - [ClaimCountRestrictionValue](../wiki/types#claimcountrestrictionvalue)
 - [ClaimCountStatInput](../wiki/types#claimcountstatinput)
@@ -196,6 +200,7 @@
 - [InstructionIdParams](../wiki/types#instructionidparams)
 - [InstructionLeg](../wiki/types#instructionleg)
 - [InstructionNftLeg](../wiki/types#instructionnftleg)
+- [InstructionOffChainLeg](../wiki/types#instructionoffchainleg)
 - [InstructionStatus](../wiki/types#instructionstatus)
 - [InstructionStatusResult](../wiki/types#instructionstatusresult)
 - [InstructionType](../wiki/types#instructiontype)
@@ -206,6 +211,7 @@
 - [InviteExternalAgentParams](../wiki/types#inviteexternalagentparams)
 - [IssueNftParams](../wiki/types#issuenftparams)
 - [IssueTokensParams](../wiki/types#issuetokensparams)
+- [JoinCreatorParams](../wiki/types#joincreatorparams)
 - [JoinIdentityAuthorizationData](../wiki/types#joinidentityauthorizationdata)
 - [JurisdictionClaim](../wiki/types#jurisdictionclaim)
 - [KnownAssetType](../wiki/types#knownassettype)
@@ -250,6 +256,8 @@
 - [MultiClaimCondition](../wiki/types#multiclaimcondition)
 - [MultiSig](../wiki/types#multisig)
 - [MultiSigDetails](../wiki/types#multisigdetails)
+- [MultiSigProcedureOpt](../wiki/types#multisigprocedureopt)
+- [MultiSigProposal](../wiki/types#multisigproposal)
 - [MultiSigProposalAction](../wiki/types#multisigproposalaction)
 - [MultiSigProposalDetails](../wiki/types#multisigproposaldetails)
 - [MultiSigProposalVote](../wiki/types#multisigproposalvote)
@@ -267,6 +275,10 @@
 - [NoArgsProcedureMethod](../wiki/types#noargsproceduremethod)
 - [NonFungiblePortfolioMovement](../wiki/types#nonfungibleportfoliomovement)
 - [NumberedPortfolio](../wiki/types#numberedportfolio)
+- [OffChainAffirmation](../wiki/types#offchainaffirmation)
+- [OffChainAffirmationReceipt](../wiki/types#offchainaffirmationreceipt)
+- [OffChainLeg](../wiki/types#offchainleg)
+- [OffChainSignature](../wiki/types#offchainsignature)
 - [Offering](../wiki/types#offering)
 - [OfferingBalanceStatus](../wiki/types#offeringbalancestatus)
 - [OfferingDetails](../wiki/types#offeringdetails)
@@ -372,6 +384,7 @@
 - [SettlementLeg](../wiki/types#settlementleg)
 - [SettlementTx](../wiki/types#settlementtx)
 - [Signer](../wiki/types#signer)
+- [SignerKeyRingType](../wiki/types#signerkeyringtype)
 - [SignerType](../wiki/types#signertype)
 - [SignerValue](../wiki/types#signervalue)
 - [SimpleEnumTransactionArgument](../wiki/types#simpleenumtransactionargument)
@@ -433,6 +446,7 @@
 - [UnlinkChildParams](../wiki/types#unlinkchildparams)
 - [UnscopedClaim](../wiki/types#unscopedclaim)
 - [UnsubCallback](../wiki/types#unsubcallback)
+- [UpdateVenueSignersParams](../wiki/types#updatevenuesignersparams)
 - [UpgradeCommitteeMembershipTx](../wiki/types#upgradecommitteemembershiptx)
 - [UpgradeCommitteeTx](../wiki/types#upgradecommitteetx)
 - [UtilityTx](../wiki/types#utilitytx)
@@ -442,6 +456,7 @@
 - [VenueOwnerRole](../wiki/types#venueownerrole)
 - [VenueType](../wiki/types#venuetype)
 - [WaivePermissionsParams](../wiki/types#waivepermissionsparams)
+- [WithdrawInstructionParams](../wiki/types#withdrawinstructionparams)
 
 ### Enumerations
 
@@ -503,9 +518,21 @@ Re-exports [AccountTypeInfo](../wiki/api.entities.Account.types.AccountTypeInfo)
 
 ___
 
+### AccountWithSignature
+
+Re-exports [AccountWithSignature](../wiki/api.procedures.types.AccountWithSignature)
+
+___
+
 ### AccreditedClaim
 
 Re-exports [AccreditedClaim](../wiki/api.entities.types.AccreditedClaim)
+
+___
+
+### ActiveStats
+
+Re-exports [ActiveStats](../wiki/api.entities.types#activestats)
 
 ___
 
@@ -623,6 +650,12 @@ Re-exports [AddRestrictionParams](../wiki/api.procedures.types#addrestrictionpar
 
 ___
 
+### AddSecondaryAccountsParams
+
+Re-exports [AddSecondaryAccountsParams](../wiki/api.procedures.types.AddSecondaryAccountsParams)
+
+___
+
 ### AffiliateClaim
 
 Re-exports [AffiliateClaim](../wiki/api.entities.types.AffiliateClaim)
@@ -635,9 +668,9 @@ Re-exports [AffirmAsMediatorParams](../wiki/api.procedures.types#affirmasmediato
 
 ___
 
-### AffirmOrWithdrawInstructionParams
+### AffirmInstructionParams
 
-Re-exports [AffirmOrWithdrawInstructionParams](../wiki/api.procedures.types#affirmorwithdrawinstructionparams)
+Re-exports [AffirmInstructionParams](../wiki/api.procedures.types#affirminstructionparams)
 
 ___
 
@@ -878,6 +911,12 @@ ___
 ### ChildIdentity
 
 Re-exports [ChildIdentity](../wiki/api.entities.types#childidentity)
+
+___
+
+### ChildKeyWithAuth
+
+Re-exports [ChildKeyWithAuth](../wiki/api.procedures.types.ChildKeyWithAuth)
 
 ___
 
@@ -1619,6 +1658,12 @@ Re-exports [InstructionNftLeg](../wiki/api.procedures.types.InstructionNftLeg)
 
 ___
 
+### InstructionOffChainLeg
+
+Re-exports [InstructionOffChainLeg](../wiki/api.procedures.types.InstructionOffChainLeg)
+
+___
+
 ### InstructionStatus
 
 Re-exports [InstructionStatus](../wiki/api.entities.Instruction.types.InstructionStatus)
@@ -1676,6 +1721,12 @@ ___
 ### IssueTokensParams
 
 Re-exports [IssueTokensParams](../wiki/api.procedures.types.IssueTokensParams)
+
+___
+
+### JoinCreatorParams
+
+Re-exports [JoinCreatorParams](../wiki/api.procedures.types#joincreatorparams)
 
 ___
 
@@ -1943,6 +1994,18 @@ Re-exports [MultiSigDetails](../wiki/api.entities.Account.MultiSig.types.MultiSi
 
 ___
 
+### MultiSigProcedureOpt
+
+Re-exports [MultiSigProcedureOpt](../wiki/api.procedures.types.MultiSigProcedureOpt)
+
+___
+
+### MultiSigProposal
+
+Re-exports [MultiSigProposal](../wiki/api.entities.types#multisigproposal)
+
+___
+
 ### MultiSigProposalAction
 
 Re-exports [MultiSigProposalAction](../wiki/api.entities.MultiSigProposal.types.MultiSigProposalAction)
@@ -2042,6 +2105,30 @@ ___
 ### NumberedPortfolio
 
 Re-exports [NumberedPortfolio](../wiki/api.entities.types#numberedportfolio)
+
+___
+
+### OffChainAffirmation
+
+Re-exports [OffChainAffirmation](../wiki/api.entities.Instruction.types.OffChainAffirmation)
+
+___
+
+### OffChainAffirmationReceipt
+
+Re-exports [OffChainAffirmationReceipt](../wiki/api.procedures.types.OffChainAffirmationReceipt)
+
+___
+
+### OffChainLeg
+
+Re-exports [OffChainLeg](../wiki/api.entities.Instruction.types.OffChainLeg)
+
+___
+
+### OffChainSignature
+
+Re-exports [OffChainSignature](../wiki/api.procedures.types.OffChainSignature)
 
 ___
 
@@ -2675,6 +2762,12 @@ Re-exports [Signer](../wiki/api.entities.types#signer)
 
 ___
 
+### SignerKeyRingType
+
+Re-exports [SignerKeyRingType](../wiki/api.procedures.types.SignerKeyRingType)
+
+___
+
 ### SignerType
 
 Re-exports [SignerType](../wiki/api.entities.types.SignerType)
@@ -3041,6 +3134,12 @@ Re-exports [UnsubCallback](../wiki/api.entities.types#unsubcallback)
 
 ___
 
+### UpdateVenueSignersParams
+
+Re-exports [UpdateVenueSignersParams](../wiki/api.procedures.types.UpdateVenueSignersParams)
+
+___
+
 ### UpgradeCommitteeMembershipTx
 
 Re-exports [UpgradeCommitteeMembershipTx](../wiki/generated.types.UpgradeCommitteeMembershipTx)
@@ -3093,6 +3192,12 @@ ___
 
 Re-exports [WaivePermissionsParams](../wiki/api.procedures.types.WaivePermissionsParams)
 
+___
+
+### WithdrawInstructionParams
+
+Re-exports [WithdrawInstructionParams](../wiki/api.procedures.types#withdrawinstructionparams)
+
 ## Type Aliases
 
 ### MiddlewareScope
@@ -3101,7 +3206,7 @@ Re-exports [WaivePermissionsParams](../wiki/api.procedures.types.WaivePermission
 
 #### Defined in
 
-[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/middleware/typesV1.ts#L9)
+[middleware/typesV1.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/middleware/typesV1.ts#L10)
 
 ___
 
@@ -3118,6 +3223,9 @@ All built-in and custom scalars, mapped to their actual values
 | `BigFloat` | \{ `input`: `any` ; `output`: `any`  } |
 | `BigFloat.input` | `any` |
 | `BigFloat.output` | `any` |
+| `BigInt` | \{ `input`: `any` ; `output`: `any`  } |
+| `BigInt.input` | `any` |
+| `BigInt.output` | `any` |
 | `Boolean` | \{ `input`: `boolean` ; `output`: `boolean`  } |
 | `Boolean.input` | `boolean` |
 | `Boolean.output` | `boolean` |
@@ -3148,4 +3256,4 @@ All built-in and custom scalars, mapped to their actual values
 
 #### Defined in
 
-[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/middleware/types.ts#L13)
+[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/middleware/types.ts#L13)

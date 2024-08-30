@@ -19,7 +19,7 @@ array of claims to be added
 
 #### Defined in
 
-[api/procedures/types.ts:732](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/procedures/types.ts#L732)
+[api/procedures/types.ts:779](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/procedures/types.ts#L779)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:733](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/procedures/types.ts#L733)
+[api/procedures/types.ts:780](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/procedures/types.ts#L780)

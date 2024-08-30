@@ -42,19 +42,19 @@ Apply the [TxData](../wiki/api.procedures.types.TxData) type to all args in an a
 
 #### Defined in
 
-[base/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/base/types.ts#L17)
+[base/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/base/types.ts#L17)
 
 ___
 
 ### PayingAccount
 
-Ƭ **PayingAccount**: \{ `account`: [`Account`](../wiki/api.entities.Account.Account) ; `allowance`: `BigNumber` ; `type`: [`Subsidy`](../wiki/base.types.PayingAccountType#subsidy)  } \| \{ `account`: [`Account`](../wiki/api.entities.Account.Account) ; `type`: [`Caller`](../wiki/base.types.PayingAccountType#caller) \| [`Other`](../wiki/base.types.PayingAccountType#other)  }
+Ƭ **PayingAccount**: \{ `account`: [`Account`](../wiki/api.entities.Account.Account) ; `allowance`: `BigNumber` ; `type`: [`Subsidy`](../wiki/base.types.PayingAccountType#subsidy)  } \| \{ `account`: [`Account`](../wiki/api.entities.Account.Account) ; `type`: [`Caller`](../wiki/base.types.PayingAccountType#caller) \| [`Other`](../wiki/base.types.PayingAccountType#other) \| [`MultiSigCreator`](../wiki/base.types.PayingAccountType#multisigcreator)  }
 
 Data representing the Account responsible for paying fees for a transaction
 
 #### Defined in
 
-[base/types.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/base/types.ts#L133)
+[base/types.ts:137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/base/types.ts#L137)
 
 ___
 
@@ -64,7 +64,7 @@ ___
 
 #### Defined in
 
-[base/types.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/base/types.ts#L208)
+[base/types.ts:219](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/base/types.ts#L219)
 
 ___
 
@@ -82,7 +82,7 @@ ___
 
 #### Defined in
 
-[base/types.ts:198](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/base/types.ts#L198)
+[base/types.ts:209](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/base/types.ts#L209)
 
 ___
 
@@ -100,7 +100,7 @@ ___
 
 #### Defined in
 
-[base/types.ts:203](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/base/types.ts#L203)
+[base/types.ts:214](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/base/types.ts#L214)
 
 ___
 
@@ -110,4 +110,4 @@ ___
 
 #### Defined in
 
-[base/types.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/base/types.ts#L99)
+[base/types.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/base/types.ts#L99)

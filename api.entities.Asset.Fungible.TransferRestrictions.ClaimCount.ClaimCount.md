@@ -18,6 +18,7 @@ Handles all Claim Count Transfer Restriction related functionality
 - [disableStat](../wiki/api.entities.Asset.Fungible.TransferRestrictions.ClaimCount.ClaimCount#disablestat)
 - [enableStat](../wiki/api.entities.Asset.Fungible.TransferRestrictions.ClaimCount.ClaimCount#enablestat)
 - [get](../wiki/api.entities.Asset.Fungible.TransferRestrictions.ClaimCount.ClaimCount#get)
+- [getStat](../wiki/api.entities.Asset.Fungible.TransferRestrictions.ClaimCount.ClaimCount#getstat)
 - [removeRestrictions](../wiki/api.entities.Asset.Fungible.TransferRestrictions.ClaimCount.ClaimCount#removerestrictions)
 - [setRestrictions](../wiki/api.entities.Asset.Fungible.TransferRestrictions.ClaimCount.ClaimCount#setrestrictions)
 
@@ -45,7 +46,7 @@ if the appropriate count statistic (matching ClaimType and issuer) is not enable
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L31)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L32)
 
 ___
 
@@ -66,7 +67,7 @@ if the stat is being used by a restriction or is not set
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L77)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:78](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L78)
 
 ___
 
@@ -94,7 +95,7 @@ versions of the chain may expose a new extrinsic to avoid this issue
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L69)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L70)
 
 ___
 
@@ -124,7 +125,31 @@ there is a maximum number of restrictions allowed across all types.
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L86)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L87)
+
+___
+
+### getStat
+
+• **getStat**: () => `Promise`\<[`ActiveStats`](../wiki/api.entities.types#activestats)\>
+
+#### Type declaration
+
+▸ (): `Promise`\<[`ActiveStats`](../wiki/api.entities.types#activestats)\>
+
+Retrieve current Claim Count Transfer Restriction investor balance statistic for the Asset
+
+##### Returns
+
+`Promise`\<[`ActiveStats`](../wiki/api.entities.types#activestats)\>
+
+#### Overrides
+
+[TransferRestrictionBase](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictionBase.TransferRestrictionBase).[getStat](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictionBase.TransferRestrictionBase#getstat)
+
+#### Defined in
+
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L93)
 
 ___
 
@@ -144,7 +169,7 @@ the result is the total amount of restrictions after the procedure has run
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L54)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L55)
 
 ___
 
@@ -169,4 +194,4 @@ the result is the total amount of restrictions after the procedure has run
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L44)
+[api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Asset/Fungible/TransferRestrictions/ClaimCount.ts#L45)

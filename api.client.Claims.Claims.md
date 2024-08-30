@@ -52,7 +52,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Claims.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Claims.ts#L129)
+[api/client/Claims.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Claims.ts#L133)
 
 ___
 
@@ -85,7 +85,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Claims.ts:142](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Claims.ts#L142)
+[api/client/Claims.ts:146](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Claims.ts#L146)
 
 ___
 
@@ -118,7 +118,7 @@ uses the middlewareV2 (Required)
 
 #### Defined in
 
-[api/client/Claims.ts:574](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Claims.ts#L574)
+[api/client/Claims.ts:578](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Claims.ts#L578)
 
 ___
 
@@ -142,7 +142,7 @@ Retrieve the list of CDD claims for a target Identity
 
 #### Defined in
 
-[api/client/Claims.ts:337](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Claims.ts#L337)
+[api/client/Claims.ts:341](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Claims.ts#L341)
 
 ___
 
@@ -166,7 +166,7 @@ Retrieve all scopes in which claims have been made for the target Identity.
 
 #### Defined in
 
-[api/client/Claims.ts:288](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Claims.ts#L288)
+[api/client/Claims.ts:292](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Claims.ts#L292)
 
 ___
 
@@ -188,7 +188,7 @@ Retrieves a custom claim type based on its ID
 
 #### Defined in
 
-[api/client/Claims.ts:549](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Claims.ts#L549)
+[api/client/Claims.ts:553](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Claims.ts#L553)
 
 ___
 
@@ -210,7 +210,7 @@ Retrieves a custom claim type based on its name
 
 #### Defined in
 
-[api/client/Claims.ts:526](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Claims.ts#L526)
+[api/client/Claims.ts:530](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Claims.ts#L530)
 
 ___
 
@@ -247,7 +247,7 @@ uses the middleware V2
 
 #### Defined in
 
-[api/client/Claims.ts:203](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Claims.ts#L203)
+[api/client/Claims.ts:207](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Claims.ts#L207)
 
 ___
 
@@ -281,7 +281,7 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/client/Claims.ts:168](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Claims.ts#L168)
+[api/client/Claims.ts:172](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Claims.ts#L172)
 
 ___
 
@@ -317,7 +317,7 @@ uses the middlewareV2 (optional)
 
 #### Defined in
 
-[api/client/Claims.ts:429](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Claims.ts#L429)
+[api/client/Claims.ts:433](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Claims.ts#L433)
 
 ___
 
@@ -351,7 +351,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Claims.ts:517](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Claims.ts#L517)
+[api/client/Claims.ts:521](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Claims.ts#L521)
 
 ___
 
@@ -384,4 +384,4 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Claims.ts:155](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Claims.ts#L155)
+[api/client/Claims.ts:159](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Claims.ts#L159)

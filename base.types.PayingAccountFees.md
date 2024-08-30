@@ -22,7 +22,7 @@ fees that will be paid by the Account
 
 #### Defined in
 
-[base/types.ts:158](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/base/types.ts#L158)
+[base/types.ts:162](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/base/types.ts#L162)
 
 ___
 
@@ -34,4 +34,4 @@ data related to the Account responsible of paying for the transaction
 
 #### Defined in
 
-[base/types.ts:162](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/base/types.ts#L162)
+[base/types.ts:166](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/base/types.ts#L166)

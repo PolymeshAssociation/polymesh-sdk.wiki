@@ -11,6 +11,7 @@ Handles all Identity related functionality
 - [allowIdentityToCreatePortfolios](../wiki/api.client.Identities.Identities#allowidentitytocreateportfolios)
 - [attestPrimaryKeyRotation](../wiki/api.client.Identities.Identities#attestprimarykeyrotation)
 - [createChild](../wiki/api.client.Identities.Identities#createchild)
+- [createChildren](../wiki/api.client.Identities.Identities#createchildren)
 - [createPortfolio](../wiki/api.client.Identities.Identities#createportfolio)
 - [createPortfolios](../wiki/api.client.Identities.Identities#createportfolios)
 - [getAllowedCustodians](../wiki/api.client.Identities.Identities#getallowedcustodians)
@@ -54,7 +55,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Identities.ts:247](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Identities.ts#L247)
+[api/client/Identities.ts:274](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Identities.ts#L274)
 
 ___
 
@@ -97,7 +98,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Identities.ts:136](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Identities.ts#L136)
+[api/client/Identities.ts:145](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Identities.ts#L145)
 
 ___
 
@@ -137,7 +138,47 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Identities.ts:233](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Identities.ts#L233)
+[api/client/Identities.ts:242](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Identities.ts#L242)
+
+___
+
+### createChildren
+
+▸ **createChildren**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)[], [`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)[]\>\>
+
+Create child identities using off chain authorization
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `args` | [`CreateChildIdentitiesParams`](../wiki/api.procedures.types.CreateChildIdentitiesParams) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
+
+#### Returns
+
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)[], [`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity.ChildIdentity)[]\>\>
+
+**`Note`**
+
+the list of `key` provided in the params should not be linked to any other account
+
+**`Throws`**
+
+if
+ - the signing account is not a primary key
+ - the signing Identity is already a child of some other identity
+ - `expiresAt` is not a future date
+ - the any `key` in `childKeyAuths` is already linked to an Identity
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [createChildren.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/client/Identities.ts:260](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Identities.ts#L260)
 
 ___
 
@@ -171,7 +212,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Identities.ts:179](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Identities.ts#L179)
+[api/client/Identities.ts:188](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Identities.ts#L188)
 
 ___
 
@@ -205,7 +246,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Identities.ts:190](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Identities.ts#L190)
+[api/client/Identities.ts:199](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Identities.ts#L199)
 
 ___
 
@@ -232,7 +273,7 @@ if
 
 #### Defined in
 
-[api/client/Identities.ts:270](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Identities.ts#L270)
+[api/client/Identities.ts:297](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Identities.ts#L297)
 
 ___
 
@@ -259,7 +300,7 @@ if there is no ChildIdentity with the passed DID
 
 #### Defined in
 
-[api/client/Identities.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Identities.ts#L208)
+[api/client/Identities.ts:217](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Identities.ts#L217)
 
 ___
 
@@ -286,7 +327,7 @@ if there is no Identity with the passed DID
 
 #### Defined in
 
-[api/client/Identities.ts:199](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Identities.ts#L199)
+[api/client/Identities.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Identities.ts#L208)
 
 ___
 
@@ -309,7 +350,7 @@ Return whether the supplied Identity/DID exists
 
 #### Defined in
 
-[api/client/Identities.ts:215](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Identities.ts#L215)
+[api/client/Identities.ts:224](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Identities.ts#L224)
 
 ___
 
@@ -352,7 +393,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Identities.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Identities.ts#L118)
+[api/client/Identities.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Identities.ts#L127)
 
 ___
 
@@ -386,7 +427,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Identities.ts:261](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Identities.ts#L261)
+[api/client/Identities.ts:288](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Identities.ts#L288)
 
 ___
 
@@ -420,7 +461,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Identities.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Identities.ts#L150)
+[api/client/Identities.ts:159](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Identities.ts#L159)
 
 ___
 
@@ -470,4 +511,4 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Identities.ts:168](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/Identities.ts#L168)
+[api/client/Identities.ts:177](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/Identities.ts#L177)

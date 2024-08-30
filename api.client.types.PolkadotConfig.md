@@ -41,7 +41,7 @@ const metadata = {
 
 #### Defined in
 
-[api/client/types.ts:152](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/types.ts#L152)
+[api/client/types.ts:157](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/types.ts#L157)
 
 ___
 
@@ -53,7 +53,7 @@ set to `true` to disable polkadot start up warnings
 
 #### Defined in
 
-[api/client/types.ts:157](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/types.ts#L157)
+[api/client/types.ts:162](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/types.ts#L162)
 
 ___
 
@@ -69,4 +69,4 @@ shouldn't be needed for most use cases
 
 #### Defined in
 
-[api/client/types.ts:164](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/client/types.ts#L164)
+[api/client/types.ts:169](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/client/types.ts#L169)

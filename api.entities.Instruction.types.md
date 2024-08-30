@@ -15,6 +15,8 @@
 - [GroupedInvolvedInstructions](../wiki/api.entities.Instruction.types.GroupedInvolvedInstructions)
 - [InstructionAffirmation](../wiki/api.entities.Instruction.types.InstructionAffirmation)
 - [NftLeg](../wiki/api.entities.Instruction.types.NftLeg)
+- [OffChainAffirmation](../wiki/api.entities.Instruction.types.OffChainAffirmation)
+- [OffChainLeg](../wiki/api.entities.Instruction.types.OffChainLeg)
 
 ### Type Aliases
 
@@ -33,7 +35,7 @@
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/entities/Instruction/types.ts#L40)
+[api/entities/Instruction/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Instruction/types.ts#L40)
 
 ___
 
@@ -43,7 +45,7 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/entities/Instruction/types.ts#L27)
+[api/entities/Instruction/types.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Instruction/types.ts#L27)
 
 ___
 
@@ -53,7 +55,7 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/entities/Instruction/types.ts#L82)
+[api/entities/Instruction/types.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Instruction/types.ts#L94)
 
 ___
 
@@ -63,17 +65,17 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/entities/Instruction/types.ts#L117)
+[api/entities/Instruction/types.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Instruction/types.ts#L129)
 
 ___
 
 ### Leg
 
-Ƭ **Leg**: [`FungibleLeg`](../wiki/api.entities.Instruction.types.FungibleLeg) \| [`NftLeg`](../wiki/api.entities.Instruction.types.NftLeg)
+Ƭ **Leg**: [`FungibleLeg`](../wiki/api.entities.Instruction.types.FungibleLeg) \| [`NftLeg`](../wiki/api.entities.Instruction.types.NftLeg) \| [`OffChainLeg`](../wiki/api.entities.Instruction.types.OffChainLeg)
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/entities/Instruction/types.ts#L69)
+[api/entities/Instruction/types.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Instruction/types.ts#L76)
 
 ___
 
@@ -91,4 +93,4 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/654b99c8/src/api/entities/Instruction/types.ts#L91)
+[api/entities/Instruction/types.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Instruction/types.ts#L103)
