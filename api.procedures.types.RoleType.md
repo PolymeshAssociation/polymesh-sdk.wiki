@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[api/procedures/types.ts:240](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/procedures/types.ts#L240)
+[api/procedures/types.ts:228](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/procedures/types.ts#L228)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:243](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/procedures/types.ts#L243)
+[api/procedures/types.ts:231](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/procedures/types.ts#L231)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:245](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/procedures/types.ts#L245)
+[api/procedures/types.ts:233](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/procedures/types.ts#L233)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:242](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/procedures/types.ts#L242)
+[api/procedures/types.ts:230](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/procedures/types.ts#L230)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:239](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/procedures/types.ts#L239)
+[api/procedures/types.ts:227](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/procedures/types.ts#L227)
 
 ___
 
@@ -71,4 +71,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:241](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/procedures/types.ts#L241)
+[api/procedures/types.ts:229](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/procedures/types.ts#L229)

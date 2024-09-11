@@ -19,7 +19,7 @@ amount of Asset tokens to be issued
 
 #### Defined in
 
-[api/procedures/types.ts:698](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/procedures/types.ts#L698)
+[api/procedures/types.ts:651](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/procedures/types.ts#L651)
 
 ___
 
@@ -31,4 +31,4 @@ portfolio to which the Asset tokens will be issued (optional, default is the def
 
 #### Defined in
 
-[api/procedures/types.ts:702](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/procedures/types.ts#L702)
+[api/procedures/types.ts:655](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/procedures/types.ts#L655)

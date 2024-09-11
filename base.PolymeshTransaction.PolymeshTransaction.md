@@ -26,7 +26,6 @@ Wrapper class for a Polymesh Transaction
 - [blockHash](../wiki/base.PolymeshTransaction.PolymeshTransaction#blockhash)
 - [blockNumber](../wiki/base.PolymeshTransaction.PolymeshTransaction#blocknumber)
 - [error](../wiki/base.PolymeshTransaction.PolymeshTransaction#error)
-- [multiSig](../wiki/base.PolymeshTransaction.PolymeshTransaction#multisig)
 - [receipt](../wiki/base.PolymeshTransaction.PolymeshTransaction#receipt)
 - [status](../wiki/base.PolymeshTransaction.PolymeshTransaction#status)
 - [tag](../wiki/base.PolymeshTransaction.PolymeshTransaction#tag)
@@ -45,7 +44,6 @@ Wrapper class for a Polymesh Transaction
 - [onProcessedByMiddleware](../wiki/base.PolymeshTransaction.PolymeshTransaction#onprocessedbymiddleware)
 - [onStatusChange](../wiki/base.PolymeshTransaction.PolymeshTransaction#onstatuschange)
 - [run](../wiki/base.PolymeshTransaction.PolymeshTransaction#run)
-- [runAsProposal](../wiki/base.PolymeshTransaction.PolymeshTransaction#runasproposal)
 - [supportsSubsidy](../wiki/base.PolymeshTransaction.PolymeshTransaction#supportssubsidy)
 - [toSignablePayload](../wiki/base.PolymeshTransaction.PolymeshTransaction#tosignablepayload)
 
@@ -59,7 +57,7 @@ arguments for the transaction in SCALE format (polkadot.js Codec)
 
 #### Defined in
 
-[base/PolymeshTransaction.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/base/PolymeshTransaction.ts#L40)
+[base/PolymeshTransaction.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/PolymeshTransaction.ts#L39)
 
 ___
 
@@ -75,7 +73,7 @@ hash of the block where this transaction resides (status: `Succeeded`, `Failed`)
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:106](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/base/PolymeshTransactionBase.ts#L106)
+[base/PolymeshTransactionBase.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/PolymeshTransactionBase.ts#L96)
 
 ___
 
@@ -91,7 +89,7 @@ number of the block where this transaction resides (status: `Succeeded`, `Failed
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/base/PolymeshTransactionBase.ts#L111)
+[base/PolymeshTransactionBase.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/PolymeshTransactionBase.ts#L101)
 
 ___
 
@@ -107,26 +105,7 @@ stores errors thrown while running the transaction (status: `Failed`, `Aborted`)
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/base/PolymeshTransactionBase.ts#L86)
-
-___
-
-### multiSig
-
-• **multiSig**: ``null`` \| [`MultiSig`](../wiki/api.entities.Account.MultiSig.MultiSig)
-
-This will be set if the signingAddress is a MultiSig signer, otherwise `null`
-
-When set it indicates the transaction will be wrapped as a proposal for the MultiSig,
-meaning `.runAsProposal` should be used instead of `.run`
-
-#### Inherited from
-
-[PolymeshTransactionBase](../wiki/base.PolymeshTransactionBase.PolymeshTransactionBase).[multiSig](../wiki/base.PolymeshTransactionBase.PolymeshTransactionBase#multisig)
-
-#### Defined in
-
-[base/PolymeshTransactionBase.ts:119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/base/PolymeshTransactionBase.ts#L119)
+[base/PolymeshTransactionBase.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/PolymeshTransactionBase.ts#L76)
 
 ___
 
@@ -142,7 +121,7 @@ stores the transaction receipt (if successful)
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/base/PolymeshTransactionBase.ts#L91)
+[base/PolymeshTransactionBase.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/PolymeshTransactionBase.ts#L81)
 
 ___
 
@@ -158,7 +137,7 @@ current status of the transaction
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/base/PolymeshTransactionBase.ts#L81)
+[base/PolymeshTransactionBase.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/PolymeshTransactionBase.ts#L71)
 
 ___
 
@@ -170,7 +149,7 @@ type of transaction represented by this instance (mostly for display purposes)
 
 #### Defined in
 
-[base/PolymeshTransaction.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/base/PolymeshTransaction.ts#L45)
+[base/PolymeshTransaction.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/PolymeshTransaction.ts#L44)
 
 ___
 
@@ -186,7 +165,7 @@ transaction hash (status: `Running`, `Succeeded`, `Failed`)
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/base/PolymeshTransactionBase.ts#L96)
+[base/PolymeshTransactionBase.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/PolymeshTransactionBase.ts#L86)
 
 ___
 
@@ -202,7 +181,7 @@ transaction index within its block (status: `Succeeded`, `Failed`)
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/base/PolymeshTransactionBase.ts#L101)
+[base/PolymeshTransactionBase.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/PolymeshTransactionBase.ts#L91)
 
 ## Accessors
 
@@ -222,7 +201,7 @@ PolymeshTransactionBase.isSuccess
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:903](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/base/PolymeshTransactionBase.ts#L903)
+[base/PolymeshTransactionBase.ts:801](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/PolymeshTransactionBase.ts#L801)
 
 ___
 
@@ -250,7 +229,7 @@ PolymeshTransactionBase.result
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:819](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/base/PolymeshTransactionBase.ts#L819)
+[base/PolymeshTransactionBase.ts:718](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/PolymeshTransactionBase.ts#L718)
 
 ## Methods
 
@@ -273,7 +252,7 @@ Return this transaction's protocol fees. These are extra fees charged for
 
 #### Defined in
 
-[base/PolymeshTransaction.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/base/PolymeshTransaction.ts#L108)
+[base/PolymeshTransaction.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/PolymeshTransaction.ts#L100)
 
 ___
 
@@ -298,7 +277,7 @@ these values might be inaccurate if the transaction is run at a later time. This
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:537](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/base/PolymeshTransactionBase.ts#L537)
+[base/PolymeshTransactionBase.ts:438](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/PolymeshTransactionBase.ts#L438)
 
 ___
 
@@ -334,7 +313,7 @@ if the middleware wasn't enabled when instantiating the SDK client
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:577](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/base/PolymeshTransactionBase.ts#L577)
+[base/PolymeshTransactionBase.ts:478](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/PolymeshTransactionBase.ts#L478)
 
 ___
 
@@ -362,7 +341,7 @@ unsubscribe function
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:519](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/base/PolymeshTransactionBase.ts#L519)
+[base/PolymeshTransactionBase.ts:420](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/PolymeshTransactionBase.ts#L420)
 
 ___
 
@@ -385,27 +364,7 @@ Run the transaction, update its status and return a result if applicable.
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:270](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/base/PolymeshTransactionBase.ts#L270)
-
-___
-
-### runAsProposal
-
-▸ **runAsProposal**(): `Promise`\<[`MultiSigProposal`](../wiki/api.entities.MultiSigProposal.MultiSigProposal)\>
-
-Run the transaction as a multiSig proposal
-
-#### Returns
-
-`Promise`\<[`MultiSigProposal`](../wiki/api.entities.MultiSigProposal.MultiSigProposal)\>
-
-#### Inherited from
-
-[PolymeshTransactionBase](../wiki/base.PolymeshTransactionBase.PolymeshTransactionBase).[runAsProposal](../wiki/base.PolymeshTransactionBase.PolymeshTransactionBase#runasproposal)
-
-#### Defined in
-
-[base/PolymeshTransactionBase.ts:228](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/base/PolymeshTransactionBase.ts#L228)
+[base/PolymeshTransactionBase.ts:195](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/PolymeshTransactionBase.ts#L195)
 
 ___
 
@@ -431,7 +390,7 @@ this depends on the type of transaction itself (e.g. `staking.bond` can't be sub
 
 #### Defined in
 
-[base/PolymeshTransaction.ts:131](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/base/PolymeshTransaction.ts#L131)
+[base/PolymeshTransaction.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/PolymeshTransaction.ts#L123)
 
 ___
 
@@ -465,4 +424,4 @@ When using this method, details like account nonces, and transaction mortality r
 
 #### Defined in
 
-[base/PolymeshTransactionBase.ts:840](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/base/PolymeshTransactionBase.ts#L840)
+[base/PolymeshTransactionBase.ts:739](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/PolymeshTransactionBase.ts#L739)

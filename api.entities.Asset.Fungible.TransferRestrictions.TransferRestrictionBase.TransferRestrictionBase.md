@@ -32,7 +32,6 @@ Base class for managing Transfer Restrictions
 - [disableStat](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictionBase.TransferRestrictionBase#disablestat)
 - [enableStat](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictionBase.TransferRestrictionBase#enablestat)
 - [get](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictionBase.TransferRestrictionBase#get)
-- [getStat](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictionBase.TransferRestrictionBase#getstat)
 - [removeRestrictions](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictionBase.TransferRestrictionBase#removerestrictions)
 - [setRestrictions](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictionBase.TransferRestrictionBase#setrestrictions)
 
@@ -66,7 +65,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L181)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:174](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L174)
 
 ___
 
@@ -98,7 +97,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:227](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L227)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:220](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L220)
 
 ___
 
@@ -126,7 +125,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:215](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L215)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L208)
 
 ___
 
@@ -148,29 +147,7 @@ there is a maximum number of restrictions allowed across all types.
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:238](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L238)
-
-___
-
-### getStat
-
-▸ **getStat**(): `Promise`\<[`ActiveStats`](../wiki/api.entities.types#activestats)\>
-
-Retrieve all active Transfer Restrictions of the corresponding type
-
-#### Returns
-
-`Promise`\<[`ActiveStats`](../wiki/api.entities.types#activestats)\>
-
-**`Note`**
-
-there is a maximum number of restrictions allowed across all types.
-  The `availableSlots` property of the result represents how many more restrictions can be added
-  before reaching that limit
-
-#### Defined in
-
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:352](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L352)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:231](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L231)
 
 ___
 
@@ -201,7 +178,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:205](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L205)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:198](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L198)
 
 ___
 
@@ -233,4 +210,4 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:193](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L193)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:186](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L186)

@@ -9,7 +9,6 @@
 - [accounts](../wiki/api.entities.Portfolio.types.HistoricSettlement#accounts)
 - [blockHash](../wiki/api.entities.Portfolio.types.HistoricSettlement#blockhash)
 - [blockNumber](../wiki/api.entities.Portfolio.types.HistoricSettlement#blocknumber)
-- [instruction](../wiki/api.entities.Portfolio.types.HistoricSettlement#instruction)
 - [legs](../wiki/api.entities.Portfolio.types.HistoricSettlement#legs)
 - [status](../wiki/api.entities.Portfolio.types.HistoricSettlement#status)
 
@@ -23,7 +22,7 @@ Array of Accounts that participated by affirming the settlement
 
 #### Defined in
 
-[api/entities/Portfolio/types.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Portfolio/types.ts#L38)
+[api/entities/Portfolio/types.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Portfolio/types.ts#L39)
 
 ___
 
@@ -33,7 +32,7 @@ ___
 
 #### Defined in
 
-[api/entities/Portfolio/types.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Portfolio/types.ts#L33)
+[api/entities/Portfolio/types.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Portfolio/types.ts#L34)
 
 ___
 
@@ -43,19 +42,7 @@ ___
 
 #### Defined in
 
-[api/entities/Portfolio/types.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Portfolio/types.ts#L32)
-
-___
-
-### instruction
-
-• `Optional` **instruction**: [`Instruction`](../wiki/api.entities.Instruction.Instruction)
-
-This value is null when depicting portfolio movements
-
-#### Defined in
-
-[api/entities/Portfolio/types.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Portfolio/types.ts#L43)
+[api/entities/Portfolio/types.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Portfolio/types.ts#L33)
 
 ___
 
@@ -65,7 +52,7 @@ ___
 
 #### Defined in
 
-[api/entities/Portfolio/types.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Portfolio/types.ts#L39)
+[api/entities/Portfolio/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Portfolio/types.ts#L40)
 
 ___
 
@@ -75,4 +62,4 @@ ___
 
 #### Defined in
 
-[api/entities/Portfolio/types.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Portfolio/types.ts#L34)
+[api/entities/Portfolio/types.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Portfolio/types.ts#L35)

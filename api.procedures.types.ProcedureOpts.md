@@ -7,7 +7,6 @@
 ### Properties
 
 - [mortality](../wiki/api.procedures.types.ProcedureOpts#mortality)
-- [multiSigOpts](../wiki/api.procedures.types.ProcedureOpts#multisigopts)
 - [nonce](../wiki/api.procedures.types.ProcedureOpts#nonce)
 - [signingAccount](../wiki/api.procedures.types.ProcedureOpts#signingaccount)
 
@@ -23,19 +22,7 @@ More information can be found [here](https://wiki.polkadot.network/docs/build-pr
 
 #### Defined in
 
-[api/procedures/types.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/procedures/types.ts#L110)
-
-___
-
-### multiSigOpts
-
-• `Optional` **multiSigOpts**: [`MultiSigProcedureOpt`](../wiki/api.procedures.types.MultiSigProcedureOpt)
-
-These options will only apply when the `signingAccount` is a MultiSig signer and the transaction is being wrapped as a proposal
-
-#### Defined in
-
-[api/procedures/types.ts:115](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/procedures/types.ts#L115)
+[api/procedures/types.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/procedures/types.ts#L110)
 
 ___
 
@@ -53,7 +40,7 @@ the passed value can be either the nonce itself or a function that returns the n
 
 #### Defined in
 
-[api/procedures/types.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/procedures/types.ts#L103)
+[api/procedures/types.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/procedures/types.ts#L103)
 
 ___
 
@@ -65,4 +52,4 @@ Account or address of a signing key to replace the current one (for this procedu
 
 #### Defined in
 
-[api/procedures/types.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/procedures/types.ts#L94)
+[api/procedures/types.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/procedures/types.ts#L94)

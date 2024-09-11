@@ -37,7 +37,7 @@ this returns all available metadata entries for this Asset, with or without any 
 
 #### Defined in
 
-[api/entities/Asset/Base/Metadata/index.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Asset/Base/Metadata/index.ts#L71)
+[api/entities/Asset/Base/Metadata/index.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Asset/Base/Metadata/index.ts#L71)
 
 ___
 
@@ -53,7 +53,7 @@ Retrieve all (local + global) the MetadataEntry details whose value is set for t
 
 #### Defined in
 
-[api/entities/Asset/Base/Metadata/index.ts:182](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Asset/Base/Metadata/index.ts#L182)
+[api/entities/Asset/Base/Metadata/index.ts:178](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Asset/Base/Metadata/index.ts#L178)
 
 ___
 
@@ -81,7 +81,7 @@ if there is no MetadataEntry with the passed ID and specified type
 
 #### Defined in
 
-[api/entities/Asset/Base/Metadata/index.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Asset/Base/Metadata/index.ts#L117)
+[api/entities/Asset/Base/Metadata/index.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Asset/Base/Metadata/index.ts#L117)
 
 ___
 
@@ -114,4 +114,4 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/Metadata/index.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Asset/Base/Metadata/index.ts#L62)
+[api/entities/Asset/Base/Metadata/index.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Asset/Base/Metadata/index.ts#L62)
