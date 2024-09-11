@@ -6,11 +6,22 @@
 
 ### Enumeration Members
 
+- [Asset](../wiki/types.ClaimScopeTypeEnum#asset)
 - [Custom](../wiki/types.ClaimScopeTypeEnum#custom)
 - [Identity](../wiki/types.ClaimScopeTypeEnum#identity)
 - [Ticker](../wiki/types.ClaimScopeTypeEnum#ticker)
 
 ## Enumeration Members
+
+### Asset
+
+• **Asset** = ``"Asset"``
+
+#### Defined in
+
+[middleware/typesV1.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/middleware/typesV1.ts#L6)
+
+___
 
 ### Custom
 
@@ -18,7 +29,7 @@
 
 #### Defined in
 
-[middleware/typesV1.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/middleware/typesV1.ts#L6)
+[middleware/typesV1.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/middleware/typesV1.ts#L7)
 
 ___
 
@@ -28,7 +39,7 @@ ___
 
 #### Defined in
 
-[middleware/typesV1.ts:4](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/middleware/typesV1.ts#L4)
+[middleware/typesV1.ts:4](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/middleware/typesV1.ts#L4)
 
 ___
 
@@ -38,4 +49,4 @@ ___
 
 #### Defined in
 
-[middleware/typesV1.ts:5](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/middleware/typesV1.ts#L5)
+[middleware/typesV1.ts:5](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/middleware/typesV1.ts#L5)

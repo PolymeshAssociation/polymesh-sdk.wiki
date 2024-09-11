@@ -19,7 +19,7 @@ array of Percentage Transfer Restrictions with their corresponding exemptions (i
 
 #### Defined in
 
-[api/procedures/types.ts:546](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/procedures/types.ts#L546)
+[api/procedures/types.ts:226](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/procedures/types.ts#L226)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:547](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/procedures/types.ts#L547)
+[api/procedures/types.ts:227](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/procedures/types.ts#L227)

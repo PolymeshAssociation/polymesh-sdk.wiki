@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- [`EventIdentifier`](../wiki/api.client.types.EventIdentifier)
+- [`EventIdentifier`](../wiki/types.EventIdentifier)
 
   ↳ **`HistoricPolyxTransaction`**
 
@@ -36,7 +36,7 @@
 
 #### Defined in
 
-[api/entities/Account/types.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Account/types.ts#L100)
+[api/entities/Account/types.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Account/types.ts#L87)
 
 ___
 
@@ -46,11 +46,11 @@ ___
 
 #### Inherited from
 
-[EventIdentifier](../wiki/api.client.types.EventIdentifier).[blockDate](../wiki/api.client.types.EventIdentifier#blockdate)
+[EventIdentifier](../wiki/types.EventIdentifier).[blockDate](../wiki/types.EventIdentifier#blockdate)
 
 #### Defined in
 
-[api/client/types.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/client/types.ts#L170)
+[types/index.ts:755](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/types/index.ts#L755)
 
 ___
 
@@ -60,11 +60,11 @@ ___
 
 #### Inherited from
 
-[EventIdentifier](../wiki/api.client.types.EventIdentifier).[blockHash](../wiki/api.client.types.EventIdentifier#blockhash)
+[EventIdentifier](../wiki/types.EventIdentifier).[blockHash](../wiki/types.EventIdentifier#blockhash)
 
 #### Defined in
 
-[api/client/types.ts:169](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/client/types.ts#L169)
+[types/index.ts:754](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/types/index.ts#L754)
 
 ___
 
@@ -74,11 +74,11 @@ ___
 
 #### Inherited from
 
-[EventIdentifier](../wiki/api.client.types.EventIdentifier).[blockNumber](../wiki/api.client.types.EventIdentifier#blocknumber)
+[EventIdentifier](../wiki/types.EventIdentifier).[blockNumber](../wiki/types.EventIdentifier#blocknumber)
 
 #### Defined in
 
-[api/client/types.ts:168](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/client/types.ts#L168)
+[types/index.ts:753](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/types/index.ts#L753)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account/types.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Account/types.ts#L108)
+[api/entities/Account/types.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Account/types.ts#L95)
 
 ___
 
@@ -98,7 +98,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account/types.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Account/types.ts#L110)
+[api/entities/Account/types.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Account/types.ts#L97)
 
 ___
 
@@ -108,11 +108,11 @@ ___
 
 #### Inherited from
 
-[EventIdentifier](../wiki/api.client.types.EventIdentifier).[eventIndex](../wiki/api.client.types.EventIdentifier#eventindex)
+[EventIdentifier](../wiki/types.EventIdentifier).[eventIndex](../wiki/types.EventIdentifier#eventindex)
 
 #### Defined in
 
-[api/client/types.ts:171](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/client/types.ts#L171)
+[types/index.ts:756](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/types/index.ts#L756)
 
 ___
 
@@ -122,7 +122,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account/types.ts:106](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Account/types.ts#L106)
+[api/entities/Account/types.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Account/types.ts#L93)
 
 ___
 
@@ -134,11 +134,11 @@ Account from which the POLYX transaction has been initiated/deducted in case of 
 
 **`Note`**
 
-this can be null in cases where some balance are endowed/transferred from treasury
+ this can be null in cases where some balance are endowed/transferred from treasury
 
 #### Defined in
 
-[api/entities/Account/types.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Account/types.ts#L88)
+[api/entities/Account/types.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Account/types.ts#L75)
 
 ___
 
@@ -150,11 +150,11 @@ Identity from which the POLYX transaction has been initiated/deducted in case of
 
 **`Note`**
 
-this can be null in cases where some balance are endowed/transferred from treasury
+ this can be null in cases where some balance are endowed/transferred from treasury
 
 #### Defined in
 
-[api/entities/Account/types.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Account/types.ts#L83)
+[api/entities/Account/types.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Account/types.ts#L70)
 
 ___
 
@@ -166,7 +166,7 @@ identifier string to help differentiate transfers
 
 #### Defined in
 
-[api/entities/Account/types.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Account/types.ts#L105)
+[api/entities/Account/types.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Account/types.ts#L92)
 
 ___
 
@@ -176,7 +176,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account/types.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Account/types.ts#L109)
+[api/entities/Account/types.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Account/types.ts#L96)
 
 ___
 
@@ -188,11 +188,11 @@ Account in which the POLYX amount was deposited.
 
 **`Note`**
 
-this can be null in case when account balance was burned
+ this can be null in case when account balance was burned
 
 #### Defined in
 
-[api/entities/Account/types.ts:98](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Account/types.ts#L98)
+[api/entities/Account/types.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Account/types.ts#L85)
 
 ___
 
@@ -204,11 +204,11 @@ Identity in which the POLYX amount was deposited.
 
 **`Note`**
 
-this can be null in case when account balance was burned
+ this can be null in case when account balance was burned
 
 #### Defined in
 
-[api/entities/Account/types.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Account/types.ts#L93)
+[api/entities/Account/types.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Account/types.ts#L80)
 
 ___
 
@@ -218,4 +218,4 @@ ___
 
 #### Defined in
 
-[api/entities/Account/types.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Account/types.ts#L101)
+[api/entities/Account/types.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Account/types.ts#L88)

@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/CorporateAction.ts#L23)
+[api/entities/CorporateAction.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/CorporateAction.ts#L23)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/CorporateAction.ts#L26)
+[api/entities/CorporateAction.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/CorporateAction.ts#L26)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/CorporateAction.ts#L24)
+[api/entities/CorporateAction.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/CorporateAction.ts#L24)
 
 ___
 
@@ -58,7 +58,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/CorporateAction.ts#L21)
+[api/entities/CorporateAction.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/CorporateAction.ts#L21)
 
 ___
 
@@ -75,17 +75,17 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/CorporateAction.ts#L25)
+[api/entities/CorporateAction.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/CorporateAction.ts#L25)
 
 ___
 
 ### taxWithholdings
 
-• **taxWithholdings**: \{ `identity`: `string` ; `percentage`: `string`  }[]
+• **taxWithholdings**: { `identity`: `string` ; `percentage`: `string`  }[]
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/CorporateAction.ts#L27)
+[api/entities/CorporateAction.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/CorporateAction.ts#L27)
 
 ___
 
@@ -95,4 +95,4 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/CorporateAction.ts#L22)
+[api/entities/CorporateAction.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/CorporateAction.ts#L22)

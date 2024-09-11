@@ -20,25 +20,25 @@ date at which the authorization request for invitation expires (optional)
 
 **`Note`**
 
-if expiry date is not set, the invitation will never expire
+ if expiry date is not set, the invitation will never expire
 
 **`Note`**
 
-due to chain limitations, the expiry will be ignored if the passed `permissions` don't correspond to an existing Permission Group
+ due to chain limitations, the expiry will be ignored if the passed `permissions` don't correspond to an existing Permission Group
 
 #### Defined in
 
-[api/procedures/types.ts:1301](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/procedures/types.ts#L1301)
+[api/procedures/types.ts:921](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/procedures/types.ts#L921)
 
 ___
 
 ### permissions
 
-• **permissions**: [`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup.CustomPermissionGroup) \| [`KnownPermissionGroup`](../wiki/api.entities.KnownPermissionGroup.KnownPermissionGroup) \| \{ `transactions`: ``null`` \| [`TransactionPermissions`](../wiki/api.entities.types.TransactionPermissions)  } \| \{ `transactionGroups`: [`TxGroup`](../wiki/api.procedures.types.TxGroup)[]  }
+• **permissions**: [`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup.CustomPermissionGroup) \| [`KnownPermissionGroup`](../wiki/api.entities.KnownPermissionGroup.KnownPermissionGroup) \| { `transactions`: ``null`` \| [`TransactionPermissions`](../wiki/types.TransactionPermissions)  } \| { `transactionGroups`: [`TxGroup`](../wiki/types.TxGroup)[]  }
 
 #### Defined in
 
-[api/procedures/types.ts:1286](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/procedures/types.ts#L1286)
+[api/procedures/types.ts:906](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/procedures/types.ts#L906)
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1285](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/procedures/types.ts#L1285)
+[api/procedures/types.ts:905](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/procedures/types.ts#L905)

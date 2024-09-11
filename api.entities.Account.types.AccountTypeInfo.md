@@ -21,7 +21,7 @@ The type of Account
 
 #### Defined in
 
-[api/entities/Account/types.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Account/types.ts#L71)
+[api/entities/Account/types.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Account/types.ts#L58)
 
 ___
 
@@ -33,4 +33,4 @@ How or if the account is associated to an Identity
 
 #### Defined in
 
-[api/entities/Account/types.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Account/types.ts#L75)
+[api/entities/Account/types.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Account/types.ts#L62)

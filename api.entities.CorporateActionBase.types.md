@@ -31,18 +31,18 @@ Renames and re-exports [Params](../wiki/api.entities.CorporateActionBase.Params)
 
 ### InputTargets
 
-Ƭ **InputTargets**: [`Modify`](../wiki/types.utils#modify)\<[`CorporateActionTargets`](../wiki/api.entities.CorporateActionBase.types.CorporateActionTargets), \{ `identities`: (`string` \| [`Identity`](../wiki/api.entities.Identity.Identity))[]  }\>
+Ƭ **InputTargets**: [`Modify`](../wiki/types.utils#modify)<[`CorporateActionTargets`](../wiki/api.entities.CorporateActionBase.types.CorporateActionTargets), { `identities`: (`string` \| [`Identity`](../wiki/api.entities.Identity.Identity))[]  }\>
 
 #### Defined in
 
-[api/entities/CorporateActionBase/types.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/CorporateActionBase/types.ts#L21)
+[api/entities/CorporateActionBase/types.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/CorporateActionBase/types.ts#L21)
 
 ___
 
 ### InputTaxWithholding
 
-Ƭ **InputTaxWithholding**: [`Modify`](../wiki/types.utils#modify)\<[`TaxWithholding`](../wiki/api.entities.CorporateActionBase.types.TaxWithholding), \{ `identity`: `string` \| [`Identity`](../wiki/api.entities.Identity.Identity)  }\>
+Ƭ **InputTaxWithholding**: [`Modify`](../wiki/types.utils#modify)<[`TaxWithholding`](../wiki/api.entities.CorporateActionBase.types.TaxWithholding), { `identity`: `string` \| [`Identity`](../wiki/api.entities.Identity.Identity)  }\>
 
 #### Defined in
 
-[api/entities/CorporateActionBase/types.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/CorporateActionBase/types.ts#L28)
+[api/entities/CorporateActionBase/types.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/CorporateActionBase/types.ts#L28)

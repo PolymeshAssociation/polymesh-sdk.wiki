@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- [`Balance`](../wiki/api.entities.Account.types.Balance)
+- [`Balance`](../wiki/types.Balance)
 
   ↳ **`PortfolioBalance`**
 
@@ -25,7 +25,7 @@
 
 #### Defined in
 
-[api/entities/Portfolio/types.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Portfolio/types.ts#L9)
+[api/entities/Portfolio/types.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Portfolio/types.ts#L9)
 
 ___
 
@@ -37,11 +37,11 @@ balance available for transferring and paying fees
 
 #### Inherited from
 
-[Balance](../wiki/api.entities.Account.types.Balance).[free](../wiki/api.entities.Account.types.Balance#free)
+[Balance](../wiki/types.Balance).[free](../wiki/types.Balance#free)
 
 #### Defined in
 
-[api/entities/Account/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Account/types.ts#L11)
+[types/index.ts:763](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/types/index.ts#L763)
 
 ___
 
@@ -53,11 +53,11 @@ unavailable balance, either bonded for staking or locked for some other purpose
 
 #### Inherited from
 
-[Balance](../wiki/api.entities.Account.types.Balance).[locked](../wiki/api.entities.Account.types.Balance#locked)
+[Balance](../wiki/types.Balance).[locked](../wiki/types.Balance#locked)
 
 #### Defined in
 
-[api/entities/Account/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Account/types.ts#L15)
+[types/index.ts:767](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/types/index.ts#L767)
 
 ___
 
@@ -69,8 +69,8 @@ free + locked
 
 #### Inherited from
 
-[Balance](../wiki/api.entities.Account.types.Balance).[total](../wiki/api.entities.Account.types.Balance#total)
+[Balance](../wiki/types.Balance).[total](../wiki/types.Balance#total)
 
 #### Defined in
 
-[api/entities/Account/types.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/entities/Account/types.ts#L19)
+[types/index.ts:771](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/types/index.ts#L771)
