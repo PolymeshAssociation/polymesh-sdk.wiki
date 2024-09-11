@@ -35,7 +35,7 @@
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Instruction/types.ts#L40)
+[api/entities/Instruction/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Instruction/types.ts#L40)
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Instruction/types.ts#L27)
+[api/entities/Instruction/types.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Instruction/types.ts#L27)
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Instruction/types.ts#L94)
+[api/entities/Instruction/types.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Instruction/types.ts#L94)
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Instruction/types.ts#L129)
+[api/entities/Instruction/types.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Instruction/types.ts#L129)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Instruction/types.ts#L76)
+[api/entities/Instruction/types.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Instruction/types.ts#L76)
 
 ___
 
@@ -93,4 +93,4 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Instruction/types.ts#L103)
+[api/entities/Instruction/types.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Instruction/types.ts#L103)

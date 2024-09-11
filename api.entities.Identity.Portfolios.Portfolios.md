@@ -52,7 +52,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Identity/Portfolios.ts:189](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Identity/Portfolios.ts#L189)
+[api/entities/Identity/Portfolios.ts:189](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Identity/Portfolios.ts#L189)
 
 ___
 
@@ -80,7 +80,7 @@ supports pagination
 
 #### Defined in
 
-[api/entities/Identity/Portfolios.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Identity/Portfolios.ts#L102)
+[api/entities/Identity/Portfolios.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Identity/Portfolios.ts#L102)
 
 ___
 
@@ -96,7 +96,7 @@ Retrieve a Numbered Portfolio or the Default Portfolio if Portfolio ID is not pa
 
 #### Defined in
 
-[api/entities/Identity/Portfolios.ts:149](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Identity/Portfolios.ts#L149)
+[api/entities/Identity/Portfolios.ts:149](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Identity/Portfolios.ts#L149)
 
 ▸ **getPortfolio**(`args`): `Promise`\<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio)\>
 
@@ -113,7 +113,7 @@ Retrieve a Numbered Portfolio or the Default Portfolio if Portfolio ID is not pa
 
 #### Defined in
 
-[api/entities/Identity/Portfolios.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Identity/Portfolios.ts#L150)
+[api/entities/Identity/Portfolios.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Identity/Portfolios.ts#L150)
 
 ___
 
@@ -129,7 +129,7 @@ Retrieve all the Portfolios owned by this Identity
 
 #### Defined in
 
-[api/entities/Identity/Portfolios.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Identity/Portfolios.ts#L71)
+[api/entities/Identity/Portfolios.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Identity/Portfolios.ts#L71)
 
 ___
 
@@ -157,4 +157,4 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/entities/Identity/Portfolios.ts:201](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Identity/Portfolios.ts#L201)
+[api/entities/Identity/Portfolios.ts:201](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Identity/Portfolios.ts#L201)

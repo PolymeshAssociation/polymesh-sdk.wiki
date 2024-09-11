@@ -48,7 +48,7 @@ Identity of the Portfolio's owner
 
 #### Defined in
 
-[api/entities/Portfolio/index.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Portfolio/index.ts#L83)
+[api/entities/Portfolio/index.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Portfolio/index.ts#L83)
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -82,7 +82,7 @@ Determine whether this Entity exists on chain
 
 #### Defined in
 
-[api/entities/Entity.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Entity.ts#L68)
+[api/entities/Entity.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Entity.ts#L68)
 
 ___
 
@@ -105,7 +105,7 @@ Retrieve the balances of all fungible assets in this Portfolio
 
 #### Defined in
 
-[api/entities/Portfolio/index.ts:149](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Portfolio/index.ts#L149)
+[api/entities/Portfolio/index.ts:149](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Portfolio/index.ts#L149)
 
 ___
 
@@ -128,7 +128,7 @@ Retrieve the NFTs held in this portfolio
 
 #### Defined in
 
-[api/entities/Portfolio/index.ts:228](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Portfolio/index.ts#L228)
+[api/entities/Portfolio/index.ts:228](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Portfolio/index.ts#L228)
 
 ___
 
@@ -148,7 +148,7 @@ if no custodian is set, the owner Identity is returned
 
 #### Defined in
 
-[api/entities/Portfolio/index.ts:369](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Portfolio/index.ts#L369)
+[api/entities/Portfolio/index.ts:369](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Portfolio/index.ts#L369)
 
 ___
 
@@ -176,7 +176,7 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/entities/Portfolio/index.ts:411](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Portfolio/index.ts#L411)
+[api/entities/Portfolio/index.ts:411](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Portfolio/index.ts#L411)
 
 ___
 
@@ -199,7 +199,7 @@ Return whether an Identity is the Portfolio custodian
 
 #### Defined in
 
-[api/entities/Portfolio/index.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Portfolio/index.ts#L133)
+[api/entities/Portfolio/index.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Portfolio/index.ts#L133)
 
 ___
 
@@ -225,7 +225,7 @@ Determine whether this Entity is the same as another one
 
 #### Defined in
 
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Entity.ts#L61)
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Entity.ts#L61)
 
 ___
 
@@ -248,7 +248,7 @@ Return whether an Identity is the Portfolio owner
 
 #### Defined in
 
-[api/entities/Portfolio/index.ts:120](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Portfolio/index.ts#L120)
+[api/entities/Portfolio/index.ts:120](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Portfolio/index.ts#L120)
 
 ___
 
@@ -281,7 +281,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Portfolio/index.ts:347](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Portfolio/index.ts#L347)
+[api/entities/Portfolio/index.ts:347](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Portfolio/index.ts#L347)
 
 ___
 
@@ -313,7 +313,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/Portfolio/index.ts:360](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Portfolio/index.ts#L360)
+[api/entities/Portfolio/index.ts:360](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Portfolio/index.ts#L360)
 
 ___
 
@@ -352,7 +352,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Portfolio/index.ts:334](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Portfolio/index.ts#L334)
+[api/entities/Portfolio/index.ts:334](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Portfolio/index.ts#L334)
 
 ___
 
@@ -372,7 +372,7 @@ Return the Portfolio ID and owner DID
 
 #### Defined in
 
-[api/entities/Portfolio/index.ts:541](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Portfolio/index.ts#L541)
+[api/entities/Portfolio/index.ts:541](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Portfolio/index.ts#L541)
 
 ___
 
@@ -404,7 +404,7 @@ Generate the Entity's UUID from its identifying properties
 
 #### Defined in
 
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Entity.ts#L14)
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Entity.ts#L14)
 
 ___
 
@@ -436,4 +436,4 @@ Unserialize a UUID into its Unique Identifiers
 
 #### Defined in
 
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/752fe88c/src/api/entities/Entity.ts#L23)
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/978e4ded/src/api/entities/Entity.ts#L23)
