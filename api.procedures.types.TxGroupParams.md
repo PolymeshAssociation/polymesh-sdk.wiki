@@ -29,14 +29,14 @@ Asset over which the Identity will be granted permissions
 
 #### Defined in
 
-[api/procedures/types.ts:1545](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L1545)
+[api/procedures/types.ts:1049](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/procedures/types.ts#L1049)
 
 ___
 
 ### transactionGroups
 
-• **transactionGroups**: [`TxGroup`](../wiki/api.procedures.types.TxGroup)[]
+• **transactionGroups**: [`TxGroup`](../wiki/types.TxGroup)[]
 
 #### Defined in
 
-[api/procedures/types.ts:1556](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L1556)
+[api/procedures/types.ts:1060](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/procedures/types.ts#L1060)

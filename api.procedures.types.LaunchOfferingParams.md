@@ -26,7 +26,7 @@ end date of the Offering (optional, defaults to never)
 
 #### Defined in
 
-[api/procedures/types.ts:1378](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L1378)
+[api/procedures/types.ts:882](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/procedures/types.ts#L882)
 
 ___
 
@@ -38,7 +38,7 @@ minimum amount that can be spent on this offering
 
 #### Defined in
 
-[api/procedures/types.ts:1387](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L1387)
+[api/procedures/types.ts:891](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/procedures/types.ts#L891)
 
 ___
 
@@ -48,19 +48,19 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1370](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L1370)
+[api/procedures/types.ts:874](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/procedures/types.ts#L874)
 
 ___
 
 ### offeringPortfolio
 
-• **offeringPortfolio**: [`PortfolioLike`](../wiki/api.entities.types#portfoliolike)
+• **offeringPortfolio**: [`PortfolioLike`](../wiki/types#portfoliolike)
 
 portfolio in which the Asset tokens to be sold are stored
 
 #### Defined in
 
-[api/procedures/types.ts:1354](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L1354)
+[api/procedures/types.ts:858](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/procedures/types.ts#L858)
 
 ___
 
@@ -73,19 +73,19 @@ ticker symbol of the currency in which the funds are being raised (e.g. 'USD' or
 
 #### Defined in
 
-[api/procedures/types.ts:1363](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L1363)
+[api/procedures/types.ts:867](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/procedures/types.ts#L867)
 
 ___
 
 ### raisingPortfolio
 
-• **raisingPortfolio**: [`PortfolioLike`](../wiki/api.entities.types#portfoliolike)
+• **raisingPortfolio**: [`PortfolioLike`](../wiki/types#portfoliolike)
 
 portfolio in which the raised funds will be stored
 
 #### Defined in
 
-[api/procedures/types.ts:1358](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L1358)
+[api/procedures/types.ts:862](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/procedures/types.ts#L862)
 
 ___
 
@@ -97,7 +97,7 @@ start date of the Offering (optional, defaults to right now)
 
 #### Defined in
 
-[api/procedures/types.ts:1374](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L1374)
+[api/procedures/types.ts:878](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/procedures/types.ts#L878)
 
 ___
 
@@ -110,7 +110,7 @@ array of sale tiers. Each tier consists of an amount of Assets to be sold at a c
 
 #### Defined in
 
-[api/procedures/types.ts:1383](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L1383)
+[api/procedures/types.ts:887](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/procedures/types.ts#L887)
 
 ___
 
@@ -124,4 +124,4 @@ venue through which all offering related trades will be settled
 
 #### Defined in
 
-[api/procedures/types.ts:1369](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L1369)
+[api/procedures/types.ts:873](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/procedures/types.ts#L873)

@@ -42,7 +42,7 @@ A set of methods for managing a Polymesh Identity's Accounts and their permissio
 
 #### Defined in
 
-[api/client/Polymesh.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/Polymesh.ts#L108)
+[api/client/Polymesh.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/client/Polymesh.ts#L104)
 
 ___
 
@@ -54,7 +54,7 @@ A set of methods for interacting with Assets
 
 #### Defined in
 
-[api/client/Polymesh.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/Polymesh.ts#L116)
+[api/client/Polymesh.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/client/Polymesh.ts#L112)
 
 ___
 
@@ -66,7 +66,7 @@ A set of methods to deal with Claims
 
 #### Defined in
 
-[api/client/Polymesh.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/Polymesh.ts#L96)
+[api/client/Polymesh.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/client/Polymesh.ts#L92)
 
 ___
 
@@ -78,7 +78,7 @@ A set of methods for interacting with Polymesh Identities.
 
 #### Defined in
 
-[api/client/Polymesh.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/Polymesh.ts#L112)
+[api/client/Polymesh.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/client/Polymesh.ts#L108)
 
 ___
 
@@ -90,7 +90,7 @@ A set of methods to interact with the Polymesh network. This includes transferri
 
 #### Defined in
 
-[api/client/Polymesh.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/Polymesh.ts#L100)
+[api/client/Polymesh.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/client/Polymesh.ts#L96)
 
 ___
 
@@ -102,23 +102,19 @@ A set of methods for exchanging Assets
 
 #### Defined in
 
-[api/client/Polymesh.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/Polymesh.ts#L104)
+[api/client/Polymesh.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/client/Polymesh.ts#L100)
 
 ## Accessors
 
 ### \_middlewareApiV2
 
-• `get` **_middlewareApiV2**(): `ApolloClient`\<`NormalizedCacheObject`\>
+• `get` **_middlewareApiV2**(): `ApolloClient`<`NormalizedCacheObject`\>
 
 MiddlewareV2 client
 
 #### Returns
 
-`ApolloClient`\<`NormalizedCacheObject`\>
-
-#### Defined in
-
-[api/client/Polymesh.ts:355](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/Polymesh.ts#L355)
+`ApolloClient`<`NormalizedCacheObject`\>
 
 ___
 
@@ -132,10 +128,6 @@ Polkadot client
 
 `ApiPromise`
 
-#### Defined in
-
-[api/client/Polymesh.ts:339](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/Polymesh.ts#L339)
-
 ___
 
 ### \_signingAddress
@@ -148,40 +140,19 @@ signing address (to manually submit transactions with the polkadot API)
 
 `string`
 
-#### Defined in
-
-[api/client/Polymesh.ts:347](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/Polymesh.ts#L347)
-
 ## Methods
 
 ### createTransactionBatch
 
-▸ **createTransactionBatch**\<`ReturnValues`\>(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`ReturnValues`, `ReturnValues`\>\>
+▸ **createTransactionBatch**<`ReturnValues`\>(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`ReturnValues`, `ReturnValues`\>\>
 
 Create a batch transaction from a list of separate transactions. The list can contain batch transactions as well.
   The result of running this transaction will be an array of the results of each transaction in the list, in the same order.
   Transactions with no return value will produce `undefined` in the resulting array
 
-#### Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `ReturnValues` | extends readonly `unknown`[] |
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `args` | [`CreateTransactionBatchParams`](../wiki/api.procedures.types.CreateTransactionBatchParams)\<`ReturnValues`\> |
-| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
-
-#### Returns
-
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`ReturnValues`, `ReturnValues`\>\>
-
 **`Example`**
 
-Batching 3 ticker reservation transactions
+ Batching 3 ticker reservation transactions
 
 ```typescript
 const tx1 = await sdk.assets.reserveTicker({ ticker: 'FOO' });
@@ -195,7 +166,7 @@ const [res1, res2, res3] = await batch.run();
 
 **`Example`**
 
-Specifying the signer account for the whole batch
+ Specifying the signer account for the whole batch
 
 ```typescript
 const batch = sdk.createTransactionBatch({ transactions: [tx1, tx2, tx3] as const }, { signingAccount: 'someAddress' });
@@ -205,74 +176,79 @@ const [res1, res2, res3] = await batch.run();
 
 **`Note`**
 
-it is mandatory to use the `as const` type assertion when passing in the transaction array to the method in order to get the correct types
+ it is mandatory to use the `as const` type assertion when passing in the transaction array to the method in order to get the correct types
   for the results of running the batch
 
 **`Note`**
 
-if a signing Account is not specified, the default one will be used (the one returned by `sdk.accountManagement.getSigningAccount()`)
+ if a signing Account is not specified, the default one will be used (the one returned by `sdk.accountManagement.getSigningAccount()`)
 
 **`Note`**
 
-all fees in the resulting batch must be paid by the calling Account, regardless of any exceptions that would normally be made for
+ all fees in the resulting batch must be paid by the calling Account, regardless of any exceptions that would normally be made for
   the individual transactions (such as subsidies or accepting invitations to join an Identity)
 
 **`Note`**
 
-this method is of type [CreateTransactionBatchProcedureMethod](../wiki/api.procedures.types.CreateTransactionBatchProcedureMethod), which means you can call [createTransactionBatch.checkAuthorization](../wiki/api.procedures.types.CreateTransactionBatchProcedureMethod#checkauthorization)
+ this method is of type [CreateTransactionBatchProcedureMethod](../wiki/types.CreateTransactionBatchProcedureMethod), which means you can call [createTransactionBatch.checkAuthorization](../wiki/types.CreateTransactionBatchProcedureMethod#checkauthorization)
   on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
-#### Defined in
+#### Type parameters
 
-[api/client/Polymesh.ts:330](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/Polymesh.ts#L330)
+| Name | Type |
+| :------ | :------ |
+| `ReturnValues` | extends readonly `unknown`[] |
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `args` | [`CreateTransactionBatchParams`](../wiki/api.procedures.types.CreateTransactionBatchParams)<`ReturnValues`\> |
+| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+
+#### Returns
+
+`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<`ReturnValues`, `ReturnValues`\>\>
 
 ___
 
 ### disconnect
 
-▸ **disconnect**(): `Promise`\<`void`\>
+▸ **disconnect**(): `Promise`<`void`\>
 
 Disconnect the client and close all open connections and subscriptions
 
-#### Returns
-
-`Promise`\<`void`\>
-
 **`Note`**
 
-the SDK will become unusable after this operation. It will throw an error when attempting to
+ the SDK will become unusable after this operation. It will throw an error when attempting to
   access any chain or middleware data. If you wish to continue using the SDK, you must
   create a new instance by calling [connect](../wiki/api.client.Polymesh.Polymesh#connect)
 
-#### Defined in
+#### Returns
 
-[api/client/Polymesh.ts:272](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/Polymesh.ts#L272)
+`Promise`<`void`\>
 
 ___
 
 ### getSigningIdentity
 
-▸ **getSigningIdentity**(): `Promise`\<``null`` \| [`Identity`](../wiki/api.entities.Identity.Identity)\>
+▸ **getSigningIdentity**(): `Promise`<``null`` \| [`Identity`](../wiki/api.entities.Identity.Identity)\>
 
 Retrieve the Identity associated to the signing Account (null if there is none)
 
-#### Returns
-
-`Promise`\<``null`` \| [`Identity`](../wiki/api.entities.Identity.Identity)\>
-
 **`Throws`**
 
-if there is no signing Account associated to the SDK
+ if there is no signing Account associated to the SDK
 
-#### Defined in
+#### Returns
 
-[api/client/Polymesh.ts:227](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/Polymesh.ts#L227)
+`Promise`<``null`` \| [`Identity`](../wiki/api.entities.Identity.Identity)\>
 
 ___
 
 ### onConnectionError
 
-▸ **onConnectionError**(`callback`): [`UnsubCallback`](../wiki/api.entities.types#unsubcallback)
+▸ **onConnectionError**(`callback`): [`UnsubCallback`](../wiki/types#unsubcallback)
 
 Handle connection errors
 
@@ -284,19 +260,15 @@ Handle connection errors
 
 #### Returns
 
-[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)
+[`UnsubCallback`](../wiki/types#unsubcallback)
 
 an unsubscribe callback
-
-#### Defined in
-
-[api/client/Polymesh.ts:236](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/Polymesh.ts#L236)
 
 ___
 
 ### onDisconnect
 
-▸ **onDisconnect**(`callback`): [`UnsubCallback`](../wiki/api.entities.types#unsubcallback)
+▸ **onDisconnect**(`callback`): [`UnsubCallback`](../wiki/types#unsubcallback)
 
 Handle disconnection
 
@@ -308,21 +280,21 @@ Handle disconnection
 
 #### Returns
 
-[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)
+[`UnsubCallback`](../wiki/types#unsubcallback)
 
 an unsubscribe callback
-
-#### Defined in
-
-[api/client/Polymesh.ts:253](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/Polymesh.ts#L253)
 
 ___
 
 ### setSigningAccount
 
-▸ **setSigningAccount**(`signer`): `Promise`\<`void`\>
+▸ **setSigningAccount**(`signer`): `Promise`<`void`\>
 
 Set the SDK's signing Account to the provided one
+
+**`Throws`**
+
+ if the passed Account is not present in the Signing Manager (or there is no Signing Manager)
 
 #### Parameters
 
@@ -332,23 +304,19 @@ Set the SDK's signing Account to the provided one
 
 #### Returns
 
-`Promise`\<`void`\>
-
-**`Throws`**
-
-if the passed Account is not present in the Signing Manager (or there is no Signing Manager)
-
-#### Defined in
-
-[api/client/Polymesh.ts:281](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/Polymesh.ts#L281)
+`Promise`<`void`\>
 
 ___
 
 ### setSigningManager
 
-▸ **setSigningManager**(`signingManager`): `Promise`\<`void`\>
+▸ **setSigningManager**(`signingManager`): `Promise`<`void`\>
 
 Set the SDK's Signing Manager to the provided one.
+
+**`Note`**
+
+ Pass `null` to unset the current signing manager
 
 #### Parameters
 
@@ -358,21 +326,13 @@ Set the SDK's Signing Manager to the provided one.
 
 #### Returns
 
-`Promise`\<`void`\>
-
-**`Note`**
-
-Pass `null` to unset the current signing manager
-
-#### Defined in
-
-[api/client/Polymesh.ts:290](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/Polymesh.ts#L290)
+`Promise`<`void`\>
 
 ___
 
 ### connect
 
-▸ `Static` **connect**(`params`): `Promise`\<[`Polymesh`](../wiki/api.client.Polymesh.Polymesh)\>
+▸ `Static` **connect**(`params`): `Promise`<[`Polymesh`](../wiki/api.client.Polymesh.Polymesh)\>
 
 Create an SDK instance and connect to a Polymesh node
 
@@ -384,8 +344,4 @@ Create an SDK instance and connect to a Polymesh node
 
 #### Returns
 
-`Promise`\<[`Polymesh`](../wiki/api.client.Polymesh.Polymesh)\>
-
-#### Defined in
-
-[api/client/Polymesh.ts:149](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/Polymesh.ts#L149)
+`Promise`<[`Polymesh`](../wiki/api.client.Polymesh.Polymesh)\>

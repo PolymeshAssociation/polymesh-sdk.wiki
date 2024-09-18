@@ -7,7 +7,6 @@
 ### Properties
 
 - [description](../wiki/api.procedures.types.CreateVenueParams#description)
-- [signers](../wiki/api.procedures.types.CreateVenueParams#signers)
 - [type](../wiki/api.procedures.types.CreateVenueParams#type)
 
 ## Properties
@@ -18,19 +17,7 @@
 
 #### Defined in
 
-[api/procedures/types.ts:1081](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L1081)
-
-___
-
-### signers
-
-• `Optional` **signers**: (`string` \| [`Account`](../wiki/api.entities.Account.Account))[]
-
-(optional) list of signers that are allowed to sign receipts for this venue
-
-#### Defined in
-
-[api/procedures/types.ts:1086](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L1086)
+[api/procedures/types.ts:612](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/procedures/types.ts#L612)
 
 ___
 
@@ -40,4 +27,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1082](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L1082)
+[api/procedures/types.ts:613](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/procedures/types.ts#L613)

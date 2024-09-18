@@ -19,16 +19,16 @@ amount of Asset tokens to transfer
 
 #### Defined in
 
-[api/procedures/types.ts:1101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L1101)
+[api/procedures/types.ts:624](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/procedures/types.ts#L624)
 
 ___
 
 ### originPortfolio
 
-• **originPortfolio**: [`PortfolioLike`](../wiki/api.entities.types#portfoliolike)
+• **originPortfolio**: [`PortfolioLike`](../wiki/types#portfoliolike)
 
 portfolio (or portfolio ID) from which Assets will be transferred
 
 #### Defined in
 
-[api/procedures/types.ts:1097](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L1097)
+[api/procedures/types.ts:620](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/procedures/types.ts#L620)

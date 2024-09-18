@@ -38,7 +38,6 @@
 - [SessionTx](../wiki/generated.types.SessionTx)
 - [SettlementTx](../wiki/generated.types.SettlementTx)
 - [StakingTx](../wiki/generated.types.StakingTx)
-- [StateTrieMigrationTx](../wiki/generated.types.StateTrieMigrationTx)
 - [StatisticsTx](../wiki/generated.types.StatisticsTx)
 - [StoTx](../wiki/generated.types.StoTx)
 - [SudoTx](../wiki/generated.types.SudoTx)
@@ -64,11 +63,11 @@
 
 ### TxTag
 
-Ƭ **TxTag**: [`SystemTx`](../wiki/generated.types.SystemTx) \| [`BabeTx`](../wiki/generated.types.BabeTx) \| [`TimestampTx`](../wiki/generated.types.TimestampTx) \| [`IndicesTx`](../wiki/generated.types.IndicesTx) \| [`AuthorshipTx`](../wiki/generated.types.AuthorshipTx) \| [`BalancesTx`](../wiki/generated.types.BalancesTx) \| [`IdentityTx`](../wiki/generated.types.IdentityTx) \| [`CddServiceProvidersTx`](../wiki/generated.types.CddServiceProvidersTx) \| [`PolymeshCommitteeTx`](../wiki/generated.types.PolymeshCommitteeTx) \| [`CommitteeMembershipTx`](../wiki/generated.types.CommitteeMembershipTx) \| [`TechnicalCommitteeTx`](../wiki/generated.types.TechnicalCommitteeTx) \| [`TechnicalCommitteeMembershipTx`](../wiki/generated.types.TechnicalCommitteeMembershipTx) \| [`UpgradeCommitteeTx`](../wiki/generated.types.UpgradeCommitteeTx) \| [`UpgradeCommitteeMembershipTx`](../wiki/generated.types.UpgradeCommitteeMembershipTx) \| [`MultiSigTx`](../wiki/generated.types.MultiSigTx) \| [`BridgeTx`](../wiki/generated.types.BridgeTx) \| [`StakingTx`](../wiki/generated.types.StakingTx) \| [`SessionTx`](../wiki/generated.types.SessionTx) \| [`GrandpaTx`](../wiki/generated.types.GrandpaTx) \| [`ImOnlineTx`](../wiki/generated.types.ImOnlineTx) \| [`SudoTx`](../wiki/generated.types.SudoTx) \| [`AssetTx`](../wiki/generated.types.AssetTx) \| [`CapitalDistributionTx`](../wiki/generated.types.CapitalDistributionTx) \| [`CheckpointTx`](../wiki/generated.types.CheckpointTx) \| [`ComplianceManagerTx`](../wiki/generated.types.ComplianceManagerTx) \| [`CorporateActionTx`](../wiki/generated.types.CorporateActionTx) \| [`CorporateBallotTx`](../wiki/generated.types.CorporateBallotTx) \| [`PipsTx`](../wiki/generated.types.PipsTx) \| [`PortfolioTx`](../wiki/generated.types.PortfolioTx) \| [`ProtocolFeeTx`](../wiki/generated.types.ProtocolFeeTx) \| [`SchedulerTx`](../wiki/generated.types.SchedulerTx) \| [`SettlementTx`](../wiki/generated.types.SettlementTx) \| [`StatisticsTx`](../wiki/generated.types.StatisticsTx) \| [`StoTx`](../wiki/generated.types.StoTx) \| [`TreasuryTx`](../wiki/generated.types.TreasuryTx) \| [`UtilityTx`](../wiki/generated.types.UtilityTx) \| [`ExternalAgentsTx`](../wiki/generated.types.ExternalAgentsTx) \| [`RelayerTx`](../wiki/generated.types.RelayerTx) \| [`RewardsTx`](../wiki/generated.types.RewardsTx) \| [`TestUtilsTx`](../wiki/generated.types.TestUtilsTx) \| [`PolymeshContractsTx`](../wiki/generated.types.PolymeshContractsTx) \| [`PreimageTx`](../wiki/generated.types.PreimageTx) \| [`ContractsTx`](../wiki/generated.types.ContractsTx) \| [`NftTx`](../wiki/generated.types.NftTx) \| [`StateTrieMigrationTx`](../wiki/generated.types.StateTrieMigrationTx)
+Ƭ **TxTag**: [`SystemTx`](../wiki/generated.types.SystemTx) \| [`BabeTx`](../wiki/generated.types.BabeTx) \| [`TimestampTx`](../wiki/generated.types.TimestampTx) \| [`IndicesTx`](../wiki/generated.types.IndicesTx) \| [`AuthorshipTx`](../wiki/generated.types.AuthorshipTx) \| [`BalancesTx`](../wiki/generated.types.BalancesTx) \| [`IdentityTx`](../wiki/generated.types.IdentityTx) \| [`CddServiceProvidersTx`](../wiki/generated.types.CddServiceProvidersTx) \| [`PolymeshCommitteeTx`](../wiki/generated.types.PolymeshCommitteeTx) \| [`CommitteeMembershipTx`](../wiki/generated.types.CommitteeMembershipTx) \| [`TechnicalCommitteeTx`](../wiki/generated.types.TechnicalCommitteeTx) \| [`TechnicalCommitteeMembershipTx`](../wiki/generated.types.TechnicalCommitteeMembershipTx) \| [`UpgradeCommitteeTx`](../wiki/generated.types.UpgradeCommitteeTx) \| [`UpgradeCommitteeMembershipTx`](../wiki/generated.types.UpgradeCommitteeMembershipTx) \| [`MultiSigTx`](../wiki/generated.types.MultiSigTx) \| [`BridgeTx`](../wiki/generated.types.BridgeTx) \| [`StakingTx`](../wiki/generated.types.StakingTx) \| [`SessionTx`](../wiki/generated.types.SessionTx) \| [`GrandpaTx`](../wiki/generated.types.GrandpaTx) \| [`ImOnlineTx`](../wiki/generated.types.ImOnlineTx) \| [`SudoTx`](../wiki/generated.types.SudoTx) \| [`AssetTx`](../wiki/generated.types.AssetTx) \| [`CapitalDistributionTx`](../wiki/generated.types.CapitalDistributionTx) \| [`CheckpointTx`](../wiki/generated.types.CheckpointTx) \| [`ComplianceManagerTx`](../wiki/generated.types.ComplianceManagerTx) \| [`CorporateActionTx`](../wiki/generated.types.CorporateActionTx) \| [`CorporateBallotTx`](../wiki/generated.types.CorporateBallotTx) \| [`PipsTx`](../wiki/generated.types.PipsTx) \| [`PortfolioTx`](../wiki/generated.types.PortfolioTx) \| [`ProtocolFeeTx`](../wiki/generated.types.ProtocolFeeTx) \| [`SchedulerTx`](../wiki/generated.types.SchedulerTx) \| [`SettlementTx`](../wiki/generated.types.SettlementTx) \| [`StatisticsTx`](../wiki/generated.types.StatisticsTx) \| [`StoTx`](../wiki/generated.types.StoTx) \| [`TreasuryTx`](../wiki/generated.types.TreasuryTx) \| [`UtilityTx`](../wiki/generated.types.UtilityTx) \| [`ExternalAgentsTx`](../wiki/generated.types.ExternalAgentsTx) \| [`RelayerTx`](../wiki/generated.types.RelayerTx) \| [`RewardsTx`](../wiki/generated.types.RewardsTx) \| [`TestUtilsTx`](../wiki/generated.types.TestUtilsTx) \| [`PolymeshContractsTx`](../wiki/generated.types.PolymeshContractsTx) \| [`PreimageTx`](../wiki/generated.types.PreimageTx) \| [`ContractsTx`](../wiki/generated.types.ContractsTx) \| [`NftTx`](../wiki/generated.types.NftTx)
 
 #### Defined in
 
-[generated/types.ts:852](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/generated/types.ts#L852)
+[generated/types.ts:835](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/generated/types.ts#L835)
 
 ## Variables
 
@@ -112,7 +111,6 @@
 | `session` | typeof [`SessionTx`](../wiki/generated.types.SessionTx) |
 | `settlement` | typeof [`SettlementTx`](../wiki/generated.types.SettlementTx) |
 | `staking` | typeof [`StakingTx`](../wiki/generated.types.StakingTx) |
-| `stateTrieMigration` | typeof [`StateTrieMigrationTx`](../wiki/generated.types.StateTrieMigrationTx) |
 | `statistics` | typeof [`StatisticsTx`](../wiki/generated.types.StatisticsTx) |
 | `sto` | typeof [`StoTx`](../wiki/generated.types.StoTx) |
 | `sudo` | typeof [`SudoTx`](../wiki/generated.types.SudoTx) |
@@ -128,4 +126,4 @@
 
 #### Defined in
 
-[generated/types.ts:900](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/generated/types.ts#L900)
+[generated/types.ts:882](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/generated/types.ts#L882)

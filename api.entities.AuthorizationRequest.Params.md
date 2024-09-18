@@ -15,11 +15,11 @@
 
 ### data
 
-• **data**: [`Authorization`](../wiki/api.entities.types#authorization)
+• **data**: [`Authorization`](../wiki/types#authorization)
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/AuthorizationRequest.ts#L44)
+[api/entities/AuthorizationRequest.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/entities/AuthorizationRequest.ts#L44)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/AuthorizationRequest.ts#L43)
+[api/entities/AuthorizationRequest.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/entities/AuthorizationRequest.ts#L43)
 
 ___
 
@@ -39,14 +39,14 @@ ___
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/AuthorizationRequest.ts#L42)
+[api/entities/AuthorizationRequest.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/entities/AuthorizationRequest.ts#L42)
 
 ___
 
 ### target
 
-• **target**: [`Signer`](../wiki/api.entities.types#signer)
+• **target**: [`Signer`](../wiki/types#signer)
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/AuthorizationRequest.ts#L41)
+[api/entities/AuthorizationRequest.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/entities/AuthorizationRequest.ts#L41)

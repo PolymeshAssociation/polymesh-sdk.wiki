@@ -19,7 +19,7 @@ Alphanumeric standardized security identifier
 
 #### Defined in
 
-[types/index.ts:178](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/types/index.ts#L178)
+[types/index.ts:178](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/types/index.ts#L178)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[types/index.ts:179](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/types/index.ts#L179)
+[types/index.ts:179](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/types/index.ts#L179)
