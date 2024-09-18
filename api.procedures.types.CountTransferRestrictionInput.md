@@ -25,7 +25,7 @@ limit on the amount of different (unique) investors that can hold the Asset at o
 
 #### Defined in
 
-[api/procedures/types.ts:174](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/procedures/types.ts#L174)
+[api/procedures/types.ts:506](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L506)
 
 ___
 
@@ -41,4 +41,4 @@ TransferRestrictionInputBase.exemptedIdentities
 
 #### Defined in
 
-[api/procedures/types.ts:167](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/procedures/types.ts#L167)
+[api/procedures/types.ts:499](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L499)

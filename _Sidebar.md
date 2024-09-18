@@ -15,6 +15,7 @@
   - [Network](../wiki/api.client.Network)
   - [Polymesh](../wiki/api.client.Polymesh)
   - [Settlements](../wiki/api.client.Settlements)
+  - [Types](../wiki/api.client.types)
 
 </details><details>
   <summary>
@@ -53,6 +54,7 @@
         - [Percentage](../wiki/api.entities.Asset.Fungible.TransferRestrictions.Percentage)
         - [Transfer Restriction Base](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictionBase)
     - [Non Fungible](../wiki/api.entities.Asset.NonFungible)
+      - [Asset Holders](../wiki/api.entities.Asset.NonFungible.AssetHolders)
       - [Nft](../wiki/api.entities.Asset.NonFungible.Nft)
       - [Nft Collection](../wiki/api.entities.Asset.NonFungible.NftCollection)
     - [Types](../wiki/api.entities.Asset.types)
@@ -95,6 +97,7 @@
   - [Venue](../wiki/api.entities.Venue)
     - [Types](../wiki/api.entities.Venue.types)
   - [Authorizations](../wiki/api.entities.common.namespaces.Authorizations)
+  - [Types](../wiki/api.entities.types)
 
 </details><details>
   <summary>

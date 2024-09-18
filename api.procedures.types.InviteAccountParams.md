@@ -18,17 +18,17 @@
 
 #### Defined in
 
-[api/procedures/types.ts:243](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/procedures/types.ts#L243)
+[api/procedures/types.ts:575](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L575)
 
 ___
 
 ### permissions
 
-• `Optional` **permissions**: [`PermissionsLike`](../wiki/types#permissionslike)
+• `Optional` **permissions**: [`PermissionsLike`](../wiki/api.entities.types#permissionslike)
 
 #### Defined in
 
-[api/procedures/types.ts:242](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/procedures/types.ts#L242)
+[api/procedures/types.ts:574](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L574)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:241](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/procedures/types.ts#L241)
+[api/procedures/types.ts:573](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L573)

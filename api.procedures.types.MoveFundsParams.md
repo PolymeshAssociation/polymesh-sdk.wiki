@@ -13,13 +13,13 @@
 
 ### items
 
-• **items**: [`PortfolioMovement`](../wiki/types#portfoliomovement)[]
+• **items**: [`PortfolioMovement`](../wiki/api.entities.types#portfoliomovement)[]
 
 list of Assets (and the corresponding token amounts) that will be moved
 
 #### Defined in
 
-[api/procedures/types.ts:1093](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/procedures/types.ts#L1093)
+[api/procedures/types.ts:1589](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L1589)
 
 ___
 
@@ -31,4 +31,4 @@ portfolio (or portfolio ID) that will receive the funds. Optional, if no value i
 
 #### Defined in
 
-[api/procedures/types.ts:1089](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/procedures/types.ts#L1089)
+[api/procedures/types.ts:1585](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L1585)

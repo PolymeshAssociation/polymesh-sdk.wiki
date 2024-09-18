@@ -6,7 +6,7 @@ Handles all Account Subsidies related functionality
 
 ## Hierarchy
 
-- `Namespace`<[`Account`](../wiki/api.entities.Account.Account)\>
+- `Namespace`\<[`Account`](../wiki/api.entities.Account.Account)\>
 
   ↳ **`Subsidies`**
 
@@ -21,39 +21,51 @@ Handles all Account Subsidies related functionality
 
 ### getBeneficiaries
 
-▸ **getBeneficiaries**(): `Promise`<[`SubsidyWithAllowance`](../wiki/api.entities.Subsidy.types.SubsidyWithAllowance)[]\>
+▸ **getBeneficiaries**(): `Promise`\<[`SubsidyWithAllowance`](../wiki/api.entities.Subsidy.types.SubsidyWithAllowance)[]\>
 
 Get the list of Subsidy relationship along with their subsidized amount for which this Account is the subsidizer
 
 #### Returns
 
-`Promise`<[`SubsidyWithAllowance`](../wiki/api.entities.Subsidy.types.SubsidyWithAllowance)[]\>
+`Promise`\<[`SubsidyWithAllowance`](../wiki/api.entities.Subsidy.types.SubsidyWithAllowance)[]\>
+
+#### Defined in
+
+[api/entities/Subsidies.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Subsidies.ts#L12)
 
 ___
 
 ### getSubsidizer
 
-▸ **getSubsidizer**(): `Promise`<``null`` \| [`SubsidyWithAllowance`](../wiki/api.entities.Subsidy.types.SubsidyWithAllowance)\>
+▸ **getSubsidizer**(): `Promise`\<``null`` \| [`SubsidyWithAllowance`](../wiki/api.entities.Subsidy.types.SubsidyWithAllowance)\>
 
 Get the Subsidy relationship along with the subsidized amount for this Account is the beneficiary.
 If this Account isn't being subsidized, return null
 
-**`Note`**
-
- can be subscribed to
-
 #### Returns
 
-`Promise`<``null`` \| [`SubsidyWithAllowance`](../wiki/api.entities.Subsidy.types.SubsidyWithAllowance)\>
+`Promise`\<``null`` \| [`SubsidyWithAllowance`](../wiki/api.entities.Subsidy.types.SubsidyWithAllowance)\>
 
-▸ **getSubsidizer**(`callback`): `Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
+**`Note`**
+
+can be subscribed to, if connected to node using a web socket
+
+#### Defined in
+
+[api/entities/Subsidies.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Subsidies.ts#L61)
+
+▸ **getSubsidizer**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `callback` | [`SubCallback`](../wiki/types#subcallback)<``null`` \| [`SubsidyWithAllowance`](../wiki/api.entities.Subsidy.types.SubsidyWithAllowance)\> |
+| `callback` | [`SubCallback`](../wiki/api.entities.types#subcallback)\<``null`` \| [`SubsidyWithAllowance`](../wiki/api.entities.Subsidy.types.SubsidyWithAllowance)\> |
 
 #### Returns
 
-`Promise`<[`UnsubCallback`](../wiki/types#unsubcallback)\>
+`Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
+
+#### Defined in
+
+[api/entities/Subsidies.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Subsidies.ts#L62)

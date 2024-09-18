@@ -6,7 +6,7 @@ Handles all Percentage Transfer Restriction related functionality
 
 ## Hierarchy
 
-- [`TransferRestrictionBase`](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictionBase.TransferRestrictionBase)<[`Percentage`](../wiki/types.TransferRestrictionType#percentage)\>
+- [`TransferRestrictionBase`](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictionBase.TransferRestrictionBase)\<[`Percentage`](../wiki/api.procedures.types.TransferRestrictionType#percentage)\>
 
   ↳ **`Percentage`**
 
@@ -18,6 +18,7 @@ Handles all Percentage Transfer Restriction related functionality
 - [disableStat](../wiki/api.entities.Asset.Fungible.TransferRestrictions.Percentage.Percentage#disablestat)
 - [enableStat](../wiki/api.entities.Asset.Fungible.TransferRestrictions.Percentage.Percentage#enablestat)
 - [get](../wiki/api.entities.Asset.Fungible.TransferRestrictions.Percentage.Percentage#get)
+- [getStat](../wiki/api.entities.Asset.Fungible.TransferRestrictions.Percentage.Percentage#getstat)
 - [removeRestrictions](../wiki/api.entities.Asset.Fungible.TransferRestrictions.Percentage.Percentage#removerestrictions)
 - [setRestrictions](../wiki/api.entities.Asset.Fungible.TransferRestrictions.Percentage.Percentage#setrestrictions)
 
@@ -25,14 +26,14 @@ Handles all Percentage Transfer Restriction related functionality
 
 ### addRestriction
 
-• **addRestriction**: [`ProcedureMethod`](../wiki/types.ProcedureMethod)<`Omit`<[`AddPercentageTransferRestrictionParams`](../wiki/api.procedures.types#addpercentagetransferrestrictionparams), ``"type"``\>, `BigNumber`, `BigNumber`\>
+• **addRestriction**: [`ProcedureMethod`](../wiki/api.procedures.types.ProcedureMethod)\<`Omit`\<[`AddPercentageTransferRestrictionParams`](../wiki/api.procedures.types#addpercentagetransferrestrictionparams), ``"type"``\>, `BigNumber`, `BigNumber`\>
 
 Add a Percentage Transfer Restriction to this Asset. This limits the total percentage of the supply
 a single investor can acquire without an exemption
 
 **`Throws`**
 
- if the Balance statistic is not enabled for this Asset. [enableStat](../wiki/api.entities.Asset.Fungible.TransferRestrictions.Percentage.Percentage#enablestat) should be called before this method
+if the Balance statistic is not enabled for this Asset. [enableStat](../wiki/api.entities.Asset.Fungible.TransferRestrictions.Percentage.Percentage#enablestat) should be called before this method
 
 #### Overrides
 
@@ -40,20 +41,20 @@ a single investor can acquire without an exemption
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L28)
+[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L29)
 
 ___
 
 ### disableStat
 
-• **disableStat**: [`NoArgsProcedureMethod`](../wiki/types.NoArgsProcedureMethod)<`void`, `void`\>
+• **disableStat**: [`NoArgsProcedureMethod`](../wiki/api.procedures.types.NoArgsProcedureMethod)\<`void`, `void`\>
 
 Disables the investor balance statistic for the Asset. Since statistics introduce slight overhead to each transaction
 involving the Asset, disabling unused stats will reduce gas fees for investors when they transact with the Asset
 
 **`Throws`**
 
- if the stat is being used by a restriction or is not set
+if the stat is being used by a restriction or is not set
 
 #### Overrides
 
@@ -61,13 +62,13 @@ involving the Asset, disabling unused stats will reduce gas fees for investors w
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L65)
+[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L66)
 
 ___
 
 ### enableStat
 
-• **enableStat**: [`NoArgsProcedureMethod`](../wiki/types.NoArgsProcedureMethod)<`void`, `void`\>
+• **enableStat**: [`NoArgsProcedureMethod`](../wiki/api.procedures.types.NoArgsProcedureMethod)\<`void`, `void`\>
 
 Enables investor balance statistic for the Asset, which is required before creating restrictions
 that limit the total ownership of the Assets' supply
@@ -78,29 +79,29 @@ that limit the total ownership of the Assets' supply
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L57)
+[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L58)
 
 ___
 
 ### get
 
-• **get**: () => `Promise`<[`ActiveTransferRestrictions`](../wiki/types.ActiveTransferRestrictions)<[`PercentageTransferRestriction`](../wiki/types.PercentageTransferRestriction)\>\>
+• **get**: () => `Promise`\<[`ActiveTransferRestrictions`](../wiki/api.entities.types.ActiveTransferRestrictions)\<[`PercentageTransferRestriction`](../wiki/api.entities.types.PercentageTransferRestriction)\>\>
 
 #### Type declaration
 
-▸ (): `Promise`<[`ActiveTransferRestrictions`](../wiki/types.ActiveTransferRestrictions)<[`PercentageTransferRestriction`](../wiki/types.PercentageTransferRestriction)\>\>
+▸ (): `Promise`\<[`ActiveTransferRestrictions`](../wiki/api.entities.types.ActiveTransferRestrictions)\<[`PercentageTransferRestriction`](../wiki/api.entities.types.PercentageTransferRestriction)\>\>
 
 Retrieve all active Percentage Transfer Restrictions
 
-**`Note`**
-
- there is a maximum number of restrictions allowed across all types.
-  The `availableSlots` property of the result represents how many more restrictions can be added
-  before reaching that limit
-
 ##### Returns
 
-`Promise`<[`ActiveTransferRestrictions`](../wiki/types.ActiveTransferRestrictions)<[`PercentageTransferRestriction`](../wiki/types.PercentageTransferRestriction)\>\>
+`Promise`\<[`ActiveTransferRestrictions`](../wiki/api.entities.types.ActiveTransferRestrictions)\<[`PercentageTransferRestriction`](../wiki/api.entities.types.PercentageTransferRestriction)\>\>
+
+**`Note`**
+
+there is a maximum number of restrictions allowed across all types.
+  The `availableSlots` property of the result represents how many more restrictions can be added
+  before reaching that limit
 
 #### Overrides
 
@@ -108,19 +109,43 @@ Retrieve all active Percentage Transfer Restrictions
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L74)
+[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L75)
+
+___
+
+### getStat
+
+• **getStat**: () => `Promise`\<[`ActiveStats`](../wiki/api.entities.types#activestats)\>
+
+#### Type declaration
+
+▸ (): `Promise`\<[`ActiveStats`](../wiki/api.entities.types#activestats)\>
+
+Retrieve current Percentage Transfer Restriction investor balance statistic for the Asset
+
+##### Returns
+
+`Promise`\<[`ActiveStats`](../wiki/api.entities.types#activestats)\>
+
+#### Overrides
+
+[TransferRestrictionBase](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictionBase.TransferRestrictionBase).[getStat](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictionBase.TransferRestrictionBase#getstat)
+
+#### Defined in
+
+[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L81)
 
 ___
 
 ### removeRestrictions
 
-• **removeRestrictions**: [`NoArgsProcedureMethod`](../wiki/types.NoArgsProcedureMethod)<`BigNumber`, `BigNumber`\>
+• **removeRestrictions**: [`NoArgsProcedureMethod`](../wiki/api.procedures.types.NoArgsProcedureMethod)\<`BigNumber`, `BigNumber`\>
 
 Removes all Percentage Transfer Restrictions from this Asset
 
 **`Note`**
 
- the result is the total amount of restrictions after the procedure has run
+the result is the total amount of restrictions after the procedure has run
 
 #### Overrides
 
@@ -128,24 +153,24 @@ Removes all Percentage Transfer Restrictions from this Asset
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L51)
+[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L52)
 
 ___
 
 ### setRestrictions
 
-• **setRestrictions**: [`ProcedureMethod`](../wiki/types.ProcedureMethod)<`Omit`<[`SetPercentageTransferRestrictionsParams`](../wiki/api.procedures.types.SetPercentageTransferRestrictionsParams), ``"type"``\>, `BigNumber`, `BigNumber`\>
+• **setRestrictions**: [`ProcedureMethod`](../wiki/api.procedures.types.ProcedureMethod)\<`Omit`\<[`SetPercentageTransferRestrictionsParams`](../wiki/api.procedures.types.SetPercentageTransferRestrictionsParams), ``"type"``\>, `BigNumber`, `BigNumber`\>
 
 Sets all Percentage Transfer Restrictions on this Asset
 
 **`Note`**
 
- this method sets exempted Identities for restrictions as well. If an Identity is currently exempted from a Percentage Transfer Restriction
+this method sets exempted Identities for restrictions as well. If an Identity is currently exempted from a Percentage Transfer Restriction
 but not passed into this call then it will be removed
 
 **`Note`**
 
- the result is the total amount of restrictions after the procedure has run
+the result is the total amount of restrictions after the procedure has run
 
 #### Overrides
 
@@ -153,4 +178,4 @@ but not passed into this call then it will be removed
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L41)
+[api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Asset/Fungible/TransferRestrictions/Percentage.ts#L42)

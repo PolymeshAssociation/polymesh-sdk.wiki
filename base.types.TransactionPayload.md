@@ -8,6 +8,7 @@
 
 - [metadata](../wiki/base.types.TransactionPayload#metadata)
 - [method](../wiki/base.types.TransactionPayload#method)
+- [multiSig](../wiki/base.types.TransactionPayload#multisig)
 - [payload](../wiki/base.types.TransactionPayload#payload)
 - [rawPayload](../wiki/base.types.TransactionPayload#rawpayload)
 
@@ -21,7 +22,7 @@ Additional information attached to the payload, such as IDs or memos about the t
 
 #### Defined in
 
-[base/types.ts:195](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/types.ts#L195)
+[base/types.ts:199](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/base/types.ts#L199)
 
 ___
 
@@ -36,7 +37,21 @@ the signer payload and signature will be attached to.
 
 #### Defined in
 
-[base/types.ts:190](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/types.ts#L190)
+[base/types.ts:194](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/base/types.ts#L194)
+
+___
+
+### multiSig
+
+• `Readonly` **multiSig**: ``null`` \| `string`
+
+The address of the MultiSig if the transaction is a proposal.
+
+Will be set only if the signing account is a MultiSig signer and the transaction is not approving or rejecting an existing proposal
+
+#### Defined in
+
+[base/types.ts:206](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/base/types.ts#L206)
 
 ___
 
@@ -48,7 +63,7 @@ This is what a Polkadot signer ".signPayload" method expects
 
 #### Defined in
 
-[base/types.ts:174](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/types.ts#L174)
+[base/types.ts:178](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/base/types.ts#L178)
 
 ___
 
@@ -64,4 +79,4 @@ the signature should be prefixed with a single byte to indicate its type. Prepen
 
 #### Defined in
 
-[base/types.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/types.ts#L181)
+[base/types.ts:185](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/base/types.ts#L185)

@@ -9,6 +9,7 @@ Type of relationship between a paying account and a beneficiary
 ### Enumeration Members
 
 - [Caller](../wiki/base.types.PayingAccountType#caller)
+- [MultiSigCreator](../wiki/base.types.PayingAccountType#multisigcreator)
 - [Other](../wiki/base.types.PayingAccountType#other)
 - [Subsidy](../wiki/base.types.PayingAccountType#subsidy)
 
@@ -22,7 +23,19 @@ the caller Account is responsible of paying the fees
 
 #### Defined in
 
-[base/types.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/types.ts#L127)
+[base/types.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/base/types.ts#L127)
+
+___
+
+### MultiSigCreator
+
+• **MultiSigCreator** = ``"MultiSigCreator"``
+
+The creator of the MultiSig is responsible for paying the fees
+
+#### Defined in
+
+[base/types.ts:131](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/base/types.ts#L131)
 
 ___
 
@@ -36,7 +49,7 @@ the paying Account is paying for a specific transaction because of
 
 #### Defined in
 
-[base/types.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/types.ts#L123)
+[base/types.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/base/types.ts#L123)
 
 ___
 
@@ -48,4 +61,4 @@ the paying Account is currently subsidizing the caller
 
 #### Defined in
 
-[base/types.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/base/types.ts#L117)
+[base/types.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/base/types.ts#L117)

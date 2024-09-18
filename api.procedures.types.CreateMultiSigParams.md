@@ -17,14 +17,14 @@
 
 #### Defined in
 
-[api/procedures/types.ts:1102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/procedures/types.ts#L1102)
+[api/procedures/types.ts:1598](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L1598)
 
 ___
 
 ### signers
 
-• **signers**: [`Signer`](../wiki/types#signer)[]
+• **signers**: [`Signer`](../wiki/api.entities.types#signer)[]
 
 #### Defined in
 
-[api/procedures/types.ts:1101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/procedures/types.ts#L1101)
+[api/procedures/types.ts:1597](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/procedures/types.ts#L1597)

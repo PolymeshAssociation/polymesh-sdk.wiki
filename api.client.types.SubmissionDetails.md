@@ -7,6 +7,7 @@
 ### Properties
 
 - [blockHash](../wiki/api.client.types.SubmissionDetails#blockhash)
+- [result](../wiki/api.client.types.SubmissionDetails#result)
 - [transactionHash](../wiki/api.client.types.SubmissionDetails#transactionhash)
 - [transactionIndex](../wiki/api.client.types.SubmissionDetails#transactionindex)
 
@@ -18,7 +19,19 @@
 
 #### Defined in
 
-[api/client/types.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/client/types.ts#L46)
+[api/client/types.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/types.ts#L47)
+
+___
+
+### result
+
+• **result**: `ISubmittableResult`
+
+The raw result of the transaction. Contains event data for the transaction
+
+#### Defined in
+
+[api/client/types.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/types.ts#L53)
 
 ___
 
@@ -28,7 +41,7 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/client/types.ts#L48)
+[api/client/types.ts:49](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/types.ts#L49)
 
 ___
 
@@ -38,4 +51,4 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/fe2e6dd1/src/api/client/types.ts#L47)
+[api/client/types.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/types.ts#L48)

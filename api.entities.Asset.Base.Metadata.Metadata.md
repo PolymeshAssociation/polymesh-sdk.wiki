@@ -6,7 +6,7 @@ Handles all Asset Metadata related functionality
 
 ## Hierarchy
 
-- `Namespace`<[`BaseAsset`](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset)\>
+- `Namespace`\<[`BaseAsset`](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset)\>
 
   ↳ **`Metadata`**
 
@@ -15,6 +15,7 @@ Handles all Asset Metadata related functionality
 ### Methods
 
 - [get](../wiki/api.entities.Asset.Base.Metadata.Metadata#get)
+- [getDetails](../wiki/api.entities.Asset.Base.Metadata.Metadata#getdetails)
 - [getOne](../wiki/api.entities.Asset.Base.Metadata.Metadata#getone)
 - [register](../wiki/api.entities.Asset.Base.Metadata.Metadata#register)
 
@@ -22,25 +23,45 @@ Handles all Asset Metadata related functionality
 
 ### get
 
-▸ **get**(): `Promise`<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)[]\>
+▸ **get**(): `Promise`\<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)[]\>
 
-Retrieve all the MetadataEntry for this Asset
+Retrieve all (global + local) the MetadataEntry for this Asset
 
 #### Returns
 
-`Promise`<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)[]\>
+`Promise`\<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)[]\>
+
+**`Note`**
+
+this returns all available metadata entries for this Asset, with or without any value being associated with the metadata
+
+#### Defined in
+
+[api/entities/Asset/Base/Metadata/index.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Asset/Base/Metadata/index.ts#L71)
+
+___
+
+### getDetails
+
+▸ **getDetails**(): `Promise`\<[`MetadataWithValue`](../wiki/api.entities.MetadataEntry.types#metadatawithvalue)[]\>
+
+Retrieve all (local + global) the MetadataEntry details whose value is set for this Asset
+
+#### Returns
+
+`Promise`\<[`MetadataWithValue`](../wiki/api.entities.MetadataEntry.types#metadatawithvalue)[]\>
+
+#### Defined in
+
+[api/entities/Asset/Base/Metadata/index.ts:182](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Asset/Base/Metadata/index.ts#L182)
 
 ___
 
 ### getOne
 
-▸ **getOne**(`args`): `Promise`<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)\>
+▸ **getOne**(`args`): `Promise`\<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)\>
 
 Retrieve a single MetadataEntry by its ID and type
-
-**`Throws`**
-
- if there is no MetadataEntry with the passed ID and specified type
 
 #### Parameters
 
@@ -52,33 +73,45 @@ Retrieve a single MetadataEntry by its ID and type
 
 #### Returns
 
-`Promise`<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)\>
+`Promise`\<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)\>
+
+**`Throws`**
+
+if there is no MetadataEntry with the passed ID and specified type
+
+#### Defined in
+
+[api/entities/Asset/Base/Metadata/index.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Asset/Base/Metadata/index.ts#L117)
 
 ___
 
 ### register
 
-▸ **register**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry), [`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)\>\>
+▸ **register**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry), [`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)\>\>
 
 Register a metadata for this Asset and optionally set its value.
 The metadata value can be set by passing `value` parameter and specifying other optional `details` about the value
-
-**`Note`**
-
- This registers a metadata of type `Local`
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [register.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `args` | [`RegisterMetadataParams`](../wiki/api.procedures.types#registermetadataparams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry), [`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry), [`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)\>\>
+
+**`Note`**
+
+This registers a metadata of type `Local`
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [register.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/entities/Asset/Base/Metadata/index.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Asset/Base/Metadata/index.ts#L62)

@@ -7,7 +7,7 @@ Represents a snapshot of the Asset's holders and their respective balances
 
 ## Hierarchy
 
-- [`Entity`](../wiki/api.entities.Entity.Entity)<[`UniqueIdentifiers`](../wiki/api.entities.Checkpoint.UniqueIdentifiers), [`HumanReadable`](../wiki/api.entities.Checkpoint.HumanReadable)\>
+- [`Entity`](../wiki/api.entities.Entity.Entity)\<[`UniqueIdentifiers`](../wiki/api.entities.Checkpoint.UniqueIdentifiers), [`HumanReadable`](../wiki/api.entities.Checkpoint.HumanReadable)\>
 
   ↳ **`Checkpoint`**
 
@@ -41,7 +41,7 @@ Asset whose balances are being recorded in this Checkpoint
 
 #### Defined in
 
-[api/entities/Checkpoint.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Checkpoint.ts#L52)
+[api/entities/Checkpoint.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Checkpoint.ts#L52)
 
 ___
 
@@ -53,7 +53,7 @@ Checkpoint identifier number
 
 #### Defined in
 
-[api/entities/Checkpoint.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Checkpoint.ts#L47)
+[api/entities/Checkpoint.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Checkpoint.ts#L47)
 
 ___
 
@@ -67,52 +67,50 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cf65c1d9/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
 ### allBalances
 
-▸ **allBalances**(`paginationOpts?`): `Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`IdentityBalance`](../wiki/api.entities.Asset.types.IdentityBalance)\>\>
+▸ **allBalances**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`IdentityBalance`](../wiki/api.entities.Asset.types.IdentityBalance)\>\>
 
 Retrieve all Asset Holder balances at this Checkpoint
-
-**`Note`**
-
- supports pagination
-
-**`Note`**
-
- current Asset holders who didn't hold any tokens when the Checkpoint was created will be listed with a balance of 0.
-This arises from a chain storage optimization and pagination.
-
-**`See`**
-
- [balance](../wiki/api.entities.Checkpoint.Checkpoint#balance) for a more detailed explanation of the logic
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `paginationOpts?` | [`PaginationOptions`](../wiki/types.PaginationOptions) |
+| `paginationOpts?` | [`PaginationOptions`](../wiki/api.entities.types.PaginationOptions) |
 
 #### Returns
 
-`Promise`<[`ResultSet`](../wiki/types.ResultSet)<[`IdentityBalance`](../wiki/api.entities.Asset.types.IdentityBalance)\>\>
+`Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`IdentityBalance`](../wiki/api.entities.Asset.types.IdentityBalance)\>\>
+
+**`Note`**
+
+supports pagination
+
+**`Note`**
+
+current Asset holders who didn't hold any tokens when the Checkpoint was created will be listed with a balance of 0.
+This arises from a chain storage optimization and pagination.
+
+**`See`**
+
+[balance](../wiki/api.entities.Checkpoint.Checkpoint#balance) for a more detailed explanation of the logic
+
+#### Defined in
+
+[api/entities/Checkpoint.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Checkpoint.ts#L109)
 
 ___
 
 ### balance
 
-▸ **balance**(`args?`): `Promise`<`BigNumber`\>
+▸ **balance**(`args?`): `Promise`\<`BigNumber`\>
 
 Retrieve the balance of a specific Asset Holder Identity at this Checkpoint
-
-**`Note`**
-
- A checkpoint only records balances when they change. The implementation is to query for all balance updates for [ticker, did] pair.
-If no balance updates have happened since the Checkpoint has been created, then the storage will not have an entry for the user. Instead the current balance should be used.
-The balance is stored only when the Identity makes a transaction after a Checkpoint is created. This helps keep storage usage to a minimum
 
 #### Parameters
 
@@ -123,35 +121,53 @@ The balance is stored only when the Identity makes a transaction after a Checkpo
 
 #### Returns
 
-`Promise`<`BigNumber`\>
+`Promise`\<`BigNumber`\>
+
+**`Note`**
+
+A checkpoint only records balances when they change. The implementation is to query for all balance updates for [ticker, did] pair.
+If no balance updates have happened since the Checkpoint has been created, then the storage will not have an entry for the user. Instead the current balance should be used.
+The balance is stored only when the Identity makes a transaction after a Checkpoint is created. This helps keep storage usage to a minimum
+
+#### Defined in
+
+[api/entities/Checkpoint.ts:201](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Checkpoint.ts#L201)
 
 ___
 
 ### createdAt
 
-▸ **createdAt**(): `Promise`<`Date`\>
+▸ **createdAt**(): `Promise`\<`Date`\>
 
 Retrieve this Checkpoint's creation date
 
 #### Returns
 
-`Promise`<`Date`\>
+`Promise`\<`Date`\>
+
+#### Defined in
+
+[api/entities/Checkpoint.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Checkpoint.ts#L87)
 
 ___
 
 ### exists
 
-▸ **exists**(): `Promise`<`boolean`\>
+▸ **exists**(): `Promise`\<`boolean`\>
 
 Determine whether this Checkpoint exists on chain
 
 #### Returns
 
-`Promise`<`boolean`\>
+`Promise`\<`boolean`\>
 
 #### Overrides
 
 [Entity](../wiki/api.entities.Entity.Entity).[exists](../wiki/api.entities.Entity.Entity#exists)
+
+#### Defined in
+
+[api/entities/Checkpoint.ts:245](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Checkpoint.ts#L245)
 
 ___
 
@@ -165,7 +181,7 @@ Determine whether this Entity is the same as another one
 
 | Name | Type |
 | :------ | :------ |
-| `entity` | [`Entity`](../wiki/api.entities.Entity.Entity)<`unknown`, `unknown`\> |
+| `entity` | [`Entity`](../wiki/api.entities.Entity.Entity)\<`unknown`, `unknown`\> |
 
 #### Returns
 
@@ -174,6 +190,10 @@ Determine whether this Entity is the same as another one
 #### Inherited from
 
 [Entity](../wiki/api.entities.Entity.Entity).[isEqual](../wiki/api.entities.Entity.Entity#isequal)
+
+#### Defined in
+
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Entity.ts#L61)
 
 ___
 
@@ -191,23 +211,31 @@ Return the Checkpoint's ticker and identifier
 
 [Entity](../wiki/api.entities.Entity.Entity).[toHuman](../wiki/api.entities.Entity.Entity#tohuman)
 
+#### Defined in
+
+[api/entities/Checkpoint.ts:265](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Checkpoint.ts#L265)
+
 ___
 
 ### totalSupply
 
-▸ **totalSupply**(): `Promise`<`BigNumber`\>
+▸ **totalSupply**(): `Promise`\<`BigNumber`\>
 
 Retrieve the Asset's total supply at this checkpoint
 
 #### Returns
 
-`Promise`<`BigNumber`\>
+`Promise`\<`BigNumber`\>
+
+#### Defined in
+
+[api/entities/Checkpoint.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Checkpoint.ts#L69)
 
 ___
 
 ### generateUuid
 
-▸ `Static` **generateUuid**<`Identifiers`\>(`identifiers`): `string`
+▸ `Static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
 
 Generate the Entity's UUID from its identifying properties
 
@@ -231,11 +259,15 @@ Generate the Entity's UUID from its identifying properties
 
 [Entity](../wiki/api.entities.Entity.Entity).[generateUuid](../wiki/api.entities.Entity.Entity#generateuuid)
 
+#### Defined in
+
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Entity.ts#L14)
+
 ___
 
 ### unserialize
 
-▸ `Static` **unserialize**<`Identifiers`\>(`serialized`): `Identifiers`
+▸ `Static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -258,3 +290,7 @@ Unserialize a UUID into its Unique Identifiers
 #### Inherited from
 
 [Entity](../wiki/api.entities.Entity.Entity).[unserialize](../wiki/api.entities.Entity.Entity#unserialize)
+
+#### Defined in
+
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/entities/Entity.ts#L23)

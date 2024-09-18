@@ -1,6 +1,6 @@
 [![semantic-release](https://img.shields.io/badge/%20%20%F0%9F%93%A6%F0%9F%9A%80-semantic--release-e10079.svg)](https://github.com/semantic-release/semantic-release)
 [![js-semistandard-style](https://img.shields.io/badge/code%20style-semistandard-brightgreen.svg?style=flat-square)](https://github.com/standard/semistandard)
-[![Types](https://img.shields.io/npm/types/@polymeshassociation/polymesh-sdk)](https://)
+[![Types](https://img.shields.io/npm/types/@polymeshassociation/polymesh-sdk)](https://www.npmjs.com/package/@polymeshassociation/polymesh-sdk)
 [![npm](https://img.shields.io/npm/v/@polymeshassociation/polymesh-sdk)](https://www.npmjs.com/package/@polymeshassociation/polymesh-sdk)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=PolymeshAssociation_polymesh-sdk&metric=coverage)](https://sonarcloud.io/summary/new_code?id=PolymeshAssociation_polymesh-sdk)
@@ -14,7 +14,7 @@
 
 ## Polymesh version
 
-This release is compatible with Polymesh v6.x.x
+This release is compatible with Polymesh v6.0, v6.1, v6.2
 
 <!--- End of section --->
 
@@ -24,13 +24,9 @@ This release is compatible with Polymesh v6.x.x
 
 The Polymesh SDK's main goal is to provide external developers with a set of tools that will allow them to build powerful applications that interact with the Polymesh protocol. It focuses on abstracting away all the complexities of the Polymesh blockchain and expose a simple but complete interface. The result is a feature-rich, user-friendly node.js library.
 
-### Before moving on
-
-This document assumes you are already familiar with [Security Tokens](https://thesecuritytokenstandard.org/) in general and [Polymath](https://www.polymath.network/) as well as [Polymesh](https://polymath.network/polymesh) in particular.
-
 ### Technical Pre-requisites
 
-In order to use the Polymath SDK, you must install [node](https://nodejs.org/) \(version 16\) and [npm](https://www.npmjs.com/). The library is written in [typescript](https://www.typescriptlang.org/), but can also be used in plain javascript. This document will assume you are using typescript, but the translation to javascript is very simple.
+In order to use the Polymesh SDK, you must install [node](https://nodejs.org/) \(version 16\) and [npm](https://www.npmjs.com/). The library is written in [typescript](https://www.typescriptlang.org/), but can also be used in plain javascript. This document will assume you are using typescript, but the translation to javascript is very simple.
 
 ### Documentation
 
@@ -71,8 +67,8 @@ async function run() {
         mnemonic: '//Alice', //A "well known" mnemonic, often with sudo privileges on development chains
       },
       {
-        mnemonic: 'forest end mail art wish leave truth else ignore royal knife river' // most mnemonics are 12 words
-      }
+        mnemonic: 'forest end mail art wish leave truth else ignore royal knife river', // most mnemonics are 12 words
+      },
     ],
   });
   const polyClient = await Polymesh.connect({
@@ -128,16 +124,39 @@ Creating transactions is a two-step process. First a procedure is created, which
   const newAsset = await createAssetProc.run()
 ```
 
+#### Creating MultiSig Proposals
+
+If the signingAccount is a MultiSig signer, then the transaction will need to be ran with `.runAsProposal()` instead of the usual `.run()`.
+The underlying transaction will be wrapped with `multiSig.createProposalAsKey` extrinsic and will resolve to the MultiSig proposal created.
+
+Approving and rejecting existing proposals are an exception and should be submitted with `.run()`. If your application supports
+MultiSig signers, then the procedure's `multiSig` param can be checked to ensure the correct method is called.
+
+```typescript
+  const createAssetProc = await polyClient.assets.createAsset(
+    args,
+    {
+      signingAccount: multiSigSigner
+    }
+  )
+  createAssetProc.multiSig // indicates the acting MultiSig. If set `runAsProposal` must be used
+  const proposal = await createAssetProc.runAsProposal()
+
+  const rejectProc = await proposal.reject({ signingAccount: multiSigSigner })
+  rejectProc.multiSig // returns `null`. Rejecting a proposal does not get wrapped
+  await rejectProc.run()
+```
+
 #### Reading Data
 
 The SDK exposes getter functions that will return entities, which may have their own functions:
 
 ```typescript
-  const assetsPage = await polyClient.assets.get({ size: new BigNumber(20) })
-  const asset = assetsPage.data[0]
+const assetsPage = await polyClient.assets.get({ size: new BigNumber(20) });
+const asset = assetsPage.data[0];
 
-  const assetDetails = await asset.details()
-  console.log('asset details:', assetDetails)
+const assetDetails = await asset.details();
+console.log('asset details:', assetDetails);
 ```
 
 Note: Some getters require "middleware" to be configured, which is a chain indexer that aids in historical queries. All such methods will have a comment indicating this requirement.
