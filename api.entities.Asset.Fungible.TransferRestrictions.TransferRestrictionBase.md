@@ -15,7 +15,7 @@
 
 ### RemoveAssetStatParamsBase
 
-Ƭ **RemoveAssetStatParamsBase**<`T`\>: `Omit`<`T` extends [`Count`](../wiki/types.TransferRestrictionType#count) ? [`RemoveCountStatParams`](../wiki/api.procedures.types#removecountstatparams) : `T` extends [`Percentage`](../wiki/types.TransferRestrictionType#percentage) ? [`RemoveBalanceStatParams`](../wiki/api.procedures.types#removebalancestatparams) : `T` extends [`ClaimCount`](../wiki/types.TransferRestrictionType#claimcount) ? [`RemoveScopedCountParams`](../wiki/api.procedures.types#removescopedcountparams) : [`RemoveScopedBalanceParams`](../wiki/api.procedures.types#removescopedbalanceparams), ``"type"``\>
+Ƭ **RemoveAssetStatParamsBase**\<`T`\>: `Omit`\<`T` extends [`Count`](../wiki/api.procedures.types.TransferRestrictionType#count) ? [`RemoveCountStatParams`](../wiki/api.procedures.types#removecountstatparams) : `T` extends [`Percentage`](../wiki/api.procedures.types.TransferRestrictionType#percentage) ? [`RemoveBalanceStatParams`](../wiki/api.procedures.types#removebalancestatparams) : `T` extends [`ClaimCount`](../wiki/api.procedures.types.TransferRestrictionType#claimcount) ? [`RemoveScopedCountParams`](../wiki/api.procedures.types#removescopedcountparams) : [`RemoveScopedBalanceParams`](../wiki/api.procedures.types#removescopedbalanceparams), ``"type"``\>
 
 #### Type parameters
 
@@ -25,14 +25,14 @@
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L51)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L58)
 
 ___
 
 ### SetTransferRestrictionsParams
 
-Ƭ **SetTransferRestrictionsParams**: { `ticker`: `string`  } & [`SetCountTransferRestrictionsParams`](../wiki/api.procedures.types.SetCountTransferRestrictionsParams) \| [`SetPercentageTransferRestrictionsParams`](../wiki/api.procedures.types.SetPercentageTransferRestrictionsParams) \| [`SetClaimCountTransferRestrictionsParams`](../wiki/api.procedures.types.SetClaimCountTransferRestrictionsParams) \| [`SetClaimPercentageTransferRestrictionsParams`](../wiki/api.procedures.types.SetClaimPercentageTransferRestrictionsParams)
+Ƭ **SetTransferRestrictionsParams**: \{ `ticker`: `string`  } & [`SetCountTransferRestrictionsParams`](../wiki/api.procedures.types.SetCountTransferRestrictionsParams) \| [`SetPercentageTransferRestrictionsParams`](../wiki/api.procedures.types.SetPercentageTransferRestrictionsParams) \| [`SetClaimCountTransferRestrictionsParams`](../wiki/api.procedures.types.SetClaimCountTransferRestrictionsParams) \| [`SetClaimPercentageTransferRestrictionsParams`](../wiki/api.procedures.types.SetClaimPercentageTransferRestrictionsParams)
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L44)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L51)

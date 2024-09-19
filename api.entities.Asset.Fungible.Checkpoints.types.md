@@ -14,8 +14,8 @@
 
 ### InputCaCheckpoint
 
-Ƭ **InputCaCheckpoint**: [`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint) \| [`CheckpointSchedule`](../wiki/api.entities.CheckpointSchedule.CheckpointSchedule) \| `Date` \| { `id`: `BigNumber` ; `type`: [`Existing`](../wiki/api.entities.Asset.Fungible.Checkpoints.types.CaCheckpointType#existing)  } \| { `id`: `BigNumber` ; `type`: [`Schedule`](../wiki/api.entities.Asset.Fungible.Checkpoints.types.CaCheckpointType#schedule)  }
+Ƭ **InputCaCheckpoint**: [`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint) \| [`CheckpointSchedule`](../wiki/api.entities.CheckpointSchedule.CheckpointSchedule) \| `Date` \| \{ `id`: `BigNumber` ; `type`: [`Existing`](../wiki/api.entities.Asset.Fungible.Checkpoints.types.CaCheckpointType#existing)  } \| \{ `id`: `BigNumber` ; `type`: [`Schedule`](../wiki/api.entities.Asset.Fungible.Checkpoints.types.CaCheckpointType#schedule)  }
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Checkpoints/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L10)
+[api/entities/Asset/Fungible/Checkpoints/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L10)

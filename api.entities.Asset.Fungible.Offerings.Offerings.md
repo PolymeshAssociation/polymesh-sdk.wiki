@@ -6,7 +6,7 @@ Handles all Asset Offering related functionality
 
 ## Hierarchy
 
-- `Namespace`<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>
+- `Namespace`\<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>
 
   ↳ **`Offerings`**
 
@@ -22,7 +22,7 @@ Handles all Asset Offering related functionality
 
 ### get
 
-▸ **get**(`opts?`): `Promise`<[`OfferingWithDetails`](../wiki/types.OfferingWithDetails)[]\>
+▸ **get**(`opts?`): `Promise`\<[`OfferingWithDetails`](../wiki/api.entities.types.OfferingWithDetails)[]\>
 
 Retrieve all of the Asset's Offerings and their details. Can be filtered using parameters
 
@@ -31,23 +31,23 @@ Retrieve all of the Asset's Offerings and their details. Can be filtered using p
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `opts` | `Object` | - |
-| `opts.status?` | `Partial`<[`OfferingStatus`](../wiki/api.entities.Offering.types.OfferingStatus)\> | status of the Offerings to fetch. If defined, only Offerings that have all passed statuses will be returned |
+| `opts.status?` | `Partial`\<[`OfferingStatus`](../wiki/api.entities.Offering.types.OfferingStatus)\> | status of the Offerings to fetch. If defined, only Offerings that have all passed statuses will be returned |
 
 #### Returns
 
-`Promise`<[`OfferingWithDetails`](../wiki/types.OfferingWithDetails)[]\>
+`Promise`\<[`OfferingWithDetails`](../wiki/api.entities.types.OfferingWithDetails)[]\>
+
+#### Defined in
+
+[api/entities/Asset/Fungible/Offerings/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/Offerings/index.ts#L85)
 
 ___
 
 ### getOne
 
-▸ **getOne**(`args`): `Promise`<[`Offering`](../wiki/api.entities.Offering.Offering)\>
+▸ **getOne**(`args`): `Promise`\<[`Offering`](../wiki/api.entities.Offering.Offering)\>
 
 Retrieve a single Offering associated to this Asset by its ID
-
-**`Throws`**
-
- if there is no Offering with the passed ID
 
 #### Parameters
 
@@ -58,34 +58,46 @@ Retrieve a single Offering associated to this Asset by its ID
 
 #### Returns
 
-`Promise`<[`Offering`](../wiki/api.entities.Offering.Offering)\>
+`Promise`\<[`Offering`](../wiki/api.entities.Offering.Offering)\>
+
+**`Throws`**
+
+if there is no Offering with the passed ID
+
+#### Defined in
+
+[api/entities/Asset/Fungible/Offerings/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/Offerings/index.ts#L60)
 
 ___
 
 ### launch
 
-▸ **launch**(`args`, `opts?`): `Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering)\>\>
+▸ **launch**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering)\>\>
 
 Launch an Asset Offering
-
-**`Note`**
-
- required roles:
-  - Offering Portfolio Custodian
-  - Raising Portfolio Custodian
-
-**`Note`**
-
- this method is of type [ProcedureMethod](../wiki/types.ProcedureMethod), which means you can call [launch.checkAuthorization](../wiki/types.ProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `args` | [`LaunchOfferingParams`](../wiki/api.procedures.types.LaunchOfferingParams) |
-| `opts?` | [`ProcedureOpts`](../wiki/types.ProcedureOpts) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
 
 #### Returns
 
-`Promise`<[`GenericPolymeshTransaction`](../wiki/types#genericpolymeshtransaction)<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering)\>\>
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Offering`](../wiki/api.entities.Offering.Offering), [`Offering`](../wiki/api.entities.Offering.Offering)\>\>
+
+**`Note`**
+
+required roles:
+  - Offering Portfolio Custodian
+  - Raising Portfolio Custodian
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [launch.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Defined in
+
+[api/entities/Asset/Fungible/Offerings/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/Offerings/index.ts#L51)

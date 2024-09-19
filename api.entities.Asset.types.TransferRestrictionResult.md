@@ -13,11 +13,11 @@
 
 ### restriction
 
-• **restriction**: [`TransferRestriction`](../wiki/types#transferrestriction)
+• **restriction**: [`TransferRestriction`](../wiki/api.procedures.types#transferrestriction)
 
 #### Defined in
 
-[api/entities/Asset/types.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/entities/Asset/types.ts#L57)
+[api/entities/Asset/types.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/types.ts#L118)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/entities/Asset/types.ts#L58)
+[api/entities/Asset/types.ts:119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/types.ts#L119)

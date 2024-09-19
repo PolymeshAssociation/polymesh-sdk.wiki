@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/entities/Instruction/types.ts#L77)
+[api/entities/Instruction/types.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Instruction/types.ts#L85)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:78](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/entities/Instruction/types.ts#L78)
+[api/entities/Instruction/types.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Instruction/types.ts#L86)

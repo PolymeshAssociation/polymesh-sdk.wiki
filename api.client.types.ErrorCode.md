@@ -35,7 +35,7 @@ the data that is being fetched does not exist on-chain, or relies on non-existen
 
 #### Defined in
 
-[api/client/types.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/types.ts#L95)
+[api/client/types.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L95)
 
 ___
 
@@ -48,7 +48,7 @@ this type of error is thrown when attempting to delete/modify an entity which ha
 
 #### Defined in
 
-[api/client/types.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/types.ts#L117)
+[api/client/types.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L117)
 
 ___
 
@@ -60,7 +60,7 @@ error that should cause termination of the calling application
 
 #### Defined in
 
-[api/client/types.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/types.ts#L77)
+[api/client/types.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L77)
 
 ___
 
@@ -72,7 +72,7 @@ general purpose errors that don't fit well into the other categories
 
 #### Defined in
 
-[api/client/types.ts:130](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/types.ts#L130)
+[api/client/types.ts:130](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L130)
 
 ___
 
@@ -84,7 +84,7 @@ one or more parties involved in the transaction do not have enough balance to pe
 
 #### Defined in
 
-[api/client/types.ts:121](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/types.ts#L121)
+[api/client/types.ts:121](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L121)
 
 ___
 
@@ -97,7 +97,7 @@ the data that is being written to the chain would result in some limit being exc
 
 #### Defined in
 
-[api/client/types.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/types.ts#L105)
+[api/client/types.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L105)
 
 ___
 
@@ -109,7 +109,7 @@ errors encountered when interacting with the historic data middleware (GQL serve
 
 #### Defined in
 
-[api/client/types.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/types.ts#L90)
+[api/client/types.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L90)
 
 ___
 
@@ -122,7 +122,7 @@ the data that is being written to the chain is the same data that is already in 
 
 #### Defined in
 
-[api/client/types.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/types.ts#L100)
+[api/client/types.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L100)
 
 ___
 
@@ -134,7 +134,7 @@ user does not have the required roles/permissions to perform an operation
 
 #### Defined in
 
-[api/client/types.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/types.ts#L86)
+[api/client/types.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L86)
 
 ___
 
@@ -146,7 +146,7 @@ transaction removed from the tx pool
 
 #### Defined in
 
-[api/client/types.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/types.ts#L63)
+[api/client/types.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L63)
 
 ___
 
@@ -158,7 +158,7 @@ user rejected the transaction in their wallet
 
 #### Defined in
 
-[api/client/types.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/types.ts#L67)
+[api/client/types.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L67)
 
 ___
 
@@ -172,7 +172,7 @@ transaction failed due to an on-chain error. This is a business logic error,
 
 #### Defined in
 
-[api/client/types.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/types.ts#L73)
+[api/client/types.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L73)
 
 ___
 
@@ -185,7 +185,7 @@ errors that are the result of something unforeseen.
 
 #### Defined in
 
-[api/client/types.ts:126](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/types.ts#L126)
+[api/client/types.ts:126](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L126)
 
 ___
 
@@ -200,7 +200,7 @@ one or more base prerequisites for a transaction to be successful haven't been m
 
 #### Defined in
 
-[api/client/types.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/types.ts#L112)
+[api/client/types.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L112)
 
 ___
 
@@ -213,4 +213,4 @@ user input error. This means that one or more inputs passed by the user
 
 #### Defined in
 
-[api/client/types.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/89ae07f6/src/api/client/types.ts#L82)
+[api/client/types.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L82)

@@ -16,8 +16,8 @@
 
 ### SettlementLeg
 
-Ƭ **SettlementLeg**: [`Leg`](../wiki/api.entities.Instruction.types#leg) & { `direction`: [`SettlementDirectionEnum`](../wiki/types.SettlementDirectionEnum)  }
+Ƭ **SettlementLeg**: [`Leg`](../wiki/api.entities.Instruction.types#leg) & \{ `direction`: [`SettlementDirectionEnum`](../wiki/types.SettlementDirectionEnum)  }
 
 #### Defined in
 
-[api/entities/Portfolio/types.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/entities/Portfolio/types.ts#L28)
+[api/entities/Portfolio/types.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Portfolio/types.ts#L27)

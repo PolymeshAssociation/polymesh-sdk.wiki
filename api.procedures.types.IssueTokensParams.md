@@ -15,9 +15,11 @@
 
 • **amount**: `BigNumber`
 
+amount of Asset tokens to be issued
+
 #### Defined in
 
-[api/procedures/types.ts:328](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/procedures/types.ts#L328)
+[api/procedures/types.ts:698](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/procedures/types.ts#L698)
 
 ___
 
@@ -29,4 +31,4 @@ portfolio to which the Asset tokens will be issued (optional, default is the def
 
 #### Defined in
 
-[api/procedures/types.ts:332](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/procedures/types.ts#L332)
+[api/procedures/types.ts:702](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/procedures/types.ts#L702)

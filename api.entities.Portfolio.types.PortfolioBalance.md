@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- [`Balance`](../wiki/types.Balance)
+- [`Balance`](../wiki/api.entities.Account.types.Balance)
 
   ↳ **`PortfolioBalance`**
 
@@ -25,7 +25,7 @@
 
 #### Defined in
 
-[api/entities/Portfolio/types.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/entities/Portfolio/types.ts#L9)
+[api/entities/Portfolio/types.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Portfolio/types.ts#L8)
 
 ___
 
@@ -37,11 +37,11 @@ balance available for transferring and paying fees
 
 #### Inherited from
 
-[Balance](../wiki/types.Balance).[free](../wiki/types.Balance#free)
+[Balance](../wiki/api.entities.Account.types.Balance).[free](../wiki/api.entities.Account.types.Balance#free)
 
 #### Defined in
 
-[types/index.ts:763](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/types/index.ts#L763)
+[api/entities/Account/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Account/types.ts#L11)
 
 ___
 
@@ -53,11 +53,11 @@ unavailable balance, either bonded for staking or locked for some other purpose
 
 #### Inherited from
 
-[Balance](../wiki/types.Balance).[locked](../wiki/types.Balance#locked)
+[Balance](../wiki/api.entities.Account.types.Balance).[locked](../wiki/api.entities.Account.types.Balance#locked)
 
 #### Defined in
 
-[types/index.ts:767](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/types/index.ts#L767)
+[api/entities/Account/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Account/types.ts#L15)
 
 ___
 
@@ -69,8 +69,8 @@ free + locked
 
 #### Inherited from
 
-[Balance](../wiki/types.Balance).[total](../wiki/types.Balance#total)
+[Balance](../wiki/api.entities.Account.types.Balance).[total](../wiki/api.entities.Account.types.Balance#total)
 
 #### Defined in
 
-[types/index.ts:771](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/types/index.ts#L771)
+[api/entities/Account/types.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Account/types.ts#L19)

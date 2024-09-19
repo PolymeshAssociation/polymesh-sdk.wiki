@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- [`EventIdentifier`](../wiki/types.EventIdentifier)
+- [`BaseHistoricAssetTransaction`](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction)
 
   ↳ **`HistoricAssetTransaction`**
 
@@ -21,6 +21,9 @@
 - [eventIndex](../wiki/api.entities.Asset.types.HistoricAssetTransaction#eventindex)
 - [extrinsicIndex](../wiki/api.entities.Asset.types.HistoricAssetTransaction#extrinsicindex)
 - [from](../wiki/api.entities.Asset.types.HistoricAssetTransaction#from)
+- [fundingRound](../wiki/api.entities.Asset.types.HistoricAssetTransaction#fundinground)
+- [instructionId](../wiki/api.entities.Asset.types.HistoricAssetTransaction#instructionid)
+- [instructionMemo](../wiki/api.entities.Asset.types.HistoricAssetTransaction#instructionmemo)
 - [to](../wiki/api.entities.Asset.types.HistoricAssetTransaction#to)
 
 ## Properties
@@ -29,9 +32,11 @@
 
 • **amount**: `BigNumber`
 
+Amount of the fungible tokens involved in the transaction
+
 #### Defined in
 
-[api/entities/Asset/types.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/entities/Asset/types.ts#L90)
+[api/entities/Asset/types.ts:189](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/types.ts#L189)
 
 ___
 
@@ -41,7 +46,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/entities/Asset/types.ts#L89)
+[api/entities/Asset/types.ts:184](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/types.ts#L184)
 
 ___
 
@@ -51,11 +56,11 @@ ___
 
 #### Inherited from
 
-[EventIdentifier](../wiki/types.EventIdentifier).[blockDate](../wiki/types.EventIdentifier#blockdate)
+[BaseHistoricAssetTransaction](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction).[blockDate](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction#blockdate)
 
 #### Defined in
 
-[types/index.ts:755](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/types/index.ts#L755)
+[api/client/types.ts:175](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L175)
 
 ___
 
@@ -65,11 +70,11 @@ ___
 
 #### Inherited from
 
-[EventIdentifier](../wiki/types.EventIdentifier).[blockHash](../wiki/types.EventIdentifier#blockhash)
+[BaseHistoricAssetTransaction](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction).[blockHash](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction#blockhash)
 
 #### Defined in
 
-[types/index.ts:754](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/types/index.ts#L754)
+[api/client/types.ts:174](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L174)
 
 ___
 
@@ -79,11 +84,11 @@ ___
 
 #### Inherited from
 
-[EventIdentifier](../wiki/types.EventIdentifier).[blockNumber](../wiki/types.EventIdentifier#blocknumber)
+[BaseHistoricAssetTransaction](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction).[blockNumber](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction#blocknumber)
 
 #### Defined in
 
-[types/index.ts:753](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/types/index.ts#L753)
+[api/client/types.ts:173](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L173)
 
 ___
 
@@ -91,9 +96,15 @@ ___
 
 • **event**: [`EventIdEnum`](../wiki/types.EventIdEnum)
 
+Event identifying the type of transaction
+
+#### Inherited from
+
+[BaseHistoricAssetTransaction](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction).[event](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction#event)
+
 #### Defined in
 
-[api/entities/Asset/types.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/entities/Asset/types.ts#L93)
+[api/entities/Asset/types.ts:162](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/types.ts#L162)
 
 ___
 
@@ -103,11 +114,11 @@ ___
 
 #### Inherited from
 
-[EventIdentifier](../wiki/types.EventIdentifier).[eventIndex](../wiki/types.EventIdentifier#eventindex)
+[BaseHistoricAssetTransaction](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction).[eventIndex](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction#eventindex)
 
 #### Defined in
 
-[types/index.ts:756](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/types/index.ts#L756)
+[api/client/types.ts:176](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L176)
 
 ___
 
@@ -115,9 +126,15 @@ ___
 
 • **extrinsicIndex**: `BigNumber`
 
+Index value of the extrinsic which led to the Asset transaction within the `blockNumber` block
+
+#### Inherited from
+
+[BaseHistoricAssetTransaction](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction).[extrinsicIndex](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction#extrinsicindex)
+
 #### Defined in
 
-[api/entities/Asset/types.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/entities/Asset/types.ts#L94)
+[api/entities/Asset/types.ts:167](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/types.ts#L167)
 
 ___
 
@@ -125,9 +142,63 @@ ___
 
 • **from**: ``null`` \| [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio) \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio.DefaultPortfolio)
 
+Origin portfolio involved in the transaction. This value will be null when the `event` value is `Issued`
+
+#### Inherited from
+
+[BaseHistoricAssetTransaction](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction).[from](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction#from)
+
 #### Defined in
 
-[api/entities/Asset/types.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/entities/Asset/types.ts#L91)
+[api/entities/Asset/types.ts:153](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/types.ts#L153)
+
+___
+
+### fundingRound
+
+• `Optional` **fundingRound**: `string`
+
+Name of the funding round (if provided while issuing the Asset). This value is present only when the value of `event` is `Issued`
+
+#### Inherited from
+
+[BaseHistoricAssetTransaction](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction).[fundingRound](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction#fundinground)
+
+#### Defined in
+
+[api/entities/Asset/types.ts:172](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/types.ts#L172)
+
+___
+
+### instructionId
+
+• `Optional` **instructionId**: `BigNumber`
+
+ID of the instruction being executed. This value is present only when the value of `event` is `Transfer`
+
+#### Inherited from
+
+[BaseHistoricAssetTransaction](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction).[instructionId](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction#instructionid)
+
+#### Defined in
+
+[api/entities/Asset/types.ts:176](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/types.ts#L176)
+
+___
+
+### instructionMemo
+
+• `Optional` **instructionMemo**: `string`
+
+Memo provided against the executed instruction. This value is present only when the value of `event` is `Transfer`
+
+#### Inherited from
+
+[BaseHistoricAssetTransaction](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction).[instructionMemo](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction#instructionmemo)
+
+#### Defined in
+
+[api/entities/Asset/types.ts:180](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/types.ts#L180)
 
 ___
 
@@ -135,6 +206,12 @@ ___
 
 • **to**: ``null`` \| [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio) \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio.DefaultPortfolio)
 
+Destination portfolio involved in the transaction . This value will be null when the `event` value is `Redeemed`
+
+#### Inherited from
+
+[BaseHistoricAssetTransaction](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction).[to](../wiki/api.entities.Asset.types.BaseHistoricAssetTransaction#to)
+
 #### Defined in
 
-[api/entities/Asset/types.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/entities/Asset/types.ts#L92)
+[api/entities/Asset/types.ts:157](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/types.ts#L157)

@@ -6,29 +6,29 @@
 
 ### Properties
 
-- [expiry](../wiki/api.procedures.types.CreateChildIdentitiesParams#expiry)
-- [secondaryKeys](../wiki/api.procedures.types.CreateChildIdentitiesParams#secondarykeys)
+- [childKeyAuths](../wiki/api.procedures.types.CreateChildIdentitiesParams#childkeyauths)
+- [expiresAt](../wiki/api.procedures.types.CreateChildIdentitiesParams#expiresat)
 
 ## Properties
 
-### expiry
+### childKeyAuths
 
-• **expiry**: `Date`
+• **childKeyAuths**: [`ChildKeyWithAuth`](../wiki/api.procedures.types.ChildKeyWithAuth)[]
 
-Expiry date of the signed authorization
+List of child keys along with their off chain authorization signatures
 
 #### Defined in
 
-[api/procedures/types.ts:1153](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/procedures/types.ts#L1153)
+[api/procedures/types.ts:1689](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/procedures/types.ts#L1689)
 
 ___
 
-### secondaryKeys
+### expiresAt
 
-• **secondaryKeys**: (`string` \| [`Account`](../wiki/api.entities.Account.Account))[]
+• **expiresAt**: `Date`
 
-The secondary keys that will become the primary keys of the new child Identities
+Expiry date until which all the off chain authorizations received from each key will be valid
 
 #### Defined in
 
-[api/procedures/types.ts:1149](https://github.com/PolymeshAssociation/polymesh-sdk/blob/079537ad/src/api/procedures/types.ts#L1149)
+[api/procedures/types.ts:1684](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/procedures/types.ts#L1684)
