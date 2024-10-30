@@ -14,10 +14,13 @@
 - [ControllerTransfer](../wiki/generated.types.AssetTx#controllertransfer)
 - [CreateAsset](../wiki/generated.types.AssetTx#createasset)
 - [CreateAssetWithCustomType](../wiki/generated.types.AssetTx#createassetwithcustomtype)
+- [ExemptAssetAffirmation](../wiki/generated.types.AssetTx#exemptassetaffirmation)
 - [ExemptTickerAffirmation](../wiki/generated.types.AssetTx#exempttickeraffirmation)
 - [Freeze](../wiki/generated.types.AssetTx#freeze)
 - [Issue](../wiki/generated.types.AssetTx#issue)
+- [LinkTickerToAssetId](../wiki/generated.types.AssetTx#linktickertoassetid)
 - [MakeDivisible](../wiki/generated.types.AssetTx#makedivisible)
+- [PreApproveAsset](../wiki/generated.types.AssetTx#preapproveasset)
 - [PreApproveTicker](../wiki/generated.types.AssetTx#preapproveticker)
 - [Redeem](../wiki/generated.types.AssetTx#redeem)
 - [RedeemFromPortfolio](../wiki/generated.types.AssetTx#redeemfromportfolio)
@@ -26,6 +29,9 @@
 - [RegisterAssetMetadataLocalType](../wiki/generated.types.AssetTx#registerassetmetadatalocaltype)
 - [RegisterCustomAssetType](../wiki/generated.types.AssetTx#registercustomassettype)
 - [RegisterTicker](../wiki/generated.types.AssetTx#registerticker)
+- [RegisterUniqueTicker](../wiki/generated.types.AssetTx#registeruniqueticker)
+- [RemoveAssetAffirmationExemption](../wiki/generated.types.AssetTx#removeassetaffirmationexemption)
+- [RemoveAssetPreApproval](../wiki/generated.types.AssetTx#removeassetpreapproval)
 - [RemoveDocuments](../wiki/generated.types.AssetTx#removedocuments)
 - [RemoveLocalMetadataKey](../wiki/generated.types.AssetTx#removelocalmetadatakey)
 - [RemoveMandatoryMediators](../wiki/generated.types.AssetTx#removemandatorymediators)
@@ -38,6 +44,7 @@
 - [SetAssetMetadataDetails](../wiki/generated.types.AssetTx#setassetmetadatadetails)
 - [SetFundingRound](../wiki/generated.types.AssetTx#setfundinground)
 - [Unfreeze](../wiki/generated.types.AssetTx#unfreeze)
+- [UnlinkTickerFromAssetId](../wiki/generated.types.AssetTx#unlinktickerfromassetid)
 - [UpdateAssetType](../wiki/generated.types.AssetTx#updateassettype)
 - [UpdateIdentifiers](../wiki/generated.types.AssetTx#updateidentifiers)
 
@@ -49,7 +56,7 @@
 
 #### Defined in
 
-[generated/types.ts:505](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L505)
+[generated/types.ts:526](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L526)
 
 ___
 
@@ -59,7 +66,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:504](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L504)
+[generated/types.ts:525](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L525)
 
 ___
 
@@ -69,7 +76,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:513](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L513)
+[generated/types.ts:534](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L534)
 
 ___
 
@@ -79,7 +86,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:535](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L535)
+[generated/types.ts:556](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L556)
 
 ___
 
@@ -89,7 +96,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:517](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L517)
+[generated/types.ts:538](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L538)
 
 ___
 
@@ -99,7 +106,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:519](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L519)
+[generated/types.ts:540](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L540)
 
 ___
 
@@ -109,7 +116,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:506](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L506)
+[generated/types.ts:527](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L527)
 
 ___
 
@@ -119,7 +126,17 @@ ___
 
 #### Defined in
 
-[generated/types.ts:521](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L521)
+[generated/types.ts:542](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L542)
+
+___
+
+### ExemptAssetAffirmation
+
+• **ExemptAssetAffirmation** = ``"asset.exemptAssetAffirmation"``
+
+#### Defined in
+
+[generated/types.ts:559](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L559)
 
 ___
 
@@ -129,7 +146,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:531](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L531)
+[generated/types.ts:552](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L552)
 
 ___
 
@@ -139,7 +156,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:507](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L507)
+[generated/types.ts:528](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L528)
 
 ___
 
@@ -149,7 +166,17 @@ ___
 
 #### Defined in
 
-[generated/types.ts:510](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L510)
+[generated/types.ts:531](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L531)
+
+___
+
+### LinkTickerToAssetId
+
+• **LinkTickerToAssetId** = ``"asset.linkTickerToAssetId"``
+
+#### Defined in
+
+[generated/types.ts:563](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L563)
 
 ___
 
@@ -159,7 +186,17 @@ ___
 
 #### Defined in
 
-[generated/types.ts:512](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L512)
+[generated/types.ts:533](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L533)
+
+___
+
+### PreApproveAsset
+
+• **PreApproveAsset** = ``"asset.preApproveAsset"``
+
+#### Defined in
+
+[generated/types.ts:561](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L561)
 
 ___
 
@@ -169,7 +206,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:533](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L533)
+[generated/types.ts:554](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L554)
 
 ___
 
@@ -179,7 +216,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:511](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L511)
+[generated/types.ts:532](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L532)
 
 ___
 
@@ -189,7 +226,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:527](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L527)
+[generated/types.ts:548](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L548)
 
 ___
 
@@ -199,7 +236,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:524](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L524)
+[generated/types.ts:545](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L545)
 
 ___
 
@@ -209,7 +246,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:526](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L526)
+[generated/types.ts:547](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L547)
 
 ___
 
@@ -219,7 +256,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:525](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L525)
+[generated/types.ts:546](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L546)
 
 ___
 
@@ -229,7 +266,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:520](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L520)
+[generated/types.ts:541](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L541)
 
 ___
 
@@ -239,7 +276,37 @@ ___
 
 #### Defined in
 
-[generated/types.ts:503](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L503)
+[generated/types.ts:524](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L524)
+
+___
+
+### RegisterUniqueTicker
+
+• **RegisterUniqueTicker** = ``"asset.registerUniqueTicker"``
+
+#### Defined in
+
+[generated/types.ts:558](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L558)
+
+___
+
+### RemoveAssetAffirmationExemption
+
+• **RemoveAssetAffirmationExemption** = ``"asset.removeAssetAffirmationExemption"``
+
+#### Defined in
+
+[generated/types.ts:560](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L560)
+
+___
+
+### RemoveAssetPreApproval
+
+• **RemoveAssetPreApproval** = ``"asset.removeAssetPreApproval"``
+
+#### Defined in
+
+[generated/types.ts:562](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L562)
 
 ___
 
@@ -249,7 +316,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:514](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L514)
+[generated/types.ts:535](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L535)
 
 ___
 
@@ -259,7 +326,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:529](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L529)
+[generated/types.ts:550](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L550)
 
 ___
 
@@ -269,7 +336,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:536](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L536)
+[generated/types.ts:557](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L557)
 
 ___
 
@@ -279,7 +346,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:530](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L530)
+[generated/types.ts:551](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L551)
 
 ___
 
@@ -289,7 +356,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:532](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L532)
+[generated/types.ts:553](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L553)
 
 ___
 
@@ -299,7 +366,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:534](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L534)
+[generated/types.ts:555](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L555)
 
 ___
 
@@ -309,7 +376,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:509](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L509)
+[generated/types.ts:530](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L530)
 
 ___
 
@@ -319,7 +386,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:518](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L518)
+[generated/types.ts:539](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L539)
 
 ___
 
@@ -329,7 +396,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:522](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L522)
+[generated/types.ts:543](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L543)
 
 ___
 
@@ -339,7 +406,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:523](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L523)
+[generated/types.ts:544](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L544)
 
 ___
 
@@ -349,7 +416,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:515](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L515)
+[generated/types.ts:536](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L536)
 
 ___
 
@@ -359,7 +426,17 @@ ___
 
 #### Defined in
 
-[generated/types.ts:508](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L508)
+[generated/types.ts:529](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L529)
+
+___
+
+### UnlinkTickerFromAssetId
+
+• **UnlinkTickerFromAssetId** = ``"asset.unlinkTickerFromAssetId"``
+
+#### Defined in
+
+[generated/types.ts:564](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L564)
 
 ___
 
@@ -369,7 +446,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:528](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L528)
+[generated/types.ts:549](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L549)
 
 ___
 
@@ -379,4 +456,4 @@ ___
 
 #### Defined in
 
-[generated/types.ts:516](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/generated/types.ts#L516)
+[generated/types.ts:537](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/generated/types.ts#L537)

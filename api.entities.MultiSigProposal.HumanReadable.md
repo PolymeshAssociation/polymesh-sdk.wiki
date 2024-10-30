@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[api/entities/MultiSigProposal/index.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/MultiSigProposal/index.ts#L45)
+[api/entities/MultiSigProposal/index.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/MultiSigProposal/index.ts#L46)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[api/entities/MultiSigProposal/index.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/MultiSigProposal/index.ts#L44)
+[api/entities/MultiSigProposal/index.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/MultiSigProposal/index.ts#L45)

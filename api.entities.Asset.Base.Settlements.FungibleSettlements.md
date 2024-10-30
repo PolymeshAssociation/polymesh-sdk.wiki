@@ -50,7 +50,7 @@ this takes locked tokens into account. For example, if portfolio A has 1000 toke
 
 #### Defined in
 
-[api/entities/Asset/Base/Settlements/index.ts:205](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/Settlements/index.ts#L205)
+[api/entities/Asset/Base/Settlements/index.ts:281](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/Settlements/index.ts#L281)
 
 ___
 
@@ -81,7 +81,7 @@ BaseSettlements.preApprove
 
 #### Defined in
 
-[api/entities/Asset/Base/Settlements/index.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/Settlements/index.ts#L38)
+[api/entities/Asset/Base/Settlements/index.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/Settlements/index.ts#L53)
 
 ___
 
@@ -112,4 +112,4 @@ BaseSettlements.removePreApproval
 
 #### Defined in
 
-[api/entities/Asset/Base/Settlements/index.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/Settlements/index.ts#L48)
+[api/entities/Asset/Base/Settlements/index.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/Settlements/index.ts#L63)

@@ -8,16 +8,16 @@ Properties that uniquely identify an Asset
 
 ### Properties
 
-- [ticker](../wiki/api.entities.Asset.types.UniqueIdentifiers#ticker)
+- [assetId](../wiki/api.entities.Asset.types.UniqueIdentifiers#assetid)
 
 ## Properties
 
-### ticker
+### assetId
 
-• **ticker**: `string`
+• **assetId**: `string`
 
-ticker of the Asset
+id of the Asset
 
 #### Defined in
 
-[api/entities/Asset/types.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/types.ts#L88)
+[api/entities/Asset/types.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/types.ts#L88)

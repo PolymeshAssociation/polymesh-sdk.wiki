@@ -19,7 +19,7 @@ date at which the authorization request for transfer expires (optional)
 
 #### Defined in
 
-[api/procedures/types.ts:1464](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/procedures/types.ts#L1464)
+[api/procedures/types.ts:1488](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/procedures/types.ts#L1488)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1460](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/procedures/types.ts#L1460)
+[api/procedures/types.ts:1484](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/procedures/types.ts#L1484)

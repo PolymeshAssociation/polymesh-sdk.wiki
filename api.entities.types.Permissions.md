@@ -25,7 +25,7 @@ Assets over which this key has permissions
 
 #### Defined in
 
-[api/entities/types.ts:640](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/types.ts#L640)
+[api/entities/types.ts:644](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/types.ts#L644)
 
 ___
 
@@ -35,7 +35,7 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:654](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/types.ts#L654)
+[api/entities/types.ts:658](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/types.ts#L658)
 
 ___
 
@@ -51,7 +51,7 @@ NOTE: If transactions is null, ignore this value
 
 #### Defined in
 
-[api/entities/types.ts:652](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/types.ts#L652)
+[api/entities/types.ts:656](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/types.ts#L656)
 
 ___
 
@@ -63,4 +63,4 @@ Transactions this key can execute
 
 #### Defined in
 
-[api/entities/types.ts:644](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/types.ts#L644)
+[api/entities/types.ts:648](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/types.ts#L648)

@@ -20,6 +20,7 @@ Class used to manage all Fungible Asset functionality
 - [corporateActions](../wiki/api.entities.Asset.Fungible.FungibleAsset#corporateactions)
 - [did](../wiki/api.entities.Asset.Fungible.FungibleAsset#did)
 - [documents](../wiki/api.entities.Asset.Fungible.FungibleAsset#documents)
+- [id](../wiki/api.entities.Asset.Fungible.FungibleAsset#id)
 - [issuance](../wiki/api.entities.Asset.Fungible.FungibleAsset#issuance)
 - [metadata](../wiki/api.entities.Asset.Fungible.FungibleAsset#metadata)
 - [offerings](../wiki/api.entities.Asset.Fungible.FungibleAsset#offerings)
@@ -28,6 +29,10 @@ Class used to manage all Fungible Asset functionality
 - [ticker](../wiki/api.entities.Asset.Fungible.FungibleAsset#ticker)
 - [transferRestrictions](../wiki/api.entities.Asset.Fungible.FungibleAsset#transferrestrictions)
 - [uuid](../wiki/api.entities.Asset.Fungible.FungibleAsset#uuid)
+
+### Accessors
+
+- [rawId](../wiki/api.entities.Asset.Fungible.FungibleAsset#rawid)
 
 ### Methods
 
@@ -46,6 +51,7 @@ Class used to manage all Fungible Asset functionality
 - [investorCount](../wiki/api.entities.Asset.Fungible.FungibleAsset#investorcount)
 - [isEqual](../wiki/api.entities.Asset.Fungible.FungibleAsset#isequal)
 - [isFrozen](../wiki/api.entities.Asset.Fungible.FungibleAsset#isfrozen)
+- [linkTicker](../wiki/api.entities.Asset.Fungible.FungibleAsset#linkticker)
 - [modify](../wiki/api.entities.Asset.Fungible.FungibleAsset#modify)
 - [redeem](../wiki/api.entities.Asset.Fungible.FungibleAsset#redeem)
 - [removeRequiredMediators](../wiki/api.entities.Asset.Fungible.FungibleAsset#removerequiredmediators)
@@ -53,6 +59,7 @@ Class used to manage all Fungible Asset functionality
 - [toHuman](../wiki/api.entities.Asset.Fungible.FungibleAsset#tohuman)
 - [transferOwnership](../wiki/api.entities.Asset.Fungible.FungibleAsset#transferownership)
 - [unfreeze](../wiki/api.entities.Asset.Fungible.FungibleAsset#unfreeze)
+- [unlinkTicker](../wiki/api.entities.Asset.Fungible.FungibleAsset#unlinkticker)
 - [generateUuid](../wiki/api.entities.Asset.Fungible.FungibleAsset#generateuuid)
 - [unserialize](../wiki/api.entities.Asset.Fungible.FungibleAsset#unserialize)
 
@@ -64,7 +71,7 @@ Class used to manage all Fungible Asset functionality
 
 #### Defined in
 
-[api/entities/Asset/Fungible/index.ts:50](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/index.ts#L50)
+[api/entities/Asset/Fungible/index.ts:49](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Fungible/index.ts#L49)
 
 ___
 
@@ -74,7 +81,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Fungible/index.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/index.ts#L54)
+[api/entities/Asset/Fungible/index.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Fungible/index.ts#L53)
 
 ___
 
@@ -88,7 +95,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L66)
+[api/entities/Asset/Base/BaseAsset.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L71)
 
 ___
 
@@ -98,15 +105,19 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Fungible/index.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/index.ts#L55)
+[api/entities/Asset/Fungible/index.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Fungible/index.ts#L54)
 
 ___
 
 ### did
 
-• **did**: `string`
+• `Optional` **did**: `string`
 
 Identity ID of the Asset (used for Claims)
+
+**`Deprecated`**
+
+this is no longer used from chain 7.x
 
 #### Inherited from
 
@@ -114,7 +125,7 @@ Identity ID of the Asset (used for Claims)
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L74)
+[api/entities/Asset/Base/BaseAsset.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L81)
 
 ___
 
@@ -128,7 +139,23 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L67)
+[api/entities/Asset/Base/BaseAsset.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L72)
+
+___
+
+### id
+
+• **id**: `string`
+
+Unique ID of the Asset in UUID format
+
+#### Inherited from
+
+[BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[id](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#id)
+
+#### Defined in
+
+[api/entities/Asset/Base/BaseAsset.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L95)
 
 ___
 
@@ -138,7 +165,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Fungible/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/index.ts#L51)
+[api/entities/Asset/Fungible/index.ts:50](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Fungible/index.ts#L50)
 
 ___
 
@@ -152,7 +179,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L68)
+[api/entities/Asset/Base/BaseAsset.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L73)
 
 ___
 
@@ -162,7 +189,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Fungible/index.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/index.ts#L53)
+[api/entities/Asset/Fungible/index.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Fungible/index.ts#L52)
 
 ___
 
@@ -176,7 +203,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L69)
+[api/entities/Asset/Base/BaseAsset.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L74)
 
 ___
 
@@ -186,15 +213,21 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Fungible/index.ts:49](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/index.ts#L49)
+[api/entities/Asset/Fungible/index.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Fungible/index.ts#L48)
 
 ___
 
 ### ticker
 
-• **ticker**: `string`
+• `Optional` **ticker**: `string`
 
 ticker of the Asset
+
+Since the chain version 7.x, ticker can be optionally associated with an Asset
+
+**`Deprecated`**
+
+in favour of `ticker` value received from the response of `details` method
 
 #### Inherited from
 
@@ -202,7 +235,7 @@ ticker of the Asset
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L79)
+[api/entities/Asset/Base/BaseAsset.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L90)
 
 ___
 
@@ -212,7 +245,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Fungible/index.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/index.ts#L52)
+[api/entities/Asset/Fungible/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Fungible/index.ts#L51)
 
 ___
 
@@ -226,7 +259,31 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Entity.ts#L46)
+
+## Accessors
+
+### rawId
+
+• `get` **rawId**(): `string`
+
+Unique ID of the Asset in hex format
+
+#### Returns
+
+`string`
+
+**`Note`**
+
+Although UUID format is the usual representation of asset IDs, generic polkadot/substrate tools usually expect it in hex format
+
+#### Inherited from
+
+BaseAsset.rawId
+
+#### Defined in
+
+[api/entities/Asset/Base/BaseAsset.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L102)
 
 ## Methods
 
@@ -258,7 +315,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:218](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L218)
+[api/entities/Asset/Base/BaseAsset.ts:263](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L263)
 
 ___
 
@@ -286,7 +343,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/index.ts:153](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/index.ts#L153)
+[api/entities/Asset/Fungible/index.ts:148](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Fungible/index.ts#L148)
 
 ___
 
@@ -310,7 +367,7 @@ there is a possibility that the data is not ready by the time it is requested. I
 
 #### Defined in
 
-[api/entities/Asset/Fungible/index.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/index.ts#L92)
+[api/entities/Asset/Fungible/index.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Fungible/index.ts#L86)
 
 ___
 
@@ -334,7 +391,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:457](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L457)
+[api/entities/Asset/Base/BaseAsset.ts:563](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L563)
 
 ▸ **currentFundingRound**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -354,7 +411,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:458](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L458)
+[api/entities/Asset/Base/BaseAsset.ts:564](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L564)
 
 ___
 
@@ -378,7 +435,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:309](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L309)
+[api/entities/Asset/Base/BaseAsset.ts:389](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L389)
 
 ▸ **details**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -398,7 +455,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:310](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L310)
+[api/entities/Asset/Base/BaseAsset.ts:390](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L390)
 
 ___
 
@@ -418,7 +475,7 @@ BaseAsset.exists
 
 #### Defined in
 
-[api/entities/Asset/Fungible/index.ts:267](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/index.ts#L267)
+[api/entities/Asset/Fungible/index.ts:262](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Fungible/index.ts#L262)
 
 ___
 
@@ -449,7 +506,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:198](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L198)
+[api/entities/Asset/Base/BaseAsset.ts:243](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L243)
 
 ___
 
@@ -473,7 +530,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:237](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L237)
+[api/entities/Asset/Base/BaseAsset.ts:309](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L309)
 
 ▸ **getIdentifiers**(`callback?`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -493,7 +550,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:238](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L238)
+[api/entities/Asset/Base/BaseAsset.ts:310](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L310)
 
 ___
 
@@ -517,7 +574,7 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/entities/Asset/Fungible/index.ts:164](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/index.ts#L164)
+[api/entities/Asset/Fungible/index.ts:159](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Fungible/index.ts#L159)
 
 ___
 
@@ -537,7 +594,7 @@ Get required Asset mediators. These Identities must approve any Instruction invo
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:403](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L403)
+[api/entities/Asset/Base/BaseAsset.ts:508](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L508)
 
 ___
 
@@ -565,7 +622,7 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/entities/Asset/Fungible/index.ts:195](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/index.ts#L195)
+[api/entities/Asset/Fungible/index.ts:190](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Fungible/index.ts#L190)
 
 ___
 
@@ -585,7 +642,7 @@ Get venue filtering details
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:422](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L422)
+[api/entities/Asset/Base/BaseAsset.ts:528](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L528)
 
 ___
 
@@ -601,7 +658,7 @@ Retrieve the amount of unique investors that hold this Asset
 
 #### Defined in
 
-[api/entities/Asset/Fungible/index.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/index.ts#L123)
+[api/entities/Asset/Fungible/index.ts:119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Fungible/index.ts#L119)
 
 ___
 
@@ -627,7 +684,7 @@ Determine whether this Entity is the same as another one
 
 #### Defined in
 
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Entity.ts#L61)
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Entity.ts#L61)
 
 ___
 
@@ -651,7 +708,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:274](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L274)
+[api/entities/Asset/Base/BaseAsset.ts:355](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L355)
 
 ▸ **isFrozen**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -671,7 +728,44 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:275](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L275)
+[api/entities/Asset/Base/BaseAsset.ts:356](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L356)
+
+___
+
+### linkTicker
+
+▸ **linkTicker**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+Link ticker to the asset
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `args` | [`LinkTickerToAssetParams`](../wiki/api.procedures.types.LinkTickerToAssetParams) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
+
+#### Returns
+
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Note`**
+
+if ticker is already reserved, then required role:
+- Ticker Owner
+
+**`Note`**
+
+this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureMethod), which means you can call [linkTicker.checkAuthorization](../wiki/api.procedures.types.ProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Inherited from
+
+[BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[linkTicker](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#linkticker)
+
+#### Defined in
+
+[api/entities/Asset/Base/BaseAsset.ts:286](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L286)
 
 ___
 
@@ -707,7 +801,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:124](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L124)
+[api/entities/Asset/Base/BaseAsset.ts:149](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L149)
 
 ___
 
@@ -735,7 +829,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/index.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/index.ts#L116)
+[api/entities/Asset/Fungible/index.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Fungible/index.ts#L112)
 
 ___
 
@@ -767,7 +861,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:228](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L228)
+[api/entities/Asset/Base/BaseAsset.ts:273](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L273)
 
 ___
 
@@ -799,7 +893,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L102)
+[api/entities/Asset/Base/BaseAsset.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L127)
 
 ___
 
@@ -807,7 +901,7 @@ ___
 
 ▸ **toHuman**(): `string`
 
-Return the NftCollection's ticker
+Return the BaseAsset's ID
 
 #### Returns
 
@@ -819,7 +913,7 @@ Return the NftCollection's ticker
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:514](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L514)
+[api/entities/Asset/Base/BaseAsset.ts:630](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L630)
 
 ___
 
@@ -858,7 +952,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L92)
+[api/entities/Asset/Base/BaseAsset.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L117)
 
 ___
 
@@ -889,7 +983,46 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Base/BaseAsset.ts#L208)
+[api/entities/Asset/Base/BaseAsset.ts:253](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L253)
+
+___
+
+### unlinkTicker
+
+▸ **unlinkTicker**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+Unlink ticker from the Asset
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
+
+#### Returns
+
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+**`Note`**
+
+Only the ticker owner is allowed to unlink the Asset
+
+**`Throws`**
+
+if there is no ticker to unlink
+
+**`Note`**
+
+this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoArgsProcedureMethod), which means you can call [unlinkTicker.checkAuthorization](../wiki/api.procedures.types.NoArgsProcedureMethod#checkauthorization)
+  on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+#### Inherited from
+
+[BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[unlinkTicker](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#unlinkticker)
+
+#### Defined in
+
+[api/entities/Asset/Base/BaseAsset.ts:300](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Base/BaseAsset.ts#L300)
 
 ___
 
@@ -921,7 +1054,7 @@ Generate the Entity's UUID from its identifying properties
 
 #### Defined in
 
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Entity.ts#L14)
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Entity.ts#L14)
 
 ___
 
@@ -953,4 +1086,4 @@ Unserialize a UUID into its Unique Identifiers
 
 #### Defined in
 
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Entity.ts#L23)
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Entity.ts#L23)

@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[api/entities/types.ts:307](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/types.ts#L307)
+[api/entities/types.ts:311](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/types.ts#L311)
 
 ___
 
@@ -35,4 +35,4 @@ a null value means that the issuer is trusted for all claim types
 
 #### Defined in
 
-[api/entities/types.ts:311](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/types.ts#L311)
+[api/entities/types.ts:315](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/types.ts#L315)

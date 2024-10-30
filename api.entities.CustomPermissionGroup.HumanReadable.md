@@ -6,10 +6,21 @@
 
 ### Properties
 
+- [assetId](../wiki/api.entities.CustomPermissionGroup.HumanReadable#assetid)
 - [id](../wiki/api.entities.CustomPermissionGroup.HumanReadable#id)
 - [ticker](../wiki/api.entities.CustomPermissionGroup.HumanReadable#ticker)
 
 ## Properties
+
+### assetId
+
+• **assetId**: `string`
+
+#### Defined in
+
+[api/entities/CustomPermissionGroup.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/CustomPermissionGroup.ts#L21)
+
+___
 
 ### id
 
@@ -17,7 +28,7 @@
 
 #### Defined in
 
-[api/entities/CustomPermissionGroup.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/CustomPermissionGroup.ts#L16)
+[api/entities/CustomPermissionGroup.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/CustomPermissionGroup.ts#L16)
 
 ___
 
@@ -25,6 +36,10 @@ ___
 
 • **ticker**: `string`
 
+**`Deprecated`**
+
+in favour of `assetId`
+
 #### Defined in
 
-[api/entities/CustomPermissionGroup.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/CustomPermissionGroup.ts#L17)
+[api/entities/CustomPermissionGroup.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/CustomPermissionGroup.ts#L20)

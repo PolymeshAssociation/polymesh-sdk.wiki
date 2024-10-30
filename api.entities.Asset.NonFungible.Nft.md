@@ -24,9 +24,9 @@
 
 | Name | Type |
 | :------ | :------ |
+| `assetId` | `string` |
 | `id` | `BigNumber` |
-| `ticker` | `string` |
 
 #### Defined in
 
-[api/entities/Asset/NonFungible/Nft.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/NonFungible/Nft.ts#L31)
+[api/entities/Asset/NonFungible/Nft.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/NonFungible/Nft.ts#L31)

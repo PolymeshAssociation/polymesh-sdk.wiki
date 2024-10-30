@@ -17,9 +17,11 @@
 
 • **asset**: `string`
 
+the ticker of the off chain asset
+
 #### Defined in
 
-[api/entities/Instruction/types.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Instruction/types.ts#L73)
+[api/entities/Instruction/types.ts:84](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Instruction/types.ts#L84)
 
 ___
 
@@ -29,7 +31,7 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Instruction/types.ts#L70)
+[api/entities/Instruction/types.ts:78](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Instruction/types.ts#L78)
 
 ___
 
@@ -39,7 +41,7 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Instruction/types.ts#L72)
+[api/entities/Instruction/types.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Instruction/types.ts#L80)
 
 ___
 
@@ -49,4 +51,4 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Instruction/types.ts#L71)
+[api/entities/Instruction/types.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Instruction/types.ts#L79)

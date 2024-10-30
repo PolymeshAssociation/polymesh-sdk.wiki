@@ -6,10 +6,21 @@
 
 ### Properties
 
+- [assetId](../wiki/api.entities.Checkpoint.HumanReadable#assetid)
 - [id](../wiki/api.entities.Checkpoint.HumanReadable#id)
 - [ticker](../wiki/api.entities.Checkpoint.HumanReadable#ticker)
 
 ## Properties
+
+### assetId
+
+• **assetId**: `string`
+
+#### Defined in
+
+[api/entities/Checkpoint.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Checkpoint.ts#L33)
+
+___
 
 ### id
 
@@ -17,7 +28,7 @@
 
 #### Defined in
 
-[api/entities/Checkpoint.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Checkpoint.ts#L25)
+[api/entities/Checkpoint.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Checkpoint.ts#L28)
 
 ___
 
@@ -25,6 +36,10 @@ ___
 
 • **ticker**: `string`
 
+**`Deprecated`**
+
+in favour of `assetId`
+
 #### Defined in
 
-[api/entities/Checkpoint.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Checkpoint.ts#L26)
+[api/entities/Checkpoint.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Checkpoint.ts#L32)

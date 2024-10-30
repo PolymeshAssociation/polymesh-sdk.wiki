@@ -31,7 +31,7 @@ Handles all Asset Corporate Actions related functionality
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L26)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L26)
 
 ## Methods
 
@@ -47,7 +47,7 @@ Retrieve a list of agent Identities
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L76)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L74)
 
 ___
 
@@ -69,7 +69,7 @@ This config is applied to every Corporate Action that is created until they are 
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L111)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L110)
 
 ___
 
@@ -97,7 +97,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L69)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L67)
 
 ___
 
@@ -131,4 +131,4 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L59)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L57)

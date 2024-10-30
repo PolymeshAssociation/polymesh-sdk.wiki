@@ -6,10 +6,21 @@
 
 ### Properties
 
+- [genesisHash](../wiki/api.client.types.NetworkProperties#genesishash)
 - [name](../wiki/api.client.types.NetworkProperties#name)
 - [version](../wiki/api.client.types.NetworkProperties#version)
 
 ## Properties
+
+### genesisHash
+
+• **genesisHash**: `string`
+
+#### Defined in
+
+[api/client/types.ts:185](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/client/types.ts#L185)
+
+___
 
 ### name
 
@@ -17,7 +28,7 @@
 
 #### Defined in
 
-[api/client/types.ts:180](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L180)
+[api/client/types.ts:183](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/client/types.ts#L183)
 
 ___
 
@@ -27,4 +38,4 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L181)
+[api/client/types.ts:184](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/client/types.ts#L184)

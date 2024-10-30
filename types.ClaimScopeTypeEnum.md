@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[middleware/typesV1.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/middleware/typesV1.ts#L7)
+[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/middleware/typesV1.ts#L9)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[middleware/typesV1.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/middleware/typesV1.ts#L6)
+[middleware/typesV1.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/middleware/typesV1.ts#L10)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[middleware/typesV1.ts:4](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/middleware/typesV1.ts#L4)
+[middleware/typesV1.ts:4](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/middleware/typesV1.ts#L4)
 
 ___
 
@@ -47,6 +47,10 @@ ___
 
 • **Ticker** = ``"Ticker"``
 
+**`Deprecated`**
+
+in favour of 'Asset'
+
 #### Defined in
 
-[middleware/typesV1.ts:5](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/middleware/typesV1.ts#L5)
+[middleware/typesV1.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/middleware/typesV1.ts#L8)

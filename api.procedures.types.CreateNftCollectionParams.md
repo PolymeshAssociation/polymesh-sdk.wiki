@@ -6,6 +6,7 @@
 
 ### Properties
 
+- [assetId](../wiki/api.procedures.types.CreateNftCollectionParams#assetid)
 - [collectionKeys](../wiki/api.procedures.types.CreateNftCollectionParams#collectionkeys)
 - [documents](../wiki/api.procedures.types.CreateNftCollectionParams#documents)
 - [fundingRound](../wiki/api.procedures.types.CreateNftCollectionParams#fundinground)
@@ -15,6 +16,23 @@
 - [ticker](../wiki/api.procedures.types.CreateNftCollectionParams#ticker)
 
 ## Properties
+
+### assetId
+
+• `Optional` **assetId**: `string`
+
+The ID of the asset to be used to create the collection.
+If no assetId is provided, a new asset with `NonFungible` asset type will be created
+
+**`Note`**
+
+for spec version before 7.x, this value is overwritten by `ticker` value
+
+#### Defined in
+
+[api/procedures/types.ts:737](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/procedures/types.ts#L737)
+
+___
 
 ### collectionKeys
 
@@ -29,7 +47,7 @@ If `imageUri` is specified as a collection key, then each token will need to be 
 
 #### Defined in
 
-[api/procedures/types.ts:749](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/procedures/types.ts#L749)
+[api/procedures/types.ts:766](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/procedures/types.ts#L766)
 
 ___
 
@@ -41,7 +59,7 @@ Links to off chain documents related to the NftCollection
 
 #### Defined in
 
-[api/procedures/types.ts:753](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/procedures/types.ts#L753)
+[api/procedures/types.ts:770](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/procedures/types.ts#L770)
 
 ___
 
@@ -53,7 +71,7 @@ A optional field that can be used to provide information about the funding state
 
 #### Defined in
 
-[api/procedures/types.ts:758](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/procedures/types.ts#L758)
+[api/procedures/types.ts:775](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/procedures/types.ts#L775)
 
 ___
 
@@ -65,7 +83,7 @@ The collection name. defaults to `ticker`
 
 #### Defined in
 
-[api/procedures/types.ts:733](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/procedures/types.ts#L733)
+[api/procedures/types.ts:750](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/procedures/types.ts#L750)
 
 ___
 
@@ -83,7 +101,7 @@ if provided a BigNumber that does not correspond to a custom type
 
 #### Defined in
 
-[api/procedures/types.ts:738](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/procedures/types.ts#L738)
+[api/procedures/types.ts:755](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/procedures/types.ts#L755)
 
 ___
 
@@ -95,16 +113,23 @@ array of domestic or international alphanumeric security identifiers for the Ass
 
 #### Defined in
 
-[api/procedures/types.ts:742](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/procedures/types.ts#L742)
+[api/procedures/types.ts:759](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/procedures/types.ts#L759)
 
 ___
 
 ### ticker
 
-• **ticker**: `string`
+• `Optional` **ticker**: `string`
 
-The primary identifier for the collection. The ticker must either be free, or the signer has appropriate permissions if reserved
+The primary identifier for the collection.
+The ticker must either be free, or the signer has appropriate permissions if reserved.
+
+Since spec version 7.x, this value (if provided) is then linked to `assetId` asset
+
+**`Note`**
+
+This value is mandatory for spec version before 7.x
 
 #### Defined in
 
-[api/procedures/types.ts:729](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/procedures/types.ts#L729)
+[api/procedures/types.ts:746](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/procedures/types.ts#L746)

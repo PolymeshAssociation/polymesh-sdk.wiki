@@ -6,10 +6,20 @@
 
 ### Properties
 
+- [assetId](../wiki/api.entities.Checkpoint.UniqueIdentifiers#assetid)
 - [id](../wiki/api.entities.Checkpoint.UniqueIdentifiers#id)
-- [ticker](../wiki/api.entities.Checkpoint.UniqueIdentifiers#ticker)
 
 ## Properties
+
+### assetId
+
+• **assetId**: `string`
+
+#### Defined in
+
+[api/entities/Checkpoint.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Checkpoint.ts#L24)
+
+___
 
 ### id
 
@@ -17,14 +27,4 @@
 
 #### Defined in
 
-[api/entities/Checkpoint.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Checkpoint.ts#L20)
-
-___
-
-### ticker
-
-• **ticker**: `string`
-
-#### Defined in
-
-[api/entities/Checkpoint.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Checkpoint.ts#L21)
+[api/entities/Checkpoint.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Checkpoint.ts#L23)

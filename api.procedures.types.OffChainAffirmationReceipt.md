@@ -22,7 +22,7 @@ Index of the off chain leg within the instruction to be affirmed
 
 #### Defined in
 
-[api/procedures/types.ts:1015](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/procedures/types.ts#L1015)
+[api/procedures/types.ts:1032](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/procedures/types.ts#L1032)
 
 ___
 
@@ -34,7 +34,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1027](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/procedures/types.ts#L1027)
+[api/procedures/types.ts:1044](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/procedures/types.ts#L1044)
 
 ___
 
@@ -46,7 +46,7 @@ Signature confirming the receipt details
 
 #### Defined in
 
-[api/procedures/types.ts:1023](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/procedures/types.ts#L1023)
+[api/procedures/types.ts:1040](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/procedures/types.ts#L1040)
 
 ___
 
@@ -58,7 +58,7 @@ Signer of this receipt
 
 #### Defined in
 
-[api/procedures/types.ts:1019](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/procedures/types.ts#L1019)
+[api/procedures/types.ts:1036](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/procedures/types.ts#L1036)
 
 ___
 
@@ -70,4 +70,4 @@ Unique receipt number set by the signer for their receipts
 
 #### Defined in
 
-[api/procedures/types.ts:1011](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/procedures/types.ts#L1011)
+[api/procedures/types.ts:1028](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/procedures/types.ts#L1028)

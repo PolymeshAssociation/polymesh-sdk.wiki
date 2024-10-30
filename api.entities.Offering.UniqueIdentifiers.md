@@ -6,10 +6,20 @@
 
 ### Properties
 
+- [assetId](../wiki/api.entities.Offering.UniqueIdentifiers#assetid)
 - [id](../wiki/api.entities.Offering.UniqueIdentifiers#id)
-- [ticker](../wiki/api.entities.Offering.UniqueIdentifiers#ticker)
 
 ## Properties
+
+### assetId
+
+• **assetId**: `string`
+
+#### Defined in
+
+[api/entities/Offering/index.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Offering/index.ts#L44)
+
+___
 
 ### id
 
@@ -17,14 +27,4 @@
 
 #### Defined in
 
-[api/entities/Offering/index.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Offering/index.ts#L34)
-
-___
-
-### ticker
-
-• **ticker**: `string`
-
-#### Defined in
-
-[api/entities/Offering/index.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Offering/index.ts#L35)
+[api/entities/Offering/index.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Offering/index.ts#L43)

@@ -6,10 +6,20 @@
 
 ### Properties
 
+- [assetId](../wiki/api.entities.CorporateAction.UniqueIdentifiers#assetid)
 - [id](../wiki/api.entities.CorporateAction.UniqueIdentifiers#id)
-- [ticker](../wiki/api.entities.CorporateAction.UniqueIdentifiers#ticker)
 
 ## Properties
+
+### assetId
+
+• **assetId**: `string`
+
+#### Defined in
+
+[api/entities/CorporateAction.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/CorporateAction.ts#L17)
+
+___
 
 ### id
 
@@ -17,14 +27,4 @@
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/CorporateAction.ts#L16)
-
-___
-
-### ticker
-
-• **ticker**: `string`
-
-#### Defined in
-
-[api/entities/CorporateAction.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/CorporateAction.ts#L17)
+[api/entities/CorporateAction.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/CorporateAction.ts#L16)

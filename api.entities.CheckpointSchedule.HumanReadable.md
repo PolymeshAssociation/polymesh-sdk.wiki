@@ -6,6 +6,7 @@
 
 ### Properties
 
+- [assetId](../wiki/api.entities.CheckpointSchedule.HumanReadable#assetid)
 - [expiryDate](../wiki/api.entities.CheckpointSchedule.HumanReadable#expirydate)
 - [id](../wiki/api.entities.CheckpointSchedule.HumanReadable#id)
 - [pendingPoints](../wiki/api.entities.CheckpointSchedule.HumanReadable#pendingpoints)
@@ -13,13 +14,23 @@
 
 ## Properties
 
+### assetId
+
+• **assetId**: `string`
+
+#### Defined in
+
+[api/entities/CheckpointSchedule/index.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/CheckpointSchedule/index.ts#L24)
+
+___
+
 ### expiryDate
 
 • **expiryDate**: ``null`` \| `string`
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/CheckpointSchedule/index.ts#L17)
+[api/entities/CheckpointSchedule/index.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/CheckpointSchedule/index.ts#L26)
 
 ___
 
@@ -29,7 +40,7 @@ ___
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/CheckpointSchedule/index.ts#L14)
+[api/entities/CheckpointSchedule/index.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/CheckpointSchedule/index.ts#L19)
 
 ___
 
@@ -39,7 +50,7 @@ ___
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/CheckpointSchedule/index.ts#L16)
+[api/entities/CheckpointSchedule/index.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/CheckpointSchedule/index.ts#L25)
 
 ___
 
@@ -47,6 +58,10 @@ ___
 
 • **ticker**: `string`
 
+**`Deprecated`**
+
+in favour of `assetId`
+
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/CheckpointSchedule/index.ts#L15)
+[api/entities/CheckpointSchedule/index.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/CheckpointSchedule/index.ts#L23)

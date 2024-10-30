@@ -5,6 +5,7 @@
 ### Enumerations
 
 - [ErrorCode](../wiki/api.client.types.ErrorCode)
+- [InstructionStatusEnum](../wiki/api.client.types.InstructionStatusEnum)
 
 ### Interfaces
 
@@ -12,6 +13,7 @@
 - [ExtrinsicData](../wiki/api.client.types.ExtrinsicData)
 - [ExtrinsicDataWithFees](../wiki/api.client.types.ExtrinsicDataWithFees)
 - [Fees](../wiki/api.client.types.Fees)
+- [InstructionPartiesFilters](../wiki/api.client.types.InstructionPartiesFilters)
 - [MiddlewareConfig](../wiki/api.client.types.MiddlewareConfig)
 - [MiddlewareMetadata](../wiki/api.client.types.MiddlewareMetadata)
 - [NetworkProperties](../wiki/api.client.types.NetworkProperties)
@@ -41,7 +43,7 @@ CustomClaimType
 
 #### Defined in
 
-[api/client/types.ts:202](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L202)
+[api/client/types.ts:206](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/client/types.ts#L206)
 
 ___
 
@@ -53,4 +55,4 @@ CustomClaimType with DID that registered the CustomClaimType
 
 #### Defined in
 
-[api/client/types.ts:210](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/types.ts#L210)
+[api/client/types.ts:214](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/client/types.ts#L214)

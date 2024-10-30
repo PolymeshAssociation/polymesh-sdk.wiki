@@ -11,6 +11,7 @@ Handles all Settlement related functionality
 - [addInstruction](../wiki/api.client.Settlements.Settlements#addinstruction)
 - [affirmInstruction](../wiki/api.client.Settlements.Settlements#affirminstruction)
 - [createVenue](../wiki/api.client.Settlements.Settlements#createvenue)
+- [getHistoricalInstructions](../wiki/api.client.Settlements.Settlements#gethistoricalinstructions)
 - [getInstruction](../wiki/api.client.Settlements.Settlements#getinstruction)
 - [getVenue](../wiki/api.client.Settlements.Settlements#getvenue)
 
@@ -40,7 +41,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Settlements.ts:121](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/Settlements.ts#L121)
+[api/client/Settlements.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/client/Settlements.ts#L127)
 
 ___
 
@@ -68,7 +69,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Settlements.ts:131](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/Settlements.ts#L131)
+[api/client/Settlements.ts:137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/client/Settlements.ts#L137)
 
 ___
 
@@ -96,7 +97,37 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Settlements.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/Settlements.ts#L111)
+[api/client/Settlements.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/client/Settlements.ts#L117)
+
+___
+
+### getHistoricalInstructions
+
+▸ **getHistoricalInstructions**(`filter`): `Promise`\<[`HistoricInstruction`](../wiki/api.entities.Venue.types#historicinstruction)[]\>
+
+Retrieve all Instructions that have been associated with this Identity's DID
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `filter` | [`InstructionPartiesFilters`](../wiki/api.client.types.InstructionPartiesFilters) |
+
+#### Returns
+
+`Promise`\<[`HistoricInstruction`](../wiki/api.entities.Venue.types#historicinstruction)[]\>
+
+**`Note`**
+
+uses the middleware V2
+
+**`Note`**
+
+supports pagination
+
+#### Defined in
+
+[api/client/Settlements.ts:148](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/client/Settlements.ts#L148)
 
 ___
 
@@ -119,7 +150,7 @@ Retrieve an Instruction by its ID
 
 #### Defined in
 
-[api/client/Settlements.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/Settlements.ts#L89)
+[api/client/Settlements.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/client/Settlements.ts#L95)
 
 ___
 
@@ -142,4 +173,4 @@ Retrieve a Venue by its ID
 
 #### Defined in
 
-[api/client/Settlements.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/client/Settlements.ts#L68)
+[api/client/Settlements.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/client/Settlements.ts#L74)

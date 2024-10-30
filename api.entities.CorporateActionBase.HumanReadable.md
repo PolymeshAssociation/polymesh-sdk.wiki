@@ -6,6 +6,7 @@
 
 ### Properties
 
+- [assetId](../wiki/api.entities.CorporateActionBase.HumanReadable#assetid)
 - [declarationDate](../wiki/api.entities.CorporateActionBase.HumanReadable#declarationdate)
 - [defaultTaxWithholding](../wiki/api.entities.CorporateActionBase.HumanReadable#defaulttaxwithholding)
 - [description](../wiki/api.entities.CorporateActionBase.HumanReadable#description)
@@ -16,13 +17,23 @@
 
 ## Properties
 
+### assetId
+
+• **assetId**: `string`
+
+#### Defined in
+
+[api/entities/CorporateActionBase/index.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/CorporateActionBase/index.ts#L44)
+
+___
+
 ### declarationDate
 
 • **declarationDate**: `string`
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/CorporateActionBase/index.ts#L36)
+[api/entities/CorporateActionBase/index.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/CorporateActionBase/index.ts#L45)
 
 ___
 
@@ -32,7 +43,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/CorporateActionBase/index.ts#L39)
+[api/entities/CorporateActionBase/index.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/CorporateActionBase/index.ts#L48)
 
 ___
 
@@ -42,7 +53,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/CorporateActionBase/index.ts#L37)
+[api/entities/CorporateActionBase/index.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/CorporateActionBase/index.ts#L46)
 
 ___
 
@@ -52,7 +63,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/CorporateActionBase/index.ts#L34)
+[api/entities/CorporateActionBase/index.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/CorporateActionBase/index.ts#L39)
 
 ___
 
@@ -69,7 +80,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/CorporateActionBase/index.ts#L38)
+[api/entities/CorporateActionBase/index.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/CorporateActionBase/index.ts#L47)
 
 ___
 
@@ -79,7 +90,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/CorporateActionBase/index.ts#L40)
+[api/entities/CorporateActionBase/index.ts:49](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/CorporateActionBase/index.ts#L49)
 
 ___
 
@@ -87,6 +98,10 @@ ___
 
 • **ticker**: `string`
 
+**`Deprecated`**
+
+in favour of `assetId`
+
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/CorporateActionBase/index.ts#L35)
+[api/entities/CorporateActionBase/index.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/CorporateActionBase/index.ts#L43)

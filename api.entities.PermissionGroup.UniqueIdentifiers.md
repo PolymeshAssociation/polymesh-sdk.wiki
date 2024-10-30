@@ -6,11 +6,21 @@
 
 ### Properties
 
+- [assetId](../wiki/api.entities.PermissionGroup.UniqueIdentifiers#assetid)
 - [id](../wiki/api.entities.PermissionGroup.UniqueIdentifiers#id)
-- [ticker](../wiki/api.entities.PermissionGroup.UniqueIdentifiers#ticker)
 - [type](../wiki/api.entities.PermissionGroup.UniqueIdentifiers#type)
 
 ## Properties
+
+### assetId
+
+• **assetId**: `string`
+
+#### Defined in
+
+[api/entities/PermissionGroup.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/PermissionGroup.ts#L7)
+
+___
 
 ### id
 
@@ -18,17 +28,7 @@
 
 #### Defined in
 
-[api/entities/PermissionGroup.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/PermissionGroup.ts#L8)
-
-___
-
-### ticker
-
-• **ticker**: `string`
-
-#### Defined in
-
-[api/entities/PermissionGroup.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/PermissionGroup.ts#L7)
+[api/entities/PermissionGroup.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/PermissionGroup.ts#L8)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[api/entities/PermissionGroup.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/PermissionGroup.ts#L9)
+[api/entities/PermissionGroup.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/PermissionGroup.ts#L9)

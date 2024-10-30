@@ -141,6 +141,7 @@
 - [DividendDistributionDetails](../wiki/types#dividenddistributiondetails)
 - [DividendDistributionParams](../wiki/types#dividenddistributionparams)
 - [EditClaimsParams](../wiki/types#editclaimsparams)
+- [ElectionProviderMultiPhaseTx](../wiki/types#electionprovidermultiphasetx)
 - [ErrorCode](../wiki/types#errorcode)
 - [EventIdentifier](../wiki/types#eventidentifier)
 - [ExecuteManualInstructionParams](../wiki/types#executemanualinstructionparams)
@@ -201,7 +202,9 @@
 - [InstructionLeg](../wiki/types#instructionleg)
 - [InstructionNftLeg](../wiki/types#instructionnftleg)
 - [InstructionOffChainLeg](../wiki/types#instructionoffchainleg)
+- [InstructionPartiesFilters](../wiki/types#instructionpartiesfilters)
 - [InstructionStatus](../wiki/types#instructionstatus)
+- [InstructionStatusEnum](../wiki/types#instructionstatusenum)
 - [InstructionStatusResult](../wiki/types#instructionstatusresult)
 - [InstructionType](../wiki/types#instructiontype)
 - [InstructionsByStatus](../wiki/types#instructionsbystatus)
@@ -223,6 +226,7 @@
 - [LaunchOfferingParams](../wiki/types#launchofferingparams)
 - [Leg](../wiki/types#leg)
 - [LinkCaDocsParams](../wiki/types#linkcadocsparams)
+- [LinkTickerToAssetParams](../wiki/types#linktickertoassetparams)
 - [LocalCollectionKeyInput](../wiki/types#localcollectionkeyinput)
 - [MapTxData](../wiki/types#maptxdata)
 - [MediatorAffirmation](../wiki/types#mediatoraffirmation)
@@ -328,6 +332,7 @@
 - [ProtocolFees](../wiki/types#protocolfees)
 - [RedeemNftParams](../wiki/types#redeemnftparams)
 - [RedeemTokensParams](../wiki/types#redeemtokensparams)
+- [RegisterCustomAssetTypeParams](../wiki/types#registercustomassettypeparams)
 - [RegisterCustomClaimTypeParams](../wiki/types#registercustomclaimtypeparams)
 - [RegisterIdentityParams](../wiki/types#registeridentityparams)
 - [RegisterMetadataParams](../wiki/types#registermetadataparams)
@@ -379,11 +384,13 @@
 - [SetCustodianParams](../wiki/types#setcustodianparams)
 - [SetGroupPermissionsParams](../wiki/types#setgrouppermissionsparams)
 - [SetMetadataParams](../wiki/types#setmetadataparams)
+- [SetMultiSigAdminParams](../wiki/types#setmultisigadminparams)
 - [SetPercentageTransferRestrictionsParams](../wiki/types#setpercentagetransferrestrictionsparams)
 - [SetPermissionGroupParams](../wiki/types#setpermissiongroupparams)
 - [SetRestrictionsParams](../wiki/types#setrestrictionsparams)
 - [SetVenueFilteringParams](../wiki/types#setvenuefilteringparams)
 - [SettlementLeg](../wiki/types#settlementleg)
+- [SettlementResultEnum](../wiki/types#settlementresultenum)
 - [SettlementTx](../wiki/types#settlementtx)
 - [Signer](../wiki/types#signer)
 - [SignerKeyRingType](../wiki/types#signerkeyringtype)
@@ -470,12 +477,10 @@
 - [ClaimScopeTypeEnum](../wiki/types.ClaimScopeTypeEnum)
 - [EventIdEnum](../wiki/types.EventIdEnum)
 - [ExtrinsicsOrderBy](../wiki/types.ExtrinsicsOrderBy)
-- [InstructionStatusEnum](../wiki/types.InstructionStatusEnum)
 - [ModuleIdEnum](../wiki/types.ModuleIdEnum)
 - [MultiSigProposalVoteActionEnum](../wiki/types.MultiSigProposalVoteActionEnum)
 - [NftHoldersOrderBy](../wiki/types.NftHoldersOrderBy)
 - [SettlementDirectionEnum](../wiki/types.SettlementDirectionEnum)
-- [SettlementResultEnum](../wiki/types.SettlementResultEnum)
 
 ### Type Aliases
 
@@ -1306,6 +1311,12 @@ Re-exports [EditClaimsParams](../wiki/api.procedures.types.EditClaimsParams)
 
 ___
 
+### ElectionProviderMultiPhaseTx
+
+Re-exports [ElectionProviderMultiPhaseTx](../wiki/generated.types.ElectionProviderMultiPhaseTx)
+
+___
+
 ### ErrorCode
 
 Re-exports [ErrorCode](../wiki/api.client.types.ErrorCode)
@@ -1666,9 +1677,21 @@ Re-exports [InstructionOffChainLeg](../wiki/api.procedures.types.InstructionOffC
 
 ___
 
+### InstructionPartiesFilters
+
+Re-exports [InstructionPartiesFilters](../wiki/api.client.types.InstructionPartiesFilters)
+
+___
+
 ### InstructionStatus
 
 Re-exports [InstructionStatus](../wiki/api.entities.Instruction.types.InstructionStatus)
+
+___
+
+### InstructionStatusEnum
+
+Re-exports [InstructionStatusEnum](../wiki/api.client.types.InstructionStatusEnum)
 
 ___
 
@@ -1795,6 +1818,12 @@ ___
 ### LinkCaDocsParams
 
 Re-exports [LinkCaDocsParams](../wiki/api.procedures.types.LinkCaDocsParams)
+
+___
+
+### LinkTickerToAssetParams
+
+Re-exports [LinkTickerToAssetParams](../wiki/api.procedures.types.LinkTickerToAssetParams)
 
 ___
 
@@ -2428,6 +2457,12 @@ Re-exports [RedeemTokensParams](../wiki/api.procedures.types.RedeemTokensParams)
 
 ___
 
+### RegisterCustomAssetTypeParams
+
+Re-exports [RegisterCustomAssetTypeParams](../wiki/api.procedures.types.RegisterCustomAssetTypeParams)
+
+___
+
 ### RegisterCustomClaimTypeParams
 
 Re-exports [RegisterCustomClaimTypeParams](../wiki/api.procedures.types.RegisterCustomClaimTypeParams)
@@ -2734,6 +2769,12 @@ Re-exports [SetMetadataParams](../wiki/api.procedures.types#setmetadataparams)
 
 ___
 
+### SetMultiSigAdminParams
+
+Re-exports [SetMultiSigAdminParams](../wiki/api.procedures.types.SetMultiSigAdminParams)
+
+___
+
 ### SetPercentageTransferRestrictionsParams
 
 Re-exports [SetPercentageTransferRestrictionsParams](../wiki/api.procedures.types.SetPercentageTransferRestrictionsParams)
@@ -2761,6 +2802,12 @@ ___
 ### SettlementLeg
 
 Re-exports [SettlementLeg](../wiki/api.entities.Portfolio.types#settlementleg)
+
+___
+
+### SettlementResultEnum
+
+Renames and re-exports [InstructionStatusEnum](../wiki/api.client.types.InstructionStatusEnum)
 
 ___
 
@@ -2964,7 +3011,7 @@ ___
 
 ### TickerReservationDetails
 
-Re-exports [TickerReservationDetails](../wiki/api.entities.TickerReservation.types.TickerReservationDetails)
+Re-exports [TickerReservationDetails](../wiki/api.entities.TickerReservation.types#tickerreservationdetails)
 
 ___
 
@@ -3220,7 +3267,7 @@ Re-exports [WithdrawInstructionParams](../wiki/api.procedures.types#withdrawinst
 
 #### Defined in
 
-[middleware/typesV1.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/middleware/typesV1.ts#L10)
+[middleware/typesV1.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/middleware/typesV1.ts#L13)
 
 ___
 
@@ -3270,4 +3317,4 @@ All built-in and custom scalars, mapped to their actual values
 
 #### Defined in
 
-[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/middleware/types.ts#L13)
+[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/middleware/types.ts#L13)

@@ -6,18 +6,18 @@
 
 ### Properties
 
-- [ticker](../wiki/api.entities.KnownPermissionGroup.UniqueIdentifiers#ticker)
+- [assetId](../wiki/api.entities.KnownPermissionGroup.UniqueIdentifiers#assetid)
 - [type](../wiki/api.entities.KnownPermissionGroup.UniqueIdentifiers#type)
 
 ## Properties
 
-### ticker
+### assetId
 
-• **ticker**: `string`
+• **assetId**: `string`
 
 #### Defined in
 
-[api/entities/KnownPermissionGroup.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/KnownPermissionGroup.ts#L13)
+[api/entities/KnownPermissionGroup.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/KnownPermissionGroup.ts#L17)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[api/entities/KnownPermissionGroup.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/KnownPermissionGroup.ts#L12)
+[api/entities/KnownPermissionGroup.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/KnownPermissionGroup.ts#L16)

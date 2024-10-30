@@ -71,7 +71,7 @@ be narrowed via `instanceof` operator, or by using a more specific getter
 
 #### Defined in
 
-[api/entities/Asset/types.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/types.ts#L27)
+[api/entities/Asset/types.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/types.ts#L27)
 
 ___
 
@@ -87,16 +87,16 @@ each NFT **must** have an entry for each metadata value, the entry **should** co
 
 #### Defined in
 
-[api/entities/Asset/types.ts:242](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/types.ts#L242)
+[api/entities/Asset/types.ts:251](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/types.ts#L251)
 
 ___
 
 ### MetadataKeyId
 
-Ƭ **MetadataKeyId**: \{ `id`: `BigNumber` ; `type`: [`Global`](../wiki/api.entities.MetadataEntry.types.MetadataType#global)  } \| \{ `id`: `BigNumber` ; `ticker`: `string` ; `type`: [`Local`](../wiki/api.entities.MetadataEntry.types.MetadataType#local)  }
+Ƭ **MetadataKeyId**: \{ `id`: `BigNumber` ; `type`: [`Global`](../wiki/api.entities.MetadataEntry.types.MetadataType#global)  } \| \{ `assetId`: `string` ; `id`: `BigNumber` ; `ticker?`: `string` ; `type`: [`Local`](../wiki/api.entities.MetadataEntry.types.MetadataType#local)  }
 
 The data needed to uniquely identify a metadata specification
 
 #### Defined in
 
-[api/entities/Asset/types.ts:204](https://github.com/PolymeshAssociation/polymesh-sdk/blob/88db4a91/src/api/entities/Asset/types.ts#L204)
+[api/entities/Asset/types.ts:205](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/types.ts#L205)
