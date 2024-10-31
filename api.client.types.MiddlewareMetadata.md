@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[api/client/types.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/client/types.ts#L39)
+[api/client/types.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/client/types.ts#L39)
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/client/types.ts#L40)
+[api/client/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/client/types.ts#L40)
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/client/types.ts#L41)
+[api/client/types.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/client/types.ts#L41)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/client/types.ts#L42)
+[api/client/types.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/client/types.ts#L42)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/client/types.ts#L43)
+[api/client/types.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/client/types.ts#L43)
 
 ___
 
@@ -73,7 +73,7 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/client/types.ts#L44)
+[api/client/types.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/client/types.ts#L44)
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/client/types.ts#L46)
+[api/client/types.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/client/types.ts#L46)
 
 ___
 
@@ -93,4 +93,4 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/client/types.ts#L45)
+[api/client/types.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/client/types.ts#L45)

@@ -19,7 +19,7 @@ An nft collection, along with a subset of its NFTs
 
 #### Defined in
 
-[api/entities/Asset/types.ts:400](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/types.ts#L400)
+[api/entities/Asset/types.ts:400](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/entities/Asset/types.ts#L400)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/types.ts:401](https://github.com/PolymeshAssociation/polymesh-sdk/blob/447838f2/src/api/entities/Asset/types.ts#L401)
+[api/entities/Asset/types.ts:401](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/entities/Asset/types.ts#L401)
