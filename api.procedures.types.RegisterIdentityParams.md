@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[api/procedures/types.ts:848](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/procedures/types.ts#L848)
+[api/procedures/types.ts:848](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/procedures/types.ts#L848)
 
 ___
 
@@ -33,7 +33,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:852](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/procedures/types.ts#L852)
+[api/procedures/types.ts:852](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/procedures/types.ts#L852)
 
 ___
 
@@ -49,7 +49,7 @@ Each Account will need to accept the generated authorizations before being linke
 
 #### Defined in
 
-[api/procedures/types.ts:844](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/procedures/types.ts#L844)
+[api/procedures/types.ts:844](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/procedures/types.ts#L844)
 
 ___
 
@@ -61,4 +61,4 @@ The Account that should function as the primary key of the newly created Identit
 
 #### Defined in
 
-[api/procedures/types.ts:839](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/procedures/types.ts#L839)
+[api/procedures/types.ts:839](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/procedures/types.ts#L839)

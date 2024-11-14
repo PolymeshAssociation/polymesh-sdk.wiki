@@ -25,7 +25,7 @@ the chain doesn't use "Scoped" types, but they are needed here to discriminate t
 
 #### Defined in
 
-[api/entities/types.ts:286](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/entities/types.ts#L286)
+[api/entities/types.ts:288](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/types.ts#L288)
 
 ___
 
@@ -35,7 +35,7 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:285](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/entities/types.ts#L285)
+[api/entities/types.ts:287](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/types.ts#L287)
 
 ___
 
@@ -47,7 +47,7 @@ ScopedPercentage is an SDK only type, on chain it is `Balance` with a claimType 
 
 #### Defined in
 
-[api/entities/types.ts:294](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/entities/types.ts#L294)
+[api/entities/types.ts:296](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/types.ts#L296)
 
 ___
 
@@ -59,4 +59,4 @@ ScopedCount is an SDK only type, on chain it is `Count` with a claimType option 
 
 #### Defined in
 
-[api/entities/types.ts:290](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/entities/types.ts#L290)
+[api/entities/types.ts:292](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/types.ts#L292)

@@ -19,7 +19,7 @@ array of claims to be edited
 
 #### Defined in
 
-[api/procedures/types.ts:804](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/procedures/types.ts#L804)
+[api/procedures/types.ts:804](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/procedures/types.ts#L804)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:805](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/procedures/types.ts#L805)
+[api/procedures/types.ts:805](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/procedures/types.ts#L805)

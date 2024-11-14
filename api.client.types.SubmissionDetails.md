@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[api/client/types.ts:50](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/client/types.ts#L50)
+[api/client/types.ts:50](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/client/types.ts#L50)
 
 ___
 
@@ -31,7 +31,7 @@ The raw result of the transaction. Contains event data for the transaction
 
 #### Defined in
 
-[api/client/types.ts:56](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/client/types.ts#L56)
+[api/client/types.ts:56](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/client/types.ts#L56)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/client/types.ts#L52)
+[api/client/types.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/client/types.ts#L52)
 
 ___
 
@@ -51,4 +51,4 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/api/client/types.ts#L51)
+[api/client/types.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/client/types.ts#L51)

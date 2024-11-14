@@ -130,6 +130,7 @@
 - [CustomClaim](../wiki/types#customclaim)
 - [CustomClaimType](../wiki/types#customclaimtype)
 - [CustomClaimTypeWithDid](../wiki/types#customclaimtypewithdid)
+- [CustomClaimWithoutScope](../wiki/types#customclaimwithoutscope)
 - [CustomPermissionGroup](../wiki/types#custompermissiongroup)
 - [DecreaseAllowanceParams](../wiki/types#decreaseallowanceparams)
 - [DefaultPortfolio](../wiki/types#defaultportfolio)
@@ -1242,6 +1243,12 @@ ___
 ### CustomClaimTypeWithDid
 
 Re-exports [CustomClaimTypeWithDid](../wiki/api.client.types#customclaimtypewithdid)
+
+___
+
+### CustomClaimWithoutScope
+
+Re-exports [CustomClaimWithoutScope](../wiki/api.entities.types#customclaimwithoutscope)
 
 ___
 
@@ -3267,7 +3274,7 @@ Re-exports [WithdrawInstructionParams](../wiki/api.procedures.types#withdrawinst
 
 #### Defined in
 
-[middleware/typesV1.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/middleware/typesV1.ts#L13)
+[middleware/typesV1.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/middleware/typesV1.ts#L13)
 
 ___
 
@@ -3317,4 +3324,4 @@ All built-in and custom scalars, mapped to their actual values
 
 #### Defined in
 
-[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b55e6373/src/middleware/types.ts#L13)
+[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/middleware/types.ts#L13)
