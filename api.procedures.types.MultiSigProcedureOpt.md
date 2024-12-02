@@ -18,4 +18,4 @@ The block number for which the proposal expires
 
 #### Defined in
 
-[api/procedures/types.ts:143](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/procedures/types.ts#L143)
+[api/procedures/types.ts:143](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/procedures/types.ts#L143)

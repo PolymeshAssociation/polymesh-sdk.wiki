@@ -19,7 +19,7 @@ List of child keys along with their off chain authorization signatures
 
 #### Defined in
 
-[api/procedures/types.ts:1727](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/procedures/types.ts#L1727)
+[api/procedures/types.ts:1724](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/procedures/types.ts#L1724)
 
 ___
 
@@ -31,4 +31,4 @@ Expiry date until which all the off chain authorizations received from each key 
 
 #### Defined in
 
-[api/procedures/types.ts:1722](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/procedures/types.ts#L1722)
+[api/procedures/types.ts:1719](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/procedures/types.ts#L1719)

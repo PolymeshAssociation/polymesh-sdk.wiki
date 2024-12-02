@@ -8,7 +8,6 @@
 
 - [assetId](../wiki/api.entities.MetadataEntry.HumanReadable#assetid)
 - [id](../wiki/api.entities.MetadataEntry.HumanReadable#id)
-- [ticker](../wiki/api.entities.MetadataEntry.HumanReadable#ticker)
 - [type](../wiki/api.entities.MetadataEntry.HumanReadable#type)
 
 ## Properties
@@ -19,7 +18,7 @@
 
 #### Defined in
 
-[api/entities/MetadataEntry/index.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/MetadataEntry/index.ts#L39)
+[api/entities/MetadataEntry/index.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/MetadataEntry/index.ts#L35)
 
 ___
 
@@ -29,21 +28,7 @@ ___
 
 #### Defined in
 
-[api/entities/MetadataEntry/index.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/MetadataEntry/index.ts#L34)
-
-___
-
-### ticker
-
-• **ticker**: `string`
-
-**`Deprecated`**
-
-in favour of `assetId`
-
-#### Defined in
-
-[api/entities/MetadataEntry/index.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/MetadataEntry/index.ts#L38)
+[api/entities/MetadataEntry/index.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/MetadataEntry/index.ts#L34)
 
 ___
 
@@ -53,4 +38,4 @@ ___
 
 #### Defined in
 
-[api/entities/MetadataEntry/index.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/MetadataEntry/index.ts#L40)
+[api/entities/MetadataEntry/index.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/MetadataEntry/index.ts#L36)

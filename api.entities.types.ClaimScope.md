@@ -6,10 +6,20 @@
 
 ### Properties
 
+- [assetId](../wiki/api.entities.types.ClaimScope#assetid)
 - [scope](../wiki/api.entities.types.ClaimScope#scope)
-- [ticker](../wiki/api.entities.types.ClaimScope#ticker)
 
 ## Properties
+
+### assetId
+
+• `Optional` **assetId**: `string`
+
+#### Defined in
+
+[api/entities/types.ts:306](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/types.ts#L306)
+
+___
 
 ### scope
 
@@ -17,14 +27,4 @@
 
 #### Defined in
 
-[api/entities/types.ts:304](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/types.ts#L304)
-
-___
-
-### ticker
-
-• `Optional` **ticker**: `string`
-
-#### Defined in
-
-[api/entities/types.ts:305](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/types.ts#L305)
+[api/entities/types.ts:305](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/types.ts#L305)

@@ -10,7 +10,6 @@
 - [expiryDate](../wiki/api.entities.CheckpointSchedule.HumanReadable#expirydate)
 - [id](../wiki/api.entities.CheckpointSchedule.HumanReadable#id)
 - [pendingPoints](../wiki/api.entities.CheckpointSchedule.HumanReadable#pendingpoints)
-- [ticker](../wiki/api.entities.CheckpointSchedule.HumanReadable#ticker)
 
 ## Properties
 
@@ -20,7 +19,7 @@
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/CheckpointSchedule/index.ts#L24)
+[api/entities/CheckpointSchedule/index.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/CheckpointSchedule/index.ts#L20)
 
 ___
 
@@ -30,7 +29,7 @@ ___
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/CheckpointSchedule/index.ts#L26)
+[api/entities/CheckpointSchedule/index.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/CheckpointSchedule/index.ts#L22)
 
 ___
 
@@ -40,7 +39,7 @@ ___
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/CheckpointSchedule/index.ts#L19)
+[api/entities/CheckpointSchedule/index.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/CheckpointSchedule/index.ts#L19)
 
 ___
 
@@ -50,18 +49,4 @@ ___
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/CheckpointSchedule/index.ts#L25)
-
-___
-
-### ticker
-
-• **ticker**: `string`
-
-**`Deprecated`**
-
-in favour of `assetId`
-
-#### Defined in
-
-[api/entities/CheckpointSchedule/index.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/CheckpointSchedule/index.ts#L23)
+[api/entities/CheckpointSchedule/index.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/CheckpointSchedule/index.ts#L21)

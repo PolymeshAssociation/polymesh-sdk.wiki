@@ -171,6 +171,7 @@
 - [HistoricNftTransaction](../wiki/types#historicnfttransaction)
 - [HistoricPolyxTransaction](../wiki/types#historicpolyxtransaction)
 - [HistoricSettlement](../wiki/types#historicsettlement)
+- [HistoricalMultiSigProposal](../wiki/types#historicalmultisigproposal)
 - [Identity](../wiki/types#identity)
 - [IdentityBalance](../wiki/types#identitybalance)
 - [IdentityCondition](../wiki/types#identitycondition)
@@ -215,9 +216,6 @@
 - [InviteExternalAgentParams](../wiki/types#inviteexternalagentparams)
 - [IssueNftParams](../wiki/types#issuenftparams)
 - [IssueTokensParams](../wiki/types#issuetokensparams)
-- [JoinCreatorAsPrimary](../wiki/types#joincreatorasprimary)
-- [JoinCreatorAsSecondary](../wiki/types#joincreatorassecondary)
-- [JoinCreatorParams](../wiki/types#joincreatorparams)
 - [JoinIdentityAuthorizationData](../wiki/types#joinidentityauthorizationdata)
 - [JurisdictionClaim](../wiki/types#jurisdictionclaim)
 - [KnownAssetType](../wiki/types#knownassettype)
@@ -242,6 +240,7 @@
 - [MetadataWithValue](../wiki/types#metadatawithvalue)
 - [MiddlewareConfig](../wiki/types#middlewareconfig)
 - [MiddlewareMetadata](../wiki/types#middlewaremetadata)
+- [MiddlewarePaginationOptions](../wiki/types#middlewarepaginationoptions)
 - [ModifyAssetParams](../wiki/types#modifyassetparams)
 - [ModifyAssetTrustedClaimIssuersAddSetParams](../wiki/types#modifyassettrustedclaimissuersaddsetparams)
 - [ModifyAssetTrustedClaimIssuersRemoveParams](../wiki/types#modifyassettrustedclaimissuersremoveparams)
@@ -1492,6 +1491,12 @@ Re-exports [HistoricSettlement](../wiki/api.entities.Portfolio.types.HistoricSet
 
 ___
 
+### HistoricalMultiSigProposal
+
+Re-exports [HistoricalMultiSigProposal](../wiki/api.entities.Account.MultiSig.types.HistoricalMultiSigProposal)
+
+___
+
 ### Identity
 
 Re-exports [Identity](../wiki/api.entities.types#identity)
@@ -1756,24 +1761,6 @@ Re-exports [IssueTokensParams](../wiki/api.procedures.types.IssueTokensParams)
 
 ___
 
-### JoinCreatorAsPrimary
-
-Re-exports [JoinCreatorAsPrimary](../wiki/api.procedures.types.JoinCreatorAsPrimary)
-
-___
-
-### JoinCreatorAsSecondary
-
-Re-exports [JoinCreatorAsSecondary](../wiki/api.procedures.types.JoinCreatorAsSecondary)
-
-___
-
-### JoinCreatorParams
-
-Re-exports [JoinCreatorParams](../wiki/api.procedures.types#joincreatorparams)
-
-___
-
 ### JoinIdentityAuthorizationData
 
 Re-exports [JoinIdentityAuthorizationData](../wiki/api.entities.types#joinidentityauthorizationdata)
@@ -1915,6 +1902,12 @@ ___
 ### MiddlewareMetadata
 
 Re-exports [MiddlewareMetadata](../wiki/api.client.types.MiddlewareMetadata)
+
+___
+
+### MiddlewarePaginationOptions
+
+Re-exports [MiddlewarePaginationOptions](../wiki/api.entities.types.MiddlewarePaginationOptions)
 
 ___
 
@@ -3274,7 +3267,7 @@ Re-exports [WithdrawInstructionParams](../wiki/api.procedures.types#withdrawinst
 
 #### Defined in
 
-[middleware/typesV1.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/middleware/typesV1.ts#L13)
+[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/middleware/typesV1.ts#L9)
 
 ___
 
@@ -3324,4 +3317,4 @@ All built-in and custom scalars, mapped to their actual values
 
 #### Defined in
 
-[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/middleware/types.ts#L13)
+[middleware/types.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/middleware/types.ts#L9)

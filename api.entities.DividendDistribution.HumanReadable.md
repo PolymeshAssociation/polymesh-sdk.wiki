@@ -25,7 +25,6 @@
 - [perShare](../wiki/api.entities.DividendDistribution.HumanReadable#pershare)
 - [targets](../wiki/api.entities.DividendDistribution.HumanReadable#targets)
 - [taxWithholdings](../wiki/api.entities.DividendDistribution.HumanReadable#taxwithholdings)
-- [ticker](../wiki/api.entities.DividendDistribution.HumanReadable#ticker)
 
 ## Properties
 
@@ -39,7 +38,7 @@
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/CorporateAction.ts#L26)
+[api/entities/CorporateAction.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/CorporateAction.ts#L22)
 
 ___
 
@@ -49,7 +48,7 @@ ___
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/DividendDistribution/index.ts#L65)
+[api/entities/DividendDistribution/index.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/DividendDistribution/index.ts#L65)
 
 ___
 
@@ -63,7 +62,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/CorporateAction.ts#L27)
+[api/entities/CorporateAction.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/CorporateAction.ts#L23)
 
 ___
 
@@ -77,7 +76,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/CorporateAction.ts#L30)
+[api/entities/CorporateAction.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/CorporateAction.ts#L26)
 
 ___
 
@@ -91,7 +90,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/CorporateAction.ts#L28)
+[api/entities/CorporateAction.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/CorporateAction.ts#L24)
 
 ___
 
@@ -101,7 +100,7 @@ ___
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/DividendDistribution/index.ts#L68)
+[api/entities/DividendDistribution/index.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/DividendDistribution/index.ts#L68)
 
 ___
 
@@ -115,7 +114,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/CorporateAction.ts#L21)
+[api/entities/CorporateAction.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/CorporateAction.ts#L21)
 
 ___
 
@@ -125,7 +124,7 @@ ___
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/DividendDistribution/index.ts#L67)
+[api/entities/DividendDistribution/index.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/DividendDistribution/index.ts#L67)
 
 ___
 
@@ -142,7 +141,7 @@ ___
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:64](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/DividendDistribution/index.ts#L64)
+[api/entities/DividendDistribution/index.ts:64](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/DividendDistribution/index.ts#L64)
 
 ___
 
@@ -152,7 +151,7 @@ ___
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/DividendDistribution/index.ts#L69)
+[api/entities/DividendDistribution/index.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/DividendDistribution/index.ts#L69)
 
 ___
 
@@ -162,7 +161,7 @@ ___
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/DividendDistribution/index.ts#L66)
+[api/entities/DividendDistribution/index.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/DividendDistribution/index.ts#L66)
 
 ___
 
@@ -183,7 +182,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/CorporateAction.ts#L29)
+[api/entities/CorporateAction.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/CorporateAction.ts#L25)
 
 ___
 
@@ -197,22 +196,4 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/CorporateAction.ts#L31)
-
-___
-
-### ticker
-
-• **ticker**: `string`
-
-**`Deprecated`**
-
-in favour of `assetId`
-
-#### Inherited from
-
-[HumanReadable](../wiki/api.entities.CorporateAction.HumanReadable).[ticker](../wiki/api.entities.CorporateAction.HumanReadable#ticker)
-
-#### Defined in
-
-[api/entities/CorporateAction.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/3cc570ad/src/api/entities/CorporateAction.ts#L25)
+[api/entities/CorporateAction.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/CorporateAction.ts#L27)
