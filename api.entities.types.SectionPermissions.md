@@ -33,7 +33,7 @@ Whether the permissions are inclusive or exclusive
 
 #### Defined in
 
-[api/entities/types.ts:622](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/types.ts#L622)
+[api/entities/types.ts:622](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/types.ts#L622)
 
 ___
 
@@ -45,4 +45,4 @@ Values to be included/excluded
 
 #### Defined in
 
-[api/entities/types.ts:618](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/types.ts#L618)
+[api/entities/types.ts:618](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/types.ts#L618)

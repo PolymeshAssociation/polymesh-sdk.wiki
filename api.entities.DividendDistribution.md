@@ -23,4 +23,4 @@
 
 #### Defined in
 
-[api/entities/DividendDistribution/index.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/DividendDistribution/index.ts#L81)
+[api/entities/DividendDistribution/index.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/DividendDistribution/index.ts#L81)

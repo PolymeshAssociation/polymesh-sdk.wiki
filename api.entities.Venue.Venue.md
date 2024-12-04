@@ -44,7 +44,7 @@ identifier number of the Venue
 
 #### Defined in
 
-[api/entities/Venue/index.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Venue/index.ts#L77)
+[api/entities/Venue/index.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Venue/index.ts#L77)
 
 ___
 
@@ -58,7 +58,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -91,7 +91,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Venue/index.ts:314](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Venue/index.ts#L314)
+[api/entities/Venue/index.ts:314](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Venue/index.ts#L314)
 
 ___
 
@@ -124,7 +124,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Venue/index.ts:327](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Venue/index.ts#L327)
+[api/entities/Venue/index.ts:327](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Venue/index.ts#L327)
 
 ___
 
@@ -161,7 +161,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Venue/index.ts:355](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Venue/index.ts#L355)
+[api/entities/Venue/index.ts:355](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Venue/index.ts#L355)
 
 ___
 
@@ -177,7 +177,7 @@ Retrieve information specific to this Venue
 
 #### Defined in
 
-[api/entities/Venue/index.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Venue/index.ts#L150)
+[api/entities/Venue/index.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Venue/index.ts#L150)
 
 ___
 
@@ -197,7 +197,7 @@ Determine whether this Venue exists on chain
 
 #### Defined in
 
-[api/entities/Venue/index.ts:131](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Venue/index.ts#L131)
+[api/entities/Venue/index.ts:131](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Venue/index.ts#L131)
 
 ___
 
@@ -214,7 +214,7 @@ Only these signers are allowed to affirm off-chain instructions
 
 #### Defined in
 
-[api/entities/Venue/index.ts:283](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Venue/index.ts#L283)
+[api/entities/Venue/index.ts:283](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Venue/index.ts#L283)
 
 ___
 
@@ -246,7 +246,7 @@ supports pagination
 
 #### Defined in
 
-[api/entities/Venue/index.ts:239](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Venue/index.ts#L239)
+[api/entities/Venue/index.ts:239](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Venue/index.ts#L239)
 
 ___
 
@@ -262,7 +262,7 @@ Retrieve all pending and failed Instructions in this Venue
 
 #### Defined in
 
-[api/entities/Venue/index.ts:179](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Venue/index.ts#L179)
+[api/entities/Venue/index.ts:179](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Venue/index.ts#L179)
 
 ___
 
@@ -288,7 +288,7 @@ Determine whether this Entity is the same as another one
 
 #### Defined in
 
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Entity.ts#L61)
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Entity.ts#L61)
 
 ___
 
@@ -321,7 +321,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Venue/index.ts:340](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Venue/index.ts#L340)
+[api/entities/Venue/index.ts:340](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Venue/index.ts#L340)
 
 ___
 
@@ -358,7 +358,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Venue/index.ts:370](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Venue/index.ts#L370)
+[api/entities/Venue/index.ts:370](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Venue/index.ts#L370)
 
 ___
 
@@ -378,7 +378,7 @@ Return the Venue's ID
 
 #### Defined in
 
-[api/entities/Venue/index.ts:377](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Venue/index.ts#L377)
+[api/entities/Venue/index.ts:377](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Venue/index.ts#L377)
 
 ___
 
@@ -410,7 +410,7 @@ Generate the Entity's UUID from its identifying properties
 
 #### Defined in
 
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Entity.ts#L14)
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Entity.ts#L14)
 
 ___
 
@@ -442,4 +442,4 @@ Unserialize a UUID into its Unique Identifiers
 
 #### Defined in
 
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Entity.ts#L23)
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Entity.ts#L23)

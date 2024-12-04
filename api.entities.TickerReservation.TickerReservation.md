@@ -41,7 +41,7 @@ reserved ticker
 
 #### Defined in
 
-[api/entities/TickerReservation/index.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/TickerReservation/index.ts#L59)
+[api/entities/TickerReservation/index.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/TickerReservation/index.ts#L59)
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -88,7 +88,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/TickerReservation/index.ts:213](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/TickerReservation/index.ts#L213)
+[api/entities/TickerReservation/index.ts:213](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/TickerReservation/index.ts#L213)
 
 ___
 
@@ -108,7 +108,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/TickerReservation/index.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/TickerReservation/index.ts#L99)
+[api/entities/TickerReservation/index.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/TickerReservation/index.ts#L99)
 
 ▸ **details**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -124,7 +124,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/TickerReservation/index.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/TickerReservation/index.ts#L100)
+[api/entities/TickerReservation/index.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/TickerReservation/index.ts#L100)
 
 ___
 
@@ -144,7 +144,7 @@ Determine whether this Ticker Reservation exists on chain
 
 #### Defined in
 
-[api/entities/TickerReservation/index.ts:238](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/TickerReservation/index.ts#L238)
+[api/entities/TickerReservation/index.ts:238](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/TickerReservation/index.ts#L238)
 
 ___
 
@@ -177,7 +177,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/TickerReservation/index.ts:200](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/TickerReservation/index.ts#L200)
+[api/entities/TickerReservation/index.ts:200](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/TickerReservation/index.ts#L200)
 
 ___
 
@@ -203,7 +203,7 @@ Determine whether this Entity is the same as another one
 
 #### Defined in
 
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Entity.ts#L61)
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Entity.ts#L61)
 
 ___
 
@@ -223,7 +223,7 @@ Return the Reservation's ticker
 
 #### Defined in
 
-[api/entities/TickerReservation/index.ts:257](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/TickerReservation/index.ts#L257)
+[api/entities/TickerReservation/index.ts:257](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/TickerReservation/index.ts#L257)
 
 ___
 
@@ -263,7 +263,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/TickerReservation/index.ts:231](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/TickerReservation/index.ts#L231)
+[api/entities/TickerReservation/index.ts:231](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/TickerReservation/index.ts#L231)
 
 ___
 
@@ -295,7 +295,7 @@ Generate the Entity's UUID from its identifying properties
 
 #### Defined in
 
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Entity.ts#L14)
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Entity.ts#L14)
 
 ___
 
@@ -327,4 +327,4 @@ Unserialize a UUID into its Unique Identifiers
 
 #### Defined in
 
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Entity.ts#L23)
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Entity.ts#L23)

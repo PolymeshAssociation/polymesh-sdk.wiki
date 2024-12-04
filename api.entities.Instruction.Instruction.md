@@ -54,7 +54,7 @@ Unique identifier number of the instruction
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:125](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L125)
+[api/entities/Instruction/index.ts:125](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L125)
 
 ___
 
@@ -68,7 +68,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -96,7 +96,7 @@ this method is of type [OptionalArgsProcedureMethod](../wiki/api.procedures.type
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:807](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L807)
+[api/entities/Instruction/index.ts:807](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L807)
 
 ___
 
@@ -124,7 +124,7 @@ this method is of type [OptionalArgsProcedureMethod](../wiki/api.procedures.type
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:841](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L841)
+[api/entities/Instruction/index.ts:841](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L841)
 
 ___
 
@@ -151,7 +151,7 @@ if
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:463](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L463)
+[api/entities/Instruction/index.ts:463](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L463)
 
 ___
 
@@ -179,7 +179,7 @@ this method is of type [OptionalArgsProcedureMethod](../wiki/api.procedures.type
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:861](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L861)
+[api/entities/Instruction/index.ts:861](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L861)
 
 ___
 
@@ -199,7 +199,7 @@ Determine whether this Instruction exists on chain (or existed and was pruned)
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:304](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L304)
+[api/entities/Instruction/index.ts:304](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L304)
 
 ___
 
@@ -226,7 +226,7 @@ Generate an offchain affirmation receipt for a specific leg and UID
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:1191](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L1191)
+[api/entities/Instruction/index.ts:1191](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L1191)
 
 ___
 
@@ -262,7 +262,7 @@ if
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:499](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L499)
+[api/entities/Instruction/index.ts:499](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L499)
 
 ___
 
@@ -285,7 +285,7 @@ Retrieve all the involved portfolios in this Instruction where the given identit
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:912](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L912)
+[api/entities/Instruction/index.ts:912](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L912)
 
 ___
 
@@ -322,7 +322,7 @@ if
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:687](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L687)
+[api/entities/Instruction/index.ts:687](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L687)
 
 ___
 
@@ -349,7 +349,7 @@ if
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:966](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L966)
+[api/entities/Instruction/index.ts:966](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L966)
 
 ___
 
@@ -384,7 +384,7 @@ if
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:1111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L1111)
+[api/entities/Instruction/index.ts:1111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L1111)
 
 ___
 
@@ -411,7 +411,7 @@ if
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:1046](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L1046)
+[api/entities/Instruction/index.ts:1046](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L1046)
 
 ___
 
@@ -431,7 +431,7 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:732](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L732)
+[api/entities/Instruction/index.ts:732](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L732)
 
 ___
 
@@ -457,7 +457,7 @@ Determine whether this Entity is the same as another one
 
 #### Defined in
 
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Entity.ts#L61)
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Entity.ts#L61)
 
 ___
 
@@ -474,7 +474,7 @@ Retrieve whether the Instruction has already been executed and pruned from
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:216](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L216)
+[api/entities/Instruction/index.ts:216](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L216)
 
 ___
 
@@ -490,7 +490,7 @@ Retrieve whether the Instruction is still pending on chain
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:245](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L245)
+[api/entities/Instruction/index.ts:245](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L245)
 
 ___
 
@@ -521,7 +521,7 @@ current status as `Executed` means that the Instruction has been executed/reject
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:270](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L270)
+[api/entities/Instruction/index.ts:270](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L270)
 
 ___
 
@@ -561,7 +561,7 @@ this method is of type [OptionalArgsProcedureMethod](../wiki/api.procedures.type
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:797](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L797)
+[api/entities/Instruction/index.ts:797](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L797)
 
 ___
 
@@ -600,7 +600,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:831](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L831)
+[api/entities/Instruction/index.ts:831](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L831)
 
 ___
 
@@ -620,7 +620,7 @@ Return the Instruction's ID
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:905](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L905)
+[api/entities/Instruction/index.ts:905](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L905)
 
 ___
 
@@ -648,7 +648,7 @@ this method is of type [OptionalArgsProcedureMethod](../wiki/api.procedures.type
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:817](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L817)
+[api/entities/Instruction/index.ts:817](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L817)
 
 ___
 
@@ -675,7 +675,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/Instruction/index.ts:851](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Instruction/index.ts#L851)
+[api/entities/Instruction/index.ts:851](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Instruction/index.ts#L851)
 
 ___
 
@@ -707,7 +707,7 @@ Generate the Entity's UUID from its identifying properties
 
 #### Defined in
 
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Entity.ts#L14)
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Entity.ts#L14)
 
 ___
 
@@ -739,4 +739,4 @@ Unserialize a UUID into its Unique Identifiers
 
 #### Defined in
 
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Entity.ts#L23)
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Entity.ts#L23)
