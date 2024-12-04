@@ -59,7 +59,7 @@ Class used to manage functionality common to all assets.
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L71)
+[api/entities/Asset/Base/BaseAsset.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L71)
 
 ___
 
@@ -69,7 +69,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L72)
+[api/entities/Asset/Base/BaseAsset.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L72)
 
 ___
 
@@ -81,7 +81,7 @@ Unique ID of the Asset in UUID format
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L79)
+[api/entities/Asset/Base/BaseAsset.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L79)
 
 ___
 
@@ -91,7 +91,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L73)
+[api/entities/Asset/Base/BaseAsset.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L73)
 
 ___
 
@@ -101,7 +101,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L74)
+[api/entities/Asset/Base/BaseAsset.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L74)
 
 ___
 
@@ -115,7 +115,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Entity.ts#L46)
 
 ## Accessors
 
@@ -135,7 +135,7 @@ Although UUID format is the usual representation of asset IDs, generic polkadot/
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L86)
+[api/entities/Asset/Base/BaseAsset.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L86)
 
 ## Methods
 
@@ -163,7 +163,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:241](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L241)
+[api/entities/Asset/Base/BaseAsset.ts:241](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L241)
 
 ___
 
@@ -183,7 +183,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:518](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L518)
+[api/entities/Asset/Base/BaseAsset.ts:518](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L518)
 
 ▸ **currentFundingRound**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -199,7 +199,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:519](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L519)
+[api/entities/Asset/Base/BaseAsset.ts:519](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L519)
 
 ___
 
@@ -219,7 +219,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:360](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L360)
+[api/entities/Asset/Base/BaseAsset.ts:360](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L360)
 
 ▸ **details**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -235,7 +235,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:361](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L361)
+[api/entities/Asset/Base/BaseAsset.ts:361](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L361)
 
 ___
 
@@ -262,7 +262,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:221](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L221)
+[api/entities/Asset/Base/BaseAsset.ts:221](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L221)
 
 ___
 
@@ -282,7 +282,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:287](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L287)
+[api/entities/Asset/Base/BaseAsset.ts:287](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L287)
 
 ▸ **getIdentifiers**(`callback?`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -298,7 +298,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:288](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L288)
+[api/entities/Asset/Base/BaseAsset.ts:288](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L288)
 
 ___
 
@@ -314,7 +314,7 @@ Get required Asset mediators. These Identities must approve any Instruction invo
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:463](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L463)
+[api/entities/Asset/Base/BaseAsset.ts:463](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L463)
 
 ___
 
@@ -330,7 +330,7 @@ Get venue filtering details
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:483](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L483)
+[api/entities/Asset/Base/BaseAsset.ts:483](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L483)
 
 ___
 
@@ -356,7 +356,7 @@ Determine whether this Entity is the same as another one
 
 #### Defined in
 
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Entity.ts#L61)
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Entity.ts#L61)
 
 ___
 
@@ -376,7 +376,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:326](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L326)
+[api/entities/Asset/Base/BaseAsset.ts:326](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L326)
 
 ▸ **isFrozen**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -392,7 +392,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:327](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L327)
+[api/entities/Asset/Base/BaseAsset.ts:327](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L327)
 
 ___
 
@@ -425,7 +425,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:264](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L264)
+[api/entities/Asset/Base/BaseAsset.ts:264](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L264)
 
 ___
 
@@ -465,7 +465,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:135](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L135)
+[api/entities/Asset/Base/BaseAsset.ts:135](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L135)
 
 ___
 
@@ -493,7 +493,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:251](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L251)
+[api/entities/Asset/Base/BaseAsset.ts:251](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L251)
 
 ___
 
@@ -521,7 +521,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L111)
+[api/entities/Asset/Base/BaseAsset.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L111)
 
 ___
 
@@ -541,7 +541,7 @@ Return the BaseAsset's ID
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:575](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L575)
+[api/entities/Asset/Base/BaseAsset.ts:575](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L575)
 
 ___
 
@@ -576,7 +576,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L101)
+[api/entities/Asset/Base/BaseAsset.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L101)
 
 ___
 
@@ -603,7 +603,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:231](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L231)
+[api/entities/Asset/Base/BaseAsset.ts:231](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L231)
 
 ___
 
@@ -638,7 +638,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:278](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/Base/BaseAsset.ts#L278)
+[api/entities/Asset/Base/BaseAsset.ts:278](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/Base/BaseAsset.ts#L278)
 
 ___
 
@@ -670,7 +670,7 @@ Generate the Entity's UUID from its identifying properties
 
 #### Defined in
 
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Entity.ts#L14)
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Entity.ts#L14)
 
 ___
 
@@ -702,4 +702,4 @@ Unserialize a UUID into its Unique Identifiers
 
 #### Defined in
 
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Entity.ts#L23)
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Entity.ts#L23)

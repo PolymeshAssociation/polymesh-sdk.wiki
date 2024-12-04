@@ -29,7 +29,7 @@
 
 #### Defined in
 
-[api/procedures/types.ts:164](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/procedures/types.ts#L164)
+[api/procedures/types.ts:164](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/procedures/types.ts#L164)
 
 ## Table of contents
 
@@ -60,4 +60,4 @@
 
 #### Defined in
 
-[api/procedures/types.ts:167](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/procedures/types.ts#L167)
+[api/procedures/types.ts:167](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/procedures/types.ts#L167)

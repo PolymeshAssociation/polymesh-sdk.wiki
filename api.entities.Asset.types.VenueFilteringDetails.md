@@ -19,7 +19,7 @@ If `isEnabled` is true, then only these venues are allowed to create instruction
 
 #### Defined in
 
-[api/entities/Asset/types.ts:235](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/types.ts#L235)
+[api/entities/Asset/types.ts:235](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/types.ts#L235)
 
 ___
 
@@ -31,4 +31,4 @@ Whether or not Venue filtering is enabled. If enabled then only allowed the Venu
 
 #### Defined in
 
-[api/entities/Asset/types.ts:231](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/types.ts#L231)
+[api/entities/Asset/types.ts:231](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/types.ts#L231)

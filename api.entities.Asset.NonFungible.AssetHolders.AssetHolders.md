@@ -42,4 +42,4 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/entities/Asset/NonFungible/AssetHolders/index.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/entities/Asset/NonFungible/AssetHolders/index.ts#L19)
+[api/entities/Asset/NonFungible/AssetHolders/index.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/entities/Asset/NonFungible/AssetHolders/index.ts#L19)

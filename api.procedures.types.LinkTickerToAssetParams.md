@@ -18,4 +18,4 @@ The ticker to attach
 
 #### Defined in
 
-[api/procedures/types.ts:1464](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b326c42c/src/api/procedures/types.ts#L1464)
+[api/procedures/types.ts:1464](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f853/src/api/procedures/types.ts#L1464)
