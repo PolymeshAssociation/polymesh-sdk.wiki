@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[api/procedures/types.ts:870](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/procedures/types.ts#L870)
+[api/procedures/types.ts:869](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/procedures/types.ts#L869)
 
 ___
 
@@ -32,7 +32,7 @@ Identity or the DID of the Identity that is to be rotated
 
 #### Defined in
 
-[api/procedures/types.ts:865](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/procedures/types.ts#L865)
+[api/procedures/types.ts:864](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/procedures/types.ts#L864)
 
 ___
 
@@ -44,4 +44,4 @@ The Account that will be attested to become the primary key of the `identity`. C
 
 #### Defined in
 
-[api/procedures/types.ts:860](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/procedures/types.ts#L860)
+[api/procedures/types.ts:859](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/procedures/types.ts#L859)

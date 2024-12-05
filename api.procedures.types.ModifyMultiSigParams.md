@@ -20,7 +20,7 @@ The MultiSig to be modified
 
 #### Defined in
 
-[api/procedures/types.ts:1648](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/procedures/types.ts#L1648)
+[api/procedures/types.ts:1636](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/procedures/types.ts#L1636)
 
 ___
 
@@ -32,16 +32,16 @@ The required number of signatures for the MultiSig
 
 #### Defined in
 
-[api/procedures/types.ts:1656](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/procedures/types.ts#L1656)
+[api/procedures/types.ts:1644](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/procedures/types.ts#L1644)
 
 ___
 
 ### signers
 
-• `Optional` **signers**: [`Account`](../wiki/api.entities.Account.Account)[]
+• `Optional` **signers**: [`Signer`](../wiki/api.entities.types#signer)[]
 
-The signer accounts to set for the MultiSig
+The signers to set for the MultiSig
 
 #### Defined in
 
-[api/procedures/types.ts:1652](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/procedures/types.ts#L1652)
+[api/procedures/types.ts:1640](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/procedures/types.ts#L1640)

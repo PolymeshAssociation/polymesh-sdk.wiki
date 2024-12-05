@@ -27,7 +27,7 @@ Type of Authorization Request
 
 #### Defined in
 
-[api/entities/types.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/types.ts#L133)
+[api/entities/types.ts:128](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/types.ts#L128)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:138](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/types.ts#L138)
+[api/entities/types.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/types.ts#L133)
 
 ___
 
@@ -47,7 +47,7 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:130](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/types.ts#L130)
+[api/entities/types.ts:125](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/types.ts#L125)
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/types.ts#L137)
+[api/entities/types.ts:132](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/types.ts#L132)
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:135](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/types.ts#L135)
+[api/entities/types.ts:130](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/types.ts#L130)
 
 ___
 
@@ -77,7 +77,7 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:136](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/types.ts#L136)
+[api/entities/types.ts:131](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/types.ts#L131)
 
 ___
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:131](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/types.ts#L131)
+[api/entities/types.ts:126](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/types.ts#L126)
 
 ___
 
@@ -97,7 +97,7 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:139](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/types.ts#L139)
+[api/entities/types.ts:134](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/types.ts#L134)
 
 ___
 
@@ -107,7 +107,7 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:134](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/types.ts#L134)
+[api/entities/types.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/types.ts#L129)
 
 ___
 
@@ -117,4 +117,4 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:132](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/types.ts#L132)
+[api/entities/types.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/types.ts#L127)

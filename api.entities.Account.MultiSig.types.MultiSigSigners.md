@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[api/entities/Account/MultiSig/types.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Account/MultiSig/types.ts#L14)
+[api/entities/Account/MultiSig/types.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/Account/MultiSig/types.ts#L14)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account/MultiSig/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Account/MultiSig/types.ts#L15)
+[api/entities/Account/MultiSig/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/Account/MultiSig/types.ts#L15)
 
 ___
 
@@ -39,14 +39,14 @@ ___
 
 #### Defined in
 
-[api/entities/Account/MultiSig/types.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Account/MultiSig/types.ts#L12)
+[api/entities/Account/MultiSig/types.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/Account/MultiSig/types.ts#L12)
 
 ___
 
 ### signers
 
-• **signers**: [`Account`](../wiki/api.entities.Account.Account)[]
+• **signers**: [`Signer`](../wiki/api.entities.types#signer)[]
 
 #### Defined in
 
-[api/entities/Account/MultiSig/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Account/MultiSig/types.ts#L13)
+[api/entities/Account/MultiSig/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/Account/MultiSig/types.ts#L13)

@@ -7,6 +7,7 @@
 ### Properties
 
 - [assetId](../wiki/api.entities.KnownPermissionGroup.HumanReadable#assetid)
+- [ticker](../wiki/api.entities.KnownPermissionGroup.HumanReadable#ticker)
 - [type](../wiki/api.entities.KnownPermissionGroup.HumanReadable#type)
 
 ## Properties
@@ -17,7 +18,21 @@
 
 #### Defined in
 
-[api/entities/KnownPermissionGroup.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/KnownPermissionGroup.ts#L8)
+[api/entities/KnownPermissionGroup.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/KnownPermissionGroup.ts#L12)
+
+___
+
+### ticker
+
+• **ticker**: `string`
+
+**`Deprecated`**
+
+in favour of `assetId`
+
+#### Defined in
+
+[api/entities/KnownPermissionGroup.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/KnownPermissionGroup.ts#L11)
 
 ___
 
@@ -27,4 +42,4 @@ ___
 
 #### Defined in
 
-[api/entities/KnownPermissionGroup.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/KnownPermissionGroup.ts#L7)
+[api/entities/KnownPermissionGroup.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/KnownPermissionGroup.ts#L7)

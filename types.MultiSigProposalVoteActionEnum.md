@@ -19,7 +19,7 @@ Represents action performed on MultiSig proposal
 
 #### Defined in
 
-[middleware/types.ts:104350](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/middleware/types.ts#L104350)
+[middleware/types.ts:102870](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/middleware/types.ts#L102870)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:104351](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/middleware/types.ts#L104351)
+[middleware/types.ts:102871](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/middleware/types.ts#L102871)

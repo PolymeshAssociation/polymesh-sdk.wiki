@@ -21,7 +21,7 @@ Allows for historical data to be queried. Required for some methods to work
 
 #### Defined in
 
-[api/client/Polymesh.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/client/Polymesh.ts#L52)
+[api/client/Polymesh.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/client/Polymesh.ts#L51)
 
 ___
 
@@ -37,7 +37,7 @@ subscription features are not available if an http URL is provided
 
 #### Defined in
 
-[api/client/Polymesh.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/client/Polymesh.ts#L44)
+[api/client/Polymesh.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/client/Polymesh.ts#L43)
 
 ___
 
@@ -49,7 +49,7 @@ Advanced options that will be used with the underling polkadot.js instance
 
 #### Defined in
 
-[api/client/Polymesh.ts:56](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/client/Polymesh.ts#L56)
+[api/client/Polymesh.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/client/Polymesh.ts#L55)
 
 ___
 
@@ -61,4 +61,4 @@ Handles signing of transactions. Required to be set before submitting transactio
 
 #### Defined in
 
-[api/client/Polymesh.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/client/Polymesh.ts#L48)
+[api/client/Polymesh.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/client/Polymesh.ts#L47)

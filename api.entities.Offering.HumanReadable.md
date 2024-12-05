@@ -8,6 +8,7 @@
 
 - [assetId](../wiki/api.entities.Offering.HumanReadable#assetid)
 - [id](../wiki/api.entities.Offering.HumanReadable#id)
+- [ticker](../wiki/api.entities.Offering.HumanReadable#ticker)
 
 ## Properties
 
@@ -17,7 +18,7 @@
 
 #### Defined in
 
-[api/entities/Offering/index.ts:49](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Offering/index.ts#L49)
+[api/entities/Offering/index.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/Offering/index.ts#L53)
 
 ___
 
@@ -27,4 +28,18 @@ ___
 
 #### Defined in
 
-[api/entities/Offering/index.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/Offering/index.ts#L48)
+[api/entities/Offering/index.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/Offering/index.ts#L48)
+
+___
+
+### ticker
+
+• **ticker**: `string`
+
+**`Deprecated`**
+
+in favour of `assetId`
+
+#### Defined in
+
+[api/entities/Offering/index.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/Offering/index.ts#L52)

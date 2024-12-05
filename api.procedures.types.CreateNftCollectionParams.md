@@ -30,7 +30,7 @@ for spec version before 7.x, this value is overwritten by `ticker` value
 
 #### Defined in
 
-[api/procedures/types.ts:738](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/procedures/types.ts#L738)
+[api/procedures/types.ts:737](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/procedures/types.ts#L737)
 
 ___
 
@@ -47,7 +47,7 @@ If `imageUri` is specified as a collection key, then each token will need to be 
 
 #### Defined in
 
-[api/procedures/types.ts:767](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/procedures/types.ts#L767)
+[api/procedures/types.ts:766](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/procedures/types.ts#L766)
 
 ___
 
@@ -59,7 +59,7 @@ Links to off chain documents related to the NftCollection
 
 #### Defined in
 
-[api/procedures/types.ts:771](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/procedures/types.ts#L771)
+[api/procedures/types.ts:770](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/procedures/types.ts#L770)
 
 ___
 
@@ -71,7 +71,7 @@ A optional field that can be used to provide information about the funding state
 
 #### Defined in
 
-[api/procedures/types.ts:776](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/procedures/types.ts#L776)
+[api/procedures/types.ts:775](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/procedures/types.ts#L775)
 
 ___
 
@@ -83,7 +83,7 @@ The collection name. defaults to `ticker`
 
 #### Defined in
 
-[api/procedures/types.ts:751](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/procedures/types.ts#L751)
+[api/procedures/types.ts:750](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/procedures/types.ts#L750)
 
 ___
 
@@ -101,7 +101,7 @@ if provided a BigNumber that does not correspond to a custom type
 
 #### Defined in
 
-[api/procedures/types.ts:756](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/procedures/types.ts#L756)
+[api/procedures/types.ts:755](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/procedures/types.ts#L755)
 
 ___
 
@@ -113,7 +113,7 @@ array of domestic or international alphanumeric security identifiers for the Ass
 
 #### Defined in
 
-[api/procedures/types.ts:760](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/procedures/types.ts#L760)
+[api/procedures/types.ts:759](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/procedures/types.ts#L759)
 
 ___
 
@@ -132,4 +132,4 @@ This value is mandatory for spec version before 7.x
 
 #### Defined in
 
-[api/procedures/types.ts:747](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/procedures/types.ts#L747)
+[api/procedures/types.ts:746](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/procedures/types.ts#L746)

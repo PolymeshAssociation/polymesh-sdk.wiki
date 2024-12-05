@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[generated/types.ts:569](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/generated/types.ts#L569)
+[generated/types.ts:569](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/generated/types.ts#L569)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:568](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/generated/types.ts#L568)
+[generated/types.ts:568](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/generated/types.ts#L568)
 
 ___
 
@@ -40,7 +40,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:570](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/generated/types.ts#L570)
+[generated/types.ts:570](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/generated/types.ts#L570)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:571](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/generated/types.ts#L571)
+[generated/types.ts:571](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/generated/types.ts#L571)
 
 ___
 
@@ -60,4 +60,4 @@ ___
 
 #### Defined in
 
-[generated/types.ts:572](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/generated/types.ts#L572)
+[generated/types.ts:572](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/generated/types.ts#L572)

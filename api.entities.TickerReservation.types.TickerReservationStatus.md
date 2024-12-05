@@ -20,7 +20,7 @@ an Asset using this ticker has already been created
 
 #### Defined in
 
-[api/entities/TickerReservation/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/TickerReservation/types.ts#L15)
+[api/entities/TickerReservation/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/TickerReservation/types.ts#L15)
 
 ___
 
@@ -32,7 +32,7 @@ ticker hasn't been reserved or previous reservation expired
 
 #### Defined in
 
-[api/entities/TickerReservation/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/TickerReservation/types.ts#L7)
+[api/entities/TickerReservation/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/TickerReservation/types.ts#L7)
 
 ___
 
@@ -44,4 +44,4 @@ ticker is currently reserved
 
 #### Defined in
 
-[api/entities/TickerReservation/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/TickerReservation/types.ts#L11)
+[api/entities/TickerReservation/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/TickerReservation/types.ts#L11)

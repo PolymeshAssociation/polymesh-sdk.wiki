@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/CorporateAction.ts#L32)
+[api/entities/CorporateAction.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/CorporateAction.ts#L36)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/CorporateAction.ts#L35)
+[api/entities/CorporateAction.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/CorporateAction.ts#L39)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/CorporateAction.ts#L33)
+[api/entities/CorporateAction.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/CorporateAction.ts#L37)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/CorporateAction.ts#L31)
+[api/entities/CorporateAction.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/CorporateAction.ts#L35)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/CorporateAction.ts#L34)
+[api/entities/CorporateAction.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/CorporateAction.ts#L38)
 
 ___
 
@@ -71,4 +71,4 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateAction.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5348f8535/src/api/entities/CorporateAction.ts#L36)
+[api/entities/CorporateAction.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/entities/CorporateAction.ts#L40)
