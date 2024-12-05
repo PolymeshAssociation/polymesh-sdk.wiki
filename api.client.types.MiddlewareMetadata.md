@@ -11,6 +11,7 @@
 - [indexerHealthy](../wiki/api.client.types.MiddlewareMetadata#indexerhealthy)
 - [lastProcessedHeight](../wiki/api.client.types.MiddlewareMetadata#lastprocessedheight)
 - [lastProcessedTimestamp](../wiki/api.client.types.MiddlewareMetadata#lastprocessedtimestamp)
+- [paddedIds](../wiki/api.client.types.MiddlewareMetadata#paddedids)
 - [specName](../wiki/api.client.types.MiddlewareMetadata#specname)
 - [sqVersion](../wiki/api.client.types.MiddlewareMetadata#sqversion)
 - [targetHeight](../wiki/api.client.types.MiddlewareMetadata#targetheight)
@@ -23,7 +24,7 @@
 
 #### Defined in
 
-[api/client/types.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/client/types.ts#L39)
+[api/client/types.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8da9dfce/src/api/client/types.ts#L39)
 
 ___
 
@@ -33,7 +34,7 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/client/types.ts#L40)
+[api/client/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8da9dfce/src/api/client/types.ts#L40)
 
 ___
 
@@ -43,7 +44,7 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/client/types.ts#L41)
+[api/client/types.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8da9dfce/src/api/client/types.ts#L41)
 
 ___
 
@@ -53,7 +54,7 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/client/types.ts#L42)
+[api/client/types.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8da9dfce/src/api/client/types.ts#L42)
 
 ___
 
@@ -63,7 +64,17 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/client/types.ts#L43)
+[api/client/types.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8da9dfce/src/api/client/types.ts#L43)
+
+___
+
+### paddedIds
+
+• **paddedIds**: `boolean`
+
+#### Defined in
+
+[api/client/types.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8da9dfce/src/api/client/types.ts#L47)
 
 ___
 
@@ -73,7 +84,7 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/client/types.ts#L44)
+[api/client/types.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8da9dfce/src/api/client/types.ts#L44)
 
 ___
 
@@ -83,7 +94,7 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/client/types.ts#L46)
+[api/client/types.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8da9dfce/src/api/client/types.ts#L46)
 
 ___
 
@@ -93,4 +104,4 @@ ___
 
 #### Defined in
 
-[api/client/types.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/cc1f5a5c2/src/api/client/types.ts#L45)
+[api/client/types.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8da9dfce/src/api/client/types.ts#L45)
