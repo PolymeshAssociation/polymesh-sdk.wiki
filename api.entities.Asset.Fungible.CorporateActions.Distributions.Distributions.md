@@ -49,7 +49,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/Distributions.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8da9dfce/src/api/entities/Asset/Fungible/CorporateActions/Distributions.ts#L42)
+[api/entities/Asset/Fungible/CorporateActions/Distributions.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9158669/src/api/entities/Asset/Fungible/CorporateActions/Distributions.ts#L42)
 
 ___
 
@@ -65,7 +65,7 @@ Retrieve all Dividend Distributions associated to this Asset, along with their d
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/Distributions.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8da9dfce/src/api/entities/Asset/Fungible/CorporateActions/Distributions.ts#L116)
+[api/entities/Asset/Fungible/CorporateActions/Distributions.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9158669/src/api/entities/Asset/Fungible/CorporateActions/Distributions.ts#L116)
 
 ___
 
@@ -92,4 +92,4 @@ if there is no Distribution with the passed ID
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/Distributions.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8da9dfce/src/api/entities/Asset/Fungible/CorporateActions/Distributions.ts#L63)
+[api/entities/Asset/Fungible/CorporateActions/Distributions.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9158669/src/api/entities/Asset/Fungible/CorporateActions/Distributions.ts#L63)
