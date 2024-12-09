@@ -24,7 +24,7 @@ list of required Asset permissions
 
 #### Defined in
 
-[api/entities/types.ts:686](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9158669/src/api/entities/types.ts#L686)
+[api/entities/types.ts:685](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/types.ts#L685)
 
 ___
 
@@ -34,7 +34,7 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:692](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9158669/src/api/entities/types.ts#L692)
+[api/entities/types.ts:691](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/types.ts#L691)
 
 ___
 
@@ -46,4 +46,4 @@ list of required Transaction permissions
 
 #### Defined in
 
-[api/entities/types.ts:690](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9158669/src/api/entities/types.ts#L690)
+[api/entities/types.ts:689](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/types.ts#L689)

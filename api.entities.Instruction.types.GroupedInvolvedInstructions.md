@@ -19,7 +19,7 @@ Instructions where the Identity is the custodian of the leg portfolios
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:152](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9158669/src/api/entities/Instruction/types.ts#L152)
+[api/entities/Instruction/types.ts:151](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Instruction/types.ts#L151)
 
 ___
 
@@ -31,4 +31,4 @@ Instructions where the Identity is the owner of the leg portfolios
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:156](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9158669/src/api/entities/Instruction/types.ts#L156)
+[api/entities/Instruction/types.ts:155](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Instruction/types.ts#L155)

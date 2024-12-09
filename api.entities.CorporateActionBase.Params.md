@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:50](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9158669/src/api/entities/CorporateActionBase/index.ts#L50)
+[api/entities/CorporateActionBase/index.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/CorporateActionBase/index.ts#L54)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9158669/src/api/entities/CorporateActionBase/index.ts#L53)
+[api/entities/CorporateActionBase/index.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/CorporateActionBase/index.ts#L57)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9158669/src/api/entities/CorporateActionBase/index.ts#L51)
+[api/entities/CorporateActionBase/index.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/CorporateActionBase/index.ts#L55)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:49](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9158669/src/api/entities/CorporateActionBase/index.ts#L49)
+[api/entities/CorporateActionBase/index.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/CorporateActionBase/index.ts#L53)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9158669/src/api/entities/CorporateActionBase/index.ts#L52)
+[api/entities/CorporateActionBase/index.ts:56](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/CorporateActionBase/index.ts#L56)
 
 ___
 
@@ -71,4 +71,4 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateActionBase/index.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9158669/src/api/entities/CorporateActionBase/index.ts#L54)
+[api/entities/CorporateActionBase/index.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/CorporateActionBase/index.ts#L58)
