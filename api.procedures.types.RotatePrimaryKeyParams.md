@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[api/procedures/types.ts:882](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/procedures/types.ts#L882)
+[api/procedures/types.ts:882](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/procedures/types.ts#L882)
 
 ___
 
@@ -31,4 +31,4 @@ The Account that should function as the primary key of the newly created Identit
 
 #### Defined in
 
-[api/procedures/types.ts:877](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/procedures/types.ts#L877)
+[api/procedures/types.ts:877](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/procedures/types.ts#L877)

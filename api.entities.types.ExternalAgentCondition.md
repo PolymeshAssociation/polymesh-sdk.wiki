@@ -16,4 +16,4 @@
 
 #### Defined in
 
-[api/entities/types.ts:370](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/types.ts#L370)
+[api/entities/types.ts:370](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/types.ts#L370)

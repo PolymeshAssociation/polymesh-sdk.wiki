@@ -22,7 +22,7 @@ Represents possible all possible balance types
 
 #### Defined in
 
-[middleware/types.ts:13250](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/middleware/types.ts#L13250)
+[middleware/types.ts:13252](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/middleware/types.ts#L13252)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:13251](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/middleware/types.ts#L13251)
+[middleware/types.ts:13253](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/middleware/types.ts#L13253)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:13252](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/middleware/types.ts#L13252)
+[middleware/types.ts:13254](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/middleware/types.ts#L13254)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:13253](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/middleware/types.ts#L13253)
+[middleware/types.ts:13255](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/middleware/types.ts#L13255)
 
 ___
 
@@ -62,4 +62,4 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:13254](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/middleware/types.ts#L13254)
+[middleware/types.ts:13256](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/middleware/types.ts#L13256)

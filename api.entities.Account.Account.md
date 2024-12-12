@@ -54,7 +54,7 @@ Polymesh-specific address of the Account. Serves as an identifier
 
 #### Defined in
 
-[api/entities/Account/index.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L89)
+[api/entities/Account/index.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L89)
 
 ___
 
@@ -64,7 +64,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account/index.ts:98](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L98)
+[api/entities/Account/index.ts:98](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L98)
 
 ___
 
@@ -77,7 +77,7 @@ Substrate chains, while the address depends on the chain as well.
 
 #### Defined in
 
-[api/entities/Account/index.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L95)
+[api/entities/Account/index.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L95)
 
 ___
 
@@ -87,7 +87,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account/index.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L99)
+[api/entities/Account/index.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L99)
 
 ___
 
@@ -101,7 +101,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -125,7 +125,7 @@ which permissions the Account is missing (if any) and the final result
 
 #### Defined in
 
-[api/entities/Account/index.ts:394](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L394)
+[api/entities/Account/index.ts:394](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L394)
 
 ___
 
@@ -145,7 +145,7 @@ Determine whether this Account exists on chain
 
 #### Defined in
 
-[api/entities/Account/index.ts:477](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L477)
+[api/entities/Account/index.ts:477](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L477)
 
 ___
 
@@ -165,7 +165,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Account/index.ts:122](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L122)
+[api/entities/Account/index.ts:122](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L122)
 
 ▸ **getBalance**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -181,7 +181,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Account/index.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L123)
+[api/entities/Account/index.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L123)
 
 ___
 
@@ -197,7 +197,7 @@ Retrieve the current nonce for this Account
 
 #### Defined in
 
-[api/entities/Account/index.ts:491](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L491)
+[api/entities/Account/index.ts:491](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L491)
 
 ___
 
@@ -213,7 +213,7 @@ Retrieve the Identity associated to this Account (null if there is none)
 
 #### Defined in
 
-[api/entities/Account/index.ts:167](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L167)
+[api/entities/Account/index.ts:167](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L167)
 
 ___
 
@@ -229,7 +229,7 @@ Fetch the MultiSig this Account is part of. If this Account is not a signer on a
 
 #### Defined in
 
-[api/entities/Account/index.ts:449](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L449)
+[api/entities/Account/index.ts:449](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L449)
 
 ___
 
@@ -245,7 +245,7 @@ Returns next assetID that will be generated for this Identity
 
 #### Defined in
 
-[api/entities/Account/index.ts:636](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L636)
+[api/entities/Account/index.ts:636](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L636)
 
 ___
 
@@ -261,7 +261,7 @@ Returns all off chain receipts used by this Account
 
 #### Defined in
 
-[api/entities/Account/index.ts:609](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L609)
+[api/entities/Account/index.ts:609](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L609)
 
 ___
 
@@ -285,7 +285,7 @@ if the Account is not a signer on any MultiSig
 
 #### Defined in
 
-[api/entities/Account/index.ts:593](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L593)
+[api/entities/Account/index.ts:593](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L593)
 
 ___
 
@@ -305,7 +305,7 @@ if there is no Identity associated with the Account
 
 #### Defined in
 
-[api/entities/Account/index.ts:341](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L341)
+[api/entities/Account/index.ts:341](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L341)
 
 ___
 
@@ -333,7 +333,7 @@ uses the middleware
 
 #### Defined in
 
-[api/entities/Account/index.ts:575](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L575)
+[api/entities/Account/index.ts:575](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L575)
 
 ___
 
@@ -358,7 +358,7 @@ in favour of [subsidies.getSubsidizer](../wiki/api.entities.Subsidies.Subsidies#
 
 #### Defined in
 
-[api/entities/Account/index.ts:147](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L147)
+[api/entities/Account/index.ts:147](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L147)
 
 ▸ **getSubsidy**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -374,7 +374,7 @@ in favour of [subsidies.getSubsidizer](../wiki/api.entities.Subsidies.Subsidies#
 
 #### Defined in
 
-[api/entities/Account/index.ts:148](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L148)
+[api/entities/Account/index.ts:148](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L148)
 
 ___
 
@@ -413,7 +413,7 @@ uses the middleware v2
 
 #### Defined in
 
-[api/entities/Account/index.ts:203](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L203)
+[api/entities/Account/index.ts:203](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L203)
 
 ___
 
@@ -429,7 +429,7 @@ Retrieve the type of Account, and its relation to an Identity, if applicable
 
 #### Defined in
 
-[api/entities/Account/index.ts:512](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L512)
+[api/entities/Account/index.ts:512](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L512)
 
 ___
 
@@ -455,7 +455,7 @@ Determine whether this Entity is the same as another one
 
 #### Defined in
 
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Entity.ts#L61)
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Entity.ts#L61)
 
 ___
 
@@ -475,7 +475,7 @@ returns false if the Account isn't associated to any Identity
 
 #### Defined in
 
-[api/entities/Account/index.ts:320](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L320)
+[api/entities/Account/index.ts:320](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L320)
 
 ___
 
@@ -495,7 +495,7 @@ Return the Account's address
 
 #### Defined in
 
-[api/entities/Account/index.ts:484](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Account/index.ts#L484)
+[api/entities/Account/index.ts:484](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Account/index.ts#L484)
 
 ___
 
@@ -527,7 +527,7 @@ Generate the Entity's UUID from its identifying properties
 
 #### Defined in
 
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Entity.ts#L14)
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Entity.ts#L14)
 
 ___
 
@@ -559,4 +559,4 @@ Unserialize a UUID into its Unique Identifiers
 
 #### Defined in
 
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/bb0c7040/src/api/entities/Entity.ts#L23)
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/entities/Entity.ts#L23)
