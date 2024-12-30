@@ -21,7 +21,7 @@ Represents all possible authorization statuses
 
 #### Defined in
 
-[middleware/types.ts:13076](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/middleware/types.ts#L13076)
+[middleware/types.ts:13076](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/middleware/types.ts#L13076)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:13077](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/middleware/types.ts#L13077)
+[middleware/types.ts:13077](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/middleware/types.ts#L13077)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:13078](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/middleware/types.ts#L13078)
+[middleware/types.ts:13078](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/middleware/types.ts#L13078)
 
 ___
 
@@ -51,4 +51,4 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:13079](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/middleware/types.ts#L13079)
+[middleware/types.ts:13079](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/middleware/types.ts#L13079)

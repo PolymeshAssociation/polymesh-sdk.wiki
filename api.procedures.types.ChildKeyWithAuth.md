@@ -28,7 +28,7 @@ Signature can also be generated using the method [accountManagement.generateOffC
 
 #### Defined in
 
-[api/procedures/types.ts:1727](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/procedures/types.ts#L1727)
+[api/procedures/types.ts:1727](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/procedures/types.ts#L1727)
 
 ___
 
@@ -44,4 +44,4 @@ This key should not be linked to any other Identity
 
 #### Defined in
 
-[api/procedures/types.ts:1716](https://github.com/PolymeshAssociation/polymesh-sdk/blob/c8aa1e01/src/api/procedures/types.ts#L1716)
+[api/procedures/types.ts:1716](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/procedures/types.ts#L1716)
