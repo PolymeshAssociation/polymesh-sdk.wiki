@@ -9,7 +9,6 @@
 - [Asset](../wiki/api.entities.types.ScopeType#asset)
 - [Custom](../wiki/api.entities.types.ScopeType#custom)
 - [Identity](../wiki/api.entities.types.ScopeType#identity)
-- [Ticker](../wiki/api.entities.types.ScopeType#ticker)
 
 ## Enumeration Members
 
@@ -19,7 +18,7 @@
 
 #### Defined in
 
-[api/entities/types.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/types.ts#L150)
+[api/entities/types.ts:151](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/types.ts#L151)
 
 ___
 
@@ -29,7 +28,7 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:151](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/types.ts#L151)
+[api/entities/types.ts:152](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/types.ts#L152)
 
 ___
 
@@ -39,18 +38,4 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:145](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/types.ts#L145)
-
-___
-
-### Ticker
-
-• **Ticker** = ``"Ticker"``
-
-**`Deprecated`**
-
-in favour of Asset
-
-#### Defined in
-
-[api/entities/types.ts:149](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/types.ts#L149)
+[api/entities/types.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/types.ts#L150)

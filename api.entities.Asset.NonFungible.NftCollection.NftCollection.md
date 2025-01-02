@@ -16,13 +16,11 @@ Class used to manage NFT functionality
 
 - [assetHolders](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection#assetholders)
 - [compliance](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection#compliance)
-- [did](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection#did)
 - [documents](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection#documents)
 - [id](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection#id)
 - [metadata](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection#metadata)
 - [permissions](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection#permissions)
 - [settlements](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection#settlements)
-- [ticker](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection#ticker)
 - [uuid](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection#uuid)
 
 ### Accessors
@@ -68,7 +66,7 @@ Class used to manage NFT functionality
 
 #### Defined in
 
-[api/entities/Asset/NonFungible/NftCollection.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/NonFungible/NftCollection.ts#L62)
+[api/entities/Asset/NonFungible/NftCollection.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/NonFungible/NftCollection.ts#L62)
 
 ___
 
@@ -82,27 +80,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L71)
-
-___
-
-### did
-
-• `Optional` **did**: `string`
-
-Identity ID of the Asset (used for Claims)
-
-**`Deprecated`**
-
-this is no longer used from chain 7.x
-
-#### Inherited from
-
-[BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[did](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#did)
-
-#### Defined in
-
-[api/entities/Asset/Base/BaseAsset.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L81)
+[api/entities/Asset/Base/BaseAsset.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L71)
 
 ___
 
@@ -116,7 +94,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L72)
+[api/entities/Asset/Base/BaseAsset.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L72)
 
 ___
 
@@ -132,7 +110,7 @@ Unique ID of the Asset in UUID format
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L95)
+[api/entities/Asset/Base/BaseAsset.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L79)
 
 ___
 
@@ -146,7 +124,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L73)
+[api/entities/Asset/Base/BaseAsset.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L73)
 
 ___
 
@@ -160,7 +138,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L74)
+[api/entities/Asset/Base/BaseAsset.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L74)
 
 ___
 
@@ -170,29 +148,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/NonFungible/NftCollection.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/NonFungible/NftCollection.ts#L63)
-
-___
-
-### ticker
-
-• `Optional` **ticker**: `string`
-
-ticker of the Asset
-
-Since the chain version 7.x, ticker can be optionally associated with an Asset
-
-**`Deprecated`**
-
-in favour of `ticker` value received from the response of `details` method
-
-#### Inherited from
-
-[BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset).[ticker](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset#ticker)
-
-#### Defined in
-
-[api/entities/Asset/Base/BaseAsset.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L90)
+[api/entities/Asset/NonFungible/NftCollection.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/NonFungible/NftCollection.ts#L63)
 
 ___
 
@@ -206,7 +162,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Entity.ts#L46)
 
 ## Accessors
 
@@ -230,7 +186,7 @@ BaseAsset.rawId
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L102)
+[api/entities/Asset/Base/BaseAsset.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L86)
 
 ## Methods
 
@@ -262,7 +218,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:265](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L265)
+[api/entities/Asset/Base/BaseAsset.ts:241](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L241)
 
 ___
 
@@ -283,7 +239,7 @@ In other words, the SDK only validates the presence of metadata keys, additional
 
 #### Defined in
 
-[api/entities/Asset/NonFungible/NftCollection.ts:172](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/NonFungible/NftCollection.ts#L172)
+[api/entities/Asset/NonFungible/NftCollection.ts:172](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/NonFungible/NftCollection.ts#L172)
 
 ___
 
@@ -311,7 +267,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/NonFungible/NftCollection.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/NonFungible/NftCollection.ts#L82)
+[api/entities/Asset/NonFungible/NftCollection.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/NonFungible/NftCollection.ts#L82)
 
 ___
 
@@ -335,7 +291,7 @@ there is a possibility that the data is not ready by the time it is requested. I
 
 #### Defined in
 
-[api/entities/Asset/NonFungible/NftCollection.ts:261](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/NonFungible/NftCollection.ts#L261)
+[api/entities/Asset/NonFungible/NftCollection.ts:261](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/NonFungible/NftCollection.ts#L261)
 
 ___
 
@@ -359,7 +315,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:565](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L565)
+[api/entities/Asset/Base/BaseAsset.ts:518](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L518)
 
 ▸ **currentFundingRound**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -379,7 +335,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:566](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L566)
+[api/entities/Asset/Base/BaseAsset.ts:519](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L519)
 
 ___
 
@@ -403,7 +359,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/NonFungible/NftCollection.ts:122](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/NonFungible/NftCollection.ts#L122)
+[api/entities/Asset/NonFungible/NftCollection.ts:122](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/NonFungible/NftCollection.ts#L122)
 
 ▸ **details**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -423,7 +379,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/NonFungible/NftCollection.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/NonFungible/NftCollection.ts#L123)
+[api/entities/Asset/NonFungible/NftCollection.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/NonFungible/NftCollection.ts#L123)
 
 ___
 
@@ -443,7 +399,7 @@ BaseAsset.exists
 
 #### Defined in
 
-[api/entities/Asset/NonFungible/NftCollection.ts:284](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/NonFungible/NftCollection.ts#L284)
+[api/entities/Asset/NonFungible/NftCollection.ts:284](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/NonFungible/NftCollection.ts#L284)
 
 ___
 
@@ -474,7 +430,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:245](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L245)
+[api/entities/Asset/Base/BaseAsset.ts:221](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L221)
 
 ___
 
@@ -490,7 +446,7 @@ Returns the collection's on chain numeric ID. Used primarily to access NFT speci
 
 #### Defined in
 
-[api/entities/Asset/NonFungible/NftCollection.ts:311](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/NonFungible/NftCollection.ts#L311)
+[api/entities/Asset/NonFungible/NftCollection.ts:303](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/NonFungible/NftCollection.ts#L303)
 
 ___
 
@@ -514,7 +470,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:311](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L311)
+[api/entities/Asset/Base/BaseAsset.ts:287](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L287)
 
 ▸ **getIdentifiers**(`callback?`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -534,7 +490,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:312](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L312)
+[api/entities/Asset/Base/BaseAsset.ts:288](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L288)
 
 ___
 
@@ -561,7 +517,7 @@ if the given NFT does not exist
 
 #### Defined in
 
-[api/entities/Asset/NonFungible/NftCollection.ts:237](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/NonFungible/NftCollection.ts#L237)
+[api/entities/Asset/NonFungible/NftCollection.ts:237](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/NonFungible/NftCollection.ts#L237)
 
 ___
 
@@ -581,7 +537,7 @@ Get required Asset mediators. These Identities must approve any Instruction invo
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:510](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L510)
+[api/entities/Asset/Base/BaseAsset.ts:463](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L463)
 
 ___
 
@@ -609,7 +565,7 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/entities/Asset/NonFungible/NftCollection.ts:346](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/NonFungible/NftCollection.ts#L346)
+[api/entities/Asset/NonFungible/NftCollection.ts:330](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/NonFungible/NftCollection.ts#L330)
 
 ___
 
@@ -629,7 +585,7 @@ Get venue filtering details
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:530](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L530)
+[api/entities/Asset/Base/BaseAsset.ts:483](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L483)
 
 ___
 
@@ -645,7 +601,7 @@ Retrieve the amount of unique investors that hold this Nft
 
 #### Defined in
 
-[api/entities/Asset/NonFungible/NftCollection.ts:215](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/NonFungible/NftCollection.ts#L215)
+[api/entities/Asset/NonFungible/NftCollection.ts:215](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/NonFungible/NftCollection.ts#L215)
 
 ___
 
@@ -671,7 +627,7 @@ Determine whether this Entity is the same as another one
 
 #### Defined in
 
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Entity.ts#L61)
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Entity.ts#L61)
 
 ___
 
@@ -695,7 +651,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:357](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L357)
+[api/entities/Asset/Base/BaseAsset.ts:326](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L326)
 
 ▸ **isFrozen**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -715,7 +671,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:358](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L358)
+[api/entities/Asset/Base/BaseAsset.ts:327](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L327)
 
 ___
 
@@ -747,7 +703,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/NonFungible/NftCollection.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/NonFungible/NftCollection.ts#L72)
+[api/entities/Asset/NonFungible/NftCollection.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/NonFungible/NftCollection.ts#L72)
 
 ___
 
@@ -784,7 +740,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:288](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L288)
+[api/entities/Asset/Base/BaseAsset.ts:264](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L264)
 
 ___
 
@@ -828,7 +784,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:151](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L151)
+[api/entities/Asset/Base/BaseAsset.ts:135](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L135)
 
 ___
 
@@ -860,7 +816,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:275](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L275)
+[api/entities/Asset/Base/BaseAsset.ts:251](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L251)
 
 ___
 
@@ -892,7 +848,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L127)
+[api/entities/Asset/Base/BaseAsset.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L111)
 
 ___
 
@@ -912,7 +868,7 @@ Return the BaseAsset's ID
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:632](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L632)
+[api/entities/Asset/Base/BaseAsset.ts:575](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L575)
 
 ___
 
@@ -951,7 +907,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L117)
+[api/entities/Asset/Base/BaseAsset.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L101)
 
 ___
 
@@ -982,7 +938,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:255](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L255)
+[api/entities/Asset/Base/BaseAsset.ts:231](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L231)
 
 ___
 
@@ -1021,7 +977,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/Asset/Base/BaseAsset.ts:302](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Asset/Base/BaseAsset.ts#L302)
+[api/entities/Asset/Base/BaseAsset.ts:278](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Asset/Base/BaseAsset.ts#L278)
 
 ___
 
@@ -1053,7 +1009,7 @@ Generate the Entity's UUID from its identifying properties
 
 #### Defined in
 
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Entity.ts#L14)
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Entity.ts#L14)
 
 ___
 
@@ -1085,4 +1041,4 @@ Unserialize a UUID into its Unique Identifiers
 
 #### Defined in
 
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/entities/Entity.ts#L23)
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/entities/Entity.ts#L23)

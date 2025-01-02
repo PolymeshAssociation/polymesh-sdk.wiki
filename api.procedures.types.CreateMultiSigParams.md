@@ -20,7 +20,7 @@ Grants permissions to the MultiSig upon creation. The caller must be the primary
 
 #### Defined in
 
-[api/procedures/types.ts:1641](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/procedures/types.ts#L1641)
+[api/procedures/types.ts:1641](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/procedures/types.ts#L1641)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1637](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/procedures/types.ts#L1637)
+[api/procedures/types.ts:1637](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/procedures/types.ts#L1637)
 
 ___
 
@@ -44,4 +44,4 @@ Signer must be an Account as of v7
 
 #### Defined in
 
-[api/procedures/types.ts:1636](https://github.com/PolymeshAssociation/polymesh-sdk/blob/84e2b3572/src/api/procedures/types.ts#L1636)
+[api/procedures/types.ts:1636](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/procedures/types.ts#L1636)
