@@ -24,4 +24,4 @@ This procedure can be called with:
 
 #### Defined in
 
-[api/procedures/types.ts:1605](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/procedures/types.ts#L1605)
+[api/procedures/types.ts:1605](https://github.com/PolymeshAssociation/polymesh-sdk/blob/18cd1f872/src/api/procedures/types.ts#L1605)

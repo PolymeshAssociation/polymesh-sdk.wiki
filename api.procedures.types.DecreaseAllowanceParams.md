@@ -19,7 +19,7 @@ amount of POLYX to decrease the allowance by
 
 #### Defined in
 
-[api/procedures/types.ts:1521](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/procedures/types.ts#L1521)
+[api/procedures/types.ts:1521](https://github.com/PolymeshAssociation/polymesh-sdk/blob/18cd1f872/src/api/procedures/types.ts#L1521)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1522](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/api/procedures/types.ts#L1522)
+[api/procedures/types.ts:1522](https://github.com/PolymeshAssociation/polymesh-sdk/blob/18cd1f872/src/api/procedures/types.ts#L1522)

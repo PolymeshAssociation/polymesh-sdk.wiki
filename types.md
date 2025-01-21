@@ -171,6 +171,7 @@
 - [HistoricNftTransaction](../wiki/types#historicnfttransaction)
 - [HistoricPolyxTransaction](../wiki/types#historicpolyxtransaction)
 - [HistoricSettlement](../wiki/types#historicsettlement)
+- [HistoricalInstructionFilters](../wiki/types#historicalinstructionfilters)
 - [HistoricalMultiSigProposal](../wiki/types#historicalmultisigproposal)
 - [Identity](../wiki/types#identity)
 - [IdentityBalance](../wiki/types#identitybalance)
@@ -204,7 +205,6 @@
 - [InstructionLeg](../wiki/types#instructionleg)
 - [InstructionNftLeg](../wiki/types#instructionnftleg)
 - [InstructionOffChainLeg](../wiki/types#instructionoffchainleg)
-- [InstructionPartiesFilters](../wiki/types#instructionpartiesfilters)
 - [InstructionStatus](../wiki/types#instructionstatus)
 - [InstructionStatusEnum](../wiki/types#instructionstatusenum)
 - [InstructionStatusResult](../wiki/types#instructionstatusresult)
@@ -1491,6 +1491,12 @@ Re-exports [HistoricSettlement](../wiki/api.entities.Portfolio.types.HistoricSet
 
 ___
 
+### HistoricalInstructionFilters
+
+Re-exports [HistoricalInstructionFilters](../wiki/api.client.types.HistoricalInstructionFilters)
+
+___
+
 ### HistoricalMultiSigProposal
 
 Re-exports [HistoricalMultiSigProposal](../wiki/api.entities.Account.MultiSig.types.HistoricalMultiSigProposal)
@@ -1686,12 +1692,6 @@ ___
 ### InstructionOffChainLeg
 
 Re-exports [InstructionOffChainLeg](../wiki/api.procedures.types.InstructionOffChainLeg)
-
-___
-
-### InstructionPartiesFilters
-
-Re-exports [InstructionPartiesFilters](../wiki/api.client.types.InstructionPartiesFilters)
 
 ___
 
@@ -3267,7 +3267,7 @@ Re-exports [WithdrawInstructionParams](../wiki/api.procedures.types#withdrawinst
 
 #### Defined in
 
-[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/middleware/typesV1.ts#L9)
+[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/18cd1f872/src/middleware/typesV1.ts#L9)
 
 ___
 
@@ -3317,4 +3317,4 @@ All built-in and custom scalars, mapped to their actual values
 
 #### Defined in
 
-[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/0dbd0ebd0/src/middleware/types.ts#L13)
+[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/18cd1f872/src/middleware/types.ts#L13)
