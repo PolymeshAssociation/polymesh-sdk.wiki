@@ -13,7 +13,7 @@
 - [ExtrinsicData](../wiki/api.client.types.ExtrinsicData)
 - [ExtrinsicDataWithFees](../wiki/api.client.types.ExtrinsicDataWithFees)
 - [Fees](../wiki/api.client.types.Fees)
-- [HistoricalInstructionFilters](../wiki/api.client.types.HistoricalInstructionFilters)
+- [InstructionPartiesFilters](../wiki/api.client.types.InstructionPartiesFilters)
 - [MiddlewareConfig](../wiki/api.client.types.MiddlewareConfig)
 - [MiddlewareMetadata](../wiki/api.client.types.MiddlewareMetadata)
 - [NetworkProperties](../wiki/api.client.types.NetworkProperties)
@@ -43,7 +43,7 @@ CustomClaimType
 
 #### Defined in
 
-[api/client/types.ts:207](https://github.com/PolymeshAssociation/polymesh-sdk/blob/18cd1f872/src/api/client/types.ts#L207)
+[api/client/types.ts:207](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/client/types.ts#L207)
 
 ___
 
@@ -55,4 +55,4 @@ CustomClaimType with DID that registered the CustomClaimType
 
 #### Defined in
 
-[api/client/types.ts:215](https://github.com/PolymeshAssociation/polymesh-sdk/blob/18cd1f872/src/api/client/types.ts#L215)
+[api/client/types.ts:215](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/client/types.ts#L215)

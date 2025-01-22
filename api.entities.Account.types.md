@@ -25,4 +25,4 @@
 
 #### Defined in
 
-[api/entities/Account/types.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/18cd1f872/src/api/entities/Account/types.ts#L22)
+[api/entities/Account/types.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/types.ts#L22)

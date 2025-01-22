@@ -8,7 +8,6 @@
 
 - [Affirmed](../wiki/api.entities.Instruction.types.AffirmationStatus#affirmed)
 - [Pending](../wiki/api.entities.Instruction.types.AffirmationStatus#pending)
-- [Rejected](../wiki/api.entities.Instruction.types.AffirmationStatus#rejected)
 - [Unknown](../wiki/api.entities.Instruction.types.AffirmationStatus#unknown)
 
 ## Enumeration Members
@@ -19,7 +18,7 @@
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/18cd1f872/src/api/entities/Instruction/types.ts#L92)
+[api/entities/Instruction/types.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Instruction/types.ts#L92)
 
 ___
 
@@ -29,17 +28,7 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/18cd1f872/src/api/entities/Instruction/types.ts#L91)
-
-___
-
-### Rejected
-
-• **Rejected** = ``"Rejected"``
-
-#### Defined in
-
-[api/entities/Instruction/types.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/18cd1f872/src/api/entities/Instruction/types.ts#L93)
+[api/entities/Instruction/types.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Instruction/types.ts#L91)
 
 ___
 
@@ -49,4 +38,4 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/18cd1f872/src/api/entities/Instruction/types.ts#L90)
+[api/entities/Instruction/types.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Instruction/types.ts#L90)
