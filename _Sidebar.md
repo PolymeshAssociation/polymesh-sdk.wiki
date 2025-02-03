@@ -15,6 +15,7 @@
   - [Network](../wiki/api.client.Network)
   - [Polymesh](../wiki/api.client.Polymesh)
   - [Settlements](../wiki/api.client.Settlements)
+  - [Staking](../wiki/api.client.Staking)
   - [Types](../wiki/api.client.types)
 
 </details><details>
@@ -25,6 +26,7 @@
   - [Account](../wiki/api.entities.Account)
     - [Multi Sig](../wiki/api.entities.Account.MultiSig)
       - [Types](../wiki/api.entities.Account.MultiSig.types)
+    - [Staking](../wiki/api.entities.Account.Staking)
     - [Helpers](../wiki/api.entities.Account.helpers)
     - [Types](../wiki/api.entities.Account.types)
   - [Asset](../wiki/api.entities.Asset)

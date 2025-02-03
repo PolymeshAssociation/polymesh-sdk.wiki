@@ -66,7 +66,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:178](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L178)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:180](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L180)
 
 ___
 
@@ -98,7 +98,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:224](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L224)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:226](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L226)
 
 ___
 
@@ -126,7 +126,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:212](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L212)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:214](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L214)
 
 ___
 
@@ -148,7 +148,7 @@ there is a maximum number of restrictions allowed across all types.
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:235](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L235)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:237](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L237)
 
 ___
 
@@ -170,7 +170,7 @@ there is a maximum number of restrictions allowed across all types.
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:357](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L357)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:354](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L354)
 
 ___
 
@@ -201,7 +201,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:202](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L202)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:204](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L204)
 
 ___
 
@@ -233,4 +233,4 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:190](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L190)
+[api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts:192](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Asset/Fungible/TransferRestrictions/TransferRestrictionBase.ts#L192)

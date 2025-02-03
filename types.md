@@ -12,6 +12,7 @@
 - [AccountTypeInfo](../wiki/types#accounttypeinfo)
 - [AccountWithSignature](../wiki/types#accountwithsignature)
 - [AccreditedClaim](../wiki/types#accreditedclaim)
+- [ActiveEraInfo](../wiki/types#activeerainfo)
 - [ActiveStats](../wiki/types#activestats)
 - [ActiveTransferRestrictions](../wiki/types#activetransferrestrictions)
 - [AddAssetRequirementParams](../wiki/types#addassetrequirementparams)
@@ -61,6 +62,7 @@
 - [BaseHistoricAssetTransaction](../wiki/types#basehistoricassettransaction)
 - [BecomeAgentAuthorizationData](../wiki/types#becomeagentauthorizationdata)
 - [BlockedClaim](../wiki/types#blockedclaim)
+- [BondPolyxParams](../wiki/types#bondpolyxparams)
 - [BridgeTx](../wiki/types#bridgetx)
 - [BuyLockupClaim](../wiki/types#buylockupclaim)
 - [CaCheckpointType](../wiki/types#cacheckpointtype)
@@ -171,6 +173,8 @@
 - [HistoricNftTransaction](../wiki/types#historicnfttransaction)
 - [HistoricPolyxTransaction](../wiki/types#historicpolyxtransaction)
 - [HistoricSettlement](../wiki/types#historicsettlement)
+- [HistoricalInstructionFilters](../wiki/types#historicalinstructionfilters)
+- [HistoricalMultiSigProposal](../wiki/types#historicalmultisigproposal)
 - [Identity](../wiki/types#identity)
 - [IdentityBalance](../wiki/types#identitybalance)
 - [IdentityCondition](../wiki/types#identitycondition)
@@ -203,7 +207,6 @@
 - [InstructionLeg](../wiki/types#instructionleg)
 - [InstructionNftLeg](../wiki/types#instructionnftleg)
 - [InstructionOffChainLeg](../wiki/types#instructionoffchainleg)
-- [InstructionPartiesFilters](../wiki/types#instructionpartiesfilters)
 - [InstructionStatus](../wiki/types#instructionstatus)
 - [InstructionStatusEnum](../wiki/types#instructionstatusenum)
 - [InstructionStatusResult](../wiki/types#instructionstatusresult)
@@ -215,9 +218,6 @@
 - [InviteExternalAgentParams](../wiki/types#inviteexternalagentparams)
 - [IssueNftParams](../wiki/types#issuenftparams)
 - [IssueTokensParams](../wiki/types#issuetokensparams)
-- [JoinCreatorAsPrimary](../wiki/types#joincreatorasprimary)
-- [JoinCreatorAsSecondary](../wiki/types#joincreatorassecondary)
-- [JoinCreatorParams](../wiki/types#joincreatorparams)
 - [JoinIdentityAuthorizationData](../wiki/types#joinidentityauthorizationdata)
 - [JurisdictionClaim](../wiki/types#jurisdictionclaim)
 - [KnownAssetType](../wiki/types#knownassettype)
@@ -242,6 +242,7 @@
 - [MetadataWithValue](../wiki/types#metadatawithvalue)
 - [MiddlewareConfig](../wiki/types#middlewareconfig)
 - [MiddlewareMetadata](../wiki/types#middlewaremetadata)
+- [MiddlewarePaginationOptions](../wiki/types#middlewarepaginationoptions)
 - [ModifyAssetParams](../wiki/types#modifyassetparams)
 - [ModifyAssetTrustedClaimIssuersAddSetParams](../wiki/types#modifyassettrustedclaimissuersaddsetparams)
 - [ModifyAssetTrustedClaimIssuersRemoveParams](../wiki/types#modifyassettrustedclaimissuersremoveparams)
@@ -280,6 +281,7 @@
 - [NftMetadataInput](../wiki/types#nftmetadatainput)
 - [NftTx](../wiki/types#nfttx)
 - [NoArgsProcedureMethod](../wiki/types#noargsproceduremethod)
+- [NominateValidatorsParams](../wiki/types#nominatevalidatorsparams)
 - [NonFungiblePortfolioMovement](../wiki/types#nonfungibleportfoliomovement)
 - [NumberedPortfolio](../wiki/types#numberedportfolio)
 - [OffChainAffirmation](../wiki/types#offchainaffirmation)
@@ -389,6 +391,8 @@
 - [SetPercentageTransferRestrictionsParams](../wiki/types#setpercentagetransferrestrictionsparams)
 - [SetPermissionGroupParams](../wiki/types#setpermissiongroupparams)
 - [SetRestrictionsParams](../wiki/types#setrestrictionsparams)
+- [SetStakingControllerParams](../wiki/types#setstakingcontrollerparams)
+- [SetStakingPayeeParams](../wiki/types#setstakingpayeeparams)
 - [SetVenueFilteringParams](../wiki/types#setvenuefilteringparams)
 - [SettlementLeg](../wiki/types#settlementleg)
 - [SettlementResultEnum](../wiki/types#settlementresultenum)
@@ -400,7 +404,13 @@
 - [SimpleEnumTransactionArgument](../wiki/types#simpleenumtransactionargument)
 - [SimplePermissions](../wiki/types#simplepermissions)
 - [SingleClaimCondition](../wiki/types#singleclaimcondition)
+- [StakingCommission](../wiki/types#stakingcommission)
+- [StakingEraInfo](../wiki/types#stakingerainfo)
+- [StakingLedger](../wiki/types#stakingledger)
+- [StakingNomination](../wiki/types#stakingnomination)
+- [StakingPayee](../wiki/types#stakingpayee)
 - [StakingTx](../wiki/types#stakingtx)
+- [StakingUnlockingEntry](../wiki/types#stakingunlockingentry)
 - [StatAccreditedClaimInput](../wiki/types#stataccreditedclaiminput)
 - [StatAffiliateClaimInput](../wiki/types#stataffiliateclaiminput)
 - [StatClaimIssuer](../wiki/types#statclaimissuer)
@@ -456,6 +466,7 @@
 - [UnlinkChildParams](../wiki/types#unlinkchildparams)
 - [UnscopedClaim](../wiki/types#unscopedclaim)
 - [UnsubCallback](../wiki/types#unsubcallback)
+- [UpdatePolyxBondParams](../wiki/types#updatepolyxbondparams)
 - [UpdateVenueSignersParams](../wiki/types#updatevenuesignersparams)
 - [UpgradeCommitteeMembershipTx](../wiki/types#upgradecommitteemembershiptx)
 - [UpgradeCommitteeTx](../wiki/types#upgradecommitteetx)
@@ -535,6 +546,12 @@ ___
 ### AccreditedClaim
 
 Re-exports [AccreditedClaim](../wiki/api.entities.types.AccreditedClaim)
+
+___
+
+### ActiveEraInfo
+
+Re-exports [ActiveEraInfo](../wiki/api.entities.Account.types.ActiveEraInfo)
 
 ___
 
@@ -829,6 +846,12 @@ ___
 ### BlockedClaim
 
 Re-exports [BlockedClaim](../wiki/api.entities.types.BlockedClaim)
+
+___
+
+### BondPolyxParams
+
+Re-exports [BondPolyxParams](../wiki/api.procedures.types.BondPolyxParams)
 
 ___
 
@@ -1492,6 +1515,18 @@ Re-exports [HistoricSettlement](../wiki/api.entities.Portfolio.types.HistoricSet
 
 ___
 
+### HistoricalInstructionFilters
+
+Re-exports [HistoricalInstructionFilters](../wiki/api.client.types.HistoricalInstructionFilters)
+
+___
+
+### HistoricalMultiSigProposal
+
+Re-exports [HistoricalMultiSigProposal](../wiki/api.entities.Account.MultiSig.types.HistoricalMultiSigProposal)
+
+___
+
 ### Identity
 
 Re-exports [Identity](../wiki/api.entities.types#identity)
@@ -1684,12 +1719,6 @@ Re-exports [InstructionOffChainLeg](../wiki/api.procedures.types.InstructionOffC
 
 ___
 
-### InstructionPartiesFilters
-
-Re-exports [InstructionPartiesFilters](../wiki/api.client.types.InstructionPartiesFilters)
-
-___
-
 ### InstructionStatus
 
 Re-exports [InstructionStatus](../wiki/api.entities.Instruction.types.InstructionStatus)
@@ -1753,24 +1782,6 @@ ___
 ### IssueTokensParams
 
 Re-exports [IssueTokensParams](../wiki/api.procedures.types.IssueTokensParams)
-
-___
-
-### JoinCreatorAsPrimary
-
-Re-exports [JoinCreatorAsPrimary](../wiki/api.procedures.types.JoinCreatorAsPrimary)
-
-___
-
-### JoinCreatorAsSecondary
-
-Re-exports [JoinCreatorAsSecondary](../wiki/api.procedures.types.JoinCreatorAsSecondary)
-
-___
-
-### JoinCreatorParams
-
-Re-exports [JoinCreatorParams](../wiki/api.procedures.types#joincreatorparams)
 
 ___
 
@@ -1915,6 +1926,12 @@ ___
 ### MiddlewareMetadata
 
 Re-exports [MiddlewareMetadata](../wiki/api.client.types.MiddlewareMetadata)
+
+___
+
+### MiddlewarePaginationOptions
+
+Re-exports [MiddlewarePaginationOptions](../wiki/api.entities.types.MiddlewarePaginationOptions)
 
 ___
 
@@ -2143,6 +2160,12 @@ ___
 ### NoArgsProcedureMethod
 
 Re-exports [NoArgsProcedureMethod](../wiki/api.procedures.types.NoArgsProcedureMethod)
+
+___
+
+### NominateValidatorsParams
+
+Re-exports [NominateValidatorsParams](../wiki/api.procedures.types.NominateValidatorsParams)
 
 ___
 
@@ -2800,6 +2823,18 @@ Re-exports [SetRestrictionsParams](../wiki/api.procedures.types#setrestrictionsp
 
 ___
 
+### SetStakingControllerParams
+
+Re-exports [SetStakingControllerParams](../wiki/api.procedures.types.SetStakingControllerParams)
+
+___
+
+### SetStakingPayeeParams
+
+Re-exports [SetStakingPayeeParams](../wiki/api.procedures.types.SetStakingPayeeParams)
+
+___
+
 ### SetVenueFilteringParams
 
 Re-exports [SetVenueFilteringParams](../wiki/api.procedures.types#setvenuefilteringparams)
@@ -2866,9 +2901,45 @@ Re-exports [SingleClaimCondition](../wiki/api.entities.types.SingleClaimConditio
 
 ___
 
+### StakingCommission
+
+Re-exports [StakingCommission](../wiki/api.entities.Account.types.StakingCommission)
+
+___
+
+### StakingEraInfo
+
+Re-exports [StakingEraInfo](../wiki/api.client.types.StakingEraInfo)
+
+___
+
+### StakingLedger
+
+Re-exports [StakingLedger](../wiki/api.entities.Account.types.StakingLedger)
+
+___
+
+### StakingNomination
+
+Re-exports [StakingNomination](../wiki/api.entities.Account.types.StakingNomination)
+
+___
+
+### StakingPayee
+
+Re-exports [StakingPayee](../wiki/api.entities.Account.types.StakingPayee)
+
+___
+
 ### StakingTx
 
 Re-exports [StakingTx](../wiki/generated.types.StakingTx)
+
+___
+
+### StakingUnlockingEntry
+
+Re-exports [StakingUnlockingEntry](../wiki/api.entities.Account.types.StakingUnlockingEntry)
 
 ___
 
@@ -3202,6 +3273,12 @@ Re-exports [UnsubCallback](../wiki/api.entities.types#unsubcallback)
 
 ___
 
+### UpdatePolyxBondParams
+
+Re-exports [UpdatePolyxBondParams](../wiki/api.procedures.types.UpdatePolyxBondParams)
+
+___
+
 ### UpdateVenueSignersParams
 
 Re-exports [UpdateVenueSignersParams](../wiki/api.procedures.types.UpdateVenueSignersParams)
@@ -3274,7 +3351,7 @@ Re-exports [WithdrawInstructionParams](../wiki/api.procedures.types#withdrawinst
 
 #### Defined in
 
-[middleware/typesV1.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/middleware/typesV1.ts#L13)
+[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/middleware/typesV1.ts#L9)
 
 ___
 
@@ -3324,4 +3401,4 @@ All built-in and custom scalars, mapped to their actual values
 
 #### Defined in
 
-[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/middleware/types.ts#L13)
+[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/middleware/types.ts#L13)

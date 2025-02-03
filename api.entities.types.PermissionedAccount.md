@@ -8,6 +8,7 @@
 
 - [account](../wiki/api.entities.types.PermissionedAccount#account)
 - [permissions](../wiki/api.entities.types.PermissionedAccount#permissions)
+- [unmatchedPermissions](../wiki/api.entities.types.PermissionedAccount#unmatchedpermissions)
 
 ## Properties
 
@@ -17,7 +18,7 @@
 
 #### Defined in
 
-[api/entities/types.ts:773](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/types.ts#L773)
+[api/entities/types.ts:774](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/types.ts#L774)
 
 ___
 
@@ -27,4 +28,14 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:774](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/types.ts#L774)
+[api/entities/types.ts:775](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/types.ts#L775)
+
+___
+
+### unmatchedPermissions
+
+• `Optional` **unmatchedPermissions**: `string`[]
+
+#### Defined in
+
+[api/entities/types.ts:776](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/types.ts#L776)

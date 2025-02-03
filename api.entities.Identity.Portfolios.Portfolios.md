@@ -53,7 +53,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Identity/Portfolios.ts:213](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Identity/Portfolios.ts#L213)
+[api/entities/Identity/Portfolios.ts:213](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Identity/Portfolios.ts#L213)
 
 ___
 
@@ -81,7 +81,7 @@ supports pagination
 
 #### Defined in
 
-[api/entities/Identity/Portfolios.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Identity/Portfolios.ts#L92)
+[api/entities/Identity/Portfolios.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Identity/Portfolios.ts#L92)
 
 ___
 
@@ -97,7 +97,7 @@ Retrieve a Numbered Portfolio or the Default Portfolio if Portfolio ID is not pa
 
 #### Defined in
 
-[api/entities/Identity/Portfolios.ts:139](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Identity/Portfolios.ts#L139)
+[api/entities/Identity/Portfolios.ts:139](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Identity/Portfolios.ts#L139)
 
 ▸ **getPortfolio**(`args`): `Promise`\<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio)\>
 
@@ -114,7 +114,7 @@ Retrieve a Numbered Portfolio or the Default Portfolio if Portfolio ID is not pa
 
 #### Defined in
 
-[api/entities/Identity/Portfolios.ts:140](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Identity/Portfolios.ts#L140)
+[api/entities/Identity/Portfolios.ts:140](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Identity/Portfolios.ts#L140)
 
 ___
 
@@ -141,7 +141,7 @@ if no Portfolio exists with the given name
 
 #### Defined in
 
-[api/entities/Identity/Portfolios.ts:175](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Identity/Portfolios.ts#L175)
+[api/entities/Identity/Portfolios.ts:175](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Identity/Portfolios.ts#L175)
 
 ___
 
@@ -157,7 +157,7 @@ Retrieve all the Portfolios owned by this Identity
 
 #### Defined in
 
-[api/entities/Identity/Portfolios.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Identity/Portfolios.ts#L61)
+[api/entities/Identity/Portfolios.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Identity/Portfolios.ts#L61)
 
 ___
 
@@ -174,7 +174,7 @@ Retrieve a list of transactions where this identity was involved. Can be filtere
 | `filters` | `Object` | - |
 | `filters.account?` | `string` | Account involved in the settlement |
 | `filters.assetId?` | `string` | - |
-| `filters.ticker?` | `string` | **`Deprecated`** in favour of assetId |
+| `filters.ticker?` | `string` | ticker involved in the transaction |
 
 #### Returns
 
@@ -186,4 +186,4 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/entities/Identity/Portfolios.ts:225](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Identity/Portfolios.ts#L225)
+[api/entities/Identity/Portfolios.ts:225](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Identity/Portfolios.ts#L225)

@@ -17,6 +17,7 @@ Represents a MultiSig Account. A MultiSig Account is composed of one or more sig
 - [address](../wiki/api.entities.Account.MultiSig.MultiSig#address)
 - [authorizations](../wiki/api.entities.Account.MultiSig.MultiSig#authorizations)
 - [key](../wiki/api.entities.Account.MultiSig.MultiSig#key)
+- [staking](../wiki/api.entities.Account.MultiSig.MultiSig#staking)
 - [subsidies](../wiki/api.entities.Account.MultiSig.MultiSig#subsidies)
 - [uuid](../wiki/api.entities.Account.MultiSig.MultiSig#uuid)
 
@@ -27,7 +28,6 @@ Represents a MultiSig Account. A MultiSig Account is composed of one or more sig
 - [exists](../wiki/api.entities.Account.MultiSig.MultiSig#exists)
 - [getAdmin](../wiki/api.entities.Account.MultiSig.MultiSig#getadmin)
 - [getBalance](../wiki/api.entities.Account.MultiSig.MultiSig#getbalance)
-- [getCreator](../wiki/api.entities.Account.MultiSig.MultiSig#getcreator)
 - [getCurrentNonce](../wiki/api.entities.Account.MultiSig.MultiSig#getcurrentnonce)
 - [getHistoricalProposals](../wiki/api.entities.Account.MultiSig.MultiSig#gethistoricalproposals)
 - [getIdentity](../wiki/api.entities.Account.MultiSig.MultiSig#getidentity)
@@ -40,12 +40,10 @@ Represents a MultiSig Account. A MultiSig Account is composed of one or more sig
 - [getPolyxTransactions](../wiki/api.entities.Account.MultiSig.MultiSig#getpolyxtransactions)
 - [getProposal](../wiki/api.entities.Account.MultiSig.MultiSig#getproposal)
 - [getProposals](../wiki/api.entities.Account.MultiSig.MultiSig#getproposals)
-- [getSubsidy](../wiki/api.entities.Account.MultiSig.MultiSig#getsubsidy)
 - [getTransactionHistory](../wiki/api.entities.Account.MultiSig.MultiSig#gettransactionhistory)
 - [getTypeInfo](../wiki/api.entities.Account.MultiSig.MultiSig#gettypeinfo)
 - [isEqual](../wiki/api.entities.Account.MultiSig.MultiSig#isequal)
 - [isFrozen](../wiki/api.entities.Account.MultiSig.MultiSig#isfrozen)
-- [joinCreator](../wiki/api.entities.Account.MultiSig.MultiSig#joincreator)
 - [modify](../wiki/api.entities.Account.MultiSig.MultiSig#modify)
 - [removePayer](../wiki/api.entities.Account.MultiSig.MultiSig#removepayer)
 - [setAdmin](../wiki/api.entities.Account.MultiSig.MultiSig#setadmin)
@@ -67,7 +65,7 @@ Polymesh-specific address of the Account. Serves as an identifier
 
 #### Defined in
 
-[api/entities/Account/index.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L89)
+[api/entities/Account/index.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/index.ts#L89)
 
 ___
 
@@ -81,7 +79,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account/index.ts:98](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L98)
+[api/entities/Account/index.ts:98](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/index.ts#L98)
 
 ___
 
@@ -98,7 +96,21 @@ Substrate chains, while the address depends on the chain as well.
 
 #### Defined in
 
-[api/entities/Account/index.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L95)
+[api/entities/Account/index.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/index.ts#L95)
+
+___
+
+### staking
+
+• **staking**: [`Staking`](../wiki/api.entities.Account.Staking.Staking)
+
+#### Inherited from
+
+[Account](../wiki/api.entities.Account.Account).[staking](../wiki/api.entities.Account.Account#staking)
+
+#### Defined in
+
+[api/entities/Account/index.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/index.ts#L100)
 
 ___
 
@@ -112,7 +124,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account/index.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L99)
+[api/entities/Account/index.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/index.ts#L99)
 
 ___
 
@@ -126,7 +138,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -154,7 +166,7 @@ which permissions the Account is missing (if any) and the final result
 
 #### Defined in
 
-[api/entities/Account/index.ts:394](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L394)
+[api/entities/Account/index.ts:371](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/index.ts#L371)
 
 ___
 
@@ -170,7 +182,7 @@ Return details about this MultiSig such as the signing Accounts and the required
 
 #### Defined in
 
-[api/entities/Account/MultiSig/index.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/MultiSig/index.ts#L87)
+[api/entities/Account/MultiSig/index.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/MultiSig/index.ts#L79)
 
 ___
 
@@ -190,7 +202,7 @@ Determine whether this Account exists on chain
 
 #### Defined in
 
-[api/entities/Account/index.ts:477](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L477)
+[api/entities/Account/index.ts:454](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/index.ts#L454)
 
 ___
 
@@ -206,7 +218,7 @@ Returns the Identity of the MultiSig admin. This Identity can add or remove sign
 
 #### Defined in
 
-[api/entities/Account/MultiSig/index.ts:251](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/MultiSig/index.ts#L251)
+[api/entities/Account/MultiSig/index.ts:254](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/MultiSig/index.ts#L254)
 
 ___
 
@@ -230,7 +242,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Account/index.ts:122](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L122)
+[api/entities/Account/index.ts:124](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/index.ts#L124)
 
 ▸ **getBalance**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -250,27 +262,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Account/index.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L123)
-
-___
-
-### getCreator
-
-▸ **getCreator**(): `Promise`\<[`Identity`](../wiki/api.entities.Identity.Identity)\>
-
-Returns the Identity of the MultiSig creator. This Identity can add or remove signers directly without creating a MultiSigProposal first.
-
-#### Returns
-
-`Promise`\<[`Identity`](../wiki/api.entities.Identity.Identity)\>
-
-**`Deprecated`**
-
-use `getAdmin` or `getPayer` instead depending on your need
-
-#### Defined in
-
-[api/entities/Account/MultiSig/index.ts:316](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/MultiSig/index.ts#L316)
+[api/entities/Account/index.ts:125](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/index.ts#L125)
 
 ___
 
@@ -290,13 +282,13 @@ Retrieve the current nonce for this Account
 
 #### Defined in
 
-[api/entities/Account/index.ts:491](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L491)
+[api/entities/Account/index.ts:468](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/index.ts#L468)
 
 ___
 
 ### getHistoricalProposals
 
-▸ **getHistoricalProposals**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`MultiSigProposal`](../wiki/api.entities.MultiSigProposal.MultiSigProposal)\>\>
+▸ **getHistoricalProposals**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`HistoricalMultiSigProposal`](../wiki/api.entities.Account.MultiSig.types.HistoricalMultiSigProposal)\>\>
 
 Return a set of [MultiSigProposal](../wiki/api.entities.MultiSigProposal.MultiSigProposal) for this MultiSig Account
 
@@ -310,7 +302,7 @@ Return a set of [MultiSigProposal](../wiki/api.entities.MultiSigProposal.MultiSi
 
 #### Returns
 
-`Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`MultiSigProposal`](../wiki/api.entities.MultiSigProposal.MultiSigProposal)\>\>
+`Promise`\<[`ResultSet`](../wiki/api.entities.types.ResultSet)\<[`HistoricalMultiSigProposal`](../wiki/api.entities.Account.MultiSig.types.HistoricalMultiSigProposal)\>\>
 
 **`Note`**
 
@@ -318,7 +310,7 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/entities/Account/MultiSig/index.ts:217](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/MultiSig/index.ts#L217)
+[api/entities/Account/MultiSig/index.ts:188](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/MultiSig/index.ts#L188)
 
 ___
 
@@ -338,7 +330,7 @@ Retrieve the Identity associated to this Account (null if there is none)
 
 #### Defined in
 
-[api/entities/Account/index.ts:167](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L167)
+[api/entities/Account/index.ts:144](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/index.ts#L144)
 
 ___
 
@@ -358,7 +350,7 @@ Fetch the MultiSig this Account is part of. If this Account is not a signer on a
 
 #### Defined in
 
-[api/entities/Account/index.ts:449](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L449)
+[api/entities/Account/index.ts:426](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/index.ts#L426)
 
 ___
 
@@ -378,7 +370,7 @@ Returns next assetID that will be generated for this Identity
 
 #### Defined in
 
-[api/entities/Account/index.ts:636](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L636)
+[api/entities/Account/index.ts:613](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/index.ts#L613)
 
 ___
 
@@ -398,7 +390,7 @@ Returns all off chain receipts used by this Account
 
 #### Defined in
 
-[api/entities/Account/index.ts:609](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L609)
+[api/entities/Account/index.ts:586](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/index.ts#L586)
 
 ___
 
@@ -414,7 +406,7 @@ Returns the payer for the MultiSig, if set the primary account of the identity w
 
 #### Defined in
 
-[api/entities/Account/MultiSig/index.ts:283](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/MultiSig/index.ts#L283)
+[api/entities/Account/MultiSig/index.ts:280](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/MultiSig/index.ts#L280)
 
 ___
 
@@ -442,7 +434,7 @@ if the Account is not a signer on any MultiSig
 
 #### Defined in
 
-[api/entities/Account/index.ts:593](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L593)
+[api/entities/Account/index.ts:570](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/index.ts#L570)
 
 ___
 
@@ -466,7 +458,7 @@ if there is no Identity associated with the Account
 
 #### Defined in
 
-[api/entities/Account/index.ts:341](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L341)
+[api/entities/Account/index.ts:318](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/index.ts#L318)
 
 ___
 
@@ -498,7 +490,7 @@ uses the middleware
 
 #### Defined in
 
-[api/entities/Account/index.ts:575](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L575)
+[api/entities/Account/index.ts:552](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/index.ts#L552)
 
 ___
 
@@ -525,7 +517,7 @@ if the MultiSigProposal is not found
 
 #### Defined in
 
-[api/entities/Account/MultiSig/index.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/MultiSig/index.ts#L129)
+[api/entities/Account/MultiSig/index.ts:115](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/MultiSig/index.ts#L115)
 
 ___
 
@@ -541,56 +533,7 @@ Return all active [MultiSigProposal](../wiki/api.entities.MultiSigProposal.Multi
 
 #### Defined in
 
-[api/entities/Account/MultiSig/index.ts:149](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/MultiSig/index.ts#L149)
-
-___
-
-### getSubsidy
-
-▸ **getSubsidy**(): `Promise`\<``null`` \| [`SubsidyWithAllowance`](../wiki/api.entities.Subsidy.types.SubsidyWithAllowance)\>
-
-Get the subsidized balance of this Account and the subsidizer Account. If
-  this Account isn't being subsidized, return null
-
-#### Returns
-
-`Promise`\<``null`` \| [`SubsidyWithAllowance`](../wiki/api.entities.Subsidy.types.SubsidyWithAllowance)\>
-
-**`Note`**
-
-can be subscribed to, if connected to node using a web socket
-
-**`Deprecated`**
-
-in favour of [subsidies.getSubsidizer](../wiki/api.entities.Subsidies.Subsidies#getsubsidizer)
-
-#### Inherited from
-
-[Account](../wiki/api.entities.Account.Account).[getSubsidy](../wiki/api.entities.Account.Account#getsubsidy)
-
-#### Defined in
-
-[api/entities/Account/index.ts:147](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L147)
-
-▸ **getSubsidy**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `callback` | [`SubCallback`](../wiki/api.entities.types#subcallback)\<``null`` \| [`SubsidyWithAllowance`](../wiki/api.entities.Subsidy.types.SubsidyWithAllowance)\> |
-
-#### Returns
-
-`Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
-
-#### Inherited from
-
-[Account](../wiki/api.entities.Account.Account).[getSubsidy](../wiki/api.entities.Account.Account#getsubsidy)
-
-#### Defined in
-
-[api/entities/Account/index.ts:148](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L148)
+[api/entities/Account/MultiSig/index.ts:135](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/MultiSig/index.ts#L135)
 
 ___
 
@@ -633,7 +576,7 @@ uses the middleware v2
 
 #### Defined in
 
-[api/entities/Account/index.ts:203](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L203)
+[api/entities/Account/index.ts:180](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/index.ts#L180)
 
 ___
 
@@ -653,7 +596,7 @@ Retrieve the type of Account, and its relation to an Identity, if applicable
 
 #### Defined in
 
-[api/entities/Account/index.ts:512](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L512)
+[api/entities/Account/index.ts:489](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/index.ts#L489)
 
 ___
 
@@ -679,7 +622,7 @@ Determine whether this Entity is the same as another one
 
 #### Defined in
 
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Entity.ts#L61)
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Entity.ts#L61)
 
 ___
 
@@ -703,47 +646,7 @@ returns false if the Account isn't associated to any Identity
 
 #### Defined in
 
-[api/entities/Account/index.ts:320](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L320)
-
-___
-
-### joinCreator
-
-▸ **joinCreator**(`args?`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-Attach a MultiSig directly to the creator's identity. This method bypasses the usual authorization step to join an identity
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `args?` | [`JoinCreatorParams`](../wiki/api.procedures.types#joincreatorparams) |
-| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types.ProcedureOpts) |
-
-#### Returns
-
-`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
-
-**`Note`**
-
-the caller should be the MultiSig creator's primary key
-
-**`Note`**
-
-To attach the MultiSig to an identity other than the creator's, [inviteAccount](../wiki/api.client.AccountManagement.AccountManagement#inviteaccount) can be used instead. The MultiSig will then need to accept the created authorization
-
-**`Deprecated`**
-
-this method is only available in v6 as in v7 the MultiSig is automatically attached to the creator's identity
-
-**`Note`**
-
-this method is of type [OptionalArgsProcedureMethod](../wiki/api.procedures.types.OptionalArgsProcedureMethod), which means you can call [joinCreator.checkAuthorization](../wiki/api.procedures.types.OptionalArgsProcedureMethod#checkauthorization)
-  on it to see whether the signing Account and Identity have the required roles and permissions to run it
-
-#### Defined in
-
-[api/entities/Account/MultiSig/index.ts:404](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/MultiSig/index.ts#L404)
+[api/entities/Account/index.ts:297](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/index.ts#L297)
 
 ___
 
@@ -771,7 +674,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Account/MultiSig/index.ts:364](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/MultiSig/index.ts#L364)
+[api/entities/Account/MultiSig/index.ts:308](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/MultiSig/index.ts#L308)
 
 ___
 
@@ -803,7 +706,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/Account/MultiSig/index.ts:388](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/MultiSig/index.ts#L388)
+[api/entities/Account/MultiSig/index.ts:332](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/MultiSig/index.ts#L332)
 
 ___
 
@@ -832,7 +735,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Account/MultiSig/index.ts:375](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/MultiSig/index.ts#L375)
+[api/entities/Account/MultiSig/index.ts:319](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/MultiSig/index.ts#L319)
 
 ___
 
@@ -852,7 +755,7 @@ Return the Account's address
 
 #### Defined in
 
-[api/entities/Account/index.ts:484](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Account/index.ts#L484)
+[api/entities/Account/index.ts:461](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/index.ts#L461)
 
 ___
 
@@ -884,7 +787,7 @@ Generate the Entity's UUID from its identifying properties
 
 #### Defined in
 
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Entity.ts#L14)
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Entity.ts#L14)
 
 ___
 
@@ -916,4 +819,4 @@ Unserialize a UUID into its Unique Identifiers
 
 #### Defined in
 
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/9a8715021/src/api/entities/Entity.ts#L23)
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Entity.ts#L23)
