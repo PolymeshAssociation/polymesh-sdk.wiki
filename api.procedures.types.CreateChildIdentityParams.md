@@ -18,4 +18,4 @@ The secondary key that will become the primary key of the new child Identity
 
 #### Defined in
 
-[api/procedures/types.ts:1724](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/procedures/types.ts#L1724)
+[api/procedures/types.ts:1724](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2a/src/api/procedures/types.ts#L1724)

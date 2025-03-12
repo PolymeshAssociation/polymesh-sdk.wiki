@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[api/entities/Account/types.ts:160](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/entities/Account/types.ts#L160)
+[api/entities/Account/types.ts:160](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2a/src/api/entities/Account/types.ts#L160)
 
 ___
 
@@ -29,4 +29,4 @@ If true then rewards will be auto staked
 
 #### Defined in
 
-[api/entities/Account/types.ts:164](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/entities/Account/types.ts#L164)
+[api/entities/Account/types.ts:164](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2a/src/api/entities/Account/types.ts#L164)
