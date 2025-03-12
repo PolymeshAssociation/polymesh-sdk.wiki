@@ -10,6 +10,7 @@
 - [multiSigOpts](../wiki/api.procedures.types.ProcedureOpts#multisigopts)
 - [nonce](../wiki/api.procedures.types.ProcedureOpts#nonce)
 - [signingAccount](../wiki/api.procedures.types.ProcedureOpts#signingaccount)
+- [skipChecks](../wiki/api.procedures.types.ProcedureOpts#skipchecks)
 
 ## Properties
 
@@ -23,7 +24,7 @@ More information can be found [here](https://wiki.polkadot.network/docs/build-pr
 
 #### Defined in
 
-[api/procedures/types.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/procedures/types.ts#L110)
+[api/procedures/types.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/procedures/types.ts#L133)
 
 ___
 
@@ -35,7 +36,7 @@ These options will only apply when the `signingAccount` is a MultiSig signer and
 
 #### Defined in
 
-[api/procedures/types.ts:115](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/procedures/types.ts#L115)
+[api/procedures/types.ts:138](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/procedures/types.ts#L138)
 
 ___
 
@@ -53,7 +54,7 @@ the passed value can be either the nonce itself or a function that returns the n
 
 #### Defined in
 
-[api/procedures/types.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/procedures/types.ts#L103)
+[api/procedures/types.ts:126](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/procedures/types.ts#L126)
 
 ___
 
@@ -65,4 +66,22 @@ Account or address of a signing key to replace the current one (for this procedu
 
 #### Defined in
 
-[api/procedures/types.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/procedures/types.ts#L94)
+[api/procedures/types.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/procedures/types.ts#L117)
+
+___
+
+### skipChecks
+
+• `Optional` **skipChecks**: [`SkipChecksOpt`](../wiki/api.procedures.types.SkipChecksOpt)
+
+This option allows for skipping checks for the Procedure. By default, all checks are performed.
+
+This can be useful while batching transactions which could have failed due to insufficient roles or permissions individually, but you don't want to fail the entire batch.
+
+**`Note`**
+
+even if the checks are skipped from being validated on the SDK, they will still be validated on the chain
+
+#### Defined in
+
+[api/procedures/types.ts:147](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/procedures/types.ts#L147)

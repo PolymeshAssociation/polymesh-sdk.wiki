@@ -54,7 +54,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Assets.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Assets.ts#L113)
+[api/client/Assets.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Assets.ts#L113)
 
 ___
 
@@ -87,7 +87,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Assets.ts:126](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Assets.ts#L126)
+[api/client/Assets.ts:126](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Assets.ts#L126)
 
 ___
 
@@ -113,7 +113,7 @@ supports pagination
 
 #### Defined in
 
-[api/client/Assets.ts:358](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Assets.ts#L358)
+[api/client/Assets.ts:386](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Assets.ts#L386)
 
 ___
 
@@ -140,7 +140,7 @@ Retrieve a FungibleAsset or NftCollection
 
 #### Defined in
 
-[api/client/Assets.ts:221](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Assets.ts#L221)
+[api/client/Assets.ts:221](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Assets.ts#L221)
 
 ▸ **getAsset**(`args`): `Promise`\<[`Asset`](../wiki/api.entities.Asset.types#asset)\>
 
@@ -157,7 +157,7 @@ Retrieve a FungibleAsset or NftCollection
 
 #### Defined in
 
-[api/client/Assets.ts:222](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Assets.ts#L222)
+[api/client/Assets.ts:222](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Assets.ts#L222)
 
 ___
 
@@ -184,7 +184,7 @@ Assets with unreadable characters in their tickers will be left out
 
 #### Defined in
 
-[api/client/Assets.ts:243](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Assets.ts#L243)
+[api/client/Assets.ts:243](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Assets.ts#L243)
 
 ___
 
@@ -199,7 +199,8 @@ Retrieve a FungibleAsset
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `args` | `Object` | - |
-| `args.assetId` | `string` | Unique Id of the Asset (for spec version 6.x, this is same as ticker) |
+| `args.assetId` | `string` | Unique Id of the Fungible Asset (for spec version 6.x, this is same as ticker) |
+| `args.skipExistsCheck?` | `boolean` | when true, method will not check if the Asset exists |
 
 #### Returns
 
@@ -207,7 +208,7 @@ Retrieve a FungibleAsset
 
 #### Defined in
 
-[api/client/Assets.ts:291](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Assets.ts#L291)
+[api/client/Assets.ts:292](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Assets.ts#L292)
 
 ▸ **getFungibleAsset**(`args`): `Promise`\<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible.FungibleAsset)\>
 
@@ -216,6 +217,7 @@ Retrieve a FungibleAsset
 | Name | Type |
 | :------ | :------ |
 | `args` | `Object` |
+| `args.skipExistsCheck?` | `boolean` |
 | `args.ticker` | `string` |
 
 #### Returns
@@ -224,7 +226,7 @@ Retrieve a FungibleAsset
 
 #### Defined in
 
-[api/client/Assets.ts:292](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Assets.ts#L292)
+[api/client/Assets.ts:298](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Assets.ts#L298)
 
 ___
 
@@ -240,7 +242,7 @@ Retrieve all the Asset Global Metadata on chain. This includes metadata id, name
 
 #### Defined in
 
-[api/client/Assets.ts:399](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Assets.ts#L399)
+[api/client/Assets.ts:427](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Assets.ts#L427)
 
 ___
 
@@ -256,7 +258,7 @@ Gets the next custom Asset type Id
 
 #### Defined in
 
-[api/client/Assets.ts:457](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Assets.ts#L457)
+[api/client/Assets.ts:485](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Assets.ts#L485)
 
 ___
 
@@ -271,6 +273,7 @@ Retrieve an NftCollection
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `args` | `Object` | - |
+| `args.skipExistsCheck?` | `boolean` | when true, method will not check if the NftCollection exists |
 | `args.ticker` | `string` | NftCollection ticker |
 
 #### Returns
@@ -279,7 +282,7 @@ Retrieve an NftCollection
 
 #### Defined in
 
-[api/client/Assets.ts:323](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Assets.ts#L323)
+[api/client/Assets.ts:340](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Assets.ts#L340)
 
 ▸ **getNftCollection**(`args`): `Promise`\<[`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection)\>
 
@@ -289,6 +292,7 @@ Retrieve an NftCollection
 | :------ | :------ |
 | `args` | `Object` |
 | `args.assetId` | `string` |
+| `args.skipExistsCheck?` | `boolean` |
 
 #### Returns
 
@@ -296,7 +300,7 @@ Retrieve an NftCollection
 
 #### Defined in
 
-[api/client/Assets.ts:324](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Assets.ts#L324)
+[api/client/Assets.ts:346](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Assets.ts#L346)
 
 ___
 
@@ -319,7 +323,7 @@ Retrieve a Ticker Reservation
 
 #### Defined in
 
-[api/client/Assets.ts:209](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Assets.ts#L209)
+[api/client/Assets.ts:209](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Assets.ts#L209)
 
 ___
 
@@ -347,7 +351,7 @@ reservations with unreadable characters in their tickers will be left out
 
 #### Defined in
 
-[api/client/Assets.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Assets.ts#L170)
+[api/client/Assets.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Assets.ts#L170)
 
 ___
 
@@ -374,7 +378,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/client/Assets.ts:135](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Assets.ts#L135)
+[api/client/Assets.ts:135](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Assets.ts#L135)
 
 ▸ **isTickerAvailable**(`args`, `callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -392,7 +396,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/client/Assets.ts:136](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Assets.ts#L136)
+[api/client/Assets.ts:136](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Assets.ts#L136)
 
 ___
 
@@ -420,7 +424,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Assets.ts:450](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Assets.ts#L450)
+[api/client/Assets.ts:478](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Assets.ts#L478)
 
 ___
 
@@ -449,4 +453,4 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Assets.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Assets.ts#L100)
+[api/client/Assets.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Assets.ts#L100)

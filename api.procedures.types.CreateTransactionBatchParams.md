@@ -22,4 +22,4 @@
 
 #### Defined in
 
-[api/procedures/types.ts:1629](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/procedures/types.ts#L1629)
+[api/procedures/types.ts:1661](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/procedures/types.ts#L1661)

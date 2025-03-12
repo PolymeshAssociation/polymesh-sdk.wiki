@@ -25,6 +25,7 @@
 - [PolymeshTransaction](../wiki/base.types#polymeshtransaction)
 - [PolymeshTransactionBatch](../wiki/base.types#polymeshtransactionbatch)
 - [TransactionArgument](../wiki/base.types#transactionargument)
+- [TransactionPayloadInput](../wiki/base.types#transactionpayloadinput)
 
 ## Type Aliases
 
@@ -42,7 +43,7 @@ Apply the [TxData](../wiki/api.procedures.types.TxData) type to all args in an a
 
 #### Defined in
 
-[base/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/base/types.ts#L17)
+[base/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/base/types.ts#L17)
 
 ___
 
@@ -54,7 +55,7 @@ Data representing the Account responsible for paying fees for a transaction
 
 #### Defined in
 
-[base/types.ts:137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/base/types.ts#L137)
+[base/types.ts:137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/base/types.ts#L137)
 
 ___
 
@@ -64,7 +65,7 @@ ___
 
 #### Defined in
 
-[base/types.ts:219](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/base/types.ts#L219)
+[base/types.ts:236](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/base/types.ts#L236)
 
 ___
 
@@ -82,7 +83,7 @@ ___
 
 #### Defined in
 
-[base/types.ts:209](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/base/types.ts#L209)
+[base/types.ts:226](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/base/types.ts#L226)
 
 ___
 
@@ -100,7 +101,7 @@ ___
 
 #### Defined in
 
-[base/types.ts:214](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/base/types.ts#L214)
+[base/types.ts:231](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/base/types.ts#L231)
 
 ___
 
@@ -110,4 +111,23 @@ ___
 
 #### Defined in
 
-[base/types.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/base/types.ts#L99)
+[base/types.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/base/types.ts#L99)
+
+___
+
+### TransactionPayloadInput
+
+Ƭ **TransactionPayloadInput**: [`TransactionPayload`](../wiki/base.types.TransactionPayload) \| [`TransactionPayload`](../wiki/base.types.TransactionPayload)[``"payload"``] \| [`TransactionPayload`](../wiki/base.types.TransactionPayload)[``"rawPayload"``]
+
+The data needed for submitting an offline transaction.
+
+**`Note`**
+
+One of the following can be used to submit an offline transaction -
+  1. Full payload
+  2. Inner payload field
+  3. Inner raw payload field
+
+#### Defined in
+
+[base/types.ts:221](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/base/types.ts#L221)

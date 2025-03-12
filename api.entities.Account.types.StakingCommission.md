@@ -20,7 +20,7 @@ The account of the validator
 
 #### Defined in
 
-[api/entities/Account/types.ts:171](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/types.ts#L171)
+[api/entities/Account/types.ts:171](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/entities/Account/types.ts#L171)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account/types.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/types.ts#L181)
+[api/entities/Account/types.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/entities/Account/types.ts#L181)
 
 ___
 
@@ -44,4 +44,4 @@ The commission as a percentage (0-100)
 
 #### Defined in
 
-[api/entities/Account/types.ts:176](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/types.ts#L176)
+[api/entities/Account/types.ts:176](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/entities/Account/types.ts#L176)

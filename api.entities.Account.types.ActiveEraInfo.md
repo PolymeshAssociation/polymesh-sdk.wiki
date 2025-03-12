@@ -23,7 +23,7 @@ an era is roughly 1 day on most chains (dev chains may have shorter eras)
 
 #### Defined in
 
-[api/entities/Account/types.ts:143](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/types.ts#L143)
+[api/entities/Account/types.ts:143](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/entities/Account/types.ts#L143)
 
 ___
 
@@ -35,4 +35,4 @@ The block number in which this era became active
 
 #### Defined in
 
-[api/entities/Account/types.ts:137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Account/types.ts#L137)
+[api/entities/Account/types.ts:137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/entities/Account/types.ts#L137)

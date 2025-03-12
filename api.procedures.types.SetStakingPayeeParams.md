@@ -23,7 +23,7 @@ The payee must be the stash account in order to auto stake
 
 #### Defined in
 
-[api/procedures/types.ts:1795](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/procedures/types.ts#L1795)
+[api/procedures/types.ts:1827](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/procedures/types.ts#L1827)
 
 ___
 
@@ -35,4 +35,4 @@ The account who will receive the staking rewards
 
 #### Defined in
 
-[api/procedures/types.ts:1789](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/procedures/types.ts#L1789)
+[api/procedures/types.ts:1821](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/procedures/types.ts#L1821)

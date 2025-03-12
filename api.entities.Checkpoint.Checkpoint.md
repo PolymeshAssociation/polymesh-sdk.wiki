@@ -41,7 +41,7 @@ Asset whose balances are being recorded in this Checkpoint
 
 #### Defined in
 
-[api/entities/Checkpoint.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Checkpoint.ts#L55)
+[api/entities/Checkpoint.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/entities/Checkpoint.ts#L55)
 
 ___
 
@@ -53,7 +53,7 @@ Checkpoint identifier number
 
 #### Defined in
 
-[api/entities/Checkpoint.ts:50](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Checkpoint.ts#L50)
+[api/entities/Checkpoint.ts:50](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/entities/Checkpoint.ts#L50)
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -102,7 +102,7 @@ This arises from a chain storage optimization and pagination.
 
 #### Defined in
 
-[api/entities/Checkpoint.ts:107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Checkpoint.ts#L107)
+[api/entities/Checkpoint.ts:107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/entities/Checkpoint.ts#L107)
 
 ___
 
@@ -131,7 +131,7 @@ The balance is stored only when the Identity makes a transaction after a Checkpo
 
 #### Defined in
 
-[api/entities/Checkpoint.ts:201](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Checkpoint.ts#L201)
+[api/entities/Checkpoint.ts:201](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/entities/Checkpoint.ts#L201)
 
 ___
 
@@ -147,7 +147,7 @@ Retrieve this Checkpoint's creation date
 
 #### Defined in
 
-[api/entities/Checkpoint.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Checkpoint.ts#L87)
+[api/entities/Checkpoint.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/entities/Checkpoint.ts#L87)
 
 ___
 
@@ -167,7 +167,7 @@ Determine whether this Checkpoint exists on chain
 
 #### Defined in
 
-[api/entities/Checkpoint.ts:246](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Checkpoint.ts#L246)
+[api/entities/Checkpoint.ts:246](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/entities/Checkpoint.ts#L246)
 
 ___
 
@@ -193,7 +193,7 @@ Determine whether this Entity is the same as another one
 
 #### Defined in
 
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Entity.ts#L61)
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/entities/Entity.ts#L61)
 
 ___
 
@@ -213,7 +213,7 @@ Return the Checkpoint's ticker and identifier
 
 #### Defined in
 
-[api/entities/Checkpoint.ts:268](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Checkpoint.ts#L268)
+[api/entities/Checkpoint.ts:268](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/entities/Checkpoint.ts#L268)
 
 ___
 
@@ -229,7 +229,7 @@ Retrieve the Asset's total supply at this checkpoint
 
 #### Defined in
 
-[api/entities/Checkpoint.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Checkpoint.ts#L72)
+[api/entities/Checkpoint.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/entities/Checkpoint.ts#L72)
 
 ___
 
@@ -261,7 +261,7 @@ Generate the Entity's UUID from its identifying properties
 
 #### Defined in
 
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Entity.ts#L14)
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/entities/Entity.ts#L14)
 
 ___
 
@@ -293,4 +293,4 @@ Unserialize a UUID into its Unique Identifiers
 
 #### Defined in
 
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/entities/Entity.ts#L23)
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/entities/Entity.ts#L23)

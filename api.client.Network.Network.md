@@ -54,7 +54,7 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/client/Network.ts:169](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Network.ts#L169)
+[api/client/Network.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Network.ts#L170)
 
 ___
 
@@ -87,7 +87,7 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/client/Network.ts:329](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Network.ts#L329)
+[api/client/Network.ts:356](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Network.ts#L356)
 
 ___
 
@@ -103,7 +103,7 @@ Retrieve the number of the latest finalized block in the chain
 
 #### Defined in
 
-[api/client/Network.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Network.ts#L60)
+[api/client/Network.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Network.ts#L61)
 
 ___
 
@@ -125,7 +125,7 @@ uses the middleware V2
 
 #### Defined in
 
-[api/client/Network.ts:481](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Network.ts#L481)
+[api/client/Network.ts:508](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Network.ts#L508)
 
 ___
 
@@ -146,7 +146,7 @@ uses the middleware V2
 
 #### Defined in
 
-[api/client/Network.ts:470](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Network.ts#L470)
+[api/client/Network.ts:497](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Network.ts#L497)
 
 ___
 
@@ -162,7 +162,7 @@ Retrieve information for the current network
 
 #### Defined in
 
-[api/client/Network.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Network.ts#L81)
+[api/client/Network.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Network.ts#L82)
 
 ___
 
@@ -185,7 +185,7 @@ Retrieve the protocol fees associated with running specific transactions
 
 #### Defined in
 
-[api/client/Network.ts:107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Network.ts#L107)
+[api/client/Network.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Network.ts#L108)
 
 ___
 
@@ -201,7 +201,7 @@ Retrieve the chain's SS58 format
 
 #### Defined in
 
-[api/client/Network.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Network.ts#L74)
+[api/client/Network.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Network.ts#L75)
 
 ___
 
@@ -228,7 +228,7 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/client/Network.ts:378](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Network.ts#L378)
+[api/client/Network.ts:405](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Network.ts#L405)
 
 ___
 
@@ -244,7 +244,7 @@ Get the treasury wallet address
 
 #### Defined in
 
-[api/client/Network.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Network.ts#L114)
+[api/client/Network.ts:115](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Network.ts#L115)
 
 ___
 
@@ -264,7 +264,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/client/Network.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Network.ts#L127)
+[api/client/Network.ts:128](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Network.ts#L128)
 
 ▸ **getTreasuryBalance**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -280,7 +280,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/client/Network.ts:128](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Network.ts#L128)
+[api/client/Network.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Network.ts#L129)
 
 ___
 
@@ -296,7 +296,7 @@ Fetch the current network version (e.g. 3.1.0)
 
 #### Defined in
 
-[api/client/Network.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Network.ts#L67)
+[api/client/Network.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Network.ts#L68)
 
 ___
 
@@ -310,7 +310,7 @@ Submits a transaction payload with its signature to the chain. `signature` shoul
 
 | Name | Type |
 | :------ | :------ |
-| `txPayload` | [`TransactionPayload`](../wiki/base.types.TransactionPayload) |
+| `txPayload` | [`TransactionPayloadInput`](../wiki/base.types#transactionpayloadinput) |
 | `signature` | `string` |
 
 #### Returns
@@ -323,7 +323,7 @@ if the signature is not hex encoded
 
 #### Defined in
 
-[api/client/Network.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Network.ts#L208)
+[api/client/Network.ts:209](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Network.ts#L209)
 
 ___
 
@@ -339,7 +339,7 @@ Returns whether or not the connected chain node as support for confidential asse
 
 #### Defined in
 
-[api/client/Network.ts:498](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Network.ts#L498)
+[api/client/Network.ts:525](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Network.ts#L525)
 
 ___
 
@@ -357,7 +357,7 @@ Returns if functions can be subscribed.
 
 #### Defined in
 
-[api/client/Network.ts:514](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Network.ts#L514)
+[api/client/Network.ts:541](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Network.ts#L541)
 
 ___
 
@@ -385,4 +385,4 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Network.ts:154](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/api/client/Network.ts#L154)
+[api/client/Network.ts:155](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/api/client/Network.ts#L155)

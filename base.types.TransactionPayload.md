@@ -2,6 +2,8 @@
 
 [base/types](../wiki/base.types).TransactionPayload
 
+Unsigned transaction data in JSON a format
+
 ## Table of contents
 
 ### Properties
@@ -18,11 +20,15 @@
 
 • `Readonly` **metadata**: `Record`\<`string`, `string`\>
 
-Additional information attached to the payload, such as IDs or memos about the transaction
+Additional information attached to the payload, such as IDs or memos about the transaction.
+
+**`Note`**
+
+this is not chain data. Its for convenience for attaching a trace ID
 
 #### Defined in
 
-[base/types.ts:199](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/base/types.ts#L199)
+[base/types.ts:203](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/base/types.ts#L203)
 
 ___
 
@@ -32,12 +38,9 @@ ___
 
 A hex representation of the core extrinsic information. i.e. the extrinsic and args, but does not contain information about who is to sign the transaction.
 
-When submitting the transaction this will be used to construct the extrinsic, to which
-the signer payload and signature will be attached to.
-
 #### Defined in
 
-[base/types.ts:194](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/base/types.ts#L194)
+[base/types.ts:196](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/base/types.ts#L196)
 
 ___
 
@@ -51,7 +54,7 @@ Will be set only if the signing account is a MultiSig signer and the transaction
 
 #### Defined in
 
-[base/types.ts:206](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/base/types.ts#L206)
+[base/types.ts:210](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/base/types.ts#L210)
 
 ___
 
@@ -61,9 +64,13 @@ ___
 
 This is what a Polkadot signer ".signPayload" method expects
 
+**`Note`**
+
+this field is recommended to be passed in with the signature when submitting a signed transaction
+
 #### Defined in
 
-[base/types.ts:178](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/base/types.ts#L178)
+[base/types.ts:183](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/base/types.ts#L183)
 
 ___
 
@@ -75,8 +82,12 @@ An alternative representation of the payload for which Polkadot signers providin
 
 **`Note`**
 
-the signature should be prefixed with a single byte to indicate its type. Prepend a zero byte (`0x00`) for ed25519 or a `0x01` byte to indicate sr25519 if the signer implementation does not already do so.
+using the field `payload` is generally recommended. The raw version is included so any polkadot compliant signer can sign.
+
+**`Note`**
+
+`signRaw` typically returns just the signature. However signatures must be prefixed with a byte to indicate the type. For ed25519 signatures prepend a zero byte (`0x00`), for sr25519 `0x01` byte to indicate sr25519 if the signer implementation does not already do so.
 
 #### Defined in
 
-[base/types.ts:185](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/base/types.ts#L185)
+[base/types.ts:191](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/base/types.ts#L191)

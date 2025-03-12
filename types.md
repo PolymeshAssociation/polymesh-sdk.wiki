@@ -404,6 +404,7 @@
 - [SimpleEnumTransactionArgument](../wiki/types#simpleenumtransactionargument)
 - [SimplePermissions](../wiki/types#simplepermissions)
 - [SingleClaimCondition](../wiki/types#singleclaimcondition)
+- [SkipChecksOpt](../wiki/types#skipchecksopt)
 - [StakingCommission](../wiki/types#stakingcommission)
 - [StakingEraInfo](../wiki/types#stakingerainfo)
 - [StakingLedger](../wiki/types#stakingledger)
@@ -443,6 +444,7 @@
 - [TransactionArgumentType](../wiki/types#transactionargumenttype)
 - [TransactionArray](../wiki/types#transactionarray)
 - [TransactionPayload](../wiki/types#transactionpayload)
+- [TransactionPayloadInput](../wiki/types#transactionpayloadinput)
 - [TransactionPermissions](../wiki/types#transactionpermissions)
 - [TransactionStatus](../wiki/types#transactionstatus)
 - [TransactionsParams](../wiki/types#transactionsparams)
@@ -2901,6 +2903,12 @@ Re-exports [SingleClaimCondition](../wiki/api.entities.types.SingleClaimConditio
 
 ___
 
+### SkipChecksOpt
+
+Re-exports [SkipChecksOpt](../wiki/api.procedures.types.SkipChecksOpt)
+
+___
+
 ### StakingCommission
 
 Re-exports [StakingCommission](../wiki/api.entities.Account.types.StakingCommission)
@@ -3135,6 +3143,12 @@ Re-exports [TransactionPayload](../wiki/base.types.TransactionPayload)
 
 ___
 
+### TransactionPayloadInput
+
+Re-exports [TransactionPayloadInput](../wiki/base.types#transactionpayloadinput)
+
+___
+
 ### TransactionPermissions
 
 Re-exports [TransactionPermissions](../wiki/api.entities.types.TransactionPermissions)
@@ -3351,7 +3365,7 @@ Re-exports [WithdrawInstructionParams](../wiki/api.procedures.types#withdrawinst
 
 #### Defined in
 
-[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/middleware/typesV1.ts#L9)
+[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/middleware/typesV1.ts#L9)
 
 ___
 
@@ -3401,4 +3415,4 @@ All built-in and custom scalars, mapped to their actual values
 
 #### Defined in
 
-[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/e47b6f47c/src/middleware/types.ts#L13)
+[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2/src/middleware/types.ts#L13)
