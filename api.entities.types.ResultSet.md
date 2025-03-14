@@ -28,7 +28,7 @@ methods will have `count` defined when middleware is configured, but be undefine
 
 #### Defined in
 
-[api/entities/types.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2a/src/api/entities/types.ts#L105)
+[api/entities/types.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/api/entities/types.ts#L105)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2a/src/api/entities/types.ts#L100)
+[api/entities/types.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/api/entities/types.ts#L100)
 
 ___
 
@@ -48,4 +48,4 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/48406ef2a/src/api/entities/types.ts#L101)
+[api/entities/types.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/api/entities/types.ts#L101)
