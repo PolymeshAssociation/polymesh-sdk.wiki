@@ -18,4 +18,4 @@ list of documents
 
 #### Defined in
 
-[api/procedures/types.ts:1489](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/api/procedures/types.ts#L1489)
+[api/procedures/types.ts:1493](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L1493)

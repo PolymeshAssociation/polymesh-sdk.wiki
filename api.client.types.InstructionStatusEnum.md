@@ -2,8 +2,6 @@
 
 [api/client/types](../wiki/api.client.types).InstructionStatusEnum
 
-Represents all possible states of an Instruction
-
 ## Table of contents
 
 ### Enumeration Members
@@ -21,7 +19,7 @@ Represents all possible states of an Instruction
 
 #### Defined in
 
-[middleware/types.ts:98830](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/middleware/types.ts#L98830)
+[middleware/types.ts:5097](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/types.ts#L5097)
 
 ___
 
@@ -31,7 +29,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:98831](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/middleware/types.ts#L98831)
+[middleware/types.ts:5098](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/types.ts#L5098)
 
 ___
 
@@ -41,7 +39,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:98832](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/middleware/types.ts#L98832)
+[middleware/types.ts:5099](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/types.ts#L5099)
 
 ___
 
@@ -51,4 +49,4 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:98833](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/middleware/types.ts#L98833)
+[middleware/types.ts:5100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/types.ts#L5100)

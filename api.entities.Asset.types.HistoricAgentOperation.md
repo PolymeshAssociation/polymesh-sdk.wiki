@@ -24,7 +24,7 @@ list of Token Operation Events that were triggered by the Agent Identity
 
 #### Defined in
 
-[api/entities/Asset/types.ts:385](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/api/entities/Asset/types.ts#L385)
+[api/entities/Asset/types.ts:385](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/entities/Asset/types.ts#L385)
 
 ___
 
@@ -36,4 +36,4 @@ Agent Identity that performed the operations
 
 #### Defined in
 
-[api/entities/Asset/types.ts:381](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/api/entities/Asset/types.ts#L381)
+[api/entities/Asset/types.ts:381](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/entities/Asset/types.ts#L381)

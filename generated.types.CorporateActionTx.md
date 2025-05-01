@@ -8,6 +8,7 @@
 
 - [ChangeRecordDate](../wiki/generated.types.CorporateActionTx#changerecorddate)
 - [InitiateCorporateAction](../wiki/generated.types.CorporateActionTx#initiatecorporateaction)
+- [InitiateCorporateActionAndBallot](../wiki/generated.types.CorporateActionTx#initiatecorporateactionandballot)
 - [InitiateCorporateActionAndDistribute](../wiki/generated.types.CorporateActionTx#initiatecorporateactionanddistribute)
 - [LinkCaDoc](../wiki/generated.types.CorporateActionTx#linkcadoc)
 - [RemoveCa](../wiki/generated.types.CorporateActionTx#removeca)
@@ -24,7 +25,7 @@
 
 #### Defined in
 
-[generated/types.ts:602](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/generated/types.ts#L602)
+[generated/types.ts:603](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/generated/types.ts#L603)
 
 ___
 
@@ -34,7 +35,17 @@ ___
 
 #### Defined in
 
-[generated/types.ts:599](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/generated/types.ts#L599)
+[generated/types.ts:600](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/generated/types.ts#L600)
+
+___
+
+### InitiateCorporateActionAndBallot
+
+• **InitiateCorporateActionAndBallot** = ``"corporateAction.initiateCorporateActionAndBallot"``
+
+#### Defined in
+
+[generated/types.ts:605](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/generated/types.ts#L605)
 
 ___
 
@@ -44,7 +55,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:603](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/generated/types.ts#L603)
+[generated/types.ts:604](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/generated/types.ts#L604)
 
 ___
 
@@ -54,7 +65,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:600](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/generated/types.ts#L600)
+[generated/types.ts:601](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/generated/types.ts#L601)
 
 ___
 
@@ -64,7 +75,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:601](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/generated/types.ts#L601)
+[generated/types.ts:602](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/generated/types.ts#L602)
 
 ___
 
@@ -74,7 +85,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:596](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/generated/types.ts#L596)
+[generated/types.ts:597](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/generated/types.ts#L597)
 
 ___
 
@@ -84,7 +95,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:597](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/generated/types.ts#L597)
+[generated/types.ts:598](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/generated/types.ts#L598)
 
 ___
 
@@ -94,7 +105,7 @@ ___
 
 #### Defined in
 
-[generated/types.ts:598](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/generated/types.ts#L598)
+[generated/types.ts:599](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/generated/types.ts#L599)
 
 ___
 
@@ -104,4 +115,4 @@ ___
 
 #### Defined in
 
-[generated/types.ts:595](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/generated/types.ts#L595)
+[generated/types.ts:596](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/generated/types.ts#L596)

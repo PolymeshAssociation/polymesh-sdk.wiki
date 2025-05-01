@@ -17,6 +17,7 @@
 - [issuer](../wiki/api.procedures.types.ClaimPercentageTransferRestrictionInput#issuer)
 - [max](../wiki/api.procedures.types.ClaimPercentageTransferRestrictionInput#max)
 - [min](../wiki/api.procedures.types.ClaimPercentageTransferRestrictionInput#min)
+- [skipStatIsEnabledCheck](../wiki/api.procedures.types.ClaimPercentageTransferRestrictionInput#skipstatisenabledcheck)
 
 ## Properties
 
@@ -26,7 +27,7 @@
 
 #### Defined in
 
-[api/procedures/types.ts:558](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/api/procedures/types.ts#L558)
+[api/procedures/types.ts:562](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L562)
 
 ___
 
@@ -42,7 +43,7 @@ TransferRestrictionInputBase.exemptedIdentities
 
 #### Defined in
 
-[api/procedures/types.ts:531](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/api/procedures/types.ts#L531)
+[api/procedures/types.ts:531](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L531)
 
 ___
 
@@ -52,7 +53,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:557](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/api/procedures/types.ts#L557)
+[api/procedures/types.ts:561](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L561)
 
 ___
 
@@ -62,7 +63,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:556](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/api/procedures/types.ts#L556)
+[api/procedures/types.ts:560](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L560)
 
 ___
 
@@ -72,4 +73,20 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:555](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/api/procedures/types.ts#L555)
+[api/procedures/types.ts:559](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L559)
+
+___
+
+### skipStatIsEnabledCheck
+
+• `Optional` **skipStatIsEnabledCheck**: `boolean`
+
+(optional) Set to `true` to skip stat is enabled check, useful for batch transactions
+
+#### Inherited from
+
+TransferRestrictionInputBase.skipStatIsEnabledCheck
+
+#### Defined in
+
+[api/procedures/types.ts:535](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L535)

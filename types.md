@@ -445,6 +445,7 @@
 - [TransactionArray](../wiki/types#transactionarray)
 - [TransactionPayload](../wiki/types#transactionpayload)
 - [TransactionPayloadInput](../wiki/types#transactionpayloadinput)
+- [TransactionPaymentTx](../wiki/types#transactionpaymenttx)
 - [TransactionPermissions](../wiki/types#transactionpermissions)
 - [TransactionStatus](../wiki/types#transactionstatus)
 - [TransactionsParams](../wiki/types#transactionsparams)
@@ -3149,6 +3150,12 @@ Re-exports [TransactionPayloadInput](../wiki/base.types#transactionpayloadinput)
 
 ___
 
+### TransactionPaymentTx
+
+Re-exports [TransactionPaymentTx](../wiki/generated.types.TransactionPaymentTx)
+
+___
+
 ### TransactionPermissions
 
 Re-exports [TransactionPermissions](../wiki/api.entities.types.TransactionPermissions)
@@ -3365,7 +3372,7 @@ Re-exports [WithdrawInstructionParams](../wiki/api.procedures.types#withdrawinst
 
 #### Defined in
 
-[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/middleware/typesV1.ts#L9)
+[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/typesV1.ts#L9)
 
 ___
 
@@ -3415,4 +3422,4 @@ All built-in and custom scalars, mapped to their actual values
 
 #### Defined in
 
-[middleware/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/middleware/types.ts#L13)
+[middleware/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/types.ts#L40)

@@ -18,4 +18,4 @@ The amount of POLYX to unbond from staking
 
 #### Defined in
 
-[api/procedures/types.ts:1834](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/api/procedures/types.ts#L1834)
+[api/procedures/types.ts:1838](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L1838)

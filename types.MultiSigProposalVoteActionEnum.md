@@ -2,8 +2,6 @@
 
 [types](../wiki/types).MultiSigProposalVoteActionEnum
 
-Represents action performed on MultiSig proposal
-
 ## Table of contents
 
 ### Enumeration Members
@@ -19,7 +17,7 @@ Represents action performed on MultiSig proposal
 
 #### Defined in
 
-[middleware/types.ts:103765](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/middleware/types.ts#L103765)
+[middleware/types.ts:5667](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/types.ts#L5667)
 
 ___
 
@@ -29,4 +27,4 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:103766](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/middleware/types.ts#L103766)
+[middleware/types.ts:5668](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/types.ts#L5668)

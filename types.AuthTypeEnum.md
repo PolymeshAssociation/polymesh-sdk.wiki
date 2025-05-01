@@ -2,8 +2,6 @@
 
 [types](../wiki/types).AuthTypeEnum
 
-Represents all possible authorization types
-
 ## Table of contents
 
 ### Enumeration Members
@@ -30,7 +28,7 @@ Represents all possible authorization types
 
 #### Defined in
 
-[middleware/types.ts:12911](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/middleware/types.ts#L12911)
+[middleware/types.ts:818](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/types.ts#L818)
 
 ___
 
@@ -40,7 +38,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:12912](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/middleware/types.ts#L12912)
+[middleware/types.ts:819](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/types.ts#L819)
 
 ___
 
@@ -50,7 +48,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:12913](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/middleware/types.ts#L12913)
+[middleware/types.ts:820](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/types.ts#L820)
 
 ___
 
@@ -60,7 +58,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:12914](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/middleware/types.ts#L12914)
+[middleware/types.ts:821](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/types.ts#L821)
 
 ___
 
@@ -70,7 +68,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:12915](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/middleware/types.ts#L12915)
+[middleware/types.ts:822](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/types.ts#L822)
 
 ___
 
@@ -80,7 +78,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:12916](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/middleware/types.ts#L12916)
+[middleware/types.ts:823](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/types.ts#L823)
 
 ___
 
@@ -90,7 +88,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:12917](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/middleware/types.ts#L12917)
+[middleware/types.ts:824](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/types.ts#L824)
 
 ___
 
@@ -100,7 +98,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:12918](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/middleware/types.ts#L12918)
+[middleware/types.ts:825](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/types.ts#L825)
 
 ___
 
@@ -110,7 +108,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:12919](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/middleware/types.ts#L12919)
+[middleware/types.ts:826](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/types.ts#L826)
 
 ___
 
@@ -120,7 +118,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:12920](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/middleware/types.ts#L12920)
+[middleware/types.ts:827](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/types.ts#L827)
 
 ___
 
@@ -130,7 +128,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:12921](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/middleware/types.ts#L12921)
+[middleware/types.ts:828](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/types.ts#L828)
 
 ___
 
@@ -140,7 +138,7 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:12922](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/middleware/types.ts#L12922)
+[middleware/types.ts:829](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/types.ts#L829)
 
 ___
 
@@ -150,4 +148,4 @@ ___
 
 #### Defined in
 
-[middleware/types.ts:12923](https://github.com/PolymeshAssociation/polymesh-sdk/blob/f8a937f04/src/middleware/types.ts#L12923)
+[middleware/types.ts:830](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/types.ts#L830)
