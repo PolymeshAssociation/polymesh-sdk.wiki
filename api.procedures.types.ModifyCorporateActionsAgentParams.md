@@ -19,7 +19,7 @@ date at which the authorization request to modify the Corporate Actions Agent ex
 
 #### Defined in
 
-[api/procedures/types.ts:1336](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L1336)
+[api/procedures/types.ts:1339](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L1339)
 
 ___
 
@@ -31,4 +31,4 @@ Identity to be set as Corporate Actions Agent
 
 #### Defined in
 
-[api/procedures/types.ts:1332](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L1332)
+[api/procedures/types.ts:1335](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L1335)

@@ -19,7 +19,7 @@ List of accounts to be added as secondary accounts along with their off chain au
 
 #### Defined in
 
-[api/procedures/types.ts:671](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L671)
+[api/procedures/types.ts:674](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L674)
 
 ___
 
@@ -31,4 +31,4 @@ Expiry date until which all the off chain authorizations received from each acco
 
 #### Defined in
 
-[api/procedures/types.ts:666](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L666)
+[api/procedures/types.ts:669](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L669)

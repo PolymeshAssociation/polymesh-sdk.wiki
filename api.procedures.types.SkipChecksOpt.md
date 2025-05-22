@@ -22,7 +22,7 @@ whether to skip the account frozen check
 
 #### Defined in
 
-[api/procedures/types.ts:106](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L106)
+[api/procedures/types.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L109)
 
 ___
 
@@ -34,7 +34,7 @@ whether to skip the agent permissions check
 
 #### Defined in
 
-[api/procedures/types.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L102)
+[api/procedures/types.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L105)
 
 ___
 
@@ -46,7 +46,7 @@ whether to skip the identity check (i.e. whether the signing Account has an asso
 
 #### Defined in
 
-[api/procedures/types.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L110)
+[api/procedures/types.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L113)
 
 ___
 
@@ -58,7 +58,7 @@ whether to skip the roles check
 
 #### Defined in
 
-[api/procedures/types.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L94)
+[api/procedures/types.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L97)
 
 ___
 
@@ -70,4 +70,4 @@ whether to skip the signer permissions check
 
 #### Defined in
 
-[api/procedures/types.ts:98](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L98)
+[api/procedures/types.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L101)

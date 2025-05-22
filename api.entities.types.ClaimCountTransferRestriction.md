@@ -28,7 +28,7 @@ The type of investors this restriction applies to. e.g. non-accredited
 
 #### Defined in
 
-[api/entities/types.ts:513](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/entities/types.ts#L513)
+[api/entities/types.ts:515](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/types.ts#L515)
 
 ___
 
@@ -44,7 +44,7 @@ TransferRestrictionBase.exemptedIds
 
 #### Defined in
 
-[api/entities/types.ts:496](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/entities/types.ts#L496)
+[api/entities/types.ts:498](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/types.ts#L498)
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:523](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/entities/types.ts#L523)
+[api/entities/types.ts:525](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/types.ts#L525)
 
 ___
 
@@ -66,7 +66,7 @@ The maximum amount of investors that must meet the Claim criteria
 
 #### Defined in
 
-[api/entities/types.ts:521](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/entities/types.ts#L521)
+[api/entities/types.ts:523](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/types.ts#L523)
 
 ___
 
@@ -78,4 +78,4 @@ The minimum amount of investors the must meet the Claim criteria
 
 #### Defined in
 
-[api/entities/types.ts:517](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/entities/types.ts#L517)
+[api/entities/types.ts:519](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/types.ts#L519)

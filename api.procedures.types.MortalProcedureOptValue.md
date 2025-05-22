@@ -19,7 +19,7 @@ This transaction will be rejected if not included in a block after a while (defa
 
 #### Defined in
 
-[api/procedures/types.ts:161](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L161)
+[api/procedures/types.ts:164](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L164)
 
 ___
 
@@ -39,4 +39,4 @@ this value should not exceed 4096, which is the chain's `BlockHashCount` as the 
 
 #### Defined in
 
-[api/procedures/types.ts:168](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L168)
+[api/procedures/types.ts:171](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L171)

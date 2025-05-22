@@ -67,6 +67,7 @@
 - [BuyLockupClaim](../wiki/types#buylockupclaim)
 - [CaCheckpointType](../wiki/types#cacheckpointtype)
 - [CapitalDistributionTx](../wiki/types#capitaldistributiontx)
+- [CastBallotVoteParams](../wiki/types#castballotvoteparams)
 - [CddClaim](../wiki/types#cddclaim)
 - [CddProviderRole](../wiki/types#cddproviderrole)
 - [CddServiceProvidersTx](../wiki/types#cddserviceproviderstx)
@@ -114,12 +115,15 @@
 - [CorporateActionParams](../wiki/types#corporateactionparams)
 - [CorporateActionTargets](../wiki/types#corporateactiontargets)
 - [CorporateActionTx](../wiki/types#corporateactiontx)
+- [CorporateBallotParams](../wiki/types#corporateballotparams)
 - [CorporateBallotTx](../wiki/types#corporateballottx)
+- [CorporateBallotWithDetails](../wiki/types#corporateballotwithdetails)
 - [CountTransferRestriction](../wiki/types#counttransferrestriction)
 - [CountTransferRestrictionInput](../wiki/types#counttransferrestrictioninput)
 - [CountryCode](../wiki/types#countrycode)
 - [CreateAssetParams](../wiki/types#createassetparams)
 - [CreateAssetWithTickerParams](../wiki/types#createassetwithtickerparams)
+- [CreateBallotParams](../wiki/types#createballotparams)
 - [CreateCheckpointScheduleParams](../wiki/types#createcheckpointscheduleparams)
 - [CreateChildIdentitiesParams](../wiki/types#createchildidentitiesparams)
 - [CreateChildIdentityParams](../wiki/types#createchildidentityparams)
@@ -186,6 +190,7 @@
 - [ImmortalProcedureOptValue](../wiki/types#immortalprocedureoptvalue)
 - [IncreaseAllowanceParams](../wiki/types#increaseallowanceparams)
 - [IndicesTx](../wiki/types#indicestx)
+- [InitiateCorporateActionParams](../wiki/types#initiatecorporateactionparams)
 - [InputCaCheckpoint](../wiki/types#inputcacheckpoint)
 - [InputCondition](../wiki/types#inputcondition)
 - [InputConditionBase](../wiki/types#inputconditionbase)
@@ -251,6 +256,7 @@
 - [ModifyClaimsParams](../wiki/types#modifyclaimsparams)
 - [ModifyComplianceRequirementParams](../wiki/types#modifycompliancerequirementparams)
 - [ModifyCorporateActionsAgentParams](../wiki/types#modifycorporateactionsagentparams)
+- [ModifyCorporateBallotParams](../wiki/types#modifycorporateballotparams)
 - [ModifyInstructionAffirmationParams](../wiki/types#modifyinstructionaffirmationparams)
 - [ModifyMultiSigParams](../wiki/types#modifymultisigparams)
 - [ModifyOfferingTimesParams](../wiki/types#modifyofferingtimesparams)
@@ -882,6 +888,12 @@ Re-exports [CapitalDistributionTx](../wiki/generated.types.CapitalDistributionTx
 
 ___
 
+### CastBallotVoteParams
+
+Re-exports [CastBallotVoteParams](../wiki/api.procedures.types#castballotvoteparams)
+
+___
+
 ### CddClaim
 
 Re-exports [CddClaim](../wiki/api.entities.types.CddClaim)
@@ -1164,9 +1176,21 @@ Re-exports [CorporateActionTx](../wiki/generated.types.CorporateActionTx)
 
 ___
 
+### CorporateBallotParams
+
+Re-exports [CorporateBallotParams](../wiki/api.procedures.types#corporateballotparams)
+
+___
+
 ### CorporateBallotTx
 
 Re-exports [CorporateBallotTx](../wiki/generated.types.CorporateBallotTx)
+
+___
+
+### CorporateBallotWithDetails
+
+Re-exports [CorporateBallotWithDetails](../wiki/api.entities.types.CorporateBallotWithDetails)
 
 ___
 
@@ -1197,6 +1221,12 @@ ___
 ### CreateAssetWithTickerParams
 
 Re-exports [CreateAssetWithTickerParams](../wiki/api.procedures.types.CreateAssetWithTickerParams)
+
+___
+
+### CreateBallotParams
+
+Re-exports [CreateBallotParams](../wiki/api.procedures.types.CreateBallotParams)
 
 ___
 
@@ -1596,6 +1626,12 @@ Re-exports [IndicesTx](../wiki/generated.types.IndicesTx)
 
 ___
 
+### InitiateCorporateActionParams
+
+Re-exports [InitiateCorporateActionParams](../wiki/api.procedures.types#initiatecorporateactionparams)
+
+___
+
 ### InputCaCheckpoint
 
 Re-exports [InputCaCheckpoint](../wiki/api.entities.Asset.Fungible.Checkpoints.types#inputcacheckpoint)
@@ -1983,6 +2019,12 @@ ___
 ### ModifyCorporateActionsAgentParams
 
 Re-exports [ModifyCorporateActionsAgentParams](../wiki/api.procedures.types.ModifyCorporateActionsAgentParams)
+
+___
+
+### ModifyCorporateBallotParams
+
+Re-exports [ModifyCorporateBallotParams](../wiki/api.procedures.types#modifycorporateballotparams)
 
 ___
 
@@ -3372,7 +3414,7 @@ Re-exports [WithdrawInstructionParams](../wiki/api.procedures.types#withdrawinst
 
 #### Defined in
 
-[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/typesV1.ts#L9)
+[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/middleware/typesV1.ts#L9)
 
 ___
 
@@ -3422,4 +3464,4 @@ All built-in and custom scalars, mapped to their actual values
 
 #### Defined in
 
-[middleware/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/middleware/types.ts#L40)
+[middleware/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/middleware/types.ts#L40)

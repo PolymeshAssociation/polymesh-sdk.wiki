@@ -20,7 +20,7 @@ Optional portfolio (or portfolio ID) to which NFTs will be transferred to. Defau
 
 #### Defined in
 
-[api/procedures/types.ts:1171](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L1171)
+[api/procedures/types.ts:1174](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L1174)
 
 ___
 
@@ -32,7 +32,7 @@ The NFTs to transfer
 
 #### Defined in
 
-[api/procedures/types.ts:1166](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L1166)
+[api/procedures/types.ts:1169](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L1169)
 
 ___
 
@@ -44,4 +44,4 @@ portfolio (or portfolio ID) from which NFTs will be transferred from
 
 #### Defined in
 
-[api/procedures/types.ts:1162](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L1162)
+[api/procedures/types.ts:1165](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L1165)

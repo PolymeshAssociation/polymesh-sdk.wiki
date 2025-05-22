@@ -26,7 +26,7 @@ At the minimum a stash account needs enough POLYX to sign the unbond extrinsic (
 
 #### Defined in
 
-[api/procedures/types.ts:1811](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L1811)
+[api/procedures/types.ts:1814](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L1814)
 
 ___
 
@@ -38,7 +38,7 @@ Can be set to `true` if `rewardDestination` is the signing account. Auto stake w
 
 #### Defined in
 
-[api/procedures/types.ts:1803](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L1803)
+[api/procedures/types.ts:1806](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L1806)
 
 ___
 
@@ -52,7 +52,7 @@ the POLYX in a more secure, but inconvenient, stash key.
 
 #### Defined in
 
-[api/procedures/types.ts:1793](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L1793)
+[api/procedures/types.ts:1796](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L1796)
 
 ___
 
@@ -64,4 +64,4 @@ The account that should receive the stashing rewards
 
 #### Defined in
 
-[api/procedures/types.ts:1798](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L1798)
+[api/procedures/types.ts:1801](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L1801)

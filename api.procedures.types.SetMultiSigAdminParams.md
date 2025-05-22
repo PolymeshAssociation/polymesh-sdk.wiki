@@ -18,4 +18,4 @@ The identity to become an admin for the MultiSig. `null` will remove the current
 
 #### Defined in
 
-[api/procedures/types.ts:1699](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L1699)
+[api/procedures/types.ts:1702](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L1702)

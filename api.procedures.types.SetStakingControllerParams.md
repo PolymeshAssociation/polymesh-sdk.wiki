@@ -18,4 +18,4 @@ The account responsible for managing the signing stash's staking preferences
 
 #### Defined in
 
-[api/procedures/types.ts:1818](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/procedures/types.ts#L1818)
+[api/procedures/types.ts:1821](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L1821)

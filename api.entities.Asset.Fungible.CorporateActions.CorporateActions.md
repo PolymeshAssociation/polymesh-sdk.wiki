@@ -14,7 +14,9 @@ Handles all Asset Corporate Actions related functionality
 
 ### Properties
 
+- [ballots](../wiki/api.entities.Asset.Fungible.CorporateActions.CorporateActions#ballots)
 - [distributions](../wiki/api.entities.Asset.Fungible.CorporateActions.CorporateActions#distributions)
+- [initiate](../wiki/api.entities.Asset.Fungible.CorporateActions.CorporateActions#initiate)
 
 ### Methods
 
@@ -25,13 +27,33 @@ Handles all Asset Corporate Actions related functionality
 
 ## Properties
 
+### ballots
+
+• **ballots**: [`Ballots`](../wiki/api.entities.Asset.Fungible.CorporateActions.Ballots.Ballots)
+
+#### Defined in
+
+[api/entities/Asset/Fungible/CorporateActions/index.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L35)
+
+___
+
 ### distributions
 
 • **distributions**: [`Distributions`](../wiki/api.entities.Asset.Fungible.CorporateActions.Distributions.Distributions)
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L26)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L34)
+
+___
+
+### initiate
+
+• **initiate**: [`ProcedureMethod`](../wiki/api.procedures.types.ProcedureMethod)\<[`InitiateCorporateActionParams`](../wiki/api.procedures.types#initiatecorporateactionparams), [`CorporateAction`](../wiki/api.entities.CorporateAction.CorporateAction), [`CorporateAction`](../wiki/api.entities.CorporateAction.CorporateAction)\>
+
+#### Defined in
+
+[api/entities/Asset/Fungible/CorporateActions/index.ts:160](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L160)
 
 ## Methods
 
@@ -47,7 +69,7 @@ Retrieve a list of agent Identities
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L74)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L89)
 
 ___
 
@@ -69,7 +91,7 @@ This config is applied to every Corporate Action that is created until they are 
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L110)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:125](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L125)
 
 ___
 
@@ -97,7 +119,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L67)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L82)
 
 ___
 
@@ -131,4 +153,4 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/995f17653/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L57)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L72)
