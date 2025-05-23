@@ -48,7 +48,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Staking.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/client/Staking.ts#L112)
+[api/client/Staking.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/client/Staking.ts#L112)
 
 ___
 
@@ -80,7 +80,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Staking.ts:124](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/client/Staking.ts#L124)
+[api/client/Staking.ts:124](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/client/Staking.ts#L124)
 
 ___
 
@@ -100,7 +100,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/client/Staking.ts:239](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/client/Staking.ts#L239)
+[api/client/Staking.ts:239](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/client/Staking.ts#L239)
 
 ▸ **eraInfo**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -116,7 +116,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/client/Staking.ts:240](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/client/Staking.ts#L240)
+[api/client/Staking.ts:240](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/client/Staking.ts#L240)
 
 ___
 
@@ -142,7 +142,7 @@ supports pagination
 
 #### Defined in
 
-[api/client/Staking.ts:191](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/client/Staking.ts#L191)
+[api/client/Staking.ts:191](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/client/Staking.ts#L191)
 
 ___
 
@@ -174,7 +174,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Staking.ts:158](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/client/Staking.ts#L158)
+[api/client/Staking.ts:158](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/client/Staking.ts#L158)
 
 ___
 
@@ -206,7 +206,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Staking.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/client/Staking.ts#L170)
+[api/client/Staking.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/client/Staking.ts#L170)
 
 ___
 
@@ -238,7 +238,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Staking.ts:182](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/client/Staking.ts#L182)
+[api/client/Staking.ts:182](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/client/Staking.ts#L182)
 
 ___
 
@@ -266,7 +266,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/client/Staking.ts:134](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/client/Staking.ts#L134)
+[api/client/Staking.ts:134](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/client/Staking.ts#L134)
 
 ___
 
@@ -297,4 +297,4 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/client/Staking.ts:146](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/client/Staking.ts#L146)
+[api/client/Staking.ts:146](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/client/Staking.ts#L146)

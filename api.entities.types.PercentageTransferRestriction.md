@@ -29,7 +29,7 @@ TransferRestrictionBase.exemptedIds
 
 #### Defined in
 
-[api/entities/types.ts:498](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/types.ts#L498)
+[api/entities/types.ts:498](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/types.ts#L498)
 
 ___
 
@@ -41,4 +41,4 @@ maximum percentage (0-100) of the total supply of the Asset that can be held by 
 
 #### Defined in
 
-[api/entities/types.ts:509](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/types.ts#L509)
+[api/entities/types.ts:509](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/types.ts#L509)

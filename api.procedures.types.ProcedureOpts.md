@@ -24,7 +24,7 @@ More information can be found [here](https://wiki.polkadot.network/docs/build-pr
 
 #### Defined in
 
-[api/procedures/types.ts:136](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L136)
+[api/procedures/types.ts:136](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/procedures/types.ts#L136)
 
 ___
 
@@ -36,7 +36,7 @@ These options will only apply when the `signingAccount` is a MultiSig signer and
 
 #### Defined in
 
-[api/procedures/types.ts:141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L141)
+[api/procedures/types.ts:141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/procedures/types.ts#L141)
 
 ___
 
@@ -54,7 +54,7 @@ the passed value can be either the nonce itself or a function that returns the n
 
 #### Defined in
 
-[api/procedures/types.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L129)
+[api/procedures/types.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/procedures/types.ts#L129)
 
 ___
 
@@ -66,7 +66,7 @@ Account or address of a signing key to replace the current one (for this procedu
 
 #### Defined in
 
-[api/procedures/types.ts:120](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L120)
+[api/procedures/types.ts:120](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/procedures/types.ts#L120)
 
 ___
 
@@ -84,4 +84,4 @@ even if the checks are skipped from being validated on the SDK, they will still 
 
 #### Defined in
 
-[api/procedures/types.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L150)
+[api/procedures/types.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/procedures/types.ts#L150)

@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[api/entities/Asset/NonFungible/Nft.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Asset/NonFungible/Nft.ts#L38)
+[api/entities/Asset/NonFungible/Nft.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/Asset/NonFungible/Nft.ts#L38)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/NonFungible/Nft.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Asset/NonFungible/Nft.ts#L37)
+[api/entities/Asset/NonFungible/Nft.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/Asset/NonFungible/Nft.ts#L37)

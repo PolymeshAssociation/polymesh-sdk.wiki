@@ -22,7 +22,7 @@ whether the Account is frozen (i.e. can't perform any transactions)
 
 #### Defined in
 
-[api/procedures/types.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L85)
+[api/procedures/types.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/procedures/types.ts#L85)
 
 ___
 
@@ -34,7 +34,7 @@ whether the Identity complies with all required Agent permissions
 
 #### Defined in
 
-[api/procedures/types.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L73)
+[api/procedures/types.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/procedures/types.ts#L73)
 
 ___
 
@@ -47,7 +47,7 @@ true only if the Procedure requires an Identity but the signing Account
 
 #### Defined in
 
-[api/procedures/types.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L90)
+[api/procedures/types.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/procedures/types.ts#L90)
 
 ___
 
@@ -59,7 +59,7 @@ whether the Identity complies with all required Roles
 
 #### Defined in
 
-[api/procedures/types.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L81)
+[api/procedures/types.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/procedures/types.ts#L81)
 
 ___
 
@@ -71,4 +71,4 @@ whether the Account complies with all required Signer permissions
 
 #### Defined in
 
-[api/procedures/types.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/procedures/types.ts#L77)
+[api/procedures/types.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/procedures/types.ts#L77)

@@ -33,7 +33,7 @@ Handles all Asset Corporate Actions related functionality
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L35)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L35)
 
 ___
 
@@ -43,7 +43,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L34)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L34)
 
 ___
 
@@ -53,7 +53,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:160](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L160)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:160](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L160)
 
 ## Methods
 
@@ -69,7 +69,7 @@ Retrieve a list of agent Identities
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L89)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L89)
 
 ___
 
@@ -91,7 +91,7 @@ This config is applied to every Corporate Action that is created until they are 
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:125](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L125)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:125](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L125)
 
 ___
 
@@ -119,7 +119,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L82)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L82)
 
 ___
 
@@ -153,4 +153,4 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/index.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L72)
+[api/entities/Asset/Fungible/CorporateActions/index.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L72)

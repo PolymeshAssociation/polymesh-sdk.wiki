@@ -44,7 +44,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/Ballots.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Asset/Fungible/CorporateActions/Ballots.ts#L29)
+[api/entities/Asset/Fungible/CorporateActions/Ballots.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/Asset/Fungible/CorporateActions/Ballots.ts#L29)
 
 ___
 
@@ -60,7 +60,7 @@ Retrieve all Ballots associated to this Asset
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/Ballots.ts:78](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Asset/Fungible/CorporateActions/Ballots.ts#L78)
+[api/entities/Asset/Fungible/CorporateActions/Ballots.ts:78](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/Asset/Fungible/CorporateActions/Ballots.ts#L78)
 
 ___
 
@@ -91,4 +91,4 @@ if the provided Corporate Action does not exist
 
 #### Defined in
 
-[api/entities/Asset/Fungible/CorporateActions/Ballots.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Asset/Fungible/CorporateActions/Ballots.ts#L51)
+[api/entities/Asset/Fungible/CorporateActions/Ballots.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/Asset/Fungible/CorporateActions/Ballots.ts#L51)

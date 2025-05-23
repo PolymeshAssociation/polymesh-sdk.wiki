@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[api/entities/CorporateBallot/types.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/CorporateBallot/types.ts#L75)
+[api/entities/CorporateBallot/types.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/CorporateBallot/types.ts#L75)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateBallot/types.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/CorporateBallot/types.ts#L76)
+[api/entities/CorporateBallot/types.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/CorporateBallot/types.ts#L76)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateBallot/types.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/CorporateBallot/types.ts#L74)
+[api/entities/CorporateBallot/types.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/CorporateBallot/types.ts#L74)

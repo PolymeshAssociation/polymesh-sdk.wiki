@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[api/entities/Portfolio/types.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Portfolio/types.ts#L12)
+[api/entities/Portfolio/types.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/Portfolio/types.ts#L12)
 
 ___
 
@@ -31,7 +31,7 @@ NFTs available for transferring
 
 #### Defined in
 
-[api/entities/Portfolio/types.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Portfolio/types.ts#L16)
+[api/entities/Portfolio/types.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/Portfolio/types.ts#L16)
 
 ___
 
@@ -43,7 +43,7 @@ NFTs that are locked, such as being involved in a pending instruction
 
 #### Defined in
 
-[api/entities/Portfolio/types.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Portfolio/types.ts#L20)
+[api/entities/Portfolio/types.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/Portfolio/types.ts#L20)
 
 ___
 
@@ -55,4 +55,4 @@ Total number of NFTs held for a collection
 
 #### Defined in
 
-[api/entities/Portfolio/types.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/ff9a940a6/src/api/entities/Portfolio/types.ts#L24)
+[api/entities/Portfolio/types.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/Portfolio/types.ts#L24)
