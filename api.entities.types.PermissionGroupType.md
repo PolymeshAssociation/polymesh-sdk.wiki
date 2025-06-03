@@ -22,7 +22,7 @@ not authorized:
 
 #### Defined in
 
-[api/entities/types.ts:749](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/entities/types.ts#L749)
+[api/entities/types.ts:749](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/types.ts#L749)
 
 ___
 
@@ -34,7 +34,7 @@ all transactions authorized
 
 #### Defined in
 
-[api/entities/types.ts:744](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/entities/types.ts#L744)
+[api/entities/types.ts:744](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/types.ts#L744)
 
 ___
 
@@ -49,7 +49,7 @@ authorized:
 
 #### Defined in
 
-[api/entities/types.ts:756](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/entities/types.ts#L756)
+[api/entities/types.ts:756](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/types.ts#L756)
 
 ___
 
@@ -65,4 +65,4 @@ authorized:
 
 #### Defined in
 
-[api/entities/types.ts:764](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/entities/types.ts#L764)
+[api/entities/types.ts:764](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/types.ts#L764)

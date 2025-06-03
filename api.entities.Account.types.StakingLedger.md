@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[api/entities/Account/types.ts:154](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/entities/Account/types.ts#L154)
+[api/entities/Account/types.ts:154](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Account/types.ts#L154)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account/types.ts:156](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/entities/Account/types.ts#L156)
+[api/entities/Account/types.ts:156](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Account/types.ts#L156)
 
 ___
 
@@ -40,7 +40,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account/types.ts:152](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/entities/Account/types.ts#L152)
+[api/entities/Account/types.ts:152](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Account/types.ts#L152)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[api/entities/Account/types.ts:153](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/entities/Account/types.ts#L153)
+[api/entities/Account/types.ts:153](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Account/types.ts#L153)
 
 ___
 
@@ -60,4 +60,4 @@ ___
 
 #### Defined in
 
-[api/entities/Account/types.ts:155](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/entities/Account/types.ts#L155)
+[api/entities/Account/types.ts:155](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Account/types.ts#L155)

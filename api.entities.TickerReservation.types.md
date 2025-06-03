@@ -18,4 +18,4 @@
 
 #### Defined in
 
-[api/entities/TickerReservation/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/entities/TickerReservation/types.ts#L18)
+[api/entities/TickerReservation/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/TickerReservation/types.ts#L18)

@@ -3414,7 +3414,7 @@ Re-exports [WithdrawInstructionParams](../wiki/api.procedures.types#withdrawinst
 
 #### Defined in
 
-[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/middleware/typesV1.ts#L9)
+[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/middleware/typesV1.ts#L9)
 
 ___
 
@@ -3464,4 +3464,4 @@ All built-in and custom scalars, mapped to their actual values
 
 #### Defined in
 
-[middleware/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/middleware/types.ts#L40)
+[middleware/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/middleware/types.ts#L40)
