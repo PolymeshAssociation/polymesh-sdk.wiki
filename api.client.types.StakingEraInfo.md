@@ -24,7 +24,7 @@ The active era. This is the era whose rewards and slashes are being processed an
 
 #### Defined in
 
-[api/client/types.ts:267](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/client/types.ts#L267)
+[api/client/types.ts:267](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/client/types.ts#L267)
 
 ___
 
@@ -36,7 +36,7 @@ The block in which the active era began
 
 #### Defined in
 
-[api/client/types.ts:271](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/client/types.ts#L271)
+[api/client/types.ts:271](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/client/types.ts#L271)
 
 ___
 
@@ -48,7 +48,7 @@ The current era
 
 #### Defined in
 
-[api/client/types.ts:275](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/client/types.ts#L275)
+[api/client/types.ts:275](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/client/types.ts#L275)
 
 ___
 
@@ -60,7 +60,7 @@ The planned session number. A session is a subdivision of an era
 
 #### Defined in
 
-[api/client/types.ts:279](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/client/types.ts#L279)
+[api/client/types.ts:279](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/client/types.ts#L279)
 
 ___
 
@@ -72,4 +72,4 @@ The total amount of POLYX staked
 
 #### Defined in
 
-[api/client/types.ts:283](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/client/types.ts#L283)
+[api/client/types.ts:283](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/client/types.ts#L283)

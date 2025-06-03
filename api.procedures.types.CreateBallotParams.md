@@ -24,7 +24,7 @@ Date on which the Corporate Action is declared
 
 #### Defined in
 
-[api/procedures/types.ts:1879](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/procedures/types.ts#L1879)
+[api/procedures/types.ts:1879](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/procedures/types.ts#L1879)
 
 ___
 
@@ -36,7 +36,7 @@ Description of the Corporate Action to which the Ballot is attached
 
 #### Defined in
 
-[api/procedures/types.ts:1867](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/procedures/types.ts#L1867)
+[api/procedures/types.ts:1867](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/procedures/types.ts#L1867)
 
 ___
 
@@ -48,7 +48,7 @@ Date when Ballot voting ends
 
 #### Defined in
 
-[api/procedures/types.ts:1862](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/procedures/types.ts#L1862)
+[api/procedures/types.ts:1862](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/procedures/types.ts#L1862)
 
 ___
 
@@ -60,7 +60,7 @@ Title and motions of the Ballot
 
 #### Defined in
 
-[api/procedures/types.ts:1852](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/procedures/types.ts#L1852)
+[api/procedures/types.ts:1852](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/procedures/types.ts#L1852)
 
 ___
 
@@ -72,7 +72,7 @@ Specifies whether Ranked Choice Voting (RCV) is enabled for this ballot.
 
 #### Defined in
 
-[api/procedures/types.ts:1884](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/procedures/types.ts#L1884)
+[api/procedures/types.ts:1884](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/procedures/types.ts#L1884)
 
 ___
 
@@ -84,7 +84,7 @@ Date when Ballot voting starts
 
 #### Defined in
 
-[api/procedures/types.ts:1857](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/procedures/types.ts#L1857)
+[api/procedures/types.ts:1857](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/procedures/types.ts#L1857)
 
 ___
 
@@ -98,4 +98,4 @@ Asset Holder Identities to be included (or excluded) from the Ballot. Inclusion/
 
 #### Defined in
 
-[api/procedures/types.ts:1874](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/procedures/types.ts#L1874)
+[api/procedures/types.ts:1874](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/procedures/types.ts#L1874)

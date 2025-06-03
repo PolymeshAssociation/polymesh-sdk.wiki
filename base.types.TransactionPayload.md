@@ -28,7 +28,7 @@ this is not chain data. Its for convenience for attaching a trace ID
 
 #### Defined in
 
-[base/types.ts:203](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/base/types.ts#L203)
+[base/types.ts:203](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/base/types.ts#L203)
 
 ___
 
@@ -40,7 +40,7 @@ A hex representation of the core extrinsic information. i.e. the extrinsic and a
 
 #### Defined in
 
-[base/types.ts:196](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/base/types.ts#L196)
+[base/types.ts:196](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/base/types.ts#L196)
 
 ___
 
@@ -54,7 +54,7 @@ Will be set only if the signing account is a MultiSig signer and the transaction
 
 #### Defined in
 
-[base/types.ts:210](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/base/types.ts#L210)
+[base/types.ts:210](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/base/types.ts#L210)
 
 ___
 
@@ -70,7 +70,7 @@ this field is recommended to be passed in with the signature when submitting a s
 
 #### Defined in
 
-[base/types.ts:183](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/base/types.ts#L183)
+[base/types.ts:183](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/base/types.ts#L183)
 
 ___
 
@@ -90,4 +90,4 @@ using the field `payload` is generally recommended. The raw version is included 
 
 #### Defined in
 
-[base/types.ts:191](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/base/types.ts#L191)
+[base/types.ts:191](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/base/types.ts#L191)

@@ -36,7 +36,7 @@
 
 #### Defined in
 
-[api/entities/CorporateBallot/types.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/CorporateBallot/types.ts#L21)
+[api/entities/CorporateBallot/types.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/entities/CorporateBallot/types.ts#L21)
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateBallot/types.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/CorporateBallot/types.ts#L110)
+[api/entities/CorporateBallot/types.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/entities/CorporateBallot/types.ts#L110)
 
 ___
 
@@ -64,7 +64,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateBallot/types.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/CorporateBallot/types.ts#L103)
+[api/entities/CorporateBallot/types.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/entities/CorporateBallot/types.ts#L103)
 
 ___
 
@@ -74,7 +74,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateBallot/types.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/CorporateBallot/types.ts#L127)
+[api/entities/CorporateBallot/types.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/entities/CorporateBallot/types.ts#L127)
 
 ___
 
@@ -84,7 +84,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateBallot/types.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/CorporateBallot/types.ts#L91)
+[api/entities/CorporateBallot/types.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/entities/CorporateBallot/types.ts#L91)
 
 ___
 
@@ -94,4 +94,4 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateBallot/types.ts:134](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/CorporateBallot/types.ts#L134)
+[api/entities/CorporateBallot/types.ts:134](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/entities/CorporateBallot/types.ts#L134)

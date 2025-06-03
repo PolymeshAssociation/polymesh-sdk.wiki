@@ -19,7 +19,7 @@ All the motions of the Ballot, with their associated titles, choices, etc
 
 #### Defined in
 
-[api/entities/CorporateBallot/types.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/CorporateBallot/types.ts#L45)
+[api/entities/CorporateBallot/types.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/entities/CorporateBallot/types.ts#L45)
 
 ___
 
@@ -31,4 +31,4 @@ Title of the Ballot
 
 #### Defined in
 
-[api/entities/CorporateBallot/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/a92c83f38/src/api/entities/CorporateBallot/types.ts#L40)
+[api/entities/CorporateBallot/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/34771aea2/src/api/entities/CorporateBallot/types.ts#L40)
