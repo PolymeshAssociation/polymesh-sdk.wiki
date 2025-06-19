@@ -194,7 +194,7 @@
 
 #### Defined in
 
-[api/procedures/types.ts:460](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L460)
+[api/procedures/types.ts:460](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L460)
 
 ___
 
@@ -204,7 +204,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:452](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L452)
+[api/procedures/types.ts:452](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L452)
 
 ___
 
@@ -214,7 +214,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:576](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L576)
+[api/procedures/types.ts:576](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L576)
 
 ___
 
@@ -224,7 +224,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:456](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L456)
+[api/procedures/types.ts:456](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L456)
 
 ___
 
@@ -234,7 +234,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:580](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L580)
+[api/procedures/types.ts:580](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L580)
 
 ___
 
@@ -244,7 +244,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:444](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L444)
+[api/procedures/types.ts:444](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L444)
 
 ___
 
@@ -254,7 +254,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:568](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L568)
+[api/procedures/types.ts:568](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L568)
 
 ___
 
@@ -264,7 +264,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:977](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L977)
+[api/procedures/types.ts:977](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L977)
 
 ___
 
@@ -274,7 +274,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1020](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1020)
+[api/procedures/types.ts:1020](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1020)
 
 ___
 
@@ -290,7 +290,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:448](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L448)
+[api/procedures/types.ts:448](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L448)
 
 ___
 
@@ -300,7 +300,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:572](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L572)
+[api/procedures/types.ts:572](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L572)
 
 ___
 
@@ -316,7 +316,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:405](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L405)
+[api/procedures/types.ts:405](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L405)
 
 ___
 
@@ -332,7 +332,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1103)
+[api/procedures/types.ts:1103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1103)
 
 ___
 
@@ -349,7 +349,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1087](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1087)
+[api/procedures/types.ts:1087](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1087)
 
 ___
 
@@ -365,7 +365,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1778](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1778)
+[api/procedures/types.ts:1778](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1778)
 
 ___
 
@@ -381,7 +381,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1898](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1898)
+[api/procedures/types.ts:1898](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1898)
 
 ___
 
@@ -393,7 +393,7 @@ Global key must be registered. local keys must provide a specification as they a
 
 #### Defined in
 
-[api/procedures/types.ts:768](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L768)
+[api/procedures/types.ts:768](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L768)
 
 ___
 
@@ -403,7 +403,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1887](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1887)
+[api/procedures/types.ts:1887](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1887)
 
 ___
 
@@ -420,7 +420,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:247](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L247)
+[api/procedures/types.ts:247](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L247)
 
 ___
 
@@ -436,7 +436,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:427](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L427)
+[api/procedures/types.ts:427](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L427)
 
 ___
 
@@ -458,7 +458,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1906](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1906)
+[api/procedures/types.ts:1906](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1906)
 
 ___
 
@@ -470,7 +470,7 @@ Targets of a corporate action in a flexible structure for input purposes
 
 #### Defined in
 
-[api/procedures/types.ts:230](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L230)
+[api/procedures/types.ts:230](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L230)
 
 ___
 
@@ -482,7 +482,7 @@ Per-Identity tax withholdings of a corporate action in a flexible structure for 
 
 #### Defined in
 
-[api/procedures/types.ts:240](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L240)
+[api/procedures/types.ts:240](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L240)
 
 ___
 
@@ -492,7 +492,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:975](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L975)
+[api/procedures/types.ts:975](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L975)
 
 ___
 
@@ -509,7 +509,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1223](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1223)
+[api/procedures/types.ts:1223](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1223)
 
 ___
 
@@ -519,7 +519,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1177](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1177)
+[api/procedures/types.ts:1177](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1177)
 
 ___
 
@@ -529,7 +529,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1342](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1342)
+[api/procedures/types.ts:1342](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1342)
 
 ___
 
@@ -539,7 +539,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:856](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L856)
+[api/procedures/types.ts:856](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L856)
 
 ___
 
@@ -556,7 +556,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1291](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1291)
+[api/procedures/types.ts:1291](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1291)
 
 ___
 
@@ -566,7 +566,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1892](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1892)
+[api/procedures/types.ts:1892](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1892)
 
 ___
 
@@ -576,7 +576,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1107)
+[api/procedures/types.ts:1107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1107)
 
 ___
 
@@ -586,7 +586,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1572](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1572)
+[api/procedures/types.ts:1572](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1572)
 
 ___
 
@@ -596,7 +596,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1520](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1520)
+[api/procedures/types.ts:1520](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1520)
 
 ___
 
@@ -606,7 +606,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L181)
+[api/procedures/types.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L181)
 
 ___
 
@@ -624,7 +624,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1217](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1217)
+[api/procedures/types.ts:1217](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1217)
 
 ___
 
@@ -634,7 +634,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1709](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1709)
+[api/procedures/types.ts:1709](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1709)
 
 ___
 
@@ -650,7 +650,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1037](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1037)
+[api/procedures/types.ts:1037](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1037)
 
 ___
 
@@ -660,7 +660,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:437](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L437)
+[api/procedures/types.ts:437](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L437)
 
 ___
 
@@ -676,7 +676,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:471](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L471)
+[api/procedures/types.ts:471](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L471)
 
 ___
 
@@ -692,7 +692,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:467](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L467)
+[api/procedures/types.ts:467](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L467)
 
 ___
 
@@ -702,7 +702,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:479](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L479)
+[api/procedures/types.ts:479](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L479)
 
 ___
 
@@ -712,7 +712,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:475](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L475)
+[api/procedures/types.ts:475](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L475)
 
 ___
 
@@ -728,7 +728,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1782](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1782)
+[api/procedures/types.ts:1782](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1782)
 
 ___
 
@@ -738,7 +738,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:312](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L312)
+[api/procedures/types.ts:312](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L312)
 
 ___
 
@@ -756,7 +756,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:924](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L924)
+[api/procedures/types.ts:924](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L924)
 
 ___
 
@@ -772,7 +772,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:483](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L483)
+[api/procedures/types.ts:483](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L483)
 
 ___
 
@@ -782,7 +782,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1705](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1705)
+[api/procedures/types.ts:1705](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1705)
 
 ___
 
@@ -798,7 +798,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:416](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L416)
+[api/procedures/types.ts:416](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L416)
 
 ___
 
@@ -816,7 +816,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1721](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1721)
+[api/procedures/types.ts:1721](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1721)
 
 ___
 
@@ -832,7 +832,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:251](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L251)
+[api/procedures/types.ts:251](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L251)
 
 ___
 
@@ -842,7 +842,7 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:515](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L515)
+[api/procedures/types.ts:515](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L515)
 
 ___
 
@@ -858,4 +858,4 @@ ___
 
 #### Defined in
 
-[api/procedures/types.ts:1044](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/procedures/types.ts#L1044)
+[api/procedures/types.ts:1044](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/procedures/types.ts#L1044)

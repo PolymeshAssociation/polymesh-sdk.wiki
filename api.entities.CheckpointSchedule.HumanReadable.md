@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CheckpointSchedule/index.ts#L20)
+[api/entities/CheckpointSchedule/index.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CheckpointSchedule/index.ts#L20)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CheckpointSchedule/index.ts#L22)
+[api/entities/CheckpointSchedule/index.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CheckpointSchedule/index.ts#L22)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CheckpointSchedule/index.ts#L19)
+[api/entities/CheckpointSchedule/index.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CheckpointSchedule/index.ts#L19)
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CheckpointSchedule/index.ts#L21)
+[api/entities/CheckpointSchedule/index.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CheckpointSchedule/index.ts#L21)

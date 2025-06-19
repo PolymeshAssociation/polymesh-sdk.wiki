@@ -25,7 +25,7 @@ amount of restrictions that can be added before reaching the shared limit
 
 #### Defined in
 
-[api/entities/types.ts:555](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/types.ts#L555)
+[api/entities/types.ts:555](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/types.ts#L555)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[api/entities/types.ts:551](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/types.ts#L551)
+[api/entities/types.ts:551](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/types.ts#L551)

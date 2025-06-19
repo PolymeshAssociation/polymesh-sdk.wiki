@@ -19,6 +19,10 @@ Handles all Asset Transfer Restrictions related functionality
 - [count](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictions#count)
 - [percentage](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictions#percentage)
 
+### Methods
+
+- [getValues](../wiki/api.entities.Asset.Fungible.TransferRestrictions.TransferRestrictions#getvalues)
+
 ## Properties
 
 ### claimCount
@@ -27,7 +31,7 @@ Handles all Asset Transfer Restrictions related functionality
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/index.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L14)
+[api/entities/Asset/Fungible/TransferRestrictions/index.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L29)
 
 ___
 
@@ -37,7 +41,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/index.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L15)
+[api/entities/Asset/Fungible/TransferRestrictions/index.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L30)
 
 ___
 
@@ -47,7 +51,7 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/index.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L12)
+[api/entities/Asset/Fungible/TransferRestrictions/index.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L27)
 
 ___
 
@@ -57,4 +61,22 @@ ___
 
 #### Defined in
 
-[api/entities/Asset/Fungible/TransferRestrictions/index.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L13)
+[api/entities/Asset/Fungible/TransferRestrictions/index.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L28)
+
+## Methods
+
+### getValues
+
+▸ **getValues**(): `Promise`\<[`TransferRestrictionValues`](../wiki/api.entities.Asset.types.TransferRestrictionValues)[]\>
+
+Get the values of all active transfer restrictions for this Asset
+
+#### Returns
+
+`Promise`\<[`TransferRestrictionValues`](../wiki/api.entities.Asset.types.TransferRestrictionValues)[]\>
+
+an array of objects containing the values of all active transfer restrictions for this Asset
+
+#### Defined in
+
+[api/entities/Asset/Fungible/TransferRestrictions/index.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L48)

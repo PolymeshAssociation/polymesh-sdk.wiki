@@ -40,7 +40,7 @@ Asset for which Checkpoints are scheduled
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CheckpointSchedule/index.ts#L53)
+[api/entities/CheckpointSchedule/index.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CheckpointSchedule/index.ts#L53)
 
 ___
 
@@ -52,7 +52,7 @@ date at which the last Checkpoint will be created with this Schedule.
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CheckpointSchedule/index.ts#L63)
+[api/entities/CheckpointSchedule/index.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CheckpointSchedule/index.ts#L63)
 
 ___
 
@@ -64,7 +64,7 @@ schedule identifier number
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CheckpointSchedule/index.ts#L48)
+[api/entities/CheckpointSchedule/index.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CheckpointSchedule/index.ts#L48)
 
 ___
 
@@ -76,7 +76,7 @@ dates in the future where checkpoints are schedule to be created
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CheckpointSchedule/index.ts#L58)
+[api/entities/CheckpointSchedule/index.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CheckpointSchedule/index.ts#L58)
 
 ___
 
@@ -90,7 +90,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -106,7 +106,7 @@ Retrieve information specific to this Schedule
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CheckpointSchedule/index.ts#L85)
+[api/entities/CheckpointSchedule/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CheckpointSchedule/index.ts#L85)
 
 ___
 
@@ -126,7 +126,7 @@ Determine whether this Checkpoint Schedule exists on chain
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:156](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CheckpointSchedule/index.ts#L156)
+[api/entities/CheckpointSchedule/index.ts:156](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CheckpointSchedule/index.ts#L156)
 
 ___
 
@@ -142,7 +142,7 @@ Retrieve all Checkpoints created by this Schedule
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CheckpointSchedule/index.ts#L123)
+[api/entities/CheckpointSchedule/index.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CheckpointSchedule/index.ts#L123)
 
 ___
 
@@ -168,7 +168,7 @@ Determine whether this Entity is the same as another one
 
 #### Defined in
 
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Entity.ts#L61)
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Entity.ts#L61)
 
 ___
 
@@ -188,7 +188,7 @@ Return the Schedule's static data
 
 #### Defined in
 
-[api/entities/CheckpointSchedule/index.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CheckpointSchedule/index.ts#L181)
+[api/entities/CheckpointSchedule/index.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CheckpointSchedule/index.ts#L181)
 
 ___
 
@@ -220,7 +220,7 @@ Generate the Entity's UUID from its identifying properties
 
 #### Defined in
 
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Entity.ts#L14)
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Entity.ts#L14)
 
 ___
 
@@ -252,4 +252,4 @@ Unserialize a UUID into its Unique Identifiers
 
 #### Defined in
 
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Entity.ts#L23)
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Entity.ts#L23)

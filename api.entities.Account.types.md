@@ -31,4 +31,4 @@
 
 #### Defined in
 
-[api/entities/Account/types.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Account/types.ts#L22)
+[api/entities/Account/types.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Account/types.ts#L22)

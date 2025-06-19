@@ -18,4 +18,4 @@
 
 #### Defined in
 
-[api/entities/Asset/Fungible/Checkpoints/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L10)
+[api/entities/Asset/Fungible/Checkpoints/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L10)

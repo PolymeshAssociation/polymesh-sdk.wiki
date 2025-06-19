@@ -41,7 +41,7 @@ supports pagination
 
 #### Defined in
 
-[api/entities/Asset/Base/Documents/index.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Asset/Base/Documents/index.ts#L45)
+[api/entities/Asset/Base/Documents/index.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Asset/Base/Documents/index.ts#L45)
 
 ___
 
@@ -69,4 +69,4 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Asset/Base/Documents/index.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Asset/Base/Documents/index.ts#L36)
+[api/entities/Asset/Base/Documents/index.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Asset/Base/Documents/index.ts#L36)

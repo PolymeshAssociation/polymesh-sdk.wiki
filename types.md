@@ -462,6 +462,7 @@
 - [TransferRestriction](../wiki/types#transferrestriction)
 - [TransferRestrictionResult](../wiki/types#transferrestrictionresult)
 - [TransferRestrictionType](../wiki/types#transferrestrictiontype)
+- [TransferRestrictionValues](../wiki/types#transferrestrictionvalues)
 - [TransferStatus](../wiki/types#transferstatus)
 - [TransferTickerOwnershipParams](../wiki/types#transfertickerownershipparams)
 - [TreasuryTx](../wiki/types#treasurytx)
@@ -3258,6 +3259,12 @@ Re-exports [TransferRestrictionType](../wiki/api.procedures.types.TransferRestri
 
 ___
 
+### TransferRestrictionValues
+
+Re-exports [TransferRestrictionValues](../wiki/api.entities.Asset.types.TransferRestrictionValues)
+
+___
+
 ### TransferStatus
 
 Re-exports [TransferStatus](../wiki/api.entities.Asset.types.TransferStatus)
@@ -3414,7 +3421,7 @@ Re-exports [WithdrawInstructionParams](../wiki/api.procedures.types#withdrawinst
 
 #### Defined in
 
-[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/middleware/typesV1.ts#L9)
+[middleware/typesV1.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/middleware/typesV1.ts#L9)
 
 ___
 
@@ -3464,4 +3471,4 @@ All built-in and custom scalars, mapped to their actual values
 
 #### Defined in
 
-[middleware/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/middleware/types.ts#L40)
+[middleware/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/middleware/types.ts#L40)

@@ -43,7 +43,7 @@ Asset for which this is the metadata
 
 #### Defined in
 
-[api/entities/MetadataEntry/index.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/MetadataEntry/index.ts#L46)
+[api/entities/MetadataEntry/index.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/MetadataEntry/index.ts#L46)
 
 ___
 
@@ -55,7 +55,7 @@ identifier number of the MetadataEntry
 
 #### Defined in
 
-[api/entities/MetadataEntry/index.ts:56](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/MetadataEntry/index.ts#L56)
+[api/entities/MetadataEntry/index.ts:56](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/MetadataEntry/index.ts#L56)
 
 ___
 
@@ -67,7 +67,7 @@ Type of metadata represented by this instance
 
 #### Defined in
 
-[api/entities/MetadataEntry/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/MetadataEntry/index.ts#L51)
+[api/entities/MetadataEntry/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/MetadataEntry/index.ts#L51)
 
 ___
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -113,7 +113,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/MetadataEntry/index.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/MetadataEntry/index.ts#L116)
+[api/entities/MetadataEntry/index.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/MetadataEntry/index.ts#L116)
 
 ___
 
@@ -129,7 +129,7 @@ Retrieve name and specs for this MetadataEntry
 
 #### Defined in
 
-[api/entities/MetadataEntry/index.ts:141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/MetadataEntry/index.ts#L141)
+[api/entities/MetadataEntry/index.ts:141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/MetadataEntry/index.ts#L141)
 
 ___
 
@@ -149,7 +149,7 @@ Determine whether this MetadataEntry exists on chain
 
 #### Defined in
 
-[api/entities/MetadataEntry/index.ts:217](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/MetadataEntry/index.ts#L217)
+[api/entities/MetadataEntry/index.ts:217](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/MetadataEntry/index.ts#L217)
 
 ___
 
@@ -175,7 +175,7 @@ Determine whether this Entity is the same as another one
 
 #### Defined in
 
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Entity.ts#L61)
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Entity.ts#L61)
 
 ___
 
@@ -192,7 +192,7 @@ A MetadataEntry is modifiable if it exists and is not locked
 
 #### Defined in
 
-[api/entities/MetadataEntry/index.ts:250](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/MetadataEntry/index.ts#L250)
+[api/entities/MetadataEntry/index.ts:250](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/MetadataEntry/index.ts#L250)
 
 ___
 
@@ -230,7 +230,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types.NoAr
 
 #### Defined in
 
-[api/entities/MetadataEntry/index.ts:134](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/MetadataEntry/index.ts#L134)
+[api/entities/MetadataEntry/index.ts:134](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/MetadataEntry/index.ts#L134)
 
 ___
 
@@ -262,7 +262,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/MetadataEntry/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/MetadataEntry/index.ts#L102)
+[api/entities/MetadataEntry/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/MetadataEntry/index.ts#L102)
 
 ___
 
@@ -282,7 +282,7 @@ Return the MetadataEntry's ID, Asset ticker and Metadata type
 
 #### Defined in
 
-[api/entities/MetadataEntry/index.ts:313](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/MetadataEntry/index.ts#L313)
+[api/entities/MetadataEntry/index.ts:313](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/MetadataEntry/index.ts#L313)
 
 ___
 
@@ -302,7 +302,7 @@ Retrieve the value and details (expiry + lock status) for this MetadataEntry
 
 #### Defined in
 
-[api/entities/MetadataEntry/index.ts:188](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/MetadataEntry/index.ts#L188)
+[api/entities/MetadataEntry/index.ts:188](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/MetadataEntry/index.ts#L188)
 
 ___
 
@@ -334,7 +334,7 @@ Generate the Entity's UUID from its identifying properties
 
 #### Defined in
 
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Entity.ts#L14)
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Entity.ts#L14)
 
 ___
 
@@ -366,4 +366,4 @@ Unserialize a UUID into its Unique Identifiers
 
 #### Defined in
 
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Entity.ts#L23)
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Entity.ts#L23)

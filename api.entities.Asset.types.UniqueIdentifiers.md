@@ -20,4 +20,4 @@ id of the Asset
 
 #### Defined in
 
-[api/entities/Asset/types.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Asset/types.ts#L88)
+[api/entities/Asset/types.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Asset/types.ts#L88)

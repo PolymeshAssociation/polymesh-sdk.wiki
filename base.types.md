@@ -43,7 +43,7 @@ Apply the [TxData](../wiki/api.procedures.types.TxData) type to all args in an a
 
 #### Defined in
 
-[base/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/base/types.ts#L17)
+[base/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/base/types.ts#L17)
 
 ___
 
@@ -55,7 +55,7 @@ Data representing the Account responsible for paying fees for a transaction
 
 #### Defined in
 
-[base/types.ts:137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/base/types.ts#L137)
+[base/types.ts:137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/base/types.ts#L137)
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[base/types.ts:236](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/base/types.ts#L236)
+[base/types.ts:236](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/base/types.ts#L236)
 
 ___
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[base/types.ts:226](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/base/types.ts#L226)
+[base/types.ts:226](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/base/types.ts#L226)
 
 ___
 
@@ -101,7 +101,7 @@ ___
 
 #### Defined in
 
-[base/types.ts:231](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/base/types.ts#L231)
+[base/types.ts:231](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/base/types.ts#L231)
 
 ___
 
@@ -111,7 +111,7 @@ ___
 
 #### Defined in
 
-[base/types.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/base/types.ts#L99)
+[base/types.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/base/types.ts#L99)
 
 ___
 
@@ -130,4 +130,4 @@ One of the following can be used to submit an offline transaction -
 
 #### Defined in
 
-[base/types.ts:221](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/base/types.ts#L221)
+[base/types.ts:221](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/base/types.ts#L221)

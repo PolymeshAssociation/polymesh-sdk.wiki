@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/AuthorizationRequest.ts#L36)
+[api/entities/AuthorizationRequest.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/AuthorizationRequest.ts#L36)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/AuthorizationRequest.ts#L34)
+[api/entities/AuthorizationRequest.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/AuthorizationRequest.ts#L34)
 
 ___
 
@@ -40,7 +40,7 @@ ___
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/AuthorizationRequest.ts#L37)
+[api/entities/AuthorizationRequest.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/AuthorizationRequest.ts#L37)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/AuthorizationRequest.ts#L33)
+[api/entities/AuthorizationRequest.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/AuthorizationRequest.ts#L33)
 
 ___
 
@@ -60,4 +60,4 @@ ___
 
 #### Defined in
 
-[api/entities/AuthorizationRequest.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/AuthorizationRequest.ts#L35)
+[api/entities/AuthorizationRequest.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/AuthorizationRequest.ts#L35)

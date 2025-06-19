@@ -21,7 +21,7 @@
 
 #### Defined in
 
-[api/entities/CorporateBallot/index.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CorporateBallot/index.ts#L59)
+[api/entities/CorporateBallot/index.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CorporateBallot/index.ts#L59)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateBallot/index.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CorporateBallot/index.ts#L62)
+[api/entities/CorporateBallot/index.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CorporateBallot/index.ts#L62)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateBallot/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CorporateBallot/index.ts#L60)
+[api/entities/CorporateBallot/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CorporateBallot/index.ts#L60)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateBallot/index.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CorporateBallot/index.ts#L58)
+[api/entities/CorporateBallot/index.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CorporateBallot/index.ts#L58)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateBallot/index.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CorporateBallot/index.ts#L61)
+[api/entities/CorporateBallot/index.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CorporateBallot/index.ts#L61)
 
 ___
 
@@ -71,4 +71,4 @@ ___
 
 #### Defined in
 
-[api/entities/CorporateBallot/index.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CorporateBallot/index.ts#L63)
+[api/entities/CorporateBallot/index.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CorporateBallot/index.ts#L63)

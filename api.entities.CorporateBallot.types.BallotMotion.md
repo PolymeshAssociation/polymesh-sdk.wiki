@@ -24,7 +24,7 @@ Voting power not used is considered abstained.
 
 #### Defined in
 
-[api/entities/CorporateBallot/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CorporateBallot/types.ts#L18)
+[api/entities/CorporateBallot/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CorporateBallot/types.ts#L18)
 
 ___
 
@@ -36,7 +36,7 @@ Link to more information about the motion
 
 #### Defined in
 
-[api/entities/CorporateBallot/types.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CorporateBallot/types.ts#L12)
+[api/entities/CorporateBallot/types.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CorporateBallot/types.ts#L12)
 
 ___
 
@@ -48,4 +48,4 @@ Title of the motion
 
 #### Defined in
 
-[api/entities/CorporateBallot/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CorporateBallot/types.ts#L7)
+[api/entities/CorporateBallot/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CorporateBallot/types.ts#L7)

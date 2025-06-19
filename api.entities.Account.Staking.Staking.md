@@ -34,7 +34,7 @@ null unless the account is seeking nominations as a validator
 
 #### Defined in
 
-[api/entities/Account/Staking/index.ts:216](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Account/Staking/index.ts#L216)
+[api/entities/Account/Staking/index.ts:216](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Account/Staking/index.ts#L216)
 
 ___
 
@@ -60,7 +60,7 @@ a stash can be its own controller
 
 #### Defined in
 
-[api/entities/Account/Staking/index.ts:169](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Account/Staking/index.ts#L169)
+[api/entities/Account/Staking/index.ts:169](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Account/Staking/index.ts#L169)
 
 ▸ **getController**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -76,7 +76,7 @@ a stash can be its own controller
 
 #### Defined in
 
-[api/entities/Account/Staking/index.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Account/Staking/index.ts#L170)
+[api/entities/Account/Staking/index.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Account/Staking/index.ts#L170)
 
 ___
 
@@ -94,7 +94,7 @@ null unless the account is a controller
 
 #### Defined in
 
-[api/entities/Account/Staking/index.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Account/Staking/index.ts#L32)
+[api/entities/Account/Staking/index.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Account/Staking/index.ts#L32)
 
 ___
 
@@ -116,7 +116,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Account/Staking/index.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Account/Staking/index.ts#L117)
+[api/entities/Account/Staking/index.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Account/Staking/index.ts#L117)
 
 ▸ **getNomination**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -132,7 +132,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Account/Staking/index.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Account/Staking/index.ts#L118)
+[api/entities/Account/Staking/index.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Account/Staking/index.ts#L118)
 
 ___
 
@@ -156,7 +156,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Account/Staking/index.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Account/Staking/index.ts#L57)
+[api/entities/Account/Staking/index.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Account/Staking/index.ts#L57)
 
 ▸ **getPayee**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -172,4 +172,4 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Account/Staking/index.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Account/Staking/index.ts#L58)
+[api/entities/Account/Staking/index.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Account/Staking/index.ts#L58)

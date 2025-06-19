@@ -35,6 +35,7 @@
 - [TransferBreakdown](../wiki/api.entities.Asset#transferbreakdown)
 - [TransferError](../wiki/api.entities.Asset#transfererror)
 - [TransferRestrictionResult](../wiki/api.entities.Asset#transferrestrictionresult)
+- [TransferRestrictionValues](../wiki/api.entities.Asset#transferrestrictionvalues)
 - [TransferStatus](../wiki/api.entities.Asset#transferstatus)
 - [UniqueIdentifiers](../wiki/api.entities.Asset#uniqueidentifiers)
 - [VenueFilteringDetails](../wiki/api.entities.Asset#venuefilteringdetails)
@@ -224,6 +225,12 @@ ___
 ### TransferRestrictionResult
 
 Re-exports [TransferRestrictionResult](../wiki/api.entities.Asset.types.TransferRestrictionResult)
+
+___
+
+### TransferRestrictionValues
+
+Re-exports [TransferRestrictionValues](../wiki/api.entities.Asset.types.TransferRestrictionValues)
 
 ___
 

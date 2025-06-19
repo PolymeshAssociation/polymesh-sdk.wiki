@@ -35,7 +35,7 @@
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Instruction/types.ts#L40)
+[api/entities/Instruction/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Instruction/types.ts#L40)
 
 ___
 
@@ -45,7 +45,7 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Instruction/types.ts#L27)
+[api/entities/Instruction/types.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Instruction/types.ts#L27)
 
 ___
 
@@ -55,7 +55,7 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:106](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Instruction/types.ts#L106)
+[api/entities/Instruction/types.ts:106](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Instruction/types.ts#L106)
 
 ___
 
@@ -65,7 +65,7 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Instruction/types.ts#L141)
+[api/entities/Instruction/types.ts:141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Instruction/types.ts#L141)
 
 ___
 
@@ -75,7 +75,7 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Instruction/types.ts#L87)
+[api/entities/Instruction/types.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Instruction/types.ts#L87)
 
 ___
 
@@ -93,4 +93,4 @@ ___
 
 #### Defined in
 
-[api/entities/Instruction/types.ts:115](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Instruction/types.ts#L115)
+[api/entities/Instruction/types.ts:115](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Instruction/types.ts#L115)

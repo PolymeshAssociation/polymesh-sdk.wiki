@@ -64,7 +64,7 @@ Represents an Identity in the Polymesh blockchain
 
 #### Defined in
 
-[api/entities/Identity/index.ts:128](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L128)
+[api/entities/Identity/index.ts:128](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L128)
 
 ___
 
@@ -74,7 +74,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:126](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L126)
+[api/entities/Identity/index.ts:126](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L126)
 
 ___
 
@@ -86,7 +86,7 @@ Identity ID as stored in the blockchain
 
 #### Defined in
 
-[api/entities/Identity/index.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L123)
+[api/entities/Identity/index.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L123)
 
 ___
 
@@ -96,7 +96,7 @@ ___
 
 #### Defined in
 
-[api/entities/Identity/index.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L127)
+[api/entities/Identity/index.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L127)
 
 ___
 
@@ -110,7 +110,7 @@ ___
 
 #### Defined in
 
-[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Entity.ts#L46)
+[api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Entity.ts#L46)
 
 ## Methods
 
@@ -130,7 +130,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Identity/index.ts:700](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L700)
+[api/entities/Identity/index.ts:700](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L700)
 
 ▸ **areSecondaryAccountsFrozen**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -146,7 +146,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Identity/index.ts:701](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L701)
+[api/entities/Identity/index.ts:701](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L701)
 
 ___
 
@@ -168,7 +168,7 @@ Check whether this Identity possesses all specified roles
 
 #### Defined in
 
-[api/entities/Identity/index.ts:483](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L483)
+[api/entities/Identity/index.ts:483](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L483)
 
 ___
 
@@ -192,7 +192,7 @@ asset Identities aren't considered to exist for this check
 
 #### Defined in
 
-[api/entities/Identity/index.ts:875](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L875)
+[api/entities/Identity/index.ts:875](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L875)
 
 ___
 
@@ -219,7 +219,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Identity/index.ts:204](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L204)
+[api/entities/Identity/index.ts:204](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L204)
 
 ▸ **getAssetBalance**(`args`): `Promise`\<`BigNumber`\>
 
@@ -236,7 +236,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Identity/index.ts:205](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L205)
+[api/entities/Identity/index.ts:205](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L205)
 
 ▸ **getAssetBalance**(`args`, `callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -254,7 +254,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Identity/index.ts:206](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L206)
+[api/entities/Identity/index.ts:206](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L206)
 
 ▸ **getAssetBalance**(`args`, `callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -272,7 +272,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Identity/index.ts:211](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L211)
+[api/entities/Identity/index.ts:211](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L211)
 
 ___
 
@@ -292,7 +292,7 @@ this query can be potentially **SLOW** depending on the number of parent Identit
 
 #### Defined in
 
-[api/entities/Identity/index.ts:932](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L932)
+[api/entities/Identity/index.ts:932](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L932)
 
 ___
 
@@ -325,7 +325,7 @@ supports pagination
 
 #### Defined in
 
-[api/entities/Identity/index.ts:378](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L378)
+[api/entities/Identity/index.ts:378](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L378)
 
 ___
 
@@ -358,7 +358,7 @@ supports pagination
 
 #### Defined in
 
-[api/entities/Identity/index.ts:425](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L425)
+[api/entities/Identity/index.ts:425](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L425)
 
 ___
 
@@ -388,7 +388,7 @@ supports pagination
 
 #### Defined in
 
-[api/entities/Identity/index.ts:909](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L909)
+[api/entities/Identity/index.ts:909](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L909)
 
 ___
 
@@ -405,7 +405,7 @@ Retrieve all Instructions where this Identity is a custodian of one or more port
 
 #### Defined in
 
-[api/entities/Identity/index.ts:554](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L554)
+[api/entities/Identity/index.ts:554](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L554)
 
 ___
 
@@ -422,7 +422,7 @@ Retrieve all Instructions where this Identity is a participant (owner/custodian)
 
 #### Defined in
 
-[api/entities/Identity/index.ts:641](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L641)
+[api/entities/Identity/index.ts:641](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L641)
 
 ___
 
@@ -445,7 +445,7 @@ this query can be potentially **SLOW** depending on the number of MultiSigs pres
 
 #### Defined in
 
-[api/entities/Identity/index.ts:1046](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L1046)
+[api/entities/Identity/index.ts:1046](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L1046)
 
 ___
 
@@ -461,7 +461,7 @@ Returns the off chain authorization nonce for this Identity
 
 #### Defined in
 
-[api/entities/Identity/index.ts:1124](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L1124)
+[api/entities/Identity/index.ts:1124](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L1124)
 
 ___
 
@@ -485,7 +485,7 @@ this query can be potentially **SLOW** depending on which Assets this Identity h
 
 #### Defined in
 
-[api/entities/Identity/index.ts:739](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L739)
+[api/entities/Identity/index.ts:739](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L739)
 
 ___
 
@@ -505,7 +505,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Identity/index.ts:314](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L314)
+[api/entities/Identity/index.ts:314](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L314)
 
 ▸ **getPrimaryAccount**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -521,7 +521,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Identity/index.ts:315](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L315)
+[api/entities/Identity/index.ts:315](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L315)
 
 ___
 
@@ -551,7 +551,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Identity/index.ts:792](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L792)
+[api/entities/Identity/index.ts:792](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L792)
 
 ▸ **getSecondaryAccounts**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -567,7 +567,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Identity/index.ts:796](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L796)
+[api/entities/Identity/index.ts:796](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L796)
 
 ▸ **getSecondaryAccounts**(`paginationOpts`, `callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
@@ -584,7 +584,7 @@ can be subscribed to, if connected to node using a web socket
 
 #### Defined in
 
-[api/entities/Identity/index.ts:800](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L800)
+[api/entities/Identity/index.ts:800](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L800)
 
 ___
 
@@ -604,7 +604,7 @@ uses the middlewareV2
 
 #### Defined in
 
-[api/entities/Identity/index.ts:507](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L507)
+[api/entities/Identity/index.ts:507](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L507)
 
 ___
 
@@ -620,7 +620,7 @@ Retrieve all Venues created by this Identity
 
 #### Defined in
 
-[api/entities/Identity/index.ts:526](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L526)
+[api/entities/Identity/index.ts:526](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L526)
 
 ___
 
@@ -642,7 +642,7 @@ Check whether this Identity possesses the specified Role
 
 #### Defined in
 
-[api/entities/Identity/index.ts:156](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L156)
+[api/entities/Identity/index.ts:156](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L156)
 
 ___
 
@@ -658,7 +658,7 @@ Check whether this Identity has a valid CDD claim
 
 #### Defined in
 
-[api/entities/Identity/index.ts:262](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L262)
+[api/entities/Identity/index.ts:262](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L262)
 
 ___
 
@@ -680,7 +680,7 @@ Returns whether or not this Identity has pre-approved a particular asset
 
 #### Defined in
 
-[api/entities/Identity/index.ts:1018](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L1018)
+[api/entities/Identity/index.ts:1018](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L1018)
 
 ___
 
@@ -696,7 +696,7 @@ Check whether this Identity is a CDD provider
 
 #### Defined in
 
-[api/entities/Identity/index.ts:295](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L295)
+[api/entities/Identity/index.ts:295](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L295)
 
 ___
 
@@ -712,7 +712,7 @@ Check whether this Identity is a child Identity
 
 #### Defined in
 
-[api/entities/Identity/index.ts:973](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L973)
+[api/entities/Identity/index.ts:973](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L973)
 
 ___
 
@@ -738,7 +738,7 @@ Determine whether this Entity is the same as another one
 
 #### Defined in
 
-[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Entity.ts#L61)
+[api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Entity.ts#L61)
 
 ___
 
@@ -754,7 +754,7 @@ Check whether this Identity is Governance Committee member
 
 #### Defined in
 
-[api/entities/Identity/index.ts:278](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L278)
+[api/entities/Identity/index.ts:278](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L278)
 
 ___
 
@@ -776,7 +776,7 @@ Returns a list of all assets this Identity has pre-approved. These assets will n
 
 #### Defined in
 
-[api/entities/Identity/index.ts:984](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L984)
+[api/entities/Identity/index.ts:984](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L984)
 
 ___
 
@@ -796,7 +796,7 @@ Return the Identity's DID
 
 #### Defined in
 
-[api/entities/Identity/index.ts:898](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L898)
+[api/entities/Identity/index.ts:898](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L898)
 
 ___
 
@@ -830,7 +830,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types.ProcedureM
 
 #### Defined in
 
-[api/entities/Identity/index.ts:966](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Identity/index.ts#L966)
+[api/entities/Identity/index.ts:966](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Identity/index.ts#L966)
 
 ___
 
@@ -862,7 +862,7 @@ Generate the Entity's UUID from its identifying properties
 
 #### Defined in
 
-[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Entity.ts#L14)
+[api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Entity.ts#L14)
 
 ___
 
@@ -894,4 +894,4 @@ Unserialize a UUID into its Unique Identifiers
 
 #### Defined in
 
-[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/Entity.ts#L23)
+[api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Entity.ts#L23)

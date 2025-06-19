@@ -21,7 +21,7 @@ end date of the ballot
 
 #### Defined in
 
-[api/entities/CorporateBallot/types.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CorporateBallot/types.ts#L57)
+[api/entities/CorporateBallot/types.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CorporateBallot/types.ts#L57)
 
 ___
 
@@ -33,7 +33,7 @@ meta data for the ballot
 
 #### Defined in
 
-[api/entities/CorporateBallot/types.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CorporateBallot/types.ts#L62)
+[api/entities/CorporateBallot/types.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CorporateBallot/types.ts#L62)
 
 ___
 
@@ -48,7 +48,7 @@ preference fail to reach a certain threshold or e.g., be eliminated in the top-2
 
 #### Defined in
 
-[api/entities/CorporateBallot/types.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CorporateBallot/types.ts#L70)
+[api/entities/CorporateBallot/types.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CorporateBallot/types.ts#L70)
 
 ___
 
@@ -60,4 +60,4 @@ start date of the ballot
 
 #### Defined in
 
-[api/entities/CorporateBallot/types.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/5eafffc27/src/api/entities/CorporateBallot/types.ts#L52)
+[api/entities/CorporateBallot/types.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CorporateBallot/types.ts#L52)
