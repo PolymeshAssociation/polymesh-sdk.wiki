@@ -1,33 +1,26 @@
-# Module: api/entities/Asset/NonFungible
+[@polymeshassociation/polymesh-sdk](../wiki/README) / api/entities/Asset/NonFungible
 
-## Table of contents
-
-### References
-
-- [HumanReadable](../wiki/api.entities.Asset.NonFungible#humanreadable)
-- [Nft](../wiki/api.entities.Asset.NonFungible#nft)
-- [NftCollection](../wiki/api.entities.Asset.NonFungible#nftcollection)
-- [NftUniqueIdentifiers](../wiki/api.entities.Asset.NonFungible#nftuniqueidentifiers)
+# api/entities/Asset/NonFungible
 
 ## References
 
 ### HumanReadable
 
-Re-exports [HumanReadable](../wiki/api.entities.Asset.NonFungible.Nft.HumanReadable)
+Re-exports [HumanReadable](../wiki/api.entities.Asset.NonFungible.Nft#humanreadable)
 
-___
+***
 
 ### Nft
 
-Re-exports [Nft](../wiki/api.entities.Asset.NonFungible.Nft.Nft)
+Re-exports [Nft](../wiki/api.entities.Asset.NonFungible.Nft#nft)
 
-___
+***
 
 ### NftCollection
 
-Re-exports [NftCollection](../wiki/api.entities.Asset.NonFungible.NftCollection.NftCollection)
+Re-exports [NftCollection](../wiki/api.entities.Asset.NonFungible.NftCollection#nftcollection)
 
-___
+***
 
 ### NftUniqueIdentifiers
 

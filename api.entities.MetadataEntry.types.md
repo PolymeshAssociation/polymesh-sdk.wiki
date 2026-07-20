@@ -1,60 +1,153 @@
-# Module: api/entities/MetadataEntry/types
+[@polymeshassociation/polymesh-sdk](../wiki/README) / api/entities/MetadataEntry/types
 
-## Table of contents
+# api/entities/MetadataEntry/types
 
-### Enumerations
+## Enumerations
 
-- [MetadataLockStatus](../wiki/api.entities.MetadataEntry.types.MetadataLockStatus)
-- [MetadataType](../wiki/api.entities.MetadataEntry.types.MetadataType)
+### MetadataLockStatus
 
-### Interfaces
+Defined in: [api/entities/MetadataEntry/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/MetadataEntry/types.ts#L10)
 
-- [MetadataDetails](../wiki/api.entities.MetadataEntry.types.MetadataDetails)
-- [MetadataSpec](../wiki/api.entities.MetadataEntry.types.MetadataSpec)
+#### Enumeration Members
 
-### Type Aliases
+##### Locked
 
-- [GlobalMetadataKey](../wiki/api.entities.MetadataEntry.types#globalmetadatakey)
-- [MetadataValue](../wiki/api.entities.MetadataEntry.types#metadatavalue)
-- [MetadataValueDetails](../wiki/api.entities.MetadataEntry.types#metadatavaluedetails)
-- [MetadataWithValue](../wiki/api.entities.MetadataEntry.types#metadatawithvalue)
+> **Locked**: `"Locked"`
+
+Defined in: [api/entities/MetadataEntry/types.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/MetadataEntry/types.ts#L12)
+
+##### LockedUntil
+
+> **LockedUntil**: `"LockedUntil"`
+
+Defined in: [api/entities/MetadataEntry/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/MetadataEntry/types.ts#L13)
+
+##### Unlocked
+
+> **Unlocked**: `"Unlocked"`
+
+Defined in: [api/entities/MetadataEntry/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/MetadataEntry/types.ts#L11)
+
+***
+
+### MetadataType
+
+Defined in: [api/entities/MetadataEntry/types.ts:5](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/MetadataEntry/types.ts#L5)
+
+#### Enumeration Members
+
+##### Global
+
+> **Global**: `"Global"`
+
+Defined in: [api/entities/MetadataEntry/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/MetadataEntry/types.ts#L7)
+
+##### Local
+
+> **Local**: `"Local"`
+
+Defined in: [api/entities/MetadataEntry/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/MetadataEntry/types.ts#L6)
+
+## Interfaces
+
+### MetadataDetails
+
+Defined in: [api/entities/MetadataEntry/types.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/MetadataEntry/types.ts#L22)
+
+#### Properties
+
+##### name
+
+> **name**: `string`
+
+Defined in: [api/entities/MetadataEntry/types.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/MetadataEntry/types.ts#L23)
+
+##### specs
+
+> **specs**: [`MetadataSpec`](../wiki/#metadataspec)
+
+Defined in: [api/entities/MetadataEntry/types.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/MetadataEntry/types.ts#L24)
+
+***
+
+### MetadataSpec
+
+Defined in: [api/entities/MetadataEntry/types.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/MetadataEntry/types.ts#L16)
+
+#### Properties
+
+##### description?
+
+> `optional` **description?**: `string`
+
+Defined in: [api/entities/MetadataEntry/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/MetadataEntry/types.ts#L18)
+
+##### typeDef?
+
+> `optional` **typeDef?**: `string`
+
+Defined in: [api/entities/MetadataEntry/types.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/MetadataEntry/types.ts#L19)
+
+##### url?
+
+> `optional` **url?**: `string`
+
+Defined in: [api/entities/MetadataEntry/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/MetadataEntry/types.ts#L17)
 
 ## Type Aliases
 
 ### GlobalMetadataKey
 
-Ƭ **GlobalMetadataKey**: [`MetadataDetails`](../wiki/api.entities.MetadataEntry.types.MetadataDetails) & \{ `id`: `BigNumber`  }
+> **GlobalMetadataKey** = [`MetadataDetails`](../wiki/#metadatadetails) & `object`
 
-#### Defined in
+Defined in: [api/entities/MetadataEntry/types.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/MetadataEntry/types.ts#L58)
 
-[api/entities/MetadataEntry/types.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/MetadataEntry/types.ts#L55)
+#### Type Declaration
 
-___
+##### id
+
+> **id**: `BigNumber`
+
+***
 
 ### MetadataValue
 
-Ƭ **MetadataValue**: \{ `value`: `string`  } & [`MetadataValueDetails`](../wiki/api.entities.MetadataEntry.types#metadatavaluedetails)
+> **MetadataValue** = `object` & [`MetadataValueDetails`](../wiki/#metadatavaluedetails)
 
-#### Defined in
+Defined in: [api/entities/MetadataEntry/types.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/MetadataEntry/types.ts#L54)
 
-[api/entities/MetadataEntry/types.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/MetadataEntry/types.ts#L51)
+#### Type Declaration
 
-___
+##### value
+
+> **value**: `string` \| `undefined`
+
+***
 
 ### MetadataValueDetails
 
-Ƭ **MetadataValueDetails**: \{ `expiry`: `Date` \| ``null``  } & \{ `lockStatus`: `Exclude`\<[`MetadataLockStatus`](../wiki/api.entities.MetadataEntry.types.MetadataLockStatus), [`LockedUntil`](../wiki/api.entities.MetadataEntry.types.MetadataLockStatus#lockeduntil)\>  } \| \{ `lockStatus`: [`LockedUntil`](../wiki/api.entities.MetadataEntry.types.MetadataLockStatus#lockeduntil) ; `lockedUntil`: `Date`  }
+> **MetadataValueDetails** = `object` & \{ `lockStatus`: `Exclude`\<[`MetadataLockStatus`](../wiki/#metadatalockstatus), [`LockedUntil`](../wiki/#lockeduntil)\>; \} \| \{ `lockedUntil`: `Date`; `lockStatus`: [`LockedUntil`](../wiki/#lockeduntil) \| `undefined`; \} \| \{ `lockStatus`: `undefined`; \}
 
-#### Defined in
+Defined in: [api/entities/MetadataEntry/types.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/MetadataEntry/types.ts#L27)
 
-[api/entities/MetadataEntry/types.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/MetadataEntry/types.ts#L27)
+#### Type Declaration
 
-___
+##### expiry?
+
+> `optional` **expiry?**: `Date` \| `null`
+
+Date at which the Metadata value expires, null if it never expires
+
+***
 
 ### MetadataWithValue
 
-Ƭ **MetadataWithValue**: \{ `metadataEntry`: [`MetadataEntry`](../wiki/api.entities.MetadataEntry.MetadataEntry)  } & [`MetadataDetails`](../wiki/api.entities.MetadataEntry.types.MetadataDetails) & [`MetadataValue`](../wiki/api.entities.MetadataEntry.types#metadatavalue)
+> **MetadataWithValue** = `object` & [`MetadataDetails`](../wiki/#metadatadetails) & [`MetadataValue`](../wiki/#metadatavalue)
 
-#### Defined in
+Defined in: [api/entities/MetadataEntry/types.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/MetadataEntry/types.ts#L62)
 
-[api/entities/MetadataEntry/types.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/MetadataEntry/types.ts#L59)
+#### Type Declaration
+
+##### metadataEntry
+
+> **metadataEntry**: [`MetadataEntry`](../wiki/api.entities.MetadataEntry#metadataentry)

@@ -1,30 +1,24 @@
-# Module: api/entities/Account/helpers
+[@polymeshassociation/polymesh-sdk](../wiki/README) / api/entities/Account/helpers
 
-## Table of contents
-
-### Functions
-
-- [getMissingPortfolioPermissions](../wiki/api.entities.Account.helpers#getmissingportfoliopermissions)
+# api/entities/Account/helpers
 
 ## Functions
 
-### getMissingPortfolioPermissions
+### getMissingPortfolioPermissions()
 
-▸ **getMissingPortfolioPermissions**(`requiredPermissions`, `currentPermissions`): [`SimplePermissions`](../wiki/api.entities.types.SimplePermissions)[``"portfolios"``]
+> **getMissingPortfolioPermissions**(`requiredPermissions`, `currentPermissions`): ([`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio#defaultportfolio) \| [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio#numberedportfolio))[] \| `null` \| `undefined`
+
+Defined in: [api/entities/Account/helpers.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/helpers.ts#L30)
 
 Calculate the difference between the required Transaction permissions and the current ones
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `requiredPermissions` | `undefined` \| ``null`` \| ([`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio) \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio.DefaultPortfolio))[] |
-| `currentPermissions` | ``null`` \| [`SectionPermissions`](../wiki/api.entities.types.SectionPermissions)\<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio.NumberedPortfolio) \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio.DefaultPortfolio)\> |
+| Parameter | Type |
+| ------ | ------ |
+| `requiredPermissions` | ([`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio#defaultportfolio) \| [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio#numberedportfolio))[] \| `null` \| `undefined` |
+| `currentPermissions` | [`SectionPermissions`](../wiki/api.entities.types#sectionpermissions)\<[`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio#defaultportfolio) \| [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio#numberedportfolio)\> \| `null` |
 
 #### Returns
 
-[`SimplePermissions`](../wiki/api.entities.types.SimplePermissions)[``"portfolios"``]
-
-#### Defined in
-
-[api/entities/Account/helpers.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Account/helpers.ts#L30)
+([`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio#defaultportfolio) \| [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio#numberedportfolio))[] \| `null` \| `undefined`

@@ -1,23 +1,157 @@
-# Module: api/entities/Portfolio/types
+[@polymeshassociation/polymesh-sdk](../wiki/README) / api/entities/Portfolio/types
 
-## Table of contents
+# api/entities/Portfolio/types
 
-### Interfaces
+## Interfaces
 
-- [HistoricSettlement](../wiki/api.entities.Portfolio.types.HistoricSettlement)
-- [PortfolioBalance](../wiki/api.entities.Portfolio.types.PortfolioBalance)
-- [PortfolioCollection](../wiki/api.entities.Portfolio.types.PortfolioCollection)
+### HistoricSettlement
 
-### Type Aliases
+Defined in: [api/entities/Portfolio/types.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/types.ts#L31)
 
-- [SettlementLeg](../wiki/api.entities.Portfolio.types#settlementleg)
+#### Properties
+
+##### accounts
+
+> **accounts**: [`Account`](../wiki/api.entities.Account#account)[]
+
+Defined in: [api/entities/Portfolio/types.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/types.ts#L38)
+
+Array of Accounts that participated by affirming the settlement
+
+##### blockHash
+
+> **blockHash**: `string`
+
+Defined in: [api/entities/Portfolio/types.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/types.ts#L33)
+
+##### blockNumber
+
+> **blockNumber**: `BigNumber`
+
+Defined in: [api/entities/Portfolio/types.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/types.ts#L32)
+
+##### instruction?
+
+> `optional` **instruction?**: [`Instruction`](../wiki/api.entities.Instruction#instruction)
+
+Defined in: [api/entities/Portfolio/types.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/types.ts#L43)
+
+This value is null when depicting portfolio movements
+
+##### legs
+
+> **legs**: [`SettlementLeg`](../wiki/#settlementleg)[]
+
+Defined in: [api/entities/Portfolio/types.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/types.ts#L39)
+
+##### status
+
+> **status**: [`InstructionStatusEnum`](../wiki/api.client.types#instructionstatusenum)
+
+Defined in: [api/entities/Portfolio/types.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/types.ts#L34)
+
+***
+
+### PortfolioBalance
+
+Defined in: [api/entities/Portfolio/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/types.ts#L7)
+
+#### Extends
+
+- [`Balance`](../wiki/api.entities.Account.types#balance)
+
+#### Properties
+
+##### asset
+
+> **asset**: [`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset)
+
+Defined in: [api/entities/Portfolio/types.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/types.ts#L8)
+
+##### free
+
+> **free**: `BigNumber`
+
+Defined in: [api/entities/Account/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L11)
+
+balance available for transferring and paying fees
+
+###### Inherited from
+
+[`Balance`](../wiki/api.entities.Account.types#balance).[`free`](../wiki/api.entities.Account.types#free)
+
+##### locked
+
+> **locked**: `BigNumber`
+
+Defined in: [api/entities/Account/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L15)
+
+unavailable balance, either bonded for staking or locked for some other purpose
+
+###### Inherited from
+
+[`Balance`](../wiki/api.entities.Account.types#balance).[`locked`](../wiki/api.entities.Account.types#locked)
+
+##### total
+
+> **total**: `BigNumber`
+
+Defined in: [api/entities/Account/types.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L19)
+
+free + locked
+
+###### Inherited from
+
+[`Balance`](../wiki/api.entities.Account.types#balance).[`total`](../wiki/api.entities.Account.types#total)
+
+***
+
+### PortfolioCollection
+
+Defined in: [api/entities/Portfolio/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/types.ts#L11)
+
+#### Properties
+
+##### collection
+
+> **collection**: [`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection#nftcollection)
+
+Defined in: [api/entities/Portfolio/types.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/types.ts#L12)
+
+##### free
+
+> **free**: [`Nft`](../wiki/api.entities.Asset.NonFungible.Nft#nft)[]
+
+Defined in: [api/entities/Portfolio/types.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/types.ts#L16)
+
+NFTs available for transferring
+
+##### locked
+
+> **locked**: [`Nft`](../wiki/api.entities.Asset.NonFungible.Nft#nft)[]
+
+Defined in: [api/entities/Portfolio/types.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/types.ts#L20)
+
+NFTs that are locked, such as being involved in a pending instruction
+
+##### total
+
+> **total**: `BigNumber`
+
+Defined in: [api/entities/Portfolio/types.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/types.ts#L24)
+
+Total number of NFTs held for a collection
 
 ## Type Aliases
 
 ### SettlementLeg
 
-Ƭ **SettlementLeg**: [`Leg`](../wiki/api.entities.Instruction.types#leg) & \{ `direction`: [`SettlementDirectionEnum`](../wiki/types.SettlementDirectionEnum)  }
+> **SettlementLeg** = [`Leg`](../wiki/api.entities.Instruction.types#leg) & `object`
 
-#### Defined in
+Defined in: [api/entities/Portfolio/types.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/types.ts#L27)
 
-[api/entities/Portfolio/types.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Portfolio/types.ts#L27)
+#### Type Declaration
+
+##### direction
+
+> **direction**: [`SettlementDirectionEnum`](../wiki/types#settlementdirectionenum)

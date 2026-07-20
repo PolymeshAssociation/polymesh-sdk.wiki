@@ -1,7 +1,29 @@
-# Module: api/entities/Asset/Fungible/CorporateActions/types
+[@polymeshassociation/polymesh-sdk](../wiki/README) / api/entities/Asset/Fungible/CorporateActions/types
 
-## Table of contents
+# api/entities/Asset/Fungible/CorporateActions/types
 
-### Interfaces
+## Interfaces
 
-- [CorporateActionDefaultConfig](../wiki/api.entities.Asset.Fungible.CorporateActions.types.CorporateActionDefaultConfig)
+### CorporateActionDefaultConfig
+
+Defined in: [api/entities/Asset/Fungible/CorporateActions/types.ts:5](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/CorporateActions/types.ts#L5)
+
+#### Properties
+
+##### defaultTaxWithholding
+
+> **defaultTaxWithholding**: `BigNumber`
+
+Defined in: [api/entities/Asset/Fungible/CorporateActions/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/CorporateActions/types.ts#L7)
+
+##### targets
+
+> **targets**: [`CorporateActionTargets`](../wiki/api.entities.CorporateActionBase.types#corporateactiontargets)
+
+Defined in: [api/entities/Asset/Fungible/CorporateActions/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/CorporateActions/types.ts#L6)
+
+##### taxWithholdings
+
+> **taxWithholdings**: [`TaxWithholding`](../wiki/api.entities.CorporateActionBase.types#taxwithholding)[]
+
+Defined in: [api/entities/Asset/Fungible/CorporateActions/types.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/CorporateActions/types.ts#L8)

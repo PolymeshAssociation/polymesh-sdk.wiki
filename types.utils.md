@@ -1,140 +1,126 @@
-# Module: types/utils
+[@polymeshassociation/polymesh-sdk](../wiki/README) / types/utils
 
-## Table of contents
-
-### Type Aliases
-
-- [ArgsType](../wiki/types.utils#argstype)
-- [Ensured](../wiki/types.utils#ensured)
-- [HumanReadableType](../wiki/types.utils#humanreadabletype)
-- [Modify](../wiki/types.utils#modify)
-- [PaginatedQueryArgs](../wiki/types.utils#paginatedqueryargs)
-- [QueryArgs](../wiki/types.utils#queryargs)
-- [WithRequired](../wiki/types.utils#withrequired)
+# types/utils
 
 ## Type Aliases
 
 ### ArgsType
 
-Ƭ **ArgsType**\<`T`\>: `T` extends (...`args`: infer A) => `unknown` ? `A` : `never`
+> **ArgsType**\<`T`\> = `T` *extends* (...`args`) => `unknown` ? `A` : `never`
+
+Defined in: [types/utils/index.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/types/utils/index.ts#L29)
 
 Less strict version of `Parameters<T>`
 
-#### Type parameters
+#### Type Parameters
 
-| Name |
-| :------ |
+| Type Parameter |
+| ------ |
 | `T` |
 
-#### Defined in
-
-[types/utils/index.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/types/utils/index.ts#L29)
-
-___
+***
 
 ### Ensured
 
-Ƭ **Ensured**\<`T`, `K`\>: `Required`\<`Pick`\<`T`, `K`\>\> & \{ [SubKey in K]: NonNullable\<T[SubKey]\> }
+> **Ensured**\<`T`, `K`\> = `Required`\<`Pick`\<`T`, `K`\>\> & `{ [SubKey in K]: NonNullable<T[SubKey]> }`
+
+Defined in: [types/utils/index.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/types/utils/index.ts#L87)
 
 Pick a single property from T and ensure it is defined
 
-#### Type parameters
+#### Type Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `T` | `T` |
-| `K` | extends keyof `T` |
+| Type Parameter |
+| ------ |
+| `T` |
+| `K` *extends* keyof `T` |
 
-#### Defined in
-
-[types/utils/index.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/types/utils/index.ts#L87)
-
-___
+***
 
 ### HumanReadableType
 
-Ƭ **HumanReadableType**\<`T`\>: `T` extends [`Entity`](../wiki/api.entities.Entity.Entity)\<`unknown`, infer H\> ? [`HumanReadableType`](../wiki/types.utils#humanreadabletype)\<`H`\> : `T` extends `BigNumber` ? `string` : `T` extends `Date` ? `string` : `T` extends `object` ? \{ [K in keyof T]: T[K] extends Entity\<unknown, infer E\> ? HumanReadableType\<E\> : HumanReadableType\<T[K]\> } : `T`
+> **HumanReadableType**\<`T`\> = `T` *extends* [`Entity`](../wiki/api.entities.Entity#abstract-entity)\<`unknown`, infer H\> ? [`HumanReadableType`](../wiki/#humanreadabletype)\<`H`\> : `T` *extends* `BigNumber` ? `string` : `T` *extends* `Date` ? `string` : `T` *extends* `object` ? `{ [K in keyof T]: T[K] extends Entity<unknown, infer E> ? HumanReadableType<E> : HumanReadableType<T[K]> }` : `T`
+
+Defined in: [types/utils/index.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/types/utils/index.ts#L35)
 
 Recursively traverse a type and transform its Entity properties into their
   human readable version (as if `.toHuman` had been called on all of them)
 
-#### Type parameters
+#### Type Parameters
 
-| Name |
-| :------ |
+| Type Parameter |
+| ------ |
 | `T` |
 
-#### Defined in
-
-[types/utils/index.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/types/utils/index.ts#L35)
-
-___
+***
 
 ### Modify
 
-Ƭ **Modify**\<`T`, `R`\>: `Omit`\<`T`, keyof `R`\> & `R`
+> **Modify**\<`T`, `R`\> = `Omit`\<`T`, keyof `R`\> & `R`
+
+Defined in: [types/utils/index.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/types/utils/index.ts#L76)
 
 Override T with the properties of R
 
-#### Type parameters
+#### Type Parameters
 
-| Name |
-| :------ |
+| Type Parameter |
+| ------ |
 | `T` |
 | `R` |
 
-#### Defined in
-
-[types/utils/index.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/types/utils/index.ts#L76)
-
-___
+***
 
 ### PaginatedQueryArgs
 
-Ƭ **PaginatedQueryArgs**\<`T`\>: `T` & \{ `size?`: `number` ; `start?`: `number`  }
+> **PaginatedQueryArgs**\<`T`\> = `T` & `object`
 
-#### Type parameters
+Defined in: [types/utils/index.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/types/utils/index.ts#L91)
 
-| Name |
-| :------ |
+#### Type Declaration
+
+##### size?
+
+> `optional` **size?**: `number`
+
+##### start?
+
+> `optional` **start?**: `number`
+
+#### Type Parameters
+
+| Type Parameter |
+| ------ |
 | `T` |
 
-#### Defined in
-
-[types/utils/index.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/types/utils/index.ts#L91)
-
-___
+***
 
 ### QueryArgs
 
-Ƭ **QueryArgs**\<`T`, `K`\>: \{ [P in K]?: T[P] }
+> **QueryArgs**\<`T`, `K`\> = `{ [P in K]?: T[P] }`
 
-#### Type parameters
+Defined in: [types/utils/index.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/types/utils/index.ts#L96)
 
-| Name | Type |
-| :------ | :------ |
-| `T` | `T` |
-| `K` | extends keyof `T` |
+#### Type Parameters
 
-#### Defined in
+| Type Parameter |
+| ------ |
+| `T` |
+| `K` *extends* keyof `T` |
 
-[types/utils/index.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/types/utils/index.ts#L96)
-
-___
+***
 
 ### WithRequired
 
-Ƭ **WithRequired**\<`T`, `K`\>: `T` & \{ [P in K]-?: T[P] }
+> **WithRequired**\<`T`, `K`\> = `T` & `{ [P in K]-?: T[P] }`
+
+Defined in: [types/utils/index.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/types/utils/index.ts#L82)
 
 Ensure a specific property of T is defined
 
-#### Type parameters
+#### Type Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `T` | `T` |
-| `K` | extends keyof `T` |
-
-#### Defined in
-
-[types/utils/index.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/types/utils/index.ts#L82)
+| Type Parameter |
+| ------ |
+| `T` |
+| `K` *extends* keyof `T` |

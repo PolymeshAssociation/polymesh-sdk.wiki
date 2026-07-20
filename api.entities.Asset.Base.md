@@ -1,13 +1,9 @@
-# Module: api/entities/Asset/Base
+[@polymeshassociation/polymesh-sdk](../wiki/README) / api/entities/Asset/Base
 
-## Table of contents
-
-### References
-
-- [BaseAsset](../wiki/api.entities.Asset.Base#baseasset)
+# api/entities/Asset/Base
 
 ## References
 
 ### BaseAsset
 
-Re-exports [BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset.BaseAsset)
+Re-exports [BaseAsset](../wiki/api.entities.Asset.Base.BaseAsset#baseasset)

@@ -1,21 +1,57 @@
-# Module: api/entities/TickerReservation/types
+[@polymeshassociation/polymesh-sdk](../wiki/README) / api/entities/TickerReservation/types
 
-## Table of contents
+# api/entities/TickerReservation/types
 
-### Enumerations
+## Enumerations
 
-- [TickerReservationStatus](../wiki/api.entities.TickerReservation.types.TickerReservationStatus)
+### TickerReservationStatus
 
-### Type Aliases
+Defined in: [api/entities/TickerReservation/types.ts:3](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/TickerReservation/types.ts#L3)
 
-- [TickerReservationDetails](../wiki/api.entities.TickerReservation.types#tickerreservationdetails)
+#### Enumeration Members
+
+##### AssetCreated
+
+> **AssetCreated**: `"AssetCreated"`
+
+Defined in: [api/entities/TickerReservation/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/TickerReservation/types.ts#L15)
+
+an Asset using this ticker has already been created
+
+##### Free
+
+> **Free**: `"Free"`
+
+Defined in: [api/entities/TickerReservation/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/TickerReservation/types.ts#L7)
+
+ticker hasn't been reserved or previous reservation expired
+
+##### Reserved
+
+> **Reserved**: `"Reserved"`
+
+Defined in: [api/entities/TickerReservation/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/TickerReservation/types.ts#L11)
+
+ticker is currently reserved
 
 ## Type Aliases
 
 ### TickerReservationDetails
 
-Ƭ **TickerReservationDetails**: \{ `expiryDate`: `Date` \| ``null`` ; `owner`: [`Identity`](../wiki/api.entities.Identity.Identity) \| ``null``  } & \{ `status`: [`Free`](../wiki/api.entities.TickerReservation.types.TickerReservationStatus#free) \| [`Reserved`](../wiki/api.entities.TickerReservation.types.TickerReservationStatus#reserved)  } \| \{ `assetId`: `string` ; `status`: [`AssetCreated`](../wiki/api.entities.TickerReservation.types.TickerReservationStatus#assetcreated)  }
+> **TickerReservationDetails** = `object` & \{ `status`: [`Free`](../wiki/#free) \| [`Reserved`](../wiki/#reserved); \} \| \{ `assetId`: `string`; `status`: [`AssetCreated`](../wiki/#assetcreated); \}
 
-#### Defined in
+Defined in: [api/entities/TickerReservation/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/TickerReservation/types.ts#L18)
 
-[api/entities/TickerReservation/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/TickerReservation/types.ts#L18)
+#### Type Declaration
+
+##### expiryDate
+
+> **expiryDate**: `Date` \| `null`
+
+date at which the reservation expires, null if it never expires (permanent reservation or Asset already launched)
+
+##### owner
+
+> **owner**: [`Identity`](../wiki/api.entities.Identity#identity) \| `null`
+
+Identity ID of the owner of the ticker, null if it hasn't been reserved

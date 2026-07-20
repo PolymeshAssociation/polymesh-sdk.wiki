@@ -1,49 +1,58 @@
-# Module: base/utils
+[@polymeshassociation/polymesh-sdk](../wiki/README) / base/utils
 
-## Table of contents
-
-### Functions
-
-- [handleTransactionSubmissionError](../wiki/base.utils#handletransactionsubmissionerror)
-- [processType](../wiki/base.utils#processtype)
+# base/utils
 
 ## Functions
 
-### handleTransactionSubmissionError
+### dispatchErrorToMessage()
 
-▸ **handleTransactionSubmissionError**(`err`): [`PolymeshError`](../wiki/base.PolymeshError.PolymeshError)
+> **dispatchErrorToMessage**(`error`): `string`
+
+Defined in: [base/utils.ts:154](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/base/utils.ts#L154)
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
+| Parameter | Type |
+| ------ | ------ |
+| `error` | `DispatchError` \| `SpRuntimeDispatchError` |
+
+#### Returns
+
+`string`
+
+***
+
+### handleTransactionSubmissionError()
+
+> **handleTransactionSubmissionError**(`err`): [`PolymeshError`](../wiki/base.PolymeshError#polymesherror)
+
+Defined in: [base/utils.ts:185](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/base/utils.ts#L185)
+
+#### Parameters
+
+| Parameter | Type |
+| ------ | ------ |
 | `err` | `Error` |
 
 #### Returns
 
-[`PolymeshError`](../wiki/base.PolymeshError.PolymeshError)
+[`PolymeshError`](../wiki/base.PolymeshError#polymesherror)
 
-#### Defined in
+***
 
-[base/utils.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/base/utils.ts#L181)
+### processType()
 
-___
+> **processType**(`rawType`, `name`): [`TransactionArgument`](../wiki/base.types#transactionargument)
 
-### processType
-
-▸ **processType**(`rawType`, `name`): [`TransactionArgument`](../wiki/base.types#transactionargument)
+Defined in: [base/utils.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/base/utils.ts#L66)
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
+| Parameter | Type |
+| ------ | ------ |
 | `rawType` | `TypeDef` |
 | `name` | `string` |
 
 #### Returns
 
 [`TransactionArgument`](../wiki/base.types#transactionargument)
-
-#### Defined in
-
-[base/utils.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/base/utils.ts#L66)

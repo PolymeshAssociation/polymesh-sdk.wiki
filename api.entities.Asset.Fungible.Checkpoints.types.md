@@ -1,21 +1,75 @@
-# Module: api/entities/Asset/Fungible/Checkpoints/types
+[@polymeshassociation/polymesh-sdk](../wiki/README) / api/entities/Asset/Fungible/Checkpoints/types
 
-## Table of contents
+# api/entities/Asset/Fungible/Checkpoints/types
 
-### Enumerations
+## Enumerations
 
-- [CaCheckpointType](../wiki/api.entities.Asset.Fungible.Checkpoints.types.CaCheckpointType)
+### CaCheckpointType
 
-### Type Aliases
+Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:5](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L5)
 
-- [InputCaCheckpoint](../wiki/api.entities.Asset.Fungible.Checkpoints.types#inputcacheckpoint)
+#### Enumeration Members
+
+##### Existing
+
+> **Existing**: `"Existing"`
+
+Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L6)
+
+##### Schedule
+
+> **Schedule**: `"Schedule"`
+
+Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L7)
 
 ## Type Aliases
 
 ### InputCaCheckpoint
 
-Ƭ **InputCaCheckpoint**: [`Checkpoint`](../wiki/api.entities.Checkpoint.Checkpoint) \| [`CheckpointSchedule`](../wiki/api.entities.CheckpointSchedule.CheckpointSchedule) \| `Date` \| \{ `id`: `BigNumber` ; `type`: [`Existing`](../wiki/api.entities.Asset.Fungible.Checkpoints.types.CaCheckpointType#existing)  } \| \{ `id`: `BigNumber` ; `type`: [`Schedule`](../wiki/api.entities.Asset.Fungible.Checkpoints.types.CaCheckpointType#schedule)  }
+> **InputCaCheckpoint** = [`Checkpoint`](../wiki/api.entities.Checkpoint#checkpoint) \| [`CheckpointSchedule`](../wiki/api.entities.CheckpointSchedule#checkpointschedule) \| `Date` \| \{ `id`: `BigNumber`; `type`: [`Existing`](../wiki/#existing); \} \| \{ `id`: `BigNumber`; `type`: [`Schedule`](../wiki/#schedule); \}
 
-#### Defined in
+Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L10)
 
-[api/entities/Asset/Fungible/Checkpoints/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L10)
+#### Union Members
+
+[`Checkpoint`](../wiki/api.entities.Checkpoint#checkpoint)
+
+***
+
+[`CheckpointSchedule`](../wiki/api.entities.CheckpointSchedule#checkpointschedule)
+
+***
+
+`Date`
+
+***
+
+##### Type Literal
+
+\{ `id`: `BigNumber`; `type`: [`Existing`](../wiki/#existing); \}
+
+###### id
+
+> **id**: `BigNumber`
+
+identifier for an existing Checkpoint
+
+###### type
+
+> **type**: [`Existing`](../wiki/#existing)
+
+***
+
+##### Type Literal
+
+\{ `id`: `BigNumber`; `type`: [`Schedule`](../wiki/#schedule); \}
+
+###### id
+
+> **id**: `BigNumber`
+
+identifier for a Checkpoint Schedule
+
+###### type
+
+> **type**: [`Schedule`](../wiki/#schedule)

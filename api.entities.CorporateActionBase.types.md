@@ -1,48 +1,123 @@
-# Module: api/entities/CorporateActionBase/types
+[@polymeshassociation/polymesh-sdk](../wiki/README) / api/entities/CorporateActionBase/types
 
-## Table of contents
+# api/entities/CorporateActionBase/types
 
-### References
+## Enumerations
 
-- [CorporateActionParams](../wiki/api.entities.CorporateActionBase.types#corporateactionparams)
+### CorporateActionKind
 
-### Enumerations
+Defined in: [api/entities/CorporateActionBase/types.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/types.ts#L35)
 
-- [CorporateActionKind](../wiki/api.entities.CorporateActionBase.types.CorporateActionKind)
-- [TargetTreatment](../wiki/api.entities.CorporateActionBase.types.TargetTreatment)
+#### Enumeration Members
 
-### Interfaces
+##### IssuerNotice
 
-- [CorporateActionTargets](../wiki/api.entities.CorporateActionBase.types.CorporateActionTargets)
-- [TaxWithholding](../wiki/api.entities.CorporateActionBase.types.TaxWithholding)
+> **IssuerNotice**: `"IssuerNotice"`
 
-### Type Aliases
+Defined in: [api/entities/CorporateActionBase/types.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/types.ts#L38)
 
-- [InputTargets](../wiki/api.entities.CorporateActionBase.types#inputtargets)
-- [InputTaxWithholding](../wiki/api.entities.CorporateActionBase.types#inputtaxwithholding)
+##### Other
 
-## References
+> **Other**: `"Other"`
 
-### CorporateActionParams
+Defined in: [api/entities/CorporateActionBase/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/types.ts#L40)
 
-Renames and re-exports [Params](../wiki/api.entities.CorporateActionBase.Params)
+##### PredictableBenefit
+
+> **PredictableBenefit**: `"PredictableBenefit"`
+
+Defined in: [api/entities/CorporateActionBase/types.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/types.ts#L36)
+
+##### Reorganization
+
+> **Reorganization**: `"Reorganization"`
+
+Defined in: [api/entities/CorporateActionBase/types.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/types.ts#L39)
+
+##### UnpredictableBenefit
+
+> **UnpredictableBenefit**: `"UnpredictableBenefit"`
+
+Defined in: [api/entities/CorporateActionBase/types.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/types.ts#L37)
+
+***
+
+### TargetTreatment
+
+Defined in: [api/entities/CorporateActionBase/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/types.ts#L6)
+
+#### Enumeration Members
+
+##### Exclude
+
+> **Exclude**: `"Exclude"`
+
+Defined in: [api/entities/CorporateActionBase/types.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/types.ts#L8)
+
+##### Include
+
+> **Include**: `"Include"`
+
+Defined in: [api/entities/CorporateActionBase/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/types.ts#L7)
+
+## Interfaces
+
+### CorporateActionTargets
+
+Defined in: [api/entities/CorporateActionBase/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/types.ts#L11)
+
+#### Properties
+
+##### identities
+
+> **identities**: [`Identity`](../wiki/api.entities.Identity#identity)[]
+
+Defined in: [api/entities/CorporateActionBase/types.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/types.ts#L12)
+
+##### treatment
+
+> **treatment**: [`TargetTreatment`](../wiki/#targettreatment)
+
+Defined in: [api/entities/CorporateActionBase/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/types.ts#L13)
+
+***
+
+### TaxWithholding
+
+Defined in: [api/entities/CorporateActionBase/types.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/types.ts#L16)
+
+#### Properties
+
+##### identity
+
+> **identity**: [`Identity`](../wiki/api.entities.Identity#identity)
+
+Defined in: [api/entities/CorporateActionBase/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/types.ts#L17)
+
+##### percentage
+
+> **percentage**: `BigNumber`
+
+Defined in: [api/entities/CorporateActionBase/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/types.ts#L18)
 
 ## Type Aliases
 
 ### InputTargets
 
-Ƭ **InputTargets**: [`Modify`](../wiki/types.utils#modify)\<[`CorporateActionTargets`](../wiki/api.entities.CorporateActionBase.types.CorporateActionTargets), \{ `identities`: (`string` \| [`Identity`](../wiki/api.entities.Identity.Identity))[]  }\>
+> **InputTargets** = [`Modify`](../wiki/types.utils#modify)\<[`CorporateActionTargets`](../wiki/#corporateactiontargets), \{ `identities`: (`string` \| [`Identity`](../wiki/api.entities.Identity#identity))[]; \}\>
 
-#### Defined in
+Defined in: [api/entities/CorporateActionBase/types.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/types.ts#L21)
 
-[api/entities/CorporateActionBase/types.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CorporateActionBase/types.ts#L21)
-
-___
+***
 
 ### InputTaxWithholding
 
-Ƭ **InputTaxWithholding**: [`Modify`](../wiki/types.utils#modify)\<[`TaxWithholding`](../wiki/api.entities.CorporateActionBase.types.TaxWithholding), \{ `identity`: `string` \| [`Identity`](../wiki/api.entities.Identity.Identity)  }\>
+> **InputTaxWithholding** = [`Modify`](../wiki/types.utils#modify)\<[`TaxWithholding`](../wiki/#taxwithholding), \{ `identity`: `string` \| [`Identity`](../wiki/api.entities.Identity#identity); \}\>
 
-#### Defined in
+Defined in: [api/entities/CorporateActionBase/types.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/types.ts#L28)
 
-[api/entities/CorporateActionBase/types.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CorporateActionBase/types.ts#L28)
+## References
+
+### CorporateActionParams
+
+Renames and re-exports [Params](../wiki/api.entities.CorporateActionBase#params)

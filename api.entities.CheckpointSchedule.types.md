@@ -1,21 +1,31 @@
-# Module: api/entities/CheckpointSchedule/types
+[@polymeshassociation/polymesh-sdk](../wiki/README) / api/entities/CheckpointSchedule/types
 
-## Table of contents
+# api/entities/CheckpointSchedule/types
 
-### Interfaces
+## Interfaces
 
-- [ScheduleDetails](../wiki/api.entities.CheckpointSchedule.types.ScheduleDetails)
+### ScheduleDetails
 
-### Type Aliases
+Defined in: [api/entities/CheckpointSchedule/types.ts:5](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CheckpointSchedule/types.ts#L5)
 
-- [CheckpointScheduleParams](../wiki/api.entities.CheckpointSchedule.types#checkpointscheduleparams)
+#### Properties
+
+##### nextCheckpointDate
+
+> **nextCheckpointDate**: `Date`
+
+Defined in: [api/entities/CheckpointSchedule/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CheckpointSchedule/types.ts#L7)
+
+##### remainingCheckpoints
+
+> **remainingCheckpoints**: `BigNumber`
+
+Defined in: [api/entities/CheckpointSchedule/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CheckpointSchedule/types.ts#L6)
 
 ## Type Aliases
 
 ### CheckpointScheduleParams
 
-Ƭ **CheckpointScheduleParams**: `Omit`\<[`UniqueIdentifiers`](../wiki/api.entities.CheckpointSchedule.UniqueIdentifiers) & [`Params`](../wiki/api.entities.CheckpointSchedule.Params), ``"ticker"``\>
+> **CheckpointScheduleParams** = `Omit`\<[`UniqueIdentifiers`](../wiki/api.entities.CheckpointSchedule#uniqueidentifiers) & [`Params`](../wiki/api.entities.CheckpointSchedule#params), `"ticker"`\>
 
-#### Defined in
-
-[api/entities/CheckpointSchedule/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8a9e72221/src/api/entities/CheckpointSchedule/types.ts#L10)
+Defined in: [api/entities/CheckpointSchedule/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CheckpointSchedule/types.ts#L10)
