@@ -6,7 +6,7 @@
 
 ### NumberedPortfolio
 
-Defined in: [api/entities/NumberedPortfolio.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/NumberedPortfolio.ts#L31)
+Defined in: [api/entities/NumberedPortfolio.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/NumberedPortfolio.ts#L31)
 
 Represents a numbered (non-default) Portfolio for an Identity
 
@@ -20,7 +20,7 @@ Represents a numbered (non-default) Portfolio for an Identity
 
 > **id**: `BigNumber`
 
-Defined in: [api/entities/NumberedPortfolio.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/NumberedPortfolio.ts#L45)
+Defined in: [api/entities/NumberedPortfolio.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/NumberedPortfolio.ts#L45)
 
 Portfolio identifier number
 
@@ -28,7 +28,7 @@ Portfolio identifier number
 
 > **owner**: [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/entities/Portfolio/index.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/index.ts#L76)
+Defined in: [api/entities/Portfolio/index.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Portfolio/index.ts#L91)
 
 Identity of the Portfolio's owner
 
@@ -40,7 +40,7 @@ Identity of the Portfolio's owner
 
 > **uuid**: `string`
 
-Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L46)
+Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L46)
 
 ###### Inherited from
 
@@ -52,7 +52,7 @@ Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/p
 
 > **createdAt**(): `Promise`\<[`EventIdentifier`](../wiki/api.client.types#eventidentifier) \| `null`\>
 
-Defined in: [api/entities/NumberedPortfolio.ts:107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/NumberedPortfolio.ts#L107)
+Defined in: [api/entities/NumberedPortfolio.ts:107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/NumberedPortfolio.ts#L107)
 
 Retrieve the identifier data (block number, date and event index) of the event that was emitted when this Portfolio was created
 
@@ -72,7 +72,7 @@ there is a possibility that the data is not ready by the time it is requested. I
 
 > **exists**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/NumberedPortfolio.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/NumberedPortfolio.ts#L133)
+Defined in: [api/entities/NumberedPortfolio.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/NumberedPortfolio.ts#L133)
 
 Return whether this Portfolio exists
 
@@ -88,7 +88,7 @@ Return whether this Portfolio exists
 
 > **getAssetBalances**(`args?`): `Promise`\<[`PortfolioBalance`](../wiki/api.entities.Portfolio.types#portfoliobalance)[]\>
 
-Defined in: [api/entities/Portfolio/index.ts:138](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/index.ts#L138)
+Defined in: [api/entities/Portfolio/index.ts:232](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Portfolio/index.ts#L232)
 
 Retrieve the balances of all fungible assets in this Portfolio
 
@@ -111,7 +111,7 @@ Retrieve the balances of all fungible assets in this Portfolio
 
 > **getCollections**(`args?`): `Promise`\<[`PortfolioCollection`](../wiki/api.entities.Portfolio.types#portfoliocollection)[]\>
 
-Defined in: [api/entities/Portfolio/index.ts:217](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/index.ts#L217)
+Defined in: [api/entities/Portfolio/index.ts:311](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Portfolio/index.ts#L311)
 
 Retrieve the NFTs held in this portfolio
 
@@ -134,7 +134,7 @@ Retrieve the NFTs held in this portfolio
 
 > **getCustodian**(): `Promise`\<[`Identity`](../wiki/api.entities.Identity#identity)\>
 
-Defined in: [api/entities/Portfolio/index.ts:328](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/index.ts#L328)
+Defined in: [api/entities/Portfolio/index.ts:432](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Portfolio/index.ts#L432)
 
 Retrieve the custodian Identity of this Portfolio
 
@@ -154,7 +154,7 @@ if no custodian is set, the owner Identity is returned
 
 > **getName**(): `Promise`\<`string`\>
 
-Defined in: [api/entities/NumberedPortfolio.ts:78](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/NumberedPortfolio.ts#L78)
+Defined in: [api/entities/NumberedPortfolio.ts:78](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/NumberedPortfolio.ts#L78)
 
 Return the Portfolio name
 
@@ -166,7 +166,7 @@ Return the Portfolio name
 
 > **getTransactionHistory**(`filters?`): `Promise`\<[`HistoricSettlement`](../wiki/api.entities.Portfolio.types#historicsettlement)[]\>
 
-Defined in: [api/entities/Portfolio/index.ts:370](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/index.ts#L370)
+Defined in: [api/entities/Portfolio/index.ts:474](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Portfolio/index.ts#L474)
 
 Retrieve a list of transactions where this portfolio was involved. Can be filtered using parameters
 
@@ -191,11 +191,33 @@ uses the middlewareV2
 
 [`Portfolio`](../wiki/api.entities.Portfolio#abstract-portfolio).[`getTransactionHistory`](../wiki/api.entities.Portfolio#gettransactionhistory)
 
+##### isAssetPreApproved()
+
+> **isAssetPreApproved**(`asset`): `Promise`\<`boolean`\>
+
+Defined in: [api/entities/Portfolio/index.ts:169](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Portfolio/index.ts#L169)
+
+Returns whether or not this Portfolio has pre-approved a particular asset
+
+###### Parameters
+
+| Parameter | Type |
+| ------ | ------ |
+| `asset` | `string` \| [`BaseAsset`](../wiki/api.entities.Asset.Base.BaseAsset#baseasset) |
+
+###### Returns
+
+`Promise`\<`boolean`\>
+
+###### Inherited from
+
+[`Portfolio`](../wiki/api.entities.Portfolio#abstract-portfolio).[`isAssetPreApproved`](../wiki/api.entities.Portfolio#isassetpreapproved)
+
 ##### isCustodiedBy()
 
 > **isCustodiedBy**(`args?`): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/Portfolio/index.ts:122](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/index.ts#L122)
+Defined in: [api/entities/Portfolio/index.ts:155](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Portfolio/index.ts#L155)
 
 Return whether an Identity is the Portfolio custodian
 
@@ -218,7 +240,7 @@ Return whether an Identity is the Portfolio custodian
 
 > **isEqual**(`entity`): `boolean`
 
-Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L61)
+Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L61)
 
 Determine whether this Entity is the same as another one
 
@@ -240,7 +262,7 @@ Determine whether this Entity is the same as another one
 
 > **isOwnedBy**(`args?`): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/Portfolio/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/index.ts#L109)
+Defined in: [api/entities/Portfolio/index.ts:142](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Portfolio/index.ts#L142)
 
 Return whether an Identity is the Portfolio owner
 
@@ -263,7 +285,7 @@ Return whether an Identity is the Portfolio owner
 
 > **modifyName**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`NumberedPortfolio`](../wiki/#numberedportfolio), [`NumberedPortfolio`](../wiki/#numberedportfolio)\>\>
 
-Defined in: [api/entities/NumberedPortfolio.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/NumberedPortfolio.ts#L73)
+Defined in: [api/entities/NumberedPortfolio.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/NumberedPortfolio.ts#L73)
 
 Rename portfolio
 
@@ -290,7 +312,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **moveFunds**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Portfolio/index.ts:313](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/index.ts#L313)
+Defined in: [api/entities/Portfolio/index.ts:407](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Portfolio/index.ts#L407)
 
 Moves funds from this Portfolio to another one owned by the same Identity
 
@@ -318,11 +340,61 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 [`Portfolio`](../wiki/api.entities.Portfolio#abstract-portfolio).[`moveFunds`](../wiki/api.entities.Portfolio#movefunds)
 
+##### preApproveAsset()
+
+> **preApproveAsset**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+Defined in: [api/entities/Portfolio/index.ts:420](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Portfolio/index.ts#L420)
+
+Pre-approves receiving an asset for this Portfolio. Receiving this asset in a settlement will not require manual affirmation
+
+###### Parameters
+
+| Parameter | Type |
+| ------ | ------ |
+| `args` | \{ `asset`: `string` \| [`BaseAsset`](../wiki/api.entities.Asset.Base.BaseAsset#baseasset); \} |
+| `args.asset` | `string` \| [`BaseAsset`](../wiki/api.entities.Asset.Base.BaseAsset#baseasset) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types#procedureopts) |
+
+###### Returns
+
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+###### Note
+
+this method is of type [ProcedureMethod](../wiki/api.procedures.types#proceduremethod), which means you can call [preApproveAsset.checkAuthorization](../wiki/api.procedures.types#checkauthorization-3) on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+###### Inherited from
+
+[`Portfolio`](../wiki/api.entities.Portfolio#abstract-portfolio).[`preApproveAsset`](../wiki/api.entities.Portfolio#preapproveasset)
+
+##### preApprovedAssets()
+
+> **preApprovedAssets**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`Asset`](../wiki/api.entities.Asset.types#asset-3)\>\>
+
+Defined in: [api/entities/Portfolio/index.ts:194](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Portfolio/index.ts#L194)
+
+Returns a list of all assets this Portfolio has pre-approved. These assets will not require affirmation when being received in settlements
+
+###### Parameters
+
+| Parameter | Type |
+| ------ | ------ |
+| `paginationOpts?` | [`PaginationOptions`](../wiki/api.entities.types#paginationoptions) |
+
+###### Returns
+
+`Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`Asset`](../wiki/api.entities.Asset.types#asset-3)\>\>
+
+###### Inherited from
+
+[`Portfolio`](../wiki/api.entities.Portfolio#abstract-portfolio).[`preApprovedAssets`](../wiki/api.entities.Portfolio#preapprovedassets)
+
 ##### quitCustody()
 
 > **quitCustody**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Portfolio/index.ts:321](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/index.ts#L321)
+Defined in: [api/entities/Portfolio/index.ts:415](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Portfolio/index.ts#L415)
 
 Returns the custody of the portfolio to the portfolio owner unilaterally
 
@@ -349,11 +421,39 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 [`Portfolio`](../wiki/api.entities.Portfolio#abstract-portfolio).[`quitCustody`](../wiki/api.entities.Portfolio#quitcustody)
 
+##### removeAssetPreApproval()
+
+> **removeAssetPreApproval**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+Defined in: [api/entities/Portfolio/index.ts:425](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Portfolio/index.ts#L425)
+
+Removes pre-approval of an asset for this Portfolio
+
+###### Parameters
+
+| Parameter | Type |
+| ------ | ------ |
+| `args` | \{ `asset`: `string` \| [`BaseAsset`](../wiki/api.entities.Asset.Base.BaseAsset#baseasset); \} |
+| `args.asset` | `string` \| [`BaseAsset`](../wiki/api.entities.Asset.Base.BaseAsset#baseasset) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types#procedureopts) |
+
+###### Returns
+
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+###### Note
+
+this method is of type [ProcedureMethod](../wiki/api.procedures.types#proceduremethod), which means you can call [removeAssetPreApproval.checkAuthorization](../wiki/api.procedures.types#checkauthorization-3) on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+###### Inherited from
+
+[`Portfolio`](../wiki/api.entities.Portfolio#abstract-portfolio).[`removeAssetPreApproval`](../wiki/api.entities.Portfolio#removeassetpreapproval)
+
 ##### setCustodian()
 
 > **setCustodian**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest#authorizationrequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest#authorizationrequest)\>\>
 
-Defined in: [api/entities/NumberedPortfolio.ts:162](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/NumberedPortfolio.ts#L162)
+Defined in: [api/entities/NumberedPortfolio.ts:162](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/NumberedPortfolio.ts#L162)
 
 Send an invitation to an Identity to assign it as custodian for this Numbered Portfolio
 
@@ -387,7 +487,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **toHuman**(): [`HumanReadable`](../wiki/api.entities.Portfolio#humanreadable)
 
-Defined in: [api/entities/Portfolio/index.ts:445](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Portfolio/index.ts#L445)
+Defined in: [api/entities/Portfolio/index.ts:549](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Portfolio/index.ts#L549)
 
 Return the Portfolio ID and owner DID
 
@@ -403,7 +503,7 @@ Return the Portfolio ID and owner DID
 
 > `static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
 
-Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L14)
+Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L14)
 
 Generate the Entity's UUID from its identifying properties
 
@@ -431,7 +531,7 @@ Generate the Entity's UUID from its identifying properties
 
 > `static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
 
-Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L23)
+Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L23)
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -459,7 +559,7 @@ Unserialize a UUID into its Unique Identifiers
 
 ### UniqueIdentifiers
 
-Defined in: [api/entities/NumberedPortfolio.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/NumberedPortfolio.ts#L23)
+Defined in: [api/entities/NumberedPortfolio.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/NumberedPortfolio.ts#L23)
 
 #### Properties
 
@@ -467,10 +567,10 @@ Defined in: [api/entities/NumberedPortfolio.ts:23](https://github.com/PolymeshAs
 
 > **did**: `string`
 
-Defined in: [api/entities/NumberedPortfolio.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/NumberedPortfolio.ts#L24)
+Defined in: [api/entities/NumberedPortfolio.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/NumberedPortfolio.ts#L24)
 
 ##### id
 
 > **id**: `BigNumber`
 
-Defined in: [api/entities/NumberedPortfolio.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/NumberedPortfolio.ts#L25)
+Defined in: [api/entities/NumberedPortfolio.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/NumberedPortfolio.ts#L25)

@@ -6,7 +6,7 @@
 
 ### Metadata
 
-Defined in: [api/entities/Asset/Base/Metadata/index.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Metadata/index.ts#L37)
+Defined in: [api/entities/Asset/Base/Metadata/index.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Metadata/index.ts#L37)
 
 Handles all Asset Metadata related functionality
 
@@ -20,7 +20,7 @@ Handles all Asset Metadata related functionality
 
 > **get**(): `Promise`\<[`MetadataEntry`](../wiki/api.entities.MetadataEntry#metadataentry)[]\>
 
-Defined in: [api/entities/Asset/Base/Metadata/index.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Metadata/index.ts#L63)
+Defined in: [api/entities/Asset/Base/Metadata/index.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Metadata/index.ts#L63)
 
 Retrieve all (global + local) the MetadataEntry for this Asset
 
@@ -36,7 +36,7 @@ this returns all available metadata entries for this Asset, with or without any 
 
 > **getDetails**(): `Promise`\<[`MetadataWithValue`](../wiki/api.entities.MetadataEntry.types#metadatawithvalue)[]\>
 
-Defined in: [api/entities/Asset/Base/Metadata/index.ts:177](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Metadata/index.ts#L177)
+Defined in: [api/entities/Asset/Base/Metadata/index.ts:177](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Metadata/index.ts#L177)
 
 Retrieve all (local + global) the MetadataEntry details whose value is set for this Asset
 
@@ -48,7 +48,7 @@ Retrieve all (local + global) the MetadataEntry details whose value is set for t
 
 > **getOne**(`args`): `Promise`\<[`MetadataEntry`](../wiki/api.entities.MetadataEntry#metadataentry)\>
 
-Defined in: [api/entities/Asset/Base/Metadata/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Metadata/index.ts#L109)
+Defined in: [api/entities/Asset/Base/Metadata/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Metadata/index.ts#L109)
 
 Retrieve a single MetadataEntry by its ID and type
 
@@ -72,7 +72,7 @@ if there is no MetadataEntry with the passed ID and specified type
 
 > **register**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`MetadataEntry`](../wiki/api.entities.MetadataEntry#metadataentry), [`MetadataEntry`](../wiki/api.entities.MetadataEntry#metadataentry)\>\>
 
-Defined in: [api/entities/Asset/Base/Metadata/index.ts:56](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Metadata/index.ts#L56)
+Defined in: [api/entities/Asset/Base/Metadata/index.ts:56](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Metadata/index.ts#L56)
 
 Register a metadata for this Asset and optionally set its value.
 The metadata value can be set by passing `value` parameter and specifying other optional `details` about the value

@@ -6,7 +6,7 @@
 
 ### Portfolios
 
-Defined in: [api/entities/Identity/Portfolios.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Identity/Portfolios.ts#L35)
+Defined in: [api/entities/Identity/Portfolios.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Identity/Portfolios.ts#L35)
 
 Handles all Portfolio related functionality on the Identity side
 
@@ -20,7 +20,7 @@ Handles all Portfolio related functionality on the Identity side
 
 > **delete**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Identity/Portfolios.ts:224](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Identity/Portfolios.ts#L224)
+Defined in: [api/entities/Identity/Portfolios.ts:224](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Identity/Portfolios.ts#L224)
 
 Delete a Portfolio by ID
 
@@ -48,7 +48,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **getCustodiedPortfolios**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio#defaultportfolio) \| [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio#numberedportfolio)\>\>
 
-Defined in: [api/entities/Identity/Portfolios.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Identity/Portfolios.ts#L96)
+Defined in: [api/entities/Identity/Portfolios.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Identity/Portfolios.ts#L96)
 
 Retrieve all Portfolios custodied by this Identity.
 This only includes portfolios owned by a different Identity but custodied by this one.
@@ -76,7 +76,7 @@ supports pagination
 
 > **getPortfolio**(): `Promise`\<[`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio#defaultportfolio)\>
 
-Defined in: [api/entities/Identity/Portfolios.ts:143](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Identity/Portfolios.ts#L143)
+Defined in: [api/entities/Identity/Portfolios.ts:143](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Identity/Portfolios.ts#L143)
 
 Retrieve the Default Portfolio for this Identity
 
@@ -90,7 +90,7 @@ Promise that resolves to the Default Portfolio
 
 > **getPortfolio**(`args`): `Promise`\<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio#numberedportfolio)\>
 
-Defined in: [api/entities/Identity/Portfolios.ts:151](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Identity/Portfolios.ts#L151)
+Defined in: [api/entities/Identity/Portfolios.ts:151](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Identity/Portfolios.ts#L151)
 
 Retrieve a Numbered Portfolio by its ID
 
@@ -111,7 +111,7 @@ Promise that resolves to the requested Numbered Portfolio
 
 > **getPortfolioByName**(`args`): `Promise`\<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio#numberedportfolio)\>
 
-Defined in: [api/entities/Identity/Portfolios.ts:188](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Identity/Portfolios.ts#L188)
+Defined in: [api/entities/Identity/Portfolios.ts:188](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Identity/Portfolios.ts#L188)
 
 Retrieve a Numbered Portfolio by its name
 
@@ -136,7 +136,7 @@ if no Portfolio exists with the given name
 
 > **getPortfolios**(): `Promise`\<\[[`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio#defaultportfolio), `...NumberedPortfolio[]`\]\>
 
-Defined in: [api/entities/Identity/Portfolios.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Identity/Portfolios.ts#L62)
+Defined in: [api/entities/Identity/Portfolios.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Identity/Portfolios.ts#L62)
 
 Retrieve all the Portfolios owned by this Identity
 
@@ -150,7 +150,7 @@ An array where the first item is always the Default Portfolio, followed by any N
 
 > **getTransactionHistory**(`filters?`): `Promise`\<[`HistoricSettlement`](../wiki/api.entities.Portfolio.types#historicsettlement)[]\>
 
-Defined in: [api/entities/Identity/Portfolios.ts:236](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Identity/Portfolios.ts#L236)
+Defined in: [api/entities/Identity/Portfolios.ts:236](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Identity/Portfolios.ts#L236)
 
 Retrieve a list of transactions where this identity was involved. Can be filtered using parameters
 

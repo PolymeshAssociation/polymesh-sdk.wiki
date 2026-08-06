@@ -6,7 +6,7 @@
 
 ### FungibleSettlements
 
-Defined in: [api/entities/Asset/Base/Settlements/index.ts:225](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Settlements/index.ts#L225)
+Defined in: [api/entities/Asset/Base/Settlements/index.ts:225](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Settlements/index.ts#L225)
 
 Handles all Asset Settlements related functionality
 
@@ -20,7 +20,7 @@ Handles all Asset Settlements related functionality
 
 > **canTransfer**(`args`): `Promise`\<[`TransferBreakdown`](../wiki/api.entities.Asset.types#transferbreakdown)\>
 
-Defined in: [api/entities/Asset/Base/Settlements/index.ts:241](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Settlements/index.ts#L241)
+Defined in: [api/entities/Asset/Base/Settlements/index.ts:241](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Settlements/index.ts#L241)
 
 Check whether it is possible to create a settlement instruction to transfer a certain amount of this asset between two Asset Holders. Returns a breakdown of
   the transaction containing general errors (such as insufficient balance or invalid receiver), any broken transfer restrictions, and any compliance
@@ -50,7 +50,7 @@ this takes locked tokens into account. For example, if portfolio A has 1000 toke
 
 > **preApprove**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Base/Settlements/index.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Settlements/index.ts#L46)
+Defined in: [api/entities/Asset/Base/Settlements/index.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Settlements/index.ts#L46)
 
 Pre-approves receiving this asset for the signing identity. Receiving this asset in a settlement will not require manual affirmation
 
@@ -76,7 +76,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 > **removePreApproval**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Base/Settlements/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Settlements/index.ts#L51)
+Defined in: [api/entities/Asset/Base/Settlements/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Settlements/index.ts#L51)
 
 Removes pre-approval for this asset
 
@@ -102,7 +102,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 ### NonFungibleSettlements
 
-Defined in: [api/entities/Asset/Base/Settlements/index.ts:253](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Settlements/index.ts#L253)
+Defined in: [api/entities/Asset/Base/Settlements/index.ts:253](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Settlements/index.ts#L253)
 
 Handles all Asset Settlements related functionality
 
@@ -116,7 +116,7 @@ Handles all Asset Settlements related functionality
 
 > **canTransfer**(`args`): `Promise`\<[`TransferBreakdown`](../wiki/api.entities.Asset.types#transferbreakdown)\>
 
-Defined in: [api/entities/Asset/Base/Settlements/index.ts:269](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Settlements/index.ts#L269)
+Defined in: [api/entities/Asset/Base/Settlements/index.ts:269](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Settlements/index.ts#L269)
 
 Check whether it is possible to create a settlement instruction to transfer an NFT between two Asset Holders. Returns a breakdown of
   the transaction containing general errors (such as insufficient balance or invalid receiver), any broken transfer restrictions, and any compliance
@@ -146,7 +146,7 @@ this takes locked tokens into account. For example, if portfolio A has NFTs 1, 2
 
 > **preApprove**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Base/Settlements/index.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Settlements/index.ts#L46)
+Defined in: [api/entities/Asset/Base/Settlements/index.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Settlements/index.ts#L46)
 
 Pre-approves receiving this asset for the signing identity. Receiving this asset in a settlement will not require manual affirmation
 
@@ -172,7 +172,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 > **removePreApproval**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Base/Settlements/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Settlements/index.ts#L51)
+Defined in: [api/entities/Asset/Base/Settlements/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Settlements/index.ts#L51)
 
 Removes pre-approval for this asset
 

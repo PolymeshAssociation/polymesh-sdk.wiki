@@ -6,7 +6,7 @@
 
 ### Identities
 
-Defined in: [api/client/Identities.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Identities.ts#L37)
+Defined in: [api/client/Identities.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Identities.ts#L39)
 
 Handles all Identity related functionality
 
@@ -16,7 +16,7 @@ Handles all Identity related functionality
 
 > **allowIdentityToCreatePortfolios**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/Identities.ts:269](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Identities.ts#L269)
+Defined in: [api/client/Identities.ts:286](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Identities.ts#L286)
 
 Gives permission to the Identity to create Portfolios on behalf of the signing Identity
 
@@ -45,7 +45,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **attestPrimaryKeyRotation**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest#authorizationrequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest#authorizationrequest)\>\>
 
-Defined in: [api/client/Identities.ts:155](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Identities.ts#L155)
+Defined in: [api/client/Identities.ts:172](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Identities.ts#L172)
 
 Get CDD Provider's attestation to change primary key
 
@@ -83,7 +83,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **createChild**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity#childidentity), [`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity#childidentity)\>\>
 
-Defined in: [api/client/Identities.ts:245](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Identities.ts#L245)
+Defined in: [api/client/Identities.ts:262](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Identities.ts#L262)
 
 Creates a child identity and makes the `secondaryKey` as the primary key of the child identity
 
@@ -122,7 +122,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **createChildren**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity#childidentity)[], [`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity#childidentity)[]\>\>
 
-Defined in: [api/client/Identities.ts:260](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Identities.ts#L260)
+Defined in: [api/client/Identities.ts:277](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Identities.ts#L277)
 
 Create child identities using off chain authorization
 
@@ -161,7 +161,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **createPortfolio**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio#numberedportfolio)[], [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio#numberedportfolio)\>\>
 
-Defined in: [api/client/Identities.ts:189](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Identities.ts#L189)
+Defined in: [api/client/Identities.ts:206](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Identities.ts#L206)
 
 Create a new Portfolio under the ownership of the signing Identity
 
@@ -190,7 +190,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **createPortfolios**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio#numberedportfolio)[], [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio#numberedportfolio)[]\>\>
 
-Defined in: [api/client/Identities.ts:199](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Identities.ts#L199)
+Defined in: [api/client/Identities.ts:216](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Identities.ts#L216)
 
 Creates a set of new Portfolios under the ownership of the signing Identity
 
@@ -219,7 +219,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **getAllowedCustodians**(`did`): `Promise`\<`string`[]\>
 
-Defined in: [api/client/Identities.ts:291](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Identities.ts#L291)
+Defined in: [api/client/Identities.ts:308](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Identities.ts#L308)
 
 Returns a list of allowed custodian did(s) for Identity
 
@@ -242,7 +242,7 @@ if
 
 > **getChildIdentity**(`args`): `Promise`\<[`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity#childidentity)\>
 
-Defined in: [api/client/Identities.ts:220](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Identities.ts#L220)
+Defined in: [api/client/Identities.ts:237](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Identities.ts#L237)
 
 Create a ChildIdentity instance from a DID
 
@@ -269,7 +269,7 @@ Child identities are no longer supported in chain v8
 
 > **getIdentity**(`args`): `Promise`\<[`Identity`](../wiki/api.entities.Identity#identity)\>
 
-Defined in: [api/client/Identities.ts:209](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Identities.ts#L209)
+Defined in: [api/client/Identities.ts:226](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Identities.ts#L226)
 
 Create an Identity instance from a DID
 
@@ -292,7 +292,7 @@ if there is no Identity with the passed DID
 
 > **isIdentityValid**(`args`): `Promise`\<`boolean`\>
 
-Defined in: [api/client/Identities.ts:228](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Identities.ts#L228)
+Defined in: [api/client/Identities.ts:245](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Identities.ts#L245)
 
 Return whether the supplied Identity/DID exists
 
@@ -307,11 +307,46 @@ Return whether the supplied Identity/DID exists
 
 `Promise`\<`boolean`\>
 
+##### registerDid()
+
+> **registerDid**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Identity`](../wiki/api.entities.Identity#identity), [`Identity`](../wiki/api.entities.Identity#identity)\>\>
+
+Defined in: [api/client/Identities.ts:159](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Identities.ts#L159)
+
+Register a new DID for the `targetAccount`
+
+###### Parameters
+
+| Parameter | Type |
+| ------ | ------ |
+| `args` | [`RegisterDidParams`](../wiki/api.procedures.types#registerdidparams) |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types#procedureopts) |
+
+###### Returns
+
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Identity`](../wiki/api.entities.Identity#identity), [`Identity`](../wiki/api.entities.Identity#identity)\>\>
+
+###### Note
+
+the transaction signer must be an active DID Registrar
+
+###### Note
+
+unlike [registerIdentity](../wiki/#registeridentity), this does not support secondary keys or CDD claims
+
+###### Throws
+
+if the `targetAccount` is already linked to an Identity
+
+###### Note
+
+this method is of type [ProcedureMethod](../wiki/api.procedures.types#proceduremethod), which means you can call [registerDid.checkAuthorization](../wiki/api.procedures.types#checkauthorization-3) on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
 ##### registerIdentity()
 
 > **registerIdentity**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Identity`](../wiki/api.entities.Identity#identity), [`Identity`](../wiki/api.entities.Identity#identity)\>\>
 
-Defined in: [api/client/Identities.ts:135](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Identities.ts#L135)
+Defined in: [api/client/Identities.ts:142](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Identities.ts#L142)
 
 Register an Identity
 
@@ -349,7 +384,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **revokeIdentityToCreatePortfolios**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/Identities.ts:281](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Identities.ts#L281)
+Defined in: [api/client/Identities.ts:298](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Identities.ts#L298)
 
 Revokes permission from the Identity to create Portfolios on behalf of the signing Identity
 
@@ -378,7 +413,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **rotatePrimaryKey**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest#authorizationrequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest#authorizationrequest)\>\>
 
-Defined in: [api/client/Identities.ts:167](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Identities.ts#L167)
+Defined in: [api/client/Identities.ts:184](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Identities.ts#L184)
 
 Creates an Authorization to rotate primary key of the signing Identity by the `targetAccount`
 
@@ -407,7 +442,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **rotatePrimaryKeyToSecondary**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest#authorizationrequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest#authorizationrequest)\>\>
 
-Defined in: [api/client/Identities.ts:180](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Identities.ts#L180)
+Defined in: [api/client/Identities.ts:197](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Identities.ts#L197)
 
 Creates an Authorization to rotate primary key of the signing Identity to an existing secondary key identified by the `targetAccount`
 
@@ -452,7 +487,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **selfRegisterDid**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Identity`](../wiki/api.entities.Identity#identity), [`Identity`](../wiki/api.entities.Identity#identity)\>\>
 
-Defined in: [api/client/Identities.ts:142](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Identities.ts#L142)
+Defined in: [api/client/Identities.ts:149](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Identities.ts#L149)
 
 Register a new DID for the signing Account
 

@@ -6,7 +6,7 @@
 
 ### TrustedClaimIssuers
 
-Defined in: [api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L26)
+Defined in: [api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L26)
 
 Handles all Asset Default Trusted Claim Issuers related functionality
 
@@ -20,7 +20,7 @@ Handles all Asset Default Trusted Claim Issuers related functionality
 
 > **add**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:84](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L84)
+Defined in: [api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:84](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L84)
 
 Add the supplied Identities to the Asset's list of trusted claim issuers
 
@@ -45,7 +45,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **get**(): `Promise`\<[`TrustedClaimIssuer`](../wiki/api.entities.types#trustedclaimissuer)\<`true`\>[]\>
 
-Defined in: [api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L96)
+Defined in: [api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L96)
 
 Retrieve the current Default Trusted Claim Issuers of the Asset
 
@@ -59,7 +59,7 @@ Promise that resolves to the list of default trusted claim issuers
 
 > **get**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
-Defined in: [api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:106](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L106)
+Defined in: [api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:106](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L106)
 
 Retrieve the current Default Trusted Claim Issuers of the Asset
 
@@ -83,7 +83,7 @@ can be subscribed to, if connected to node using a web socket
 
 > **remove**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L89)
+Defined in: [api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L89)
 
 Remove the supplied Identities from the Asset's list of trusted claim issuers   *
 
@@ -106,7 +106,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **set**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L79)
+Defined in: [api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Compliance/TrustedClaimIssuers.ts#L79)
 
 Assign a new default list of trusted claim issuers to the Asset by replacing the existing ones with the list passed as a parameter
 

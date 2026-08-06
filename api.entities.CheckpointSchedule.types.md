@@ -6,7 +6,7 @@
 
 ### ScheduleDetails
 
-Defined in: [api/entities/CheckpointSchedule/types.ts:5](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CheckpointSchedule/types.ts#L5)
+Defined in: [api/entities/CheckpointSchedule/types.ts:5](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CheckpointSchedule/types.ts#L5)
 
 #### Properties
 
@@ -14,13 +14,13 @@ Defined in: [api/entities/CheckpointSchedule/types.ts:5](https://github.com/Poly
 
 > **nextCheckpointDate**: `Date`
 
-Defined in: [api/entities/CheckpointSchedule/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CheckpointSchedule/types.ts#L7)
+Defined in: [api/entities/CheckpointSchedule/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CheckpointSchedule/types.ts#L7)
 
 ##### remainingCheckpoints
 
 > **remainingCheckpoints**: `BigNumber`
 
-Defined in: [api/entities/CheckpointSchedule/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CheckpointSchedule/types.ts#L6)
+Defined in: [api/entities/CheckpointSchedule/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CheckpointSchedule/types.ts#L6)
 
 ## Type Aliases
 
@@ -28,4 +28,4 @@ Defined in: [api/entities/CheckpointSchedule/types.ts:6](https://github.com/Poly
 
 > **CheckpointScheduleParams** = `Omit`\<[`UniqueIdentifiers`](../wiki/api.entities.CheckpointSchedule#uniqueidentifiers) & [`Params`](../wiki/api.entities.CheckpointSchedule#params), `"ticker"`\>
 
-Defined in: [api/entities/CheckpointSchedule/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CheckpointSchedule/types.ts#L10)
+Defined in: [api/entities/CheckpointSchedule/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CheckpointSchedule/types.ts#L10)

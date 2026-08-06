@@ -6,7 +6,7 @@
 
 ### Checkpoints
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/index.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L33)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/index.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L33)
 
 Handles all Asset Checkpoints related functionality
 
@@ -20,7 +20,7 @@ Handles all Asset Checkpoints related functionality
 
 > **schedules**: [`Schedules`](../wiki/api.entities.Asset.Fungible.Checkpoints.Schedules#schedules)
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/index.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L34)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/index.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L34)
 
 #### Methods
 
@@ -28,7 +28,7 @@ Defined in: [api/entities/Asset/Fungible/Checkpoints/index.ts:34](https://github
 
 > **create**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Checkpoint`](../wiki/api.entities.Checkpoint#checkpoint), [`Checkpoint`](../wiki/api.entities.Checkpoint#checkpoint)\>\>
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/index.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L53)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/index.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L53)
 
 Create a snapshot of Asset Holders and their respective balances at this moment
 
@@ -50,7 +50,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 > **get**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`CheckpointWithData`](../wiki/api.entities.types#checkpointwithdata)\>\>
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L85)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L85)
 
 Retrieve all Checkpoints created on this Asset, together with their corresponding creation Date and Total Supply
 
@@ -72,7 +72,7 @@ supports pagination
 
 > **getOne**(`args`): `Promise`\<[`Checkpoint`](../wiki/api.entities.Checkpoint#checkpoint)\>
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L60)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/Checkpoints/index.ts#L60)
 
 Retrieve a single Checkpoint for this Asset by its ID
 

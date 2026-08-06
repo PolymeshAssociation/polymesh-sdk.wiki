@@ -8,7 +8,7 @@
 
 > **dispatchErrorToMessage**(`error`): `string`
 
-Defined in: [base/utils.ts:154](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/base/utils.ts#L154)
+Defined in: [base/utils.ts:154](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/base/utils.ts#L154)
 
 #### Parameters
 
@@ -26,7 +26,7 @@ Defined in: [base/utils.ts:154](https://github.com/PolymeshAssociation/polymesh-
 
 > **handleTransactionSubmissionError**(`err`): [`PolymeshError`](../wiki/base.PolymeshError#polymesherror)
 
-Defined in: [base/utils.ts:185](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/base/utils.ts#L185)
+Defined in: [base/utils.ts:185](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/base/utils.ts#L185)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [base/utils.ts:185](https://github.com/PolymeshAssociation/polymesh-
 
 > **processType**(`rawType`, `name`): [`TransactionArgument`](../wiki/base.types#transactionargument)
 
-Defined in: [base/utils.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/base/utils.ts#L66)
+Defined in: [base/utils.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/base/utils.ts#L66)
 
 #### Parameters
 

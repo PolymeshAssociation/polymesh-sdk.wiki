@@ -6,7 +6,7 @@
 
 ### CorporateActions
 
-Defined in: [api/entities/Asset/Fungible/CorporateActions/index.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L31)
+Defined in: [api/entities/Asset/Fungible/CorporateActions/index.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L31)
 
 Handles all Asset Corporate Actions related functionality
 
@@ -20,19 +20,19 @@ Handles all Asset Corporate Actions related functionality
 
 > **ballots**: [`Ballots`](../wiki/api.entities.Asset.Fungible.CorporateActions.Ballots#ballots)
 
-Defined in: [api/entities/Asset/Fungible/CorporateActions/index.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L33)
+Defined in: [api/entities/Asset/Fungible/CorporateActions/index.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L33)
 
 ##### distributions
 
 > **distributions**: [`Distributions`](../wiki/api.entities.Asset.Fungible.CorporateActions.Distributions#distributions)
 
-Defined in: [api/entities/Asset/Fungible/CorporateActions/index.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L32)
+Defined in: [api/entities/Asset/Fungible/CorporateActions/index.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L32)
 
 ##### initiate
 
 > **initiate**: [`ProcedureMethod`](../wiki/api.procedures.types#proceduremethod)\<[`InitiateCorporateActionParams`](../wiki/api.procedures.types#initiatecorporateactionparams), [`CorporateAction`](../wiki/api.entities.CorporateAction#corporateaction)\>
 
-Defined in: [api/entities/Asset/Fungible/CorporateActions/index.ts:148](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L148)
+Defined in: [api/entities/Asset/Fungible/CorporateActions/index.ts:148](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L148)
 
 #### Methods
 
@@ -40,7 +40,7 @@ Defined in: [api/entities/Asset/Fungible/CorporateActions/index.ts:148](https://
 
 > **getAgents**(): `Promise`\<[`Identity`](../wiki/api.entities.Identity#identity)[]\>
 
-Defined in: [api/entities/Asset/Fungible/CorporateActions/index.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L77)
+Defined in: [api/entities/Asset/Fungible/CorporateActions/index.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L77)
 
 Retrieve a list of agent Identities
 
@@ -52,7 +52,7 @@ Retrieve a list of agent Identities
 
 > **getDefaultConfig**(): `Promise`\<[`CorporateActionDefaultConfig`](../wiki/api.entities.Asset.Fungible.CorporateActions.types#corporateactiondefaultconfig)\>
 
-Defined in: [api/entities/Asset/Fungible/CorporateActions/index.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L113)
+Defined in: [api/entities/Asset/Fungible/CorporateActions/index.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L113)
 
 Retrieve default config comprising of targets, global tax withholding percentage and per-Identity tax withholding percentages.
 
@@ -70,7 +70,7 @@ This config is applied to every Corporate Action that is created until they are 
 
 > **remove**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Fungible/CorporateActions/index.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L72)
+Defined in: [api/entities/Asset/Fungible/CorporateActions/index.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L72)
 
 Remove a Corporate Action
 
@@ -93,7 +93,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **setDefaultConfig**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Fungible/CorporateActions/index.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L67)
+Defined in: [api/entities/Asset/Fungible/CorporateActions/index.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/CorporateActions/index.ts#L67)
 
 Assign default config values(targets, global tax withholding percentage and per-Identity tax withholding percentages)
 

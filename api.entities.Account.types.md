@@ -6,7 +6,7 @@
 
 ### AccountIdentityRelation
 
-Defined in: [api/entities/Account/types.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L45)
+Defined in: [api/entities/Account/types.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L82)
 
 Represents the how an Account is associated to an Identity
 
@@ -16,7 +16,7 @@ Represents the how an Account is associated to an Identity
 
 > **MultiSigSigner**: `"MultiSigSigner"`
 
-Defined in: [api/entities/Account/types.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L61)
+Defined in: [api/entities/Account/types.ts:98](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L98)
 
 The Account is one of many signers for a MultiSig
 
@@ -24,7 +24,7 @@ The Account is one of many signers for a MultiSig
 
 > **Primary**: `"Primary"`
 
-Defined in: [api/entities/Account/types.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L53)
+Defined in: [api/entities/Account/types.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L90)
 
 The Account is the Identity's primary key (i.e. it has full permission)
 
@@ -32,7 +32,7 @@ The Account is the Identity's primary key (i.e. it has full permission)
 
 > **Secondary**: `"Secondary"`
 
-Defined in: [api/entities/Account/types.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L57)
+Defined in: [api/entities/Account/types.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L94)
 
 The Account is a Secondary account. There are associated permissions that may limit what transactions it may authorize for the Identity
 
@@ -40,7 +40,7 @@ The Account is a Secondary account. There are associated permissions that may li
 
 > **Unassigned**: `"Unassigned"`
 
-Defined in: [api/entities/Account/types.ts:49](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L49)
+Defined in: [api/entities/Account/types.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L86)
 
 The Account is not associated to any Identity
 
@@ -48,7 +48,7 @@ The Account is not associated to any Identity
 
 ### AccountKeyType
 
-Defined in: [api/entities/Account/types.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L27)
+Defined in: [api/entities/Account/types.ts:64](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L64)
 
 Distinguishes MultiSig and Smart Contract accounts
 
@@ -58,7 +58,7 @@ Distinguishes MultiSig and Smart Contract accounts
 
 > **MultiSig**: `"MultiSig"`
 
-Defined in: [api/entities/Account/types.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L35)
+Defined in: [api/entities/Account/types.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L72)
 
 Account is a MultiSig. (i.e. multiple signatures are required to authorize transactions)
 
@@ -66,7 +66,7 @@ Account is a MultiSig. (i.e. multiple signatures are required to authorize trans
 
 > **Normal**: `""`
 
-Defined in: [api/entities/Account/types.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L31)
+Defined in: [api/entities/Account/types.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L68)
 
 Account is a standard type (e.g. corresponds to the public key of a sr25519 pair)
 
@@ -74,15 +74,82 @@ Account is a standard type (e.g. corresponds to the public key of a sr25519 pair
 
 > **SmartContract**: `"SmartContract"`
 
-Defined in: [api/entities/Account/types.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L39)
+Defined in: [api/entities/Account/types.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L76)
 
 Account represents a smart contract
 
 ## Interfaces
 
+### AccountBalance
+
+Defined in: [api/entities/Account/types.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L25)
+
+POLYX balance of an Account
+
+#### Properties
+
+##### free
+
+> **free**: `BigNumber`
+
+Defined in: [api/entities/Account/types.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L34)
+
+balance that is guaranteed to be spendable on transfers and transaction fees. Calculated according
+  to the chain's rules as `chain free - max(frozen - reserved, existential deposit)`
+
+###### Note
+
+this differs from the chain's raw `free` value, which still includes frozen funds. The
+  existential deposit (0.000001 POLYX) is always treated as unspendable, so this value is a
+  lower bound on what the Account can spend without risk of the transaction failing
+
+##### frozen
+
+> **frozen**: `BigNumber`
+
+Defined in: [api/entities/Account/types.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L58)
+
+minimum balance (out of `total`) that must remain in the Account due to freezes/locks.
+  Frozen funds may overlap with `reserved` funds. Corresponds to the chain's raw `frozen` value
+
+###### Note
+
+on v7 chains this is the maximum of the chain's `miscFrozen` and `feeFrozen` values
+
+##### locked
+
+> **locked**: `BigNumber`
+
+Defined in: [api/entities/Account/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L40)
+
+balance that is unavailable for spending. Made up of funds on hold (`reserved`, e.g. bonded for
+  staking), frozen funds not covered by holds (`frozen`) and the existential
+  deposit. Always equal to `total - free`
+
+##### reserved
+
+> **reserved**: `BigNumber`
+
+Defined in: [api/entities/Account/types.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L51)
+
+balance placed on hold by the protocol, e.g. POLYX bonded for staking. Held funds are not part
+  of the chain's `free` balance and cannot be spent until released (e.g. unbonded and withdrawn).
+  Corresponds to the chain's raw `reserved` value
+
+##### total
+
+> **total**: `BigNumber`
+
+Defined in: [api/entities/Account/types.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L45)
+
+total balance owned by the Account, including unavailable funds. Equal to the chain's
+  `free + reserved`, and to `free + locked` as returned here
+
+***
+
 ### AccountTypeInfo
 
-Defined in: [api/entities/Account/types.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L67)
+Defined in: [api/entities/Account/types.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L104)
 
 The type of account, and its relation to an Identity
 
@@ -92,7 +159,7 @@ The type of account, and its relation to an Identity
 
 > **keyType**: [`AccountKeyType`](../wiki/#accountkeytype)
 
-Defined in: [api/entities/Account/types.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L71)
+Defined in: [api/entities/Account/types.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L108)
 
 The type of Account
 
@@ -100,7 +167,7 @@ The type of Account
 
 > **relation**: [`AccountIdentityRelation`](../wiki/#accountidentityrelation)
 
-Defined in: [api/entities/Account/types.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L75)
+Defined in: [api/entities/Account/types.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L112)
 
 How or if the account is associated to an Identity
 
@@ -108,7 +175,7 @@ How or if the account is associated to an Identity
 
 ### ActiveEraInfo
 
-Defined in: [api/entities/Account/types.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L133)
+Defined in: [api/entities/Account/types.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L170)
 
 #### Properties
 
@@ -116,7 +183,7 @@ Defined in: [api/entities/Account/types.ts:133](https://github.com/PolymeshAssoc
 
 > **index**: `BigNumber`
 
-Defined in: [api/entities/Account/types.ts:143](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L143)
+Defined in: [api/entities/Account/types.ts:180](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L180)
 
 The era number
 
@@ -128,7 +195,7 @@ an era is roughly 1 day on most chains (dev chains may have shorter eras)
 
 > **start**: `BigNumber`
 
-Defined in: [api/entities/Account/types.ts:137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L137)
+Defined in: [api/entities/Account/types.ts:174](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L174)
 
 The block number in which this era became active
 
@@ -136,7 +203,7 @@ The block number in which this era became active
 
 ### Balance
 
-Defined in: [api/entities/Account/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L7)
+Defined in: [api/entities/Account/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L7)
 
 #### Extended by
 
@@ -148,23 +215,23 @@ Defined in: [api/entities/Account/types.ts:7](https://github.com/PolymeshAssocia
 
 > **free**: `BigNumber`
 
-Defined in: [api/entities/Account/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L11)
+Defined in: [api/entities/Account/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L11)
 
-balance available for transferring and paying fees
+balance available for transferring
 
 ##### locked
 
 > **locked**: `BigNumber`
 
-Defined in: [api/entities/Account/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L15)
+Defined in: [api/entities/Account/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L15)
 
-unavailable balance, either bonded for staking or locked for some other purpose
+unavailable balance, locked for some purpose (e.g. pending settlement instructions)
 
 ##### total
 
 > **total**: `BigNumber`
 
-Defined in: [api/entities/Account/types.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L19)
+Defined in: [api/entities/Account/types.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L19)
 
 free + locked
 
@@ -172,7 +239,7 @@ free + locked
 
 ### HistoricPolyxTransaction
 
-Defined in: [api/entities/Account/types.ts:78](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L78)
+Defined in: [api/entities/Account/types.ts:115](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L115)
 
 #### Extends
 
@@ -184,13 +251,13 @@ Defined in: [api/entities/Account/types.ts:78](https://github.com/PolymeshAssoci
 
 > **amount**: `BigNumber`
 
-Defined in: [api/entities/Account/types.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L100)
+Defined in: [api/entities/Account/types.ts:137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L137)
 
 ##### blockDate
 
 > **blockDate**: `Date`
 
-Defined in: [api/client/types.ts:183](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/types.ts#L183)
+Defined in: [api/client/types.ts:183](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/types.ts#L183)
 
 ###### Inherited from
 
@@ -200,7 +267,7 @@ Defined in: [api/client/types.ts:183](https://github.com/PolymeshAssociation/pol
 
 > **blockHash**: `string`
 
-Defined in: [api/client/types.ts:182](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/types.ts#L182)
+Defined in: [api/client/types.ts:182](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/types.ts#L182)
 
 ###### Inherited from
 
@@ -210,7 +277,7 @@ Defined in: [api/client/types.ts:182](https://github.com/PolymeshAssociation/pol
 
 > **blockNumber**: `BigNumber`
 
-Defined in: [api/client/types.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/types.ts#L181)
+Defined in: [api/client/types.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/types.ts#L181)
 
 ###### Inherited from
 
@@ -220,19 +287,19 @@ Defined in: [api/client/types.ts:181](https://github.com/PolymeshAssociation/pol
 
 > **callId**: [`CallIdEnum`](../wiki/types#callidenum) \| `undefined`
 
-Defined in: [api/entities/Account/types.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L108)
+Defined in: [api/entities/Account/types.ts:145](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L145)
 
 ##### eventId
 
 > **eventId**: [`EventIdEnum`](../wiki/types#eventidenum)
 
-Defined in: [api/entities/Account/types.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L110)
+Defined in: [api/entities/Account/types.ts:147](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L147)
 
 ##### eventIndex
 
 > **eventIndex**: `BigNumber`
 
-Defined in: [api/client/types.ts:184](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/types.ts#L184)
+Defined in: [api/client/types.ts:184](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/types.ts#L184)
 
 ###### Inherited from
 
@@ -242,13 +309,13 @@ Defined in: [api/client/types.ts:184](https://github.com/PolymeshAssociation/pol
 
 > **extrinsicIdx**: `BigNumber` \| `undefined`
 
-Defined in: [api/entities/Account/types.ts:106](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L106)
+Defined in: [api/entities/Account/types.ts:143](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L143)
 
 ##### fromAccount
 
 > **fromAccount**: [`Account`](../wiki/api.entities.Account#account) \| `undefined`
 
-Defined in: [api/entities/Account/types.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L88)
+Defined in: [api/entities/Account/types.ts:125](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L125)
 
 Account from which the POLYX transaction has been initiated/deducted in case of a transfer.
 
@@ -260,7 +327,7 @@ this can be null in cases where some balance are endowed/transferred from treasu
 
 > **fromIdentity**: [`Identity`](../wiki/api.entities.Identity#identity) \| `undefined`
 
-Defined in: [api/entities/Account/types.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L83)
+Defined in: [api/entities/Account/types.ts:120](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L120)
 
 Identity from which the POLYX transaction has been initiated/deducted in case of a transfer.
 
@@ -272,7 +339,7 @@ this can be null in cases where some balance are endowed/transferred from treasu
 
 > **memo**: `string` \| `undefined`
 
-Defined in: [api/entities/Account/types.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L105)
+Defined in: [api/entities/Account/types.ts:142](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L142)
 
 identifier string to help differentiate transfers
 
@@ -280,13 +347,13 @@ identifier string to help differentiate transfers
 
 > **moduleId**: [`ModuleIdEnum`](../wiki/types#moduleidenum)
 
-Defined in: [api/entities/Account/types.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L109)
+Defined in: [api/entities/Account/types.ts:146](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L146)
 
 ##### toAccount
 
 > **toAccount**: [`Account`](../wiki/api.entities.Account#account) \| `undefined`
 
-Defined in: [api/entities/Account/types.ts:98](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L98)
+Defined in: [api/entities/Account/types.ts:135](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L135)
 
 Account in which the POLYX amount was deposited.
 
@@ -298,7 +365,7 @@ this can be null in case when account balance was burned
 
 > **toIdentity**: [`Identity`](../wiki/api.entities.Identity#identity) \| `undefined`
 
-Defined in: [api/entities/Account/types.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L93)
+Defined in: [api/entities/Account/types.ts:130](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L130)
 
 Identity in which the POLYX amount was deposited.
 
@@ -310,13 +377,13 @@ this can be null in case when account balance was burned
 
 > **type**: [`BalanceTypeEnum`](../wiki/types#balancetypeenum)
 
-Defined in: [api/entities/Account/types.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L101)
+Defined in: [api/entities/Account/types.ts:138](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L138)
 
 ***
 
 ### StakingCommission
 
-Defined in: [api/entities/Account/types.ts:167](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L167)
+Defined in: [api/entities/Account/types.ts:204](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L204)
 
 #### Properties
 
@@ -324,7 +391,7 @@ Defined in: [api/entities/Account/types.ts:167](https://github.com/PolymeshAssoc
 
 > **account**: [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/entities/Account/types.ts:171](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L171)
+Defined in: [api/entities/Account/types.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L208)
 
 The account of the validator
 
@@ -332,7 +399,7 @@ The account of the validator
 
 > **blocked**: `boolean`
 
-Defined in: [api/entities/Account/types.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L181)
+Defined in: [api/entities/Account/types.ts:218](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L218)
 
 `true` if the validator has been blocked
 
@@ -340,7 +407,7 @@ Defined in: [api/entities/Account/types.ts:181](https://github.com/PolymeshAssoc
 
 > **commission**: `BigNumber`
 
-Defined in: [api/entities/Account/types.ts:176](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L176)
+Defined in: [api/entities/Account/types.ts:213](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L213)
 
 The commission as a percentage (0-100)
 
@@ -348,7 +415,7 @@ The commission as a percentage (0-100)
 
 ### StakingLedger
 
-Defined in: [api/entities/Account/types.ts:151](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L151)
+Defined in: [api/entities/Account/types.ts:188](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L188)
 
 #### Properties
 
@@ -356,37 +423,37 @@ Defined in: [api/entities/Account/types.ts:151](https://github.com/PolymeshAssoc
 
 > **active**: `BigNumber`
 
-Defined in: [api/entities/Account/types.ts:154](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L154)
+Defined in: [api/entities/Account/types.ts:191](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L191)
 
 ##### claimedRewards
 
 > **claimedRewards**: `BigNumber`[]
 
-Defined in: [api/entities/Account/types.ts:156](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L156)
+Defined in: [api/entities/Account/types.ts:193](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L193)
 
 ##### stash
 
 > **stash**: [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/entities/Account/types.ts:152](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L152)
+Defined in: [api/entities/Account/types.ts:189](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L189)
 
 ##### total
 
 > **total**: `BigNumber`
 
-Defined in: [api/entities/Account/types.ts:153](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L153)
+Defined in: [api/entities/Account/types.ts:190](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L190)
 
 ##### unlocking
 
 > **unlocking**: [`StakingUnlockingEntry`](../wiki/#stakingunlockingentry)[]
 
-Defined in: [api/entities/Account/types.ts:155](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L155)
+Defined in: [api/entities/Account/types.ts:192](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L192)
 
 ***
 
 ### StakingNomination
 
-Defined in: [api/entities/Account/types.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L113)
+Defined in: [api/entities/Account/types.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L150)
 
 #### Properties
 
@@ -394,7 +461,7 @@ Defined in: [api/entities/Account/types.ts:113](https://github.com/PolymeshAssoc
 
 > **submittedInEra**: `BigNumber`
 
-Defined in: [api/entities/Account/types.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L123)
+Defined in: [api/entities/Account/types.ts:160](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L160)
 
 The era in which the nomination was submitted
 
@@ -406,7 +473,7 @@ nominations only effect future eras (1 era is approximately 1 day)
 
 > **suppressed**: `boolean`
 
-Defined in: [api/entities/Account/types.ts:130](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L130)
+Defined in: [api/entities/Account/types.ts:167](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L167)
 
 Nominations maybe suppressed if they fail to meet the minimum bond or validators are over subscribed
 
@@ -418,7 +485,7 @@ nominations are rarely suppressed on Polymesh
 
 > **targets**: [`Account`](../wiki/api.entities.Account#account)[]
 
-Defined in: [api/entities/Account/types.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L117)
+Defined in: [api/entities/Account/types.ts:154](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L154)
 
 The nominated validators
 
@@ -426,7 +493,7 @@ The nominated validators
 
 ### StakingPayee
 
-Defined in: [api/entities/Account/types.ts:159](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L159)
+Defined in: [api/entities/Account/types.ts:196](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L196)
 
 #### Properties
 
@@ -434,13 +501,13 @@ Defined in: [api/entities/Account/types.ts:159](https://github.com/PolymeshAssoc
 
 > **account**: [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/entities/Account/types.ts:160](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L160)
+Defined in: [api/entities/Account/types.ts:197](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L197)
 
 ##### autoStaked
 
 > **autoStaked**: `boolean`
 
-Defined in: [api/entities/Account/types.ts:164](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L164)
+Defined in: [api/entities/Account/types.ts:201](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L201)
 
 If true then rewards will be auto staked
 
@@ -448,7 +515,7 @@ If true then rewards will be auto staked
 
 ### StakingUnlockingEntry
 
-Defined in: [api/entities/Account/types.ts:146](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L146)
+Defined in: [api/entities/Account/types.ts:183](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L183)
 
 #### Properties
 
@@ -456,18 +523,10 @@ Defined in: [api/entities/Account/types.ts:146](https://github.com/PolymeshAssoc
 
 > **era**: `BigNumber`
 
-Defined in: [api/entities/Account/types.ts:148](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L148)
+Defined in: [api/entities/Account/types.ts:185](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L185)
 
 ##### value
 
 > **value**: `BigNumber`
 
-Defined in: [api/entities/Account/types.ts:147](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L147)
-
-## Type Aliases
-
-### AccountBalance
-
-> **AccountBalance** = [`Balance`](../wiki/#balance)
-
-Defined in: [api/entities/Account/types.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/types.ts#L22)
+Defined in: [api/entities/Account/types.ts:184](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/types.ts#L184)

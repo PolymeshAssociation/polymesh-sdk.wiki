@@ -6,7 +6,7 @@
 
 ### TransferRestrictions
 
-Defined in: [api/entities/Asset/Fungible/TransferRestrictions/index.ts:64](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L64)
+Defined in: [api/entities/Asset/Fungible/TransferRestrictions/index.ts:64](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L64)
 
 Handles all Transfer Restriction related functionality.
 
@@ -20,7 +20,7 @@ Handles all Transfer Restriction related functionality.
 
 > **addExemptions**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Fungible/TransferRestrictions/index.ts:704](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L704)
+Defined in: [api/entities/Asset/Fungible/TransferRestrictions/index.ts:704](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L704)
 
 Exempt identities from Transfer Restrictions. These identities will not be subject to Transfer Restriction rules.
 
@@ -43,7 +43,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **getExemptions**(): `Promise`\<[`TransferRestrictionExemption`](../wiki/api.entities.Asset.types#transferrestrictionexemption)[]\>
 
-Defined in: [api/entities/Asset/Fungible/TransferRestrictions/index.ts:641](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L641)
+Defined in: [api/entities/Asset/Fungible/TransferRestrictions/index.ts:641](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L641)
 
 Return identities with exemptions.
 
@@ -55,7 +55,7 @@ Return identities with exemptions.
 
 > **getRestrictions**(): `Promise`\<[`ActiveTransferRestrictions`](../wiki/api.entities.Asset.types#activetransferrestrictions)\>
 
-Defined in: [api/entities/Asset/Fungible/TransferRestrictions/index.ts:141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L141)
+Defined in: [api/entities/Asset/Fungible/TransferRestrictions/index.ts:141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L141)
 
 Get all current restrictions for this asset.
 
@@ -67,7 +67,7 @@ Get all current restrictions for this asset.
 
 > **getStats**(): `Promise`\<[`AssetStat`](../wiki/api.entities.Asset.types#assetstat)[]\>
 
-Defined in: [api/entities/Asset/Fungible/TransferRestrictions/index.ts:161](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L161)
+Defined in: [api/entities/Asset/Fungible/TransferRestrictions/index.ts:161](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L161)
 
 Return active asset stats.
 
@@ -79,7 +79,7 @@ Return active asset stats.
 
 > **getValues**(): `Promise`\<[`TransferRestrictionStatValues`](../wiki/api.entities.Asset.types#transferrestrictionstatvalues)[]\>
 
-Defined in: [api/entities/Asset/Fungible/TransferRestrictions/index.ts:501](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L501)
+Defined in: [api/entities/Asset/Fungible/TransferRestrictions/index.ts:501](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L501)
 
 Get the values of all active transfer restrictions for this Asset
 
@@ -93,7 +93,7 @@ an array of objects containing the values of all active transfer restrictions fo
 
 > **removeExemptions**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Fungible/TransferRestrictions/index.ts:711](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L711)
+Defined in: [api/entities/Asset/Fungible/TransferRestrictions/index.ts:711](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L711)
 
 Remove identities from Transfer Restriction exemptions.
 
@@ -118,7 +118,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **setRestrictions**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Fungible/TransferRestrictions/index.ts:684](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L684)
+Defined in: [api/entities/Asset/Fungible/TransferRestrictions/index.ts:684](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L684)
 
 Set all Transfer Restrictions on this Asset.
 
@@ -149,7 +149,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **setStats**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Fungible/TransferRestrictions/index.ts:699](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L699)
+Defined in: [api/entities/Asset/Fungible/TransferRestrictions/index.ts:699](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/TransferRestrictions/index.ts#L699)
 
 Set the enabled statistics for an Asset.
 

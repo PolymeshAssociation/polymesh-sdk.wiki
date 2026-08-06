@@ -6,7 +6,7 @@
 
 ### Checkpoint
 
-Defined in: [api/entities/Checkpoint.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Checkpoint.ts#L36)
+Defined in: [api/entities/Checkpoint.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Checkpoint.ts#L36)
 
 Represents a snapshot of the Asset's holders and their respective balances
   at a certain point in time
@@ -21,7 +21,7 @@ Represents a snapshot of the Asset's holders and their respective balances
 
 > **asset**: [`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset)
 
-Defined in: [api/entities/Checkpoint.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Checkpoint.ts#L55)
+Defined in: [api/entities/Checkpoint.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Checkpoint.ts#L55)
 
 Asset whose balances are being recorded in this Checkpoint
 
@@ -29,7 +29,7 @@ Asset whose balances are being recorded in this Checkpoint
 
 > **id**: `BigNumber`
 
-Defined in: [api/entities/Checkpoint.ts:50](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Checkpoint.ts#L50)
+Defined in: [api/entities/Checkpoint.ts:50](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Checkpoint.ts#L50)
 
 Checkpoint identifier number
 
@@ -37,7 +37,7 @@ Checkpoint identifier number
 
 > **uuid**: `string`
 
-Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L46)
+Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L46)
 
 ###### Inherited from
 
@@ -49,7 +49,7 @@ Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/p
 
 > **allBalances**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`IdentityBalance`](../wiki/api.entities.Asset.types#identitybalance)\>\>
 
-Defined in: [api/entities/Checkpoint.ts:107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Checkpoint.ts#L107)
+Defined in: [api/entities/Checkpoint.ts:107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Checkpoint.ts#L107)
 
 Retrieve all Asset Holder balances at this Checkpoint
 
@@ -80,7 +80,7 @@ This arises from a chain storage optimization and pagination.
 
 > **balance**(`args?`): `Promise`\<`BigNumber`\>
 
-Defined in: [api/entities/Checkpoint.ts:209](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Checkpoint.ts#L209)
+Defined in: [api/entities/Checkpoint.ts:209](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Checkpoint.ts#L209)
 
 Retrieve the balance of a specific Asset Holder Identity at this Checkpoint
 
@@ -105,7 +105,7 @@ The balance is stored only when the Identity makes a transaction after a Checkpo
 
 > **createdAt**(): `Promise`\<`Date`\>
 
-Defined in: [api/entities/Checkpoint.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Checkpoint.ts#L87)
+Defined in: [api/entities/Checkpoint.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Checkpoint.ts#L87)
 
 Retrieve this Checkpoint's creation date
 
@@ -117,7 +117,7 @@ Retrieve this Checkpoint's creation date
 
 > **exists**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/Checkpoint.ts:254](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Checkpoint.ts#L254)
+Defined in: [api/entities/Checkpoint.ts:254](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Checkpoint.ts#L254)
 
 Determine whether this Checkpoint exists on chain
 
@@ -133,7 +133,7 @@ Determine whether this Checkpoint exists on chain
 
 > **isEqual**(`entity`): `boolean`
 
-Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L61)
+Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L61)
 
 Determine whether this Entity is the same as another one
 
@@ -155,7 +155,7 @@ Determine whether this Entity is the same as another one
 
 > **toHuman**(): [`HumanReadable`](../wiki/#humanreadable)
 
-Defined in: [api/entities/Checkpoint.ts:276](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Checkpoint.ts#L276)
+Defined in: [api/entities/Checkpoint.ts:276](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Checkpoint.ts#L276)
 
 Return the Checkpoint's ticker and identifier
 
@@ -171,7 +171,7 @@ Return the Checkpoint's ticker and identifier
 
 > **totalSupply**(): `Promise`\<`BigNumber`\>
 
-Defined in: [api/entities/Checkpoint.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Checkpoint.ts#L72)
+Defined in: [api/entities/Checkpoint.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Checkpoint.ts#L72)
 
 Retrieve the Asset's total supply at this checkpoint
 
@@ -183,7 +183,7 @@ Retrieve the Asset's total supply at this checkpoint
 
 > `static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
 
-Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L14)
+Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L14)
 
 Generate the Entity's UUID from its identifying properties
 
@@ -211,7 +211,7 @@ Generate the Entity's UUID from its identifying properties
 
 > `static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
 
-Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L23)
+Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L23)
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -239,7 +239,7 @@ Unserialize a UUID into its Unique Identifiers
 
 ### HumanReadable
 
-Defined in: [api/entities/Checkpoint.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Checkpoint.ts#L27)
+Defined in: [api/entities/Checkpoint.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Checkpoint.ts#L27)
 
 #### Properties
 
@@ -247,19 +247,19 @@ Defined in: [api/entities/Checkpoint.ts:27](https://github.com/PolymeshAssociati
 
 > **assetId**: `string`
 
-Defined in: [api/entities/Checkpoint.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Checkpoint.ts#L29)
+Defined in: [api/entities/Checkpoint.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Checkpoint.ts#L29)
 
 ##### id
 
 > **id**: `string`
 
-Defined in: [api/entities/Checkpoint.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Checkpoint.ts#L28)
+Defined in: [api/entities/Checkpoint.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Checkpoint.ts#L28)
 
 ***
 
 ### UniqueIdentifiers
 
-Defined in: [api/entities/Checkpoint.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Checkpoint.ts#L22)
+Defined in: [api/entities/Checkpoint.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Checkpoint.ts#L22)
 
 #### Properties
 
@@ -267,10 +267,10 @@ Defined in: [api/entities/Checkpoint.ts:22](https://github.com/PolymeshAssociati
 
 > **assetId**: `string`
 
-Defined in: [api/entities/Checkpoint.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Checkpoint.ts#L24)
+Defined in: [api/entities/Checkpoint.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Checkpoint.ts#L24)
 
 ##### id
 
 > **id**: `BigNumber`
 
-Defined in: [api/entities/Checkpoint.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Checkpoint.ts#L23)
+Defined in: [api/entities/Checkpoint.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Checkpoint.ts#L23)

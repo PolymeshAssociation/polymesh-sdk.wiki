@@ -6,7 +6,7 @@
 
 ### Documents
 
-Defined in: [api/entities/Asset/Base/Documents/index.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Documents/index.ts#L24)
+Defined in: [api/entities/Asset/Base/Documents/index.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Documents/index.ts#L24)
 
 Handles all Asset Document related functionality
 
@@ -20,7 +20,7 @@ Handles all Asset Document related functionality
 
 > **add**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Base/Documents/index.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Documents/index.ts#L57)
+Defined in: [api/entities/Asset/Base/Documents/index.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Documents/index.ts#L57)
 
 Add documents to the Asset's existing list of documents
 
@@ -43,7 +43,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **get**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`AssetDocumentWithId`](../wiki/api.entities.Asset.types#assetdocumentwithid)\>\>
 
-Defined in: [api/entities/Asset/Base/Documents/index.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Documents/index.ts#L70)
+Defined in: [api/entities/Asset/Base/Documents/index.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Documents/index.ts#L70)
 
 Retrieve all documents linked to the Asset
 
@@ -69,7 +69,7 @@ returns documents with their on-chain IDs which can be used with the `remove` me
 
 > **remove**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Base/Documents/index.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Documents/index.ts#L62)
+Defined in: [api/entities/Asset/Base/Documents/index.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Documents/index.ts#L62)
 
 Remove specific documents from the Asset by their IDs
 
@@ -92,7 +92,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **set**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Base/Documents/index.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Base/Documents/index.ts#L52)
+Defined in: [api/entities/Asset/Base/Documents/index.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Base/Documents/index.ts#L52)
 
 Assign a new list of documents to the Asset by replacing the existing list of documents with the ones passed in the parameters
 

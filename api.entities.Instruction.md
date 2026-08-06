@@ -6,7 +6,7 @@
 
 ### Instruction
 
-Defined in: [api/entities/Instruction/index.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L112)
+Defined in: [api/entities/Instruction/index.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L118)
 
 Represents a settlement Instruction to be executed on a certain Venue
 
@@ -20,7 +20,7 @@ Represents a settlement Instruction to be executed on a certain Venue
 
 > **id**: `BigNumber`
 
-Defined in: [api/entities/Instruction/index.ts:126](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L126)
+Defined in: [api/entities/Instruction/index.ts:132](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L132)
 
 Unique identifier number of the instruction
 
@@ -28,7 +28,7 @@ Unique identifier number of the instruction
 
 > **uuid**: `string`
 
-Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L46)
+Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L46)
 
 ###### Inherited from
 
@@ -40,7 +40,7 @@ Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/p
 
 > **affirm**(`args?`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Instruction`](../wiki/#instruction), [`Instruction`](../wiki/#instruction)\>\>
 
-Defined in: [api/entities/Instruction/index.ts:910](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L910)
+Defined in: [api/entities/Instruction/index.ts:977](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L977)
 
 Affirm this instruction (authorize)
 
@@ -63,7 +63,7 @@ this method is of type [OptionalArgsProcedureMethod](../wiki/api.procedures.type
 
 > **affirmAsMediator**(`args?`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Instruction`](../wiki/#instruction), [`Instruction`](../wiki/#instruction)\>\>
 
-Defined in: [api/entities/Instruction/index.ts:931](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L931)
+Defined in: [api/entities/Instruction/index.ts:998](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L998)
 
 Affirm this instruction as a mediator (authorize)
 
@@ -86,7 +86,7 @@ this method is of type [OptionalArgsProcedureMethod](../wiki/api.procedures.type
 
 > **details**(): `Promise`\<[`InstructionDetails`](../wiki/api.entities.Instruction.types#instructiondetails)\>
 
-Defined in: [api/entities/Instruction/index.ts:549](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L549)
+Defined in: [api/entities/Instruction/index.ts:616](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L616)
 
 Retrieve information specific to this Instruction
 
@@ -109,7 +109,7 @@ if
 
 > **executeManually**(`args?`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Instruction`](../wiki/#instruction), [`Instruction`](../wiki/#instruction)\>\>
 
-Defined in: [api/entities/Instruction/index.ts:943](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L943)
+Defined in: [api/entities/Instruction/index.ts:1010](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L1010)
 
 Executes an Instruction either of type `SettleManual` or a `Failed` instruction
 
@@ -132,7 +132,7 @@ this method is of type [OptionalArgsProcedureMethod](../wiki/api.procedures.type
 
 > **exists**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/Instruction/index.ts:390](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L390)
+Defined in: [api/entities/Instruction/index.ts:457](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L457)
 
 Determine whether this Instruction exists on chain (or existed and was pruned)
 
@@ -148,7 +148,7 @@ Determine whether this Instruction exists on chain (or existed and was pruned)
 
 > **generateOffChainAffirmationReceipt**(`args`): `Promise`\<[`OffChainAffirmationReceipt`](../wiki/api.procedures.types#offchainaffirmationreceipt)\>
 
-Defined in: [api/entities/Instruction/index.ts:1289](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L1289)
+Defined in: [api/entities/Instruction/index.ts:1390](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L1390)
 
 Generate an offchain affirmation receipt for a specific leg and UID
 
@@ -172,7 +172,7 @@ Generate an offchain affirmation receipt for a specific leg and UID
 
 > **getAffirmations**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`InstructionAffirmation`](../wiki/api.entities.Instruction.types#instructionaffirmation)\>\>
 
-Defined in: [api/entities/Instruction/index.ts:585](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L585)
+Defined in: [api/entities/Instruction/index.ts:652](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L652)
 
 Retrieve every authorization generated by this Instruction (status and authorizing Identity or Account)
 
@@ -204,7 +204,7 @@ if
 
 > **getInvolvedPortfolios**(`args`): `Promise`\<([`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio#defaultportfolio) \| [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio#numberedportfolio))[]\>
 
-Defined in: [api/entities/Instruction/index.ts:1010](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L1010)
+Defined in: [api/entities/Instruction/index.ts:1084](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L1084)
 
 Retrieve all the involved portfolios in this Instruction where the given identity is a custodian of
 
@@ -223,7 +223,7 @@ Retrieve all the involved portfolios in this Instruction where the given identit
 
 > **getLegs**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`Leg`](../wiki/api.entities.Instruction.types#leg)\>\>
 
-Defined in: [api/entities/Instruction/index.ts:789](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L789)
+Defined in: [api/entities/Instruction/index.ts:856](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L856)
 
 Retrieve all legs of this Instruction
 
@@ -252,11 +252,30 @@ if
  - instruction is not yet processed by the middleware (when querying from middleware)
  - instruction is executed/rejected and was pruned from chain (when querying from chain)
 
+##### getLegStatus()
+
+> **getLegStatus**(`args`): `Promise`\<[`LegStatus`](../wiki/api.entities.Instruction.types#legstatus)\>
+
+Defined in: [api/entities/Instruction/index.ts:1339](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L1339)
+
+Returns the execution status of a specific leg in this Instruction
+
+###### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `args` | \{ `legId`: `BigNumber`; \} | - |
+| `args.legId` | `BigNumber` | index of the leg whose status is to be fetched |
+
+###### Returns
+
+`Promise`\<[`LegStatus`](../wiki/api.entities.Instruction.types#legstatus)\>
+
 ##### getLockedInfo()
 
 > **getLockedInfo**(): `Promise`\<[`InstructionLockedInfo`](../wiki/api.entities.Instruction.types#instructionlockedinfo)\>
 
-Defined in: [api/entities/Instruction/index.ts:302](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L302)
+Defined in: [api/entities/Instruction/index.ts:316](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L316)
 
 Retrieve whether the Instruction is locked for execution on chain
 
@@ -268,7 +287,7 @@ Retrieve whether the Instruction is locked for execution on chain
 
 > **getMediators**(): `Promise`\<[`MediatorAffirmation`](../wiki/api.entities.Instruction.types#mediatoraffirmation)[]\>
 
-Defined in: [api/entities/Instruction/index.ts:1062](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L1062)
+Defined in: [api/entities/Instruction/index.ts:1136](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L1136)
 
 Returns the mediators for the Instruction, along with their affirmation status
 
@@ -291,7 +310,7 @@ if
 
 > **getOffChainAffirmationForLeg**(`args`): `Promise`\<[`AffirmationStatus`](../wiki/api.entities.Instruction.types#affirmationstatus)\>
 
-Defined in: [api/entities/Instruction/index.ts:1207](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L1207)
+Defined in: [api/entities/Instruction/index.ts:1281](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L1281)
 
 Returns affirmation status for a specific offchain leg in this Instruction
 
@@ -322,7 +341,7 @@ if
 
 > **getOffChainAffirmations**(): `Promise`\<[`OffChainAffirmation`](../wiki/api.entities.Instruction.types#offchainaffirmation)[]\>
 
-Defined in: [api/entities/Instruction/index.ts:1142](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L1142)
+Defined in: [api/entities/Instruction/index.ts:1216](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L1216)
 
 Returns affirmation statuses for offchain legs in this Instruction
 
@@ -345,7 +364,7 @@ if
 
 > **getPendingAffirmationCount**(): `Promise`\<`BigNumber`\>
 
-Defined in: [api/entities/Instruction/index.ts:260](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L260)
+Defined in: [api/entities/Instruction/index.ts:274](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L274)
 
 Get the number of affirmations pending before instruction can be executed
 
@@ -357,11 +376,28 @@ Get the number of affirmations pending before instruction can be executed
 
 The count is returned as 0 for pruned instructions as well
 
+##### getRelockStatus()
+
+> **getRelockStatus**(): `Promise`\<[`InstructionRelockStatus`](../wiki/api.entities.Instruction.types#instructionrelockstatus)\>
+
+Defined in: [api/entities/Instruction/index.ts:369](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L369)
+
+Retrieve the relock cooldown status of the Instruction
+
+###### Returns
+
+`Promise`\<[`InstructionRelockStatus`](../wiki/api.entities.Instruction.types#instructionrelockstatus)\>
+
+###### Note
+
+After a mediator unlocks an Instruction, they must wait for the relock cooldown period to
+  end before locking it again. `maxRelockCount` limits the total number of times an Instruction can be relocked.
+
 ##### getStatus()
 
 > **getStatus**(): `Promise`\<[`InstructionStatusResult`](../wiki/api.entities.Instruction.types#instructionstatusresult)\>
 
-Defined in: [api/entities/Instruction/index.ts:834](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L834)
+Defined in: [api/entities/Instruction/index.ts:901](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L901)
 
 Retrieve current status of this Instruction
 
@@ -377,7 +413,7 @@ uses the middlewareV2
 
 > **isEqual**(`entity`): `boolean`
 
-Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L61)
+Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L61)
 
 Determine whether this Entity is the same as another one
 
@@ -399,7 +435,7 @@ Determine whether this Entity is the same as another one
 
 > **isExecuted**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/Instruction/index.ts:229](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L229)
+Defined in: [api/entities/Instruction/index.ts:243](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L243)
 
 Retrieve whether the Instruction has already been executed and pruned from
   the chain.
@@ -412,7 +448,7 @@ Retrieve whether the Instruction has already been executed and pruned from
 
 > **isPending**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/Instruction/index.ts:281](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L281)
+Defined in: [api/entities/Instruction/index.ts:295](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L295)
 
 Retrieve whether the Instruction is still pending on chain
 
@@ -424,7 +460,7 @@ Retrieve whether the Instruction is still pending on chain
 
 > **lockForExecution**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Instruction`](../wiki/#instruction), [`Instruction`](../wiki/#instruction)\>\>
 
-Defined in: [api/entities/Instruction/index.ts:960](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L960)
+Defined in: [api/entities/Instruction/index.ts:1027](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L1027)
 
 Locks an Instruction of type `SettleAfterLock` for execution. Only a mediator of the instruction can lock the instruction.
 
@@ -462,7 +498,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 > **onStatusChange**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
-Defined in: [api/entities/Instruction/index.ts:356](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L356)
+Defined in: [api/entities/Instruction/index.ts:423](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L423)
 
 Retrieve current status of the Instruction. This can be subscribed to know if instruction fails
 
@@ -489,7 +525,7 @@ current status as `Executed` means that the Instruction has been executed/reject
 
 > **reject**(`args?`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Instruction`](../wiki/#instruction), [`Instruction`](../wiki/#instruction)\>\>
 
-Defined in: [api/entities/Instruction/index.ts:905](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L905)
+Defined in: [api/entities/Instruction/index.ts:972](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L972)
 
 Reject this instruction
 
@@ -524,7 +560,7 @@ this method is of type [OptionalArgsProcedureMethod](../wiki/api.procedures.type
 
 > **rejectAsMediator**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Instruction`](../wiki/#instruction), [`Instruction`](../wiki/#instruction)\>\>
 
-Defined in: [api/entities/Instruction/index.ts:926](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L926)
+Defined in: [api/entities/Instruction/index.ts:993](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L993)
 
 Reject this instruction as a mediator
 
@@ -558,7 +594,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 > **toHuman**(): `string`
 
-Defined in: [api/entities/Instruction/index.ts:1003](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L1003)
+Defined in: [api/entities/Instruction/index.ts:1077](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L1077)
 
 Return the Instruction's ID
 
@@ -570,11 +606,37 @@ Return the Instruction's ID
 
 [`Entity`](../wiki/api.entities.Entity#abstract-entity).[`toHuman`](../wiki/api.entities.Entity#tohuman)
 
+##### unlockForExecution()
+
+> **unlockForExecution**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Instruction`](../wiki/#instruction), [`Instruction`](../wiki/#instruction)\>\>
+
+Defined in: [api/entities/Instruction/index.ts:1034](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L1034)
+
+Unlocks an Instruction that is currently `LockedForExecution`, moving it back to `Pending`. Only a mediator of the instruction can unlock it.
+
+###### Parameters
+
+| Parameter | Type |
+| ------ | ------ |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types#procedureopts) |
+
+###### Returns
+
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Instruction`](../wiki/#instruction), [`Instruction`](../wiki/#instruction)\>\>
+
+###### Note
+
+After unlocking, the mediator must wait for the relock cooldown period (see [getRelockStatus](../wiki/#getrelockstatus)) before locking the instruction again. This gives other parties time to reject the instruction if they wish to back out.
+
+###### Note
+
+this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noargsproceduremethod), which means you can call [unlockForExecution.checkAuthorization](../wiki/api.procedures.types#checkauthorization-1) on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
 ##### ~~withdraw()~~
 
 > **withdraw**(`args?`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Instruction`](../wiki/#instruction), [`Instruction`](../wiki/#instruction)\>\>
 
-Defined in: [api/entities/Instruction/index.ts:917](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L917)
+Defined in: [api/entities/Instruction/index.ts:984](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L984)
 
 Withdraw affirmation from this instruction (unauthorize)
 
@@ -601,7 +663,7 @@ this method is of type [OptionalArgsProcedureMethod](../wiki/api.procedures.type
 
 > **withdrawAsMediator**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Instruction`](../wiki/#instruction), [`Instruction`](../wiki/#instruction)\>\>
 
-Defined in: [api/entities/Instruction/index.ts:938](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L938)
+Defined in: [api/entities/Instruction/index.ts:1005](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L1005)
 
 Withdraw affirmation from this instruction as a mediator (unauthorize)
 
@@ -627,7 +689,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 > `static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
 
-Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L14)
+Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L14)
 
 Generate the Entity's UUID from its identifying properties
 
@@ -655,7 +717,7 @@ Generate the Entity's UUID from its identifying properties
 
 > `static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
 
-Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L23)
+Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L23)
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -683,7 +745,7 @@ Unserialize a UUID into its Unique Identifiers
 
 ### UniqueIdentifiers
 
-Defined in: [api/entities/Instruction/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L102)
+Defined in: [api/entities/Instruction/index.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L108)
 
 #### Properties
 
@@ -691,4 +753,4 @@ Defined in: [api/entities/Instruction/index.ts:102](https://github.com/PolymeshA
 
 > **id**: `BigNumber`
 
-Defined in: [api/entities/Instruction/index.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Instruction/index.ts#L103)
+Defined in: [api/entities/Instruction/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Instruction/index.ts#L109)

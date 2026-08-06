@@ -6,7 +6,7 @@
 
 ### `abstract` PermissionGroup
 
-Defined in: [api/entities/PermissionGroup.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/PermissionGroup.ts#L15)
+Defined in: [api/entities/PermissionGroup.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/PermissionGroup.ts#L15)
 
 Represents a group of permissions for an Asset
 
@@ -25,7 +25,7 @@ Represents a group of permissions for an Asset
 
 > **asset**: [`BaseAsset`](../wiki/api.entities.Asset.Base.BaseAsset#baseasset)
 
-Defined in: [api/entities/PermissionGroup.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/PermissionGroup.ts#L19)
+Defined in: [api/entities/PermissionGroup.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/PermissionGroup.ts#L19)
 
 Asset for which this group specifies permissions
 
@@ -33,7 +33,7 @@ Asset for which this group specifies permissions
 
 > **uuid**: `string`
 
-Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L46)
+Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L46)
 
 ###### Inherited from
 
@@ -45,7 +45,7 @@ Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/p
 
 > `abstract` **exists**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/Entity.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L68)
+Defined in: [api/entities/Entity.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L68)
 
 Determine whether this Entity exists on chain
 
@@ -61,7 +61,7 @@ Determine whether this Entity exists on chain
 
 > `abstract` **getPermissions**(): `Promise`\<[`GroupPermissions`](../wiki/api.entities.types#grouppermissions)\>
 
-Defined in: [api/entities/PermissionGroup.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/PermissionGroup.ts#L35)
+Defined in: [api/entities/PermissionGroup.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/PermissionGroup.ts#L35)
 
 Retrieve the Permissions associated with this Permission Group
 
@@ -73,7 +73,7 @@ Retrieve the Permissions associated with this Permission Group
 
 > **isEqual**(`entity`): `boolean`
 
-Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L61)
+Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L61)
 
 Determine whether this Entity is the same as another one
 
@@ -95,7 +95,7 @@ Determine whether this Entity is the same as another one
 
 > `abstract` **toHuman**(): `unknown`
 
-Defined in: [api/entities/Entity.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L73)
+Defined in: [api/entities/Entity.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L73)
 
 Returns Entity data in a human readable (JSON) format
 
@@ -111,7 +111,7 @@ Returns Entity data in a human readable (JSON) format
 
 > `static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
 
-Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L14)
+Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L14)
 
 Generate the Entity's UUID from its identifying properties
 
@@ -139,7 +139,7 @@ Generate the Entity's UUID from its identifying properties
 
 > `static` **isUniqueIdentifiers**(`identifiers`): `boolean`
 
-Defined in: [api/entities/Entity.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L42)
+Defined in: [api/entities/Entity.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L42)
 
 Typeguard that checks whether the object passed corresponds to the unique identifiers of the class. Must be overridden
 
@@ -161,7 +161,7 @@ Typeguard that checks whether the object passed corresponds to the unique identi
 
 > `static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
 
-Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L23)
+Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L23)
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -189,7 +189,7 @@ Unserialize a UUID into its Unique Identifiers
 
 ### UniqueIdentifiers
 
-Defined in: [api/entities/PermissionGroup.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/PermissionGroup.ts#L6)
+Defined in: [api/entities/PermissionGroup.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/PermissionGroup.ts#L6)
 
 #### Properties
 
@@ -197,16 +197,16 @@ Defined in: [api/entities/PermissionGroup.ts:6](https://github.com/PolymeshAssoc
 
 > **assetId**: `string`
 
-Defined in: [api/entities/PermissionGroup.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/PermissionGroup.ts#L7)
+Defined in: [api/entities/PermissionGroup.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/PermissionGroup.ts#L7)
 
 ##### id?
 
 > `optional` **id?**: `BigNumber`
 
-Defined in: [api/entities/PermissionGroup.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/PermissionGroup.ts#L8)
+Defined in: [api/entities/PermissionGroup.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/PermissionGroup.ts#L8)
 
 ##### type?
 
 > `optional` **type?**: [`PermissionGroupType`](../wiki/api.entities.types#permissiongrouptype)
 
-Defined in: [api/entities/PermissionGroup.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/PermissionGroup.ts#L9)
+Defined in: [api/entities/PermissionGroup.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/PermissionGroup.ts#L9)

@@ -6,7 +6,7 @@
 
 ### Staking
 
-Defined in: [api/entities/Account/Staking/index.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/Staking/index.ts#L26)
+Defined in: [api/entities/Account/Staking/index.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/Staking/index.ts#L26)
 
 Handles Account staking related functionality
 
@@ -20,7 +20,7 @@ Handles Account staking related functionality
 
 > **getCommission**(): `Promise`\<[`StakingCommission`](../wiki/api.entities.Account.types#stakingcommission) \| `null`\>
 
-Defined in: [api/entities/Account/Staking/index.ts:252](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/Staking/index.ts#L252)
+Defined in: [api/entities/Account/Staking/index.ts:252](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/Staking/index.ts#L252)
 
 Fetch the commission settings for this validator account
 
@@ -36,7 +36,7 @@ The commission details or null if the account is not seeking nominations as a va
 
 > **getController**(): `Promise`\<[`Account`](../wiki/api.entities.Account#account) \| `null`\>
 
-Defined in: [api/entities/Account/Staking/index.ts:193](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/Staking/index.ts#L193)
+Defined in: [api/entities/Account/Staking/index.ts:193](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/Staking/index.ts#L193)
 
 Fetch the controller associated to this account if there is one
 
@@ -54,7 +54,7 @@ a stash can be its own controller
 
 > **getController**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
-Defined in: [api/entities/Account/Staking/index.ts:204](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/Staking/index.ts#L204)
+Defined in: [api/entities/Account/Staking/index.ts:204](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/Staking/index.ts#L204)
 
 Fetch the controller associated to this account if there is one
 
@@ -82,7 +82,7 @@ a stash can be its own controller
 
 > **getLedger**(): `Promise`\<[`StakingLedger`](../wiki/api.entities.Account.types#stakingledger) \| `null`\>
 
-Defined in: [api/entities/Account/Staking/index.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/Staking/index.ts#L32)
+Defined in: [api/entities/Account/Staking/index.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/Staking/index.ts#L32)
 
 Fetch the ledger information for a stash account
 
@@ -98,7 +98,7 @@ The staking ledger information or null if the account is not a controller
 
 > **getNomination**(): `Promise`\<[`StakingNomination`](../wiki/api.entities.Account.types#stakingnomination) \| `null`\>
 
-Defined in: [api/entities/Account/Staking/index.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/Staking/index.ts#L133)
+Defined in: [api/entities/Account/Staking/index.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/Staking/index.ts#L133)
 
 Fetch this account's current nominations
 
@@ -112,7 +112,7 @@ The nomination details or null if the account is not a controller
 
 > **getNomination**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
-Defined in: [api/entities/Account/Staking/index.ts:143](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/Staking/index.ts#L143)
+Defined in: [api/entities/Account/Staking/index.ts:143](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/Staking/index.ts#L143)
 
 Fetch this account's current nominations
 
@@ -138,7 +138,7 @@ can be subscribed to, if connected to node using a web socket
 
 > **getPayee**(): `Promise`\<[`StakingPayee`](../wiki/api.entities.Account.types#stakingpayee) \| `null`\>
 
-Defined in: [api/entities/Account/Staking/index.ts:56](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/Staking/index.ts#L56)
+Defined in: [api/entities/Account/Staking/index.ts:56](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/Staking/index.ts#L56)
 
 Fetch the payee that will receive a stash account's rewards
 
@@ -152,7 +152,7 @@ The payee account or null if the account is not a stash
 
 > **getPayee**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
-Defined in: [api/entities/Account/Staking/index.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Account/Staking/index.ts#L66)
+Defined in: [api/entities/Account/Staking/index.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/Staking/index.ts#L66)
 
 Fetch the payee that will receive a stash account's rewards
 

@@ -6,7 +6,7 @@
 
 ### AuthorizationRequest
 
-Defined in: [api/entities/AuthorizationRequest.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L51)
+Defined in: [api/entities/AuthorizationRequest.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L51)
 
 Represents a request made by an Identity to another Identity (or Account) for some sort of authorization. This has multiple uses. For example, if Alice
   wants to transfer ownership of one of her Assets to Bob, this method emits an authorization request for Bob,
@@ -22,7 +22,7 @@ Represents a request made by an Identity to another Identity (or Account) for so
 
 > **authId**: `BigNumber`
 
-Defined in: [api/entities/AuthorizationRequest.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L99)
+Defined in: [api/entities/AuthorizationRequest.ts:99](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L99)
 
 internal identifier for the Request (used to accept/reject/cancel)
 
@@ -30,7 +30,7 @@ internal identifier for the Request (used to accept/reject/cancel)
 
 > **data**: [`Authorization`](../wiki/api.entities.types#authorization)
 
-Defined in: [api/entities/AuthorizationRequest.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L88)
+Defined in: [api/entities/AuthorizationRequest.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L88)
 
 Authorization Request data corresponding to type of Authorization
 
@@ -51,7 +51,7 @@ Authorization Request data corresponding to type of Authorization
 
 > **expiry**: `Date` \| `null`
 
-Defined in: [api/entities/AuthorizationRequest.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L94)
+Defined in: [api/entities/AuthorizationRequest.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L94)
 
 date at which the Authorization Request expires and can no longer be accepted.
   At this point, a new Authorization Request must be emitted. Null if the Request never expires
@@ -60,7 +60,7 @@ date at which the Authorization Request expires and can no longer be accepted.
 
 > **issuer**: [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/entities/AuthorizationRequest.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L70)
+Defined in: [api/entities/AuthorizationRequest.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L70)
 
 Identity that emitted the request
 
@@ -68,7 +68,7 @@ Identity that emitted the request
 
 > **target**: [`Signer`](../wiki/api.entities.types#signer)
 
-Defined in: [api/entities/AuthorizationRequest.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L65)
+Defined in: [api/entities/AuthorizationRequest.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L65)
 
 Identity or Account to which the request was emitted
 
@@ -76,7 +76,7 @@ Identity or Account to which the request was emitted
 
 > **uuid**: `string`
 
-Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L46)
+Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L46)
 
 ###### Inherited from
 
@@ -88,7 +88,7 @@ Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/p
 
 > **accept**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/AuthorizationRequest.ts:189](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L189)
+Defined in: [api/entities/AuthorizationRequest.ts:189](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L189)
 
 Accept the Authorization Request. You must be the target of the Request to be able to accept it
 
@@ -110,7 +110,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 > **exists**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/AuthorizationRequest.ts:211](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L211)
+Defined in: [api/entities/AuthorizationRequest.ts:211](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L211)
 
 Determine whether this Authorization Request exists on chain
 
@@ -126,7 +126,7 @@ Determine whether this Authorization Request exists on chain
 
 > **isEqual**(`entity`): `boolean`
 
-Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L61)
+Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L61)
 
 Determine whether this Entity is the same as another one
 
@@ -148,7 +148,7 @@ Determine whether this Entity is the same as another one
 
 > **isExpired**(): `boolean`
 
-Defined in: [api/entities/AuthorizationRequest.ts:202](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L202)
+Defined in: [api/entities/AuthorizationRequest.ts:202](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L202)
 
 Returns whether the Authorization Request has expired
 
@@ -160,7 +160,7 @@ Returns whether the Authorization Request has expired
 
 > **remove**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/AuthorizationRequest.ts:197](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L197)
+Defined in: [api/entities/AuthorizationRequest.ts:197](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L197)
 
 Remove the Authorization Request
 
@@ -185,7 +185,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 > **toHuman**(): [`HumanReadable`](../wiki/#humanreadable)
 
-Defined in: [api/entities/AuthorizationRequest.ts:225](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L225)
+Defined in: [api/entities/AuthorizationRequest.ts:225](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L225)
 
 Return the Authorization's static data
 
@@ -201,7 +201,7 @@ Return the Authorization's static data
 
 > `static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
 
-Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L14)
+Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L14)
 
 Generate the Entity's UUID from its identifying properties
 
@@ -229,7 +229,7 @@ Generate the Entity's UUID from its identifying properties
 
 > `static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
 
-Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L23)
+Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L23)
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -257,7 +257,7 @@ Unserialize a UUID into its Unique Identifiers
 
 ### HumanReadable
 
-Defined in: [api/entities/AuthorizationRequest.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L31)
+Defined in: [api/entities/AuthorizationRequest.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L31)
 
 #### Properties
 
@@ -265,37 +265,37 @@ Defined in: [api/entities/AuthorizationRequest.ts:31](https://github.com/Polymes
 
 > **data**: [`HumanReadableType`](../wiki/types.utils#humanreadabletype)\<[`Authorization`](../wiki/api.entities.types#authorization)\>
 
-Defined in: [api/entities/AuthorizationRequest.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L35)
+Defined in: [api/entities/AuthorizationRequest.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L35)
 
 ##### expiry
 
 > **expiry**: `string` \| `null`
 
-Defined in: [api/entities/AuthorizationRequest.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L33)
+Defined in: [api/entities/AuthorizationRequest.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L33)
 
 ##### id
 
 > **id**: `string`
 
-Defined in: [api/entities/AuthorizationRequest.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L36)
+Defined in: [api/entities/AuthorizationRequest.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L36)
 
 ##### issuer
 
 > **issuer**: `string`
 
-Defined in: [api/entities/AuthorizationRequest.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L32)
+Defined in: [api/entities/AuthorizationRequest.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L32)
 
 ##### target
 
 > **target**: [`SignerValue`](../wiki/api.entities.types#signervalue)
 
-Defined in: [api/entities/AuthorizationRequest.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L34)
+Defined in: [api/entities/AuthorizationRequest.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L34)
 
 ***
 
 ### Params
 
-Defined in: [api/entities/AuthorizationRequest.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L39)
+Defined in: [api/entities/AuthorizationRequest.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L39)
 
 #### Properties
 
@@ -303,31 +303,31 @@ Defined in: [api/entities/AuthorizationRequest.ts:39](https://github.com/Polymes
 
 > **data**: [`Authorization`](../wiki/api.entities.types#authorization)
 
-Defined in: [api/entities/AuthorizationRequest.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L43)
+Defined in: [api/entities/AuthorizationRequest.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L43)
 
 ##### expiry
 
 > **expiry**: `Date` \| `null`
 
-Defined in: [api/entities/AuthorizationRequest.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L42)
+Defined in: [api/entities/AuthorizationRequest.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L42)
 
 ##### issuer
 
 > **issuer**: [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/entities/AuthorizationRequest.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L41)
+Defined in: [api/entities/AuthorizationRequest.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L41)
 
 ##### target
 
 > **target**: [`Signer`](../wiki/api.entities.types#signer)
 
-Defined in: [api/entities/AuthorizationRequest.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L40)
+Defined in: [api/entities/AuthorizationRequest.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L40)
 
 ***
 
 ### UniqueIdentifiers
 
-Defined in: [api/entities/AuthorizationRequest.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L27)
+Defined in: [api/entities/AuthorizationRequest.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L27)
 
 #### Properties
 
@@ -335,4 +335,4 @@ Defined in: [api/entities/AuthorizationRequest.ts:27](https://github.com/Polymes
 
 > **authId**: `BigNumber`
 
-Defined in: [api/entities/AuthorizationRequest.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/AuthorizationRequest.ts#L28)
+Defined in: [api/entities/AuthorizationRequest.ts:28](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/AuthorizationRequest.ts#L28)

@@ -6,7 +6,7 @@
 
 ### Claims
 
-Defined in: [api/client/Claims.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Claims.ts#L61)
+Defined in: [api/client/Claims.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Claims.ts#L61)
 
 Handles all Claims related functionality
 
@@ -16,7 +16,7 @@ Handles all Claims related functionality
 
 > **addClaims**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/Claims.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Claims.ts#L133)
+Defined in: [api/client/Claims.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Claims.ts#L133)
 
 Add claims to Identities
 
@@ -44,7 +44,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **editClaims**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/Claims.ts:141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Claims.ts#L141)
+Defined in: [api/client/Claims.ts:141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Claims.ts#L141)
 
 Edit claims associated to Identities (only the expiry date can be modified)
 
@@ -72,7 +72,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **getAllCustomClaimTypes**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`CustomClaimTypeWithDid`](../wiki/api.client.types#customclaimtypewithdid)\>\>
 
-Defined in: [api/client/Claims.ts:637](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Claims.ts#L637)
+Defined in: [api/client/Claims.ts:637](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Claims.ts#L637)
 
 Retrieve registered CustomClaimTypes
 
@@ -101,7 +101,7 @@ uses the middlewareV2 (Required)
 
 > **getCddClaims**(`opts?`): `Promise`\<[`ClaimData`](../wiki/api.entities.types#claimdata)\<[`CddClaim`](../wiki/api.entities.types#cddclaim)\>[]\>
 
-Defined in: [api/client/Claims.ts:397](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Claims.ts#L397)
+Defined in: [api/client/Claims.ts:397](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Claims.ts#L397)
 
 Retrieve the list of CDD claims for a target Identity
 
@@ -125,7 +125,7 @@ CDD claims are no longer supported with v8 chains
 
 > **getClaimScopes**(`opts?`): `Promise`\<[`ClaimScope`](../wiki/api.entities.types#claimscope)[]\>
 
-Defined in: [api/client/Claims.ts:281](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Claims.ts#L281)
+Defined in: [api/client/Claims.ts:281](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Claims.ts#L281)
 
 Retrieve all scopes in which claims have been made for the target Identity.
   If the scope is an asset DID, the corresponding ticker is returned as well
@@ -149,7 +149,7 @@ in order for scopes to include scopes for custom claims, middlewareV2 is require
 
 > **getCustomClaimTypeById**(`id`): `Promise`\<[`CustomClaimType`](../wiki/api.client.types#customclaimtype) \| `null`\>
 
-Defined in: [api/client/Claims.ts:612](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Claims.ts#L612)
+Defined in: [api/client/Claims.ts:612](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Claims.ts#L612)
 
 Retrieves a custom claim type based on its ID
 
@@ -167,7 +167,7 @@ Retrieves a custom claim type based on its ID
 
 > **getCustomClaimTypeByName**(`name`): `Promise`\<[`CustomClaimType`](../wiki/api.client.types#customclaimtype) \| `null`\>
 
-Defined in: [api/client/Claims.ts:589](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Claims.ts#L589)
+Defined in: [api/client/Claims.ts:589](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Claims.ts#L589)
 
 Retrieves a custom claim type based on its name
 
@@ -185,7 +185,7 @@ Retrieves a custom claim type based on its name
 
 > **getIdentitiesWithClaims**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`IdentityWithClaims`](../wiki/api.entities.types#identitywithclaims)\>\>
 
-Defined in: [api/client/Claims.ts:195](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Claims.ts#L195)
+Defined in: [api/client/Claims.ts:195](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Claims.ts#L195)
 
 Retrieve a list of Identities with claims associated to them. Can be filtered using parameters
 
@@ -218,7 +218,7 @@ uses the middleware V2
 
 > **getIssuedClaims**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`ClaimData`](../wiki/api.entities.types#claimdata)\<[`Claim`](../wiki/api.entities.types#claim-5)\>\>\>
 
-Defined in: [api/client/Claims.ts:160](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Claims.ts#L160)
+Defined in: [api/client/Claims.ts:160](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Claims.ts#L160)
 
 Retrieve all claims issued by an Identity
 
@@ -248,7 +248,7 @@ uses the middlewareV2
 
 > **getTargetingClaims**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`IdentityWithClaims`](../wiki/api.entities.types#identitywithclaims)\>\>
 
-Defined in: [api/client/Claims.ts:497](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Claims.ts#L497)
+Defined in: [api/client/Claims.ts:497](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Claims.ts#L497)
 
 Retrieve all claims issued about an Identity, grouped by claim issuer
 
@@ -280,7 +280,7 @@ uses the middlewareV2 (optional)
 
 > **registerCustomClaimType**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`BigNumber`, `BigNumber`\>\>
 
-Defined in: [api/client/Claims.ts:582](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Claims.ts#L582)
+Defined in: [api/client/Claims.ts:582](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Claims.ts#L582)
 
 Creates a custom claim type using the `name` and returns the `id` of the created claim type
 
@@ -309,7 +309,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **revokeClaims**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/Claims.ts:149](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/client/Claims.ts#L149)
+Defined in: [api/client/Claims.ts:149](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Claims.ts#L149)
 
 Revoke claims from Identities
 

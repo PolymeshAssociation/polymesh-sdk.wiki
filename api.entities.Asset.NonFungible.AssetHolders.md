@@ -6,7 +6,7 @@
 
 ### AssetHolders
 
-Defined in: [api/entities/Asset/NonFungible/AssetHolders/index.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/NonFungible/AssetHolders/index.ts#L13)
+Defined in: [api/entities/Asset/NonFungible/AssetHolders/index.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/NonFungible/AssetHolders/index.ts#L13)
 
 Handles all NFT Holders related functionality
 
@@ -20,7 +20,7 @@ Handles all NFT Holders related functionality
 
 > **get**(`opts`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`IdentityHeldNfts`](../wiki/api.entities.Asset.types#identityheldnfts)\>\>
 
-Defined in: [api/entities/Asset/NonFungible/AssetHolders/index.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/NonFungible/AssetHolders/index.ts#L19)
+Defined in: [api/entities/Asset/NonFungible/AssetHolders/index.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/NonFungible/AssetHolders/index.ts#L19)
 
 Retrieve all the NFT Holders with their holdings
 

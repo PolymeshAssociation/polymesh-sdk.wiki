@@ -6,7 +6,7 @@
 
 ### KnownPermissionGroup
 
-Defined in: [api/entities/KnownPermissionGroup.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/KnownPermissionGroup.ts#L27)
+Defined in: [api/entities/KnownPermissionGroup.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/KnownPermissionGroup.ts#L27)
 
 Represents a pre-defined group of permissions for an Asset
 
@@ -20,7 +20,7 @@ Represents a pre-defined group of permissions for an Asset
 
 > **asset**: [`BaseAsset`](../wiki/api.entities.Asset.Base.BaseAsset#baseasset)
 
-Defined in: [api/entities/PermissionGroup.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/PermissionGroup.ts#L19)
+Defined in: [api/entities/PermissionGroup.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/PermissionGroup.ts#L19)
 
 Asset for which this group specifies permissions
 
@@ -32,13 +32,13 @@ Asset for which this group specifies permissions
 
 > **type**: [`PermissionGroupType`](../wiki/api.entities.types#permissiongrouptype)
 
-Defined in: [api/entities/KnownPermissionGroup.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/KnownPermissionGroup.ts#L38)
+Defined in: [api/entities/KnownPermissionGroup.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/KnownPermissionGroup.ts#L38)
 
 ##### uuid
 
 > **uuid**: `string`
 
-Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L46)
+Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L46)
 
 ###### Inherited from
 
@@ -50,7 +50,7 @@ Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/p
 
 > **exists**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/KnownPermissionGroup.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/KnownPermissionGroup.ts#L103)
+Defined in: [api/entities/KnownPermissionGroup.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/KnownPermissionGroup.ts#L103)
 
 Determine whether this Known Permission Group exists on chain
 
@@ -66,7 +66,7 @@ Determine whether this Known Permission Group exists on chain
 
 > **getPermissions**(): `Promise`\<[`GroupPermissions`](../wiki/api.entities.types#grouppermissions)\>
 
-Defined in: [api/entities/KnownPermissionGroup.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/KnownPermissionGroup.ts#L54)
+Defined in: [api/entities/KnownPermissionGroup.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/KnownPermissionGroup.ts#L54)
 
 Retrieve the Permissions associated with this Permission Group
 
@@ -82,7 +82,7 @@ Retrieve the Permissions associated with this Permission Group
 
 > **isEqual**(`entity`): `boolean`
 
-Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L61)
+Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L61)
 
 Determine whether this Entity is the same as another one
 
@@ -104,7 +104,7 @@ Determine whether this Entity is the same as another one
 
 > **toHuman**(): [`HumanReadable`](../wiki/#humanreadable)
 
-Defined in: [api/entities/KnownPermissionGroup.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/KnownPermissionGroup.ts#L110)
+Defined in: [api/entities/KnownPermissionGroup.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/KnownPermissionGroup.ts#L110)
 
 Return the KnownPermissionGroup's static data
 
@@ -120,7 +120,7 @@ Return the KnownPermissionGroup's static data
 
 > `static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
 
-Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L14)
+Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L14)
 
 Generate the Entity's UUID from its identifying properties
 
@@ -148,7 +148,7 @@ Generate the Entity's UUID from its identifying properties
 
 > `static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
 
-Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L23)
+Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L23)
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -176,7 +176,7 @@ Unserialize a UUID into its Unique Identifiers
 
 ### HumanReadable
 
-Defined in: [api/entities/KnownPermissionGroup.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/KnownPermissionGroup.ts#L14)
+Defined in: [api/entities/KnownPermissionGroup.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/KnownPermissionGroup.ts#L14)
 
 #### Properties
 
@@ -184,19 +184,19 @@ Defined in: [api/entities/KnownPermissionGroup.ts:14](https://github.com/Polymes
 
 > **assetId**: `string`
 
-Defined in: [api/entities/KnownPermissionGroup.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/KnownPermissionGroup.ts#L16)
+Defined in: [api/entities/KnownPermissionGroup.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/KnownPermissionGroup.ts#L16)
 
 ##### type
 
 > **type**: [`PermissionGroupType`](../wiki/api.entities.types#permissiongrouptype)
 
-Defined in: [api/entities/KnownPermissionGroup.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/KnownPermissionGroup.ts#L15)
+Defined in: [api/entities/KnownPermissionGroup.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/KnownPermissionGroup.ts#L15)
 
 ***
 
 ### UniqueIdentifiers
 
-Defined in: [api/entities/KnownPermissionGroup.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/KnownPermissionGroup.ts#L19)
+Defined in: [api/entities/KnownPermissionGroup.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/KnownPermissionGroup.ts#L19)
 
 #### Properties
 
@@ -204,10 +204,10 @@ Defined in: [api/entities/KnownPermissionGroup.ts:19](https://github.com/Polymes
 
 > **assetId**: `string`
 
-Defined in: [api/entities/KnownPermissionGroup.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/KnownPermissionGroup.ts#L21)
+Defined in: [api/entities/KnownPermissionGroup.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/KnownPermissionGroup.ts#L21)
 
 ##### type
 
 > **type**: [`PermissionGroupType`](../wiki/api.entities.types#permissiongrouptype)
 
-Defined in: [api/entities/KnownPermissionGroup.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/KnownPermissionGroup.ts#L20)
+Defined in: [api/entities/KnownPermissionGroup.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/KnownPermissionGroup.ts#L20)

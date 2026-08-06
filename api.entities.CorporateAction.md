@@ -6,7 +6,7 @@
 
 ### CorporateAction
 
-Defined in: [api/entities/CorporateAction.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateAction.ts#L42)
+Defined in: [api/entities/CorporateAction.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L42)
 
 Represents an action initiated by the issuer of an Asset which may affect the positions of
   the Asset Holders
@@ -21,7 +21,7 @@ Represents an action initiated by the issuer of an Asset which may affect the po
 
 > **asset**: [`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset)
 
-Defined in: [api/entities/CorporateActionBase/index.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/index.ts#L82)
+Defined in: [api/entities/CorporateActionBase/index.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateActionBase/index.ts#L82)
 
 Asset affected by this Corporate Action
 
@@ -33,7 +33,7 @@ Asset affected by this Corporate Action
 
 > **declarationDate**: `Date`
 
-Defined in: [api/entities/CorporateActionBase/index.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/index.ts#L87)
+Defined in: [api/entities/CorporateActionBase/index.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateActionBase/index.ts#L87)
 
 date at which the Corporate Action was created
 
@@ -45,7 +45,7 @@ date at which the Corporate Action was created
 
 > **defaultTaxWithholding**: `BigNumber`
 
-Defined in: [api/entities/CorporateActionBase/index.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/index.ts#L103)
+Defined in: [api/entities/CorporateActionBase/index.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateActionBase/index.ts#L103)
 
 default percentage (0-100) of tax withholding for this Corporate Action
 
@@ -57,7 +57,7 @@ default percentage (0-100) of tax withholding for this Corporate Action
 
 > **description**: `string`
 
-Defined in: [api/entities/CorporateActionBase/index.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/index.ts#L92)
+Defined in: [api/entities/CorporateActionBase/index.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateActionBase/index.ts#L92)
 
 brief text description of the Corporate Action
 
@@ -69,7 +69,7 @@ brief text description of the Corporate Action
 
 > **id**: `BigNumber`
 
-Defined in: [api/entities/CorporateActionBase/index.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/index.ts#L77)
+Defined in: [api/entities/CorporateActionBase/index.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateActionBase/index.ts#L77)
 
 internal Corporate Action ID
 
@@ -81,7 +81,7 @@ internal Corporate Action ID
 
 > **targets**: [`CorporateActionTargets`](../wiki/api.entities.CorporateActionBase.types#corporateactiontargets)
 
-Defined in: [api/entities/CorporateActionBase/index.ts:98](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/index.ts#L98)
+Defined in: [api/entities/CorporateActionBase/index.ts:98](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateActionBase/index.ts#L98)
 
 Asset Holder Identities related to this Corporate action. If the treatment is `Exclude`, the Identities
   in the array will not be targeted by the Action, Identities not in the array will be targeted, and vice versa
@@ -94,7 +94,7 @@ Asset Holder Identities related to this Corporate action. If the treatment is `E
 
 > **taxWithholdings**: [`TaxWithholding`](../wiki/api.entities.CorporateActionBase.types#taxwithholding)[]
 
-Defined in: [api/entities/CorporateActionBase/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/index.ts#L109)
+Defined in: [api/entities/CorporateActionBase/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateActionBase/index.ts#L109)
 
 percentage (0-100) of tax withholding per Identity. Any Identity not present
   in this array uses the default tax withholding percentage
@@ -107,7 +107,7 @@ percentage (0-100) of tax withholding per Identity. Any Identity not present
 
 > **uuid**: `string`
 
-Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L46)
+Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L46)
 
 ###### Inherited from
 
@@ -119,7 +119,7 @@ Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/p
 
 > **checkpoint**(): `Promise`\<[`Checkpoint`](../wiki/api.entities.Checkpoint#checkpoint) \| [`CheckpointSchedule`](../wiki/api.entities.CheckpointSchedule#checkpointschedule) \| `null`\>
 
-Defined in: [api/entities/CorporateActionBase/index.ts:188](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/index.ts#L188)
+Defined in: [api/entities/CorporateActionBase/index.ts:188](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateActionBase/index.ts#L188)
 
 Retrieve the Checkpoint associated with this Corporate Action. If the Checkpoint is scheduled and has
   not been created yet, the corresponding CheckpointSchedule is returned instead. A null value means
@@ -137,7 +137,7 @@ Retrieve the Checkpoint associated with this Corporate Action. If the Checkpoint
 
 > **exists**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/CorporateActionBase/index.ts:177](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/index.ts#L177)
+Defined in: [api/entities/CorporateActionBase/index.ts:177](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateActionBase/index.ts#L177)
 
 Determine whether this Corporate Action exists on chain
 
@@ -153,7 +153,7 @@ Determine whether this Corporate Action exists on chain
 
 > **isEqual**(`entity`): `boolean`
 
-Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L61)
+Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L61)
 
 Determine whether this Entity is the same as another one
 
@@ -175,7 +175,7 @@ Determine whether this Entity is the same as another one
 
 > **linkDocuments**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/CorporateActionBase/index.ts:159](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/index.ts#L159)
+Defined in: [api/entities/CorporateActionBase/index.ts:159](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateActionBase/index.ts#L159)
 
 Link a list of documents to this corporate action
 
@@ -206,7 +206,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **modifyCheckpoint**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/CorporateAction.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateAction.ts#L63)
+Defined in: [api/entities/CorporateAction.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L63)
 
 Modify the Corporate Action's Checkpoint
 
@@ -233,7 +233,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **toHuman**(): [`HumanReadable`](../wiki/api.entities.CorporateActionBase#humanreadable)
 
-Defined in: [api/entities/CorporateActionBase/index.ts:274](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateActionBase/index.ts#L274)
+Defined in: [api/entities/CorporateActionBase/index.ts:274](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateActionBase/index.ts#L274)
 
 Return the Corporate Action's static data
 
@@ -249,7 +249,7 @@ Return the Corporate Action's static data
 
 > `static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
 
-Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L14)
+Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L14)
 
 Generate the Entity's UUID from its identifying properties
 
@@ -277,7 +277,7 @@ Generate the Entity's UUID from its identifying properties
 
 > `static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
 
-Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L23)
+Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L23)
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -305,7 +305,7 @@ Unserialize a UUID into its Unique Identifiers
 
 ### HumanReadable
 
-Defined in: [api/entities/CorporateAction.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateAction.ts#L19)
+Defined in: [api/entities/CorporateAction.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L19)
 
 #### Extended by
 
@@ -317,37 +317,37 @@ Defined in: [api/entities/CorporateAction.ts:19](https://github.com/PolymeshAsso
 
 > **assetId**: `string`
 
-Defined in: [api/entities/CorporateAction.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateAction.ts#L21)
+Defined in: [api/entities/CorporateAction.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L21)
 
 ##### declarationDate
 
 > **declarationDate**: `string`
 
-Defined in: [api/entities/CorporateAction.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateAction.ts#L22)
+Defined in: [api/entities/CorporateAction.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L22)
 
 ##### defaultTaxWithholding
 
 > **defaultTaxWithholding**: `string`
 
-Defined in: [api/entities/CorporateAction.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateAction.ts#L25)
+Defined in: [api/entities/CorporateAction.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L25)
 
 ##### description
 
 > **description**: `string`
 
-Defined in: [api/entities/CorporateAction.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateAction.ts#L23)
+Defined in: [api/entities/CorporateAction.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L23)
 
 ##### id
 
 > **id**: `string`
 
-Defined in: [api/entities/CorporateAction.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateAction.ts#L20)
+Defined in: [api/entities/CorporateAction.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L20)
 
 ##### targets
 
 > **targets**: `object`
 
-Defined in: [api/entities/CorporateAction.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateAction.ts#L24)
+Defined in: [api/entities/CorporateAction.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L24)
 
 ###### identities
 
@@ -361,7 +361,7 @@ Defined in: [api/entities/CorporateAction.ts:24](https://github.com/PolymeshAsso
 
 > **taxWithholdings**: `object`[]
 
-Defined in: [api/entities/CorporateAction.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateAction.ts#L26)
+Defined in: [api/entities/CorporateAction.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L26)
 
 ###### identity
 
@@ -375,7 +375,7 @@ Defined in: [api/entities/CorporateAction.ts:26](https://github.com/PolymeshAsso
 
 ### Params
 
-Defined in: [api/entities/CorporateAction.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateAction.ts#L29)
+Defined in: [api/entities/CorporateAction.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L29)
 
 #### Properties
 
@@ -383,43 +383,43 @@ Defined in: [api/entities/CorporateAction.ts:29](https://github.com/PolymeshAsso
 
 > **declarationDate**: `Date`
 
-Defined in: [api/entities/CorporateAction.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateAction.ts#L31)
+Defined in: [api/entities/CorporateAction.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L31)
 
 ##### defaultTaxWithholding
 
 > **defaultTaxWithholding**: `BigNumber`
 
-Defined in: [api/entities/CorporateAction.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateAction.ts#L34)
+Defined in: [api/entities/CorporateAction.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L34)
 
 ##### description
 
 > **description**: `string`
 
-Defined in: [api/entities/CorporateAction.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateAction.ts#L32)
+Defined in: [api/entities/CorporateAction.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L32)
 
 ##### kind
 
 > **kind**: [`CorporateActionKind`](../wiki/api.entities.CorporateActionBase.types#corporateactionkind)
 
-Defined in: [api/entities/CorporateAction.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateAction.ts#L30)
+Defined in: [api/entities/CorporateAction.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L30)
 
 ##### targets
 
 > **targets**: [`CorporateActionTargets`](../wiki/api.entities.CorporateActionBase.types#corporateactiontargets)
 
-Defined in: [api/entities/CorporateAction.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateAction.ts#L33)
+Defined in: [api/entities/CorporateAction.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L33)
 
 ##### taxWithholdings
 
 > **taxWithholdings**: [`TaxWithholding`](../wiki/api.entities.CorporateActionBase.types#taxwithholding)[]
 
-Defined in: [api/entities/CorporateAction.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateAction.ts#L35)
+Defined in: [api/entities/CorporateAction.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L35)
 
 ***
 
 ### UniqueIdentifiers
 
-Defined in: [api/entities/CorporateAction.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateAction.ts#L14)
+Defined in: [api/entities/CorporateAction.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L14)
 
 #### Properties
 
@@ -427,10 +427,10 @@ Defined in: [api/entities/CorporateAction.ts:14](https://github.com/PolymeshAsso
 
 > **assetId**: `string`
 
-Defined in: [api/entities/CorporateAction.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateAction.ts#L16)
+Defined in: [api/entities/CorporateAction.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L16)
 
 ##### id
 
 > **id**: `BigNumber`
 
-Defined in: [api/entities/CorporateAction.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/CorporateAction.ts#L15)
+Defined in: [api/entities/CorporateAction.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L15)

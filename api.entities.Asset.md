@@ -214,6 +214,12 @@ Re-exports [SecurityIdentifierType](../wiki/api.entities.Asset.types#securityide
 
 ***
 
+### TickerRegistrationConfig
+
+Re-exports [TickerRegistrationConfig](../wiki/api.entities.Asset.types#tickerregistrationconfig)
+
+***
+
 ### TransferBreakdown
 
 Re-exports [TransferBreakdown](../wiki/api.entities.Asset.types#transferbreakdown)

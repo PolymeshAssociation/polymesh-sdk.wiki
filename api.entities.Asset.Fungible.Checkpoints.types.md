@@ -6,7 +6,7 @@
 
 ### CaCheckpointType
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:5](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L5)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:5](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L5)
 
 #### Enumeration Members
 
@@ -14,13 +14,13 @@ Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:5](https://github.
 
 > **Existing**: `"Existing"`
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L6)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L6)
 
 ##### Schedule
 
 > **Schedule**: `"Schedule"`
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L7)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L7)
 
 ## Type Aliases
 
@@ -28,7 +28,7 @@ Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:7](https://github.
 
 > **InputCaCheckpoint** = [`Checkpoint`](../wiki/api.entities.Checkpoint#checkpoint) \| [`CheckpointSchedule`](../wiki/api.entities.CheckpointSchedule#checkpointschedule) \| `Date` \| \{ `id`: `BigNumber`; `type`: [`Existing`](../wiki/#existing); \} \| \{ `id`: `BigNumber`; `type`: [`Schedule`](../wiki/#schedule); \}
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L10)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L10)
 
 #### Union Members
 

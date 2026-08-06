@@ -6,7 +6,7 @@
 
 ### AssetPermissions
 
-Defined in: [api/entities/Identity/AssetPermissions.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Identity/AssetPermissions.ts#L82)
+Defined in: [api/entities/Identity/AssetPermissions.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Identity/AssetPermissions.ts#L82)
 
 Handles all Asset Permissions (External Agents) related functionality on the Identity side
 
@@ -20,7 +20,7 @@ Handles all Asset Permissions (External Agents) related functionality on the Ide
 
 > **checkPermissions**(`args`): `Promise`\<[`CheckPermissionsResult`](../wiki/api.entities.types#checkpermissionsresult)\<[`Identity`](../wiki/api.entities.types#identity-1)\>\>
 
-Defined in: [api/entities/Identity/AssetPermissions.ts:135](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Identity/AssetPermissions.ts#L135)
+Defined in: [api/entities/Identity/AssetPermissions.ts:135](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Identity/AssetPermissions.ts#L135)
 
 Check whether this Identity has specific transaction Permissions over an Asset
 
@@ -40,7 +40,7 @@ Check whether this Identity has specific transaction Permissions over an Asset
 
 > **enabledAt**(`__namedParameters`): `Promise`\<[`EventIdentifier`](../wiki/api.client.types#eventidentifier) \| `null`\>
 
-Defined in: [api/entities/Identity/AssetPermissions.ts:326](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Identity/AssetPermissions.ts#L326)
+Defined in: [api/entities/Identity/AssetPermissions.ts:326](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Identity/AssetPermissions.ts#L326)
 
 Retrieve the identifier data (block number, date and event index) of the event that was emitted when this Identity was enabled/added as
   an Agent with permissions over a specific Asset
@@ -68,7 +68,7 @@ there is a possibility that the data is not ready by the time it is requested. I
 
 > **get**(): `Promise`\<[`AssetWithGroup`](../wiki/api.entities.Asset.types#assetwithgroup)[]\>
 
-Defined in: [api/entities/Identity/AssetPermissions.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Identity/AssetPermissions.ts#L103)
+Defined in: [api/entities/Identity/AssetPermissions.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Identity/AssetPermissions.ts#L103)
 
 Retrieve all the Assets over which this Identity has permissions, with the corresponding Permission Group
 
@@ -80,7 +80,7 @@ Retrieve all the Assets over which this Identity has permissions, with the corre
 
 > **getGroup**(`__namedParameters`): `Promise`\<[`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup#custompermissiongroup) \| [`KnownPermissionGroup`](../wiki/api.entities.KnownPermissionGroup#knownpermissiongroup)\>
 
-Defined in: [api/entities/Identity/AssetPermissions.ts:285](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Identity/AssetPermissions.ts#L285)
+Defined in: [api/entities/Identity/AssetPermissions.ts:285](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Identity/AssetPermissions.ts#L285)
 
 Retrieve this Identity's Permission Group for a specific Asset
 
@@ -99,7 +99,7 @@ Retrieve this Identity's Permission Group for a specific Asset
 
 > **getOperationHistory**(`opts`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`EventIdentifier`](../wiki/api.client.types#eventidentifier)\>\>
 
-Defined in: [api/entities/Identity/AssetPermissions.ts:370](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Identity/AssetPermissions.ts#L370)
+Defined in: [api/entities/Identity/AssetPermissions.ts:370](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Identity/AssetPermissions.ts#L370)
 
 Retrieve all Events triggered by Operations this Identity has performed on a specific Asset
 
@@ -130,7 +130,7 @@ supports pagination
 
 > **setGroup**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup#custompermissiongroup) \| [`KnownPermissionGroup`](../wiki/api.entities.KnownPermissionGroup#knownpermissiongroup), [`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup#custompermissiongroup) \| [`KnownPermissionGroup`](../wiki/api.entities.KnownPermissionGroup#knownpermissiongroup)\>\>
 
-Defined in: [api/entities/Identity/AssetPermissions.ts:354](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Identity/AssetPermissions.ts#L354)
+Defined in: [api/entities/Identity/AssetPermissions.ts:354](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Identity/AssetPermissions.ts#L354)
 
 Assign this Identity to a different Permission Group for a given Asset
 
@@ -153,7 +153,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **waive**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Identity/AssetPermissions.ts:349](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Identity/AssetPermissions.ts#L349)
+Defined in: [api/entities/Identity/AssetPermissions.ts:349](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Identity/AssetPermissions.ts#L349)
 
 Abdicate from the current Permissions Group for a given Asset. This means that this Identity will no longer have any permissions over said Asset
 

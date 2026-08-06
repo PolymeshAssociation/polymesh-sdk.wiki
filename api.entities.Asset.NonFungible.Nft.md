@@ -6,7 +6,7 @@
 
 ### Nft
 
-Defined in: [api/entities/Asset/NonFungible/Nft.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/NonFungible/Nft.ts#L46)
+Defined in: [api/entities/Asset/NonFungible/Nft.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/NonFungible/Nft.ts#L46)
 
 Class used to manage Nft functionality. Each NFT belongs to an NftCollection, which specifies the expected metadata values for each NFT
 
@@ -20,7 +20,7 @@ Class used to manage Nft functionality. Each NFT belongs to an NftCollection, wh
 
 > **collection**: [`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection#nftcollection)
 
-Defined in: [api/entities/Asset/NonFungible/Nft.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/NonFungible/Nft.ts#L52)
+Defined in: [api/entities/Asset/NonFungible/Nft.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/NonFungible/Nft.ts#L52)
 
 The [NftCollection](../wiki/api.entities.Asset.NonFungible.NftCollection#nftcollection) this NFT belongs to
 
@@ -28,13 +28,13 @@ The [NftCollection](../wiki/api.entities.Asset.NonFungible.NftCollection#nftcoll
 
 > **id**: `BigNumber`
 
-Defined in: [api/entities/Asset/NonFungible/Nft.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/NonFungible/Nft.ts#L47)
+Defined in: [api/entities/Asset/NonFungible/Nft.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/NonFungible/Nft.ts#L47)
 
 ##### uuid
 
 > **uuid**: `string`
 
-Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L46)
+Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L46)
 
 ###### Inherited from
 
@@ -46,7 +46,7 @@ Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/p
 
 > **exists**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/Asset/NonFungible/Nft.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/NonFungible/Nft.ts#L127)
+Defined in: [api/entities/Asset/NonFungible/Nft.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/NonFungible/Nft.ts#L127)
 
 Determine if the NFT exists on chain
 
@@ -62,7 +62,7 @@ Determine if the NFT exists on chain
 
 > **getImageUri**(): `Promise`\<`string` \| `null`\>
 
-Defined in: [api/entities/Asset/NonFungible/Nft.ts:149](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/NonFungible/Nft.ts#L149)
+Defined in: [api/entities/Asset/NonFungible/Nft.ts:149](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/NonFungible/Nft.ts#L149)
 
 Get the conventional image URI for the NFT
 
@@ -87,7 +87,7 @@ The URI values can include `{tokenId}` that will be replaced with the NFTs ID. I
 
 > **getMetadata**(): `Promise`\<[`NftMetadata`](../wiki/api.entities.Asset.types#nftmetadata)[]\>
 
-Defined in: [api/entities/Asset/NonFungible/Nft.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/NonFungible/Nft.ts#L95)
+Defined in: [api/entities/Asset/NonFungible/Nft.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/NonFungible/Nft.ts#L95)
 
 Get metadata associated with this token
 
@@ -99,7 +99,7 @@ Get metadata associated with this token
 
 > **getOwner**(): `Promise`\<[`AssetHolder`](../wiki/api.entities.types#assetholder) \| `null`\>
 
-Defined in: [api/entities/Asset/NonFungible/Nft.ts:210](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/NonFungible/Nft.ts#L210)
+Defined in: [api/entities/Asset/NonFungible/Nft.ts:210](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/NonFungible/Nft.ts#L210)
 
 Get owner of the NFT
 
@@ -115,7 +115,7 @@ This method returns `null` if there is no existing holder for the token. This ma
 
 > **getTokenUri**(): `Promise`\<`string` \| `null`\>
 
-Defined in: [api/entities/Asset/NonFungible/Nft.ts:185](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/NonFungible/Nft.ts#L185)
+Defined in: [api/entities/Asset/NonFungible/Nft.ts:185](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/NonFungible/Nft.ts#L185)
 
 Get the conventional token URI for the NFT
 
@@ -140,7 +140,7 @@ The URI values can include `{tokenId}` that will be replaced with the NFTs ID. I
 
 > **isEqual**(`entity`): `boolean`
 
-Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L61)
+Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L61)
 
 Determine whether this Entity is the same as another one
 
@@ -162,7 +162,7 @@ Determine whether this Entity is the same as another one
 
 > **isLocked**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/Asset/NonFungible/Nft.ts:240](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/NonFungible/Nft.ts#L240)
+Defined in: [api/entities/Asset/NonFungible/Nft.ts:240](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/NonFungible/Nft.ts#L240)
 
 Check if the NFT is locked in any settlement instruction
 
@@ -178,7 +178,7 @@ if NFT has no owner (has been redeemed)
 
 > **redeem**(`args?`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/NonFungible/Nft.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/NonFungible/Nft.ts#L57)
+Defined in: [api/entities/Asset/NonFungible/Nft.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/NonFungible/Nft.ts#L57)
 
 Redeem (or "burns") the NFT, removing it from circulation
 
@@ -201,7 +201,7 @@ this method is of type [OptionalArgsProcedureMethod](../wiki/api.procedures.type
 
 > `static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
 
-Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L14)
+Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L14)
 
 Generate the Entity's UUID from its identifying properties
 
@@ -229,7 +229,7 @@ Generate the Entity's UUID from its identifying properties
 
 > `static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
 
-Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Entity.ts#L23)
+Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L23)
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -257,7 +257,7 @@ Unserialize a UUID into its Unique Identifiers
 
 ### HumanReadable
 
-Defined in: [api/entities/Asset/NonFungible/Nft.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/NonFungible/Nft.ts#L38)
+Defined in: [api/entities/Asset/NonFungible/Nft.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/NonFungible/Nft.ts#L38)
 
 #### Properties
 
@@ -265,13 +265,13 @@ Defined in: [api/entities/Asset/NonFungible/Nft.ts:38](https://github.com/Polyme
 
 > **collection**: `string`
 
-Defined in: [api/entities/Asset/NonFungible/Nft.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/NonFungible/Nft.ts#L40)
+Defined in: [api/entities/Asset/NonFungible/Nft.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/NonFungible/Nft.ts#L40)
 
 ##### id
 
 > **id**: `string`
 
-Defined in: [api/entities/Asset/NonFungible/Nft.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/NonFungible/Nft.ts#L39)
+Defined in: [api/entities/Asset/NonFungible/Nft.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/NonFungible/Nft.ts#L39)
 
 ## Type Aliases
 
@@ -279,7 +279,7 @@ Defined in: [api/entities/Asset/NonFungible/Nft.ts:39](https://github.com/Polyme
 
 > **NftUniqueIdentifiers** = `object`
 
-Defined in: [api/entities/Asset/NonFungible/Nft.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/NonFungible/Nft.ts#L33)
+Defined in: [api/entities/Asset/NonFungible/Nft.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/NonFungible/Nft.ts#L33)
 
 #### Properties
 
@@ -287,10 +287,10 @@ Defined in: [api/entities/Asset/NonFungible/Nft.ts:33](https://github.com/Polyme
 
 > **assetId**: `string`
 
-Defined in: [api/entities/Asset/NonFungible/Nft.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/NonFungible/Nft.ts#L34)
+Defined in: [api/entities/Asset/NonFungible/Nft.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/NonFungible/Nft.ts#L34)
 
 ##### id
 
 > **id**: `BigNumber`
 
-Defined in: [api/entities/Asset/NonFungible/Nft.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/entities/Asset/NonFungible/Nft.ts#L35)
+Defined in: [api/entities/Asset/NonFungible/Nft.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/NonFungible/Nft.ts#L35)

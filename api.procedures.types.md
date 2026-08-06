@@ -6,7 +6,7 @@
 
 ### AllowanceOperation
 
-Defined in: [api/procedures/types.ts:1728](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1728)
+Defined in: [api/procedures/types.ts:1739](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1739)
 
 #### Enumeration Members
 
@@ -14,25 +14,25 @@ Defined in: [api/procedures/types.ts:1728](https://github.com/PolymeshAssociatio
 
 > **Decrease**: `"Decrease"`
 
-Defined in: [api/procedures/types.ts:1731](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1731)
+Defined in: [api/procedures/types.ts:1742](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1742)
 
 ##### Increase
 
 > **Increase**: `"Increase"`
 
-Defined in: [api/procedures/types.ts:1730](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1730)
+Defined in: [api/procedures/types.ts:1741](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1741)
 
 ##### Set
 
 > **Set**: `"Set"`
 
-Defined in: [api/procedures/types.ts:1729](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1729)
+Defined in: [api/procedures/types.ts:1740](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1740)
 
 ***
 
 ### ClaimOperation
 
-Defined in: [api/procedures/types.ts:936](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L936)
+Defined in: [api/procedures/types.ts:936](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L936)
 
 #### Enumeration Members
 
@@ -40,25 +40,25 @@ Defined in: [api/procedures/types.ts:936](https://github.com/PolymeshAssociation
 
 > **Add**: `"Add"`
 
-Defined in: [api/procedures/types.ts:938](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L938)
+Defined in: [api/procedures/types.ts:938](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L938)
 
 ##### Edit
 
 > **Edit**: `"Edit"`
 
-Defined in: [api/procedures/types.ts:939](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L939)
+Defined in: [api/procedures/types.ts:939](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L939)
 
 ##### Revoke
 
 > **Revoke**: `"Revoke"`
 
-Defined in: [api/procedures/types.ts:937](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L937)
+Defined in: [api/procedures/types.ts:937](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L937)
 
 ***
 
 ### InstructionAffirmationOperation
 
-Defined in: [api/procedures/types.ts:1146](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1146)
+Defined in: [api/procedures/types.ts:1153](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1153)
 
 #### Enumeration Members
 
@@ -66,31 +66,31 @@ Defined in: [api/procedures/types.ts:1146](https://github.com/PolymeshAssociatio
 
 > **Affirm**: `"Affirm"`
 
-Defined in: [api/procedures/types.ts:1147](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1147)
+Defined in: [api/procedures/types.ts:1154](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1154)
 
 ##### AffirmAsMediator
 
 > **AffirmAsMediator**: `"AffirmAsMediator"`
 
-Defined in: [api/procedures/types.ts:1153](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1153)
+Defined in: [api/procedures/types.ts:1160](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1160)
 
 ##### Reject
 
 > **Reject**: `"Reject"`
 
-Defined in: [api/procedures/types.ts:1152](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1152)
+Defined in: [api/procedures/types.ts:1159](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1159)
 
 ##### RejectAsMediator
 
 > **RejectAsMediator**: `"RejectAsMediator"`
 
-Defined in: [api/procedures/types.ts:1158](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1158)
+Defined in: [api/procedures/types.ts:1165](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1165)
 
 ##### ~~Withdraw~~
 
 > **Withdraw**: `"Withdraw"`
 
-Defined in: [api/procedures/types.ts:1151](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1151)
+Defined in: [api/procedures/types.ts:1158](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1158)
 
 ###### Deprecated
 
@@ -100,7 +100,7 @@ withdrawing an affirmation is no longer supported in chain v8
 
 > **WithdrawAsMediator**: `"WithdrawAsMediator"`
 
-Defined in: [api/procedures/types.ts:1157](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1157)
+Defined in: [api/procedures/types.ts:1164](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1164)
 
 ###### Deprecated
 
@@ -110,7 +110,7 @@ withdrawing an affirmation as a mediator is no longer supported in chain v8
 
 ### RoleType
 
-Defined in: [api/procedures/types.ts:273](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L273)
+Defined in: [api/procedures/types.ts:273](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L273)
 
 #### Enumeration Members
 
@@ -118,7 +118,7 @@ Defined in: [api/procedures/types.ts:273](https://github.com/PolymeshAssociation
 
 > **CddProvider**: `"CddProvider"`
 
-Defined in: [api/procedures/types.ts:278](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L278)
+Defined in: [api/procedures/types.ts:278](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L278)
 
 ###### Deprecated
 
@@ -128,43 +128,43 @@ Defined in: [api/procedures/types.ts:278](https://github.com/PolymeshAssociation
 
 > **CorporateActionsAgent**: `"CorporateActionsAgent"`
 
-Defined in: [api/procedures/types.ts:281](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L281)
+Defined in: [api/procedures/types.ts:281](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L281)
 
 ##### DidRegistrar
 
 > **DidRegistrar**: `"DidRegistrar"`
 
-Defined in: [api/procedures/types.ts:284](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L284)
+Defined in: [api/procedures/types.ts:284](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L284)
 
 ##### Identity
 
 > **Identity**: `"Identity"`
 
-Defined in: [api/procedures/types.ts:283](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L283)
+Defined in: [api/procedures/types.ts:283](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L283)
 
 ##### PortfolioCustodian
 
 > **PortfolioCustodian**: `"PortfolioCustodian"`
 
-Defined in: [api/procedures/types.ts:280](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L280)
+Defined in: [api/procedures/types.ts:280](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L280)
 
 ##### TickerOwner
 
 > **TickerOwner**: `"TickerOwner"`
 
-Defined in: [api/procedures/types.ts:274](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L274)
+Defined in: [api/procedures/types.ts:274](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L274)
 
 ##### VenueOwner
 
 > **VenueOwner**: `"VenueOwner"`
 
-Defined in: [api/procedures/types.ts:279](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L279)
+Defined in: [api/procedures/types.ts:279](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L279)
 
 ***
 
 ### SignerKeyRingType
 
-Defined in: [api/procedures/types.ts:1180](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1180)
+Defined in: [api/procedures/types.ts:1187](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1187)
 
 #### Enumeration Members
 
@@ -172,25 +172,25 @@ Defined in: [api/procedures/types.ts:1180](https://github.com/PolymeshAssociatio
 
 > **Ecdsa**: `"Ecdsa"`
 
-Defined in: [api/procedures/types.ts:1183](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1183)
+Defined in: [api/procedures/types.ts:1190](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1190)
 
 ##### Ed25519
 
 > **Ed25519**: `"Ed25519"`
 
-Defined in: [api/procedures/types.ts:1181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1181)
+Defined in: [api/procedures/types.ts:1188](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1188)
 
 ##### Sr25519
 
 > **Sr25519**: `"Sr25519"`
 
-Defined in: [api/procedures/types.ts:1182](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1182)
+Defined in: [api/procedures/types.ts:1189](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1189)
 
 ***
 
 ### TransferRestrictionType
 
-Defined in: [api/procedures/types.ts:571](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L571)
+Defined in: [api/procedures/types.ts:571](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L571)
 
 #### Enumeration Members
 
@@ -198,31 +198,31 @@ Defined in: [api/procedures/types.ts:571](https://github.com/PolymeshAssociation
 
 > **ClaimCount**: `"ClaimCount"`
 
-Defined in: [api/procedures/types.ts:574](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L574)
+Defined in: [api/procedures/types.ts:574](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L574)
 
 ##### ClaimPercentage
 
 > **ClaimPercentage**: `"ClaimPercentage"`
 
-Defined in: [api/procedures/types.ts:575](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L575)
+Defined in: [api/procedures/types.ts:575](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L575)
 
 ##### Count
 
 > **Count**: `"Count"`
 
-Defined in: [api/procedures/types.ts:572](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L572)
+Defined in: [api/procedures/types.ts:572](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L572)
 
 ##### Percentage
 
 > **Percentage**: `"Percentage"`
 
-Defined in: [api/procedures/types.ts:573](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L573)
+Defined in: [api/procedures/types.ts:573](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L573)
 
 ***
 
 ### TxGroup
 
-Defined in: [api/procedures/types.ts:334](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L334)
+Defined in: [api/procedures/types.ts:334](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L334)
 
 Transaction Groups (for secondary key permissions purposes)
 Includes all transactions that agents can perform plus secondary key specific transactions
@@ -233,7 +233,7 @@ Includes all transactions that agents can perform plus secondary key specific tr
 
 > **AdvancedAssetManagement**: `"AdvancedAssetManagement"`
 
-Defined in: [api/procedures/types.ts:339](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L339)
+Defined in: [api/procedures/types.ts:339](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L339)
 
 Advanced Asset Management operations
 
@@ -245,7 +245,7 @@ Advanced Asset Management operations
 
 > **AssetDocumentManagement**: `"AssetDocumentManagement"`
 
-Defined in: [api/procedures/types.ts:351](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L351)
+Defined in: [api/procedures/types.ts:351](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L351)
 
 Asset Document Management operations
 
@@ -257,7 +257,7 @@ Asset Document Management operations
 
 > **AssetManagement**: `"AssetManagement"`
 
-Defined in: [api/procedures/types.ts:345](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L345)
+Defined in: [api/procedures/types.ts:345](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L345)
 
 Asset management operations
 
@@ -269,7 +269,7 @@ Asset management operations
 
 > **AssetMetadataManagement**: `"AssetMetadataManagement"`
 
-Defined in: [api/procedures/types.ts:357](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L357)
+Defined in: [api/procedures/types.ts:357](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L357)
 
 Asset Metadata Management operations
 
@@ -281,7 +281,7 @@ Asset Metadata Management operations
 
 > **AssetRegistration**: `"AssetRegistration"`
 
-Defined in: [api/procedures/types.ts:363](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L363)
+Defined in: [api/procedures/types.ts:363](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L363)
 
 Asset Registration operations
 
@@ -293,7 +293,7 @@ Asset Registration operations
 
 > **AuthorizationManagement**: `"AuthorizationManagement"`
 
-Defined in: [api/procedures/types.ts:369](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L369)
+Defined in: [api/procedures/types.ts:369](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L369)
 
 Authorization Management operations
 
@@ -305,7 +305,7 @@ Authorization Management operations
 
 > **CapitalDistribution**: `"CapitalDistribution"`
 
-Defined in: [api/procedures/types.ts:375](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L375)
+Defined in: [api/procedures/types.ts:375](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L375)
 
 Capital distribution management
 
@@ -317,7 +317,7 @@ Capital distribution management
 
 > **CddRegistration**: `"CddRegistration"`
 
-Defined in: [api/procedures/types.ts:381](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L381)
+Defined in: [api/procedures/types.ts:381](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L381)
 
 CDD Registration operations
 
@@ -329,7 +329,7 @@ CDD Registration operations
 
 > **CheckpointManagement**: `"CheckpointManagement"`
 
-Defined in: [api/procedures/types.ts:387](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L387)
+Defined in: [api/procedures/types.ts:387](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L387)
 
 Checkpoint management
 
@@ -341,7 +341,7 @@ Checkpoint management
 
 > **ClaimsManagement**: `"ClaimsManagement"`
 
-Defined in: [api/procedures/types.ts:393](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L393)
+Defined in: [api/procedures/types.ts:393](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L393)
 
 Claims Management operations
 
@@ -353,7 +353,7 @@ Claims Management operations
 
 > **ComplianceManagement**: `"ComplianceManagement"`
 
-Defined in: [api/procedures/types.ts:399](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L399)
+Defined in: [api/procedures/types.ts:399](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L399)
 
 Compliance management operations
 
@@ -365,7 +365,7 @@ Compliance management operations
 
 > **CorporateActionsManagement**: `"CorporateActionsManagement"`
 
-Defined in: [api/procedures/types.ts:405](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L405)
+Defined in: [api/procedures/types.ts:405](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L405)
 
 Corporate actions management
 
@@ -377,7 +377,7 @@ Corporate actions management
 
 > **CorporateBallotManagement**: `"CorporateBallotManagement"`
 
-Defined in: [api/procedures/types.ts:411](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L411)
+Defined in: [api/procedures/types.ts:411](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L411)
 
 Corporate ballot management
 
@@ -389,7 +389,7 @@ Corporate ballot management
 
 > **CorporateVoting**: `"CorporateVoting"`
 
-Defined in: [api/procedures/types.ts:417](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L417)
+Defined in: [api/procedures/types.ts:417](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L417)
 
 Corporate voting operations
 
@@ -401,7 +401,7 @@ Corporate voting operations
 
 > **ExternalAgentManagement**: `"ExternalAgentManagement"`
 
-Defined in: [api/procedures/types.ts:423](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L423)
+Defined in: [api/procedures/types.ts:423](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L423)
 
 External Agent Management operations
 
@@ -413,7 +413,7 @@ External Agent Management operations
 
 > **ExternalAgentParticipation**: `"ExternalAgentParticipation"`
 
-Defined in: [api/procedures/types.ts:429](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L429)
+Defined in: [api/procedures/types.ts:429](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L429)
 
 External Agent Participation operations
 
@@ -425,7 +425,7 @@ External Agent Participation operations
 
 > **Issuance**: `"Issuance"`
 
-Defined in: [api/procedures/types.ts:435](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L435)
+Defined in: [api/procedures/types.ts:435](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L435)
 
 Issuance operations
 
@@ -437,7 +437,7 @@ Issuance operations
 
 > **MultiSigManagement**: `"MultiSigManagement"`
 
-Defined in: [api/procedures/types.ts:441](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L441)
+Defined in: [api/procedures/types.ts:441](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L441)
 
 MultiSig account management
 
@@ -449,7 +449,7 @@ MultiSig account management
 
 > **PortfolioManagement**: `"PortfolioManagement"`
 
-Defined in: [api/procedures/types.ts:447](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L447)
+Defined in: [api/procedures/types.ts:447](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L447)
 
 Portfolio management operations
 
@@ -461,7 +461,7 @@ Portfolio management operations
 
 > **Redemption**: `"Redemption"`
 
-Defined in: [api/procedures/types.ts:459](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L459)
+Defined in: [api/procedures/types.ts:459](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L459)
 
 Redemption operations
 
@@ -473,7 +473,7 @@ Redemption operations
 
 > **RelayerManagement**: `"RelayerManagement"`
 
-Defined in: [api/procedures/types.ts:453](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L453)
+Defined in: [api/procedures/types.ts:453](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L453)
 
 Relayer Management operations
 
@@ -485,7 +485,7 @@ Relayer Management operations
 
 > **SettlementManagement**: `"SettlementManagement"`
 
-Defined in: [api/procedures/types.ts:465](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L465)
+Defined in: [api/procedures/types.ts:465](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L465)
 
 Settlement Management operations
 
@@ -497,7 +497,7 @@ Settlement Management operations
 
 > **StoManagement**: `"StoManagement"`
 
-Defined in: [api/procedures/types.ts:471](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L471)
+Defined in: [api/procedures/types.ts:471](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L471)
 
 STO Management operations
 
@@ -509,7 +509,7 @@ STO Management operations
 
 > **TrustedClaimIssuersManagement**: `"TrustedClaimIssuersManagement"`
 
-Defined in: [api/procedures/types.ts:477](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L477)
+Defined in: [api/procedures/types.ts:477](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L477)
 
 Trusted Claim Issuers Management operations
 
@@ -521,7 +521,7 @@ Trusted Claim Issuers Management operations
 
 ### AcceptPrimaryKeyRotationParams
 
-Defined in: [api/procedures/types.ts:706](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L706)
+Defined in: [api/procedures/types.ts:706](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L706)
 
 #### Properties
 
@@ -529,7 +529,7 @@ Defined in: [api/procedures/types.ts:706](https://github.com/PolymeshAssociation
 
 > `optional` **cddAuth?**: `BigNumber` \| [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest#authorizationrequest)
 
-Defined in: [api/procedures/types.ts:715](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L715)
+Defined in: [api/procedures/types.ts:715](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L715)
 
 (optional) Authorization from a CDD service provider attesting the rotation of primary key
 
@@ -541,7 +541,7 @@ this value will be ignored from chain v8
 
 > **ownerAuth**: `BigNumber` \| [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest#authorizationrequest)
 
-Defined in: [api/procedures/types.ts:710](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L710)
+Defined in: [api/procedures/types.ts:710](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L710)
 
 Authorization from the owner who initiated the change
 
@@ -549,7 +549,7 @@ Authorization from the owner who initiated the change
 
 ### AcceptSubsidyParams
 
-Defined in: [api/procedures/types.ts:767](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L767)
+Defined in: [api/procedures/types.ts:767](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L767)
 
 #### Properties
 
@@ -557,7 +557,7 @@ Defined in: [api/procedures/types.ts:767](https://github.com/PolymeshAssociation
 
 > **subsidizer**: `string` \| [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/procedures/types.ts:771](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L771)
+Defined in: [api/procedures/types.ts:771](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L771)
 
 Account providing the subsidy
 
@@ -565,7 +565,7 @@ Account providing the subsidy
 
 ### AccountWithSignature
 
-Defined in: [api/procedures/types.ts:732](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L732)
+Defined in: [api/procedures/types.ts:732](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L732)
 
 #### Properties
 
@@ -573,7 +573,7 @@ Defined in: [api/procedures/types.ts:732](https://github.com/PolymeshAssociation
 
 > **authSignature**: `string`
 
-Defined in: [api/procedures/types.ts:752](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L752)
+Defined in: [api/procedures/types.ts:752](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L752)
 
 Off-chain authorization signature generated by `secondaryAccount` signing of the target Id authorization
 
@@ -590,7 +590,7 @@ Signature can also be generated using the method [accountManagement.generateOffC
 
 > **secondaryAccount**: [`Modify`](../wiki/types.utils#modify)\<[`PermissionedAccount`](../wiki/api.entities.types#permissionedaccount), \{ `account`: `string` \| [`Account`](../wiki/api.entities.Account#account); `permissions`: [`PermissionsLike`](../wiki/api.entities.types#permissionslike); \}\>
 
-Defined in: [api/procedures/types.ts:738](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L738)
+Defined in: [api/procedures/types.ts:738](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L738)
 
 The secondary Account along with its permissions to be added
 
@@ -602,7 +602,7 @@ This account should not be linked to any other Identity
 
 ### AddAssetDocumentsParams
 
-Defined in: [api/procedures/types.ts:1590](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1590)
+Defined in: [api/procedures/types.ts:1601](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1601)
 
 #### Properties
 
@@ -610,7 +610,7 @@ Defined in: [api/procedures/types.ts:1590](https://github.com/PolymeshAssociatio
 
 > **documents**: [`AssetDocument`](../wiki/api.entities.Asset.types#assetdocument)[]
 
-Defined in: [api/procedures/types.ts:1594](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1594)
+Defined in: [api/procedures/types.ts:1605](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1605)
 
 documents to add to the asset
 
@@ -618,7 +618,7 @@ documents to add to the asset
 
 ### AddAssetRequirementParams
 
-Defined in: [api/procedures/types.ts:1454](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1454)
+Defined in: [api/procedures/types.ts:1465](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1465)
 
 #### Properties
 
@@ -626,7 +626,7 @@ Defined in: [api/procedures/types.ts:1454](https://github.com/PolymeshAssociatio
 
 > **conditions**: [`InputCondition`](../wiki/api.entities.types#inputcondition)[]
 
-Defined in: [api/procedures/types.ts:1460](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1460)
+Defined in: [api/procedures/types.ts:1471](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1471)
 
 array of conditions that form the requirement that must be added.
   Conditions within a requirement are *AND* between them. This means that in order
@@ -636,7 +636,7 @@ array of conditions that form the requirement that must be added.
 
 ### AddClaimsParams
 
-Defined in: [api/procedures/types.ts:942](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L942)
+Defined in: [api/procedures/types.ts:942](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L942)
 
 #### Properties
 
@@ -644,7 +644,7 @@ Defined in: [api/procedures/types.ts:942](https://github.com/PolymeshAssociation
 
 > **claims**: [`ClaimTarget`](../wiki/api.entities.types#claimtarget)[]
 
-Defined in: [api/procedures/types.ts:946](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L946)
+Defined in: [api/procedures/types.ts:946](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L946)
 
 array of claims to be added
 
@@ -652,13 +652,13 @@ array of claims to be added
 
 > **operation**: [`Add`](../wiki/#add)
 
-Defined in: [api/procedures/types.ts:947](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L947)
+Defined in: [api/procedures/types.ts:947](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L947)
 
 ***
 
 ### AddInstructionsParams
 
-Defined in: [api/procedures/types.ts:1131](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1131)
+Defined in: [api/procedures/types.ts:1138](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1138)
 
 #### Properties
 
@@ -666,7 +666,7 @@ Defined in: [api/procedures/types.ts:1131](https://github.com/PolymeshAssociatio
 
 > **instructions**: [`AddInstructionParams`](../wiki/#addinstructionparams)[]
 
-Defined in: [api/procedures/types.ts:1135](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1135)
+Defined in: [api/procedures/types.ts:1142](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1142)
 
 array of Instructions to be added in the Venue
 
@@ -674,7 +674,7 @@ array of Instructions to be added in the Venue
 
 ### AddInvestorUniquenessClaimParams
 
-Defined in: [api/procedures/types.ts:977](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L977)
+Defined in: [api/procedures/types.ts:977](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L977)
 
 #### Properties
 
@@ -682,37 +682,37 @@ Defined in: [api/procedures/types.ts:977](https://github.com/PolymeshAssociation
 
 > **cddId**: `string`
 
-Defined in: [api/procedures/types.ts:979](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L979)
+Defined in: [api/procedures/types.ts:979](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L979)
 
 ##### expiry?
 
 > `optional` **expiry?**: `Date`
 
-Defined in: [api/procedures/types.ts:982](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L982)
+Defined in: [api/procedures/types.ts:982](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L982)
 
 ##### proof
 
 > **proof**: `string` \| [`ScopeClaimProof`](../wiki/#scopeclaimproof)
 
-Defined in: [api/procedures/types.ts:980](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L980)
+Defined in: [api/procedures/types.ts:980](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L980)
 
 ##### scope
 
 > **scope**: [`Scope`](../wiki/api.entities.types#scope-9)
 
-Defined in: [api/procedures/types.ts:978](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L978)
+Defined in: [api/procedures/types.ts:978](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L978)
 
 ##### scopeId
 
 > **scopeId**: `string`
 
-Defined in: [api/procedures/types.ts:981](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L981)
+Defined in: [api/procedures/types.ts:981](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L981)
 
 ***
 
 ### AddSecondaryAccountsParams
 
-Defined in: [api/procedures/types.ts:755](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L755)
+Defined in: [api/procedures/types.ts:755](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L755)
 
 #### Properties
 
@@ -720,7 +720,7 @@ Defined in: [api/procedures/types.ts:755](https://github.com/PolymeshAssociation
 
 > **accounts**: [`AccountWithSignature`](../wiki/#accountwithsignature)[]
 
-Defined in: [api/procedures/types.ts:764](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L764)
+Defined in: [api/procedures/types.ts:764](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L764)
 
 List of accounts to be added as secondary accounts along with their off chain authorization signatures
 
@@ -728,7 +728,7 @@ List of accounts to be added as secondary accounts along with their off chain au
 
 > **expiresAt**: `Date`
 
-Defined in: [api/procedures/types.ts:759](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L759)
+Defined in: [api/procedures/types.ts:759](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L759)
 
 Expiry date until which all the off chain authorizations received from each account is valid
 
@@ -736,7 +736,7 @@ Expiry date until which all the off chain authorizations received from each acco
 
 ### ApproveAllowanceParams
 
-Defined in: [api/procedures/types.ts:2154](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2154)
+Defined in: [api/procedures/types.ts:2165](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2165)
 
 #### Properties
 
@@ -744,7 +744,7 @@ Defined in: [api/procedures/types.ts:2154](https://github.com/PolymeshAssociatio
 
 > **amount**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:2163](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2163)
+Defined in: [api/procedures/types.ts:2174](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2174)
 
 Maximum amount the `spender` may transfer. Passing `0` will revoke the approval. Balance::MAX = unlimited.
 
@@ -752,7 +752,7 @@ Maximum amount the `spender` may transfer. Passing `0` will revoke the approval.
 
 > **spender**: [`AccountLike`](../wiki/api.entities.types#accountlike)
 
-Defined in: [api/procedures/types.ts:2158](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2158)
+Defined in: [api/procedures/types.ts:2169](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2169)
 
 Account authorized to spend the Asset
 
@@ -760,7 +760,7 @@ Account authorized to spend the Asset
 
 ### AssetBase
 
-Defined in: [api/procedures/types.ts:1818](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1818)
+Defined in: [api/procedures/types.ts:1829](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1829)
 
 #### Extended by
 
@@ -773,7 +773,7 @@ Defined in: [api/procedures/types.ts:1818](https://github.com/PolymeshAssociatio
 
 > **asset**: `string` \| [`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset)
 
-Defined in: [api/procedures/types.ts:1822](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1822)
+Defined in: [api/procedures/types.ts:1833](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1833)
 
 Asset over which the Identity will be granted permissions
 
@@ -781,7 +781,7 @@ Asset over which the Identity will be granted permissions
 
 ### AssetMediatorParams
 
-Defined in: [api/procedures/types.ts:1976](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1976)
+Defined in: [api/procedures/types.ts:1987](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1987)
 
 #### Properties
 
@@ -789,13 +789,13 @@ Defined in: [api/procedures/types.ts:1976](https://github.com/PolymeshAssociatio
 
 > **mediators**: (`string` \| [`Identity`](../wiki/api.entities.Identity#identity))[]
 
-Defined in: [api/procedures/types.ts:1977](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1977)
+Defined in: [api/procedures/types.ts:1988](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1988)
 
 ***
 
 ### AttestPrimaryKeyRotationParams
 
-Defined in: [api/procedures/types.ts:1005](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1005)
+Defined in: [api/procedures/types.ts:1012](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1012)
 
 #### Properties
 
@@ -803,7 +803,7 @@ Defined in: [api/procedures/types.ts:1005](https://github.com/PolymeshAssociatio
 
 > `optional` **expiry?**: `Date`
 
-Defined in: [api/procedures/types.ts:1019](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1019)
+Defined in: [api/procedures/types.ts:1026](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1026)
 
 (optional) when the generated authorization should expire
 
@@ -811,7 +811,7 @@ Defined in: [api/procedures/types.ts:1019](https://github.com/PolymeshAssociatio
 
 > **identity**: `string` \| [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/procedures/types.ts:1014](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1014)
+Defined in: [api/procedures/types.ts:1021](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1021)
 
 Identity or the DID of the Identity that is to be rotated
 
@@ -819,7 +819,7 @@ Identity or the DID of the Identity that is to be rotated
 
 > **targetAccount**: `string` \| [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/procedures/types.ts:1009](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1009)
+Defined in: [api/procedures/types.ts:1016](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1016)
 
 The Account that will be attested to become the primary key of the `identity`. Can be ss58 encoded address or an instance of Account
 
@@ -827,7 +827,7 @@ The Account that will be attested to become the primary key of the `identity`. C
 
 ### BondPolyxParams
 
-Defined in: [api/procedures/types.ts:1992](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1992)
+Defined in: [api/procedures/types.ts:2003](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2003)
 
 #### Properties
 
@@ -835,7 +835,7 @@ Defined in: [api/procedures/types.ts:1992](https://github.com/PolymeshAssociatio
 
 > **amount**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:2016](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2016)
+Defined in: [api/procedures/types.ts:2027](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2027)
 
 The amount of POLYX to bond (up to 6 decimals of precision)
 
@@ -848,7 +848,7 @@ At the minimum a stash account needs enough POLYX to sign the unbond extrinsic (
 
 > **autoStake**: `boolean`
 
-Defined in: [api/procedures/types.ts:2008](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2008)
+Defined in: [api/procedures/types.ts:2019](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2019)
 
 Can be set to `true` if `rewardDestination` is the signing account. Auto stake will stake all rewards so the balance will compound
 
@@ -856,7 +856,7 @@ Can be set to `true` if `rewardDestination` is the signing account. Auto stake w
 
 > **controller**: `string` \| [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/procedures/types.ts:1998](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1998)
+Defined in: [api/procedures/types.ts:2009](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2009)
 
 The controller is the account responsible for managing staked POLYX. This can be the stash,
 but designating a different key can make it easier to update nomination preferences and maintain
@@ -866,7 +866,7 @@ the POLYX in a more secure, but inconvenient, stash key.
 
 > **payee**: `string` \| [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/procedures/types.ts:2003](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2003)
+Defined in: [api/procedures/types.ts:2014](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2014)
 
 The account that should receive the stashing rewards
 
@@ -874,7 +874,7 @@ The account that should receive the stashing rewards
 
 ### CddProviderRole
 
-Defined in: [api/procedures/types.ts:292](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L292)
+Defined in: [api/procedures/types.ts:292](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L292)
 
 #### Properties
 
@@ -882,13 +882,13 @@ Defined in: [api/procedures/types.ts:292](https://github.com/PolymeshAssociation
 
 > **type**: [`CddProvider`](../wiki/#cddprovider)
 
-Defined in: [api/procedures/types.ts:293](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L293)
+Defined in: [api/procedures/types.ts:293](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L293)
 
 ***
 
 ### ChildKeyWithAuth
 
-Defined in: [api/procedures/types.ts:1936](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1936)
+Defined in: [api/procedures/types.ts:1947](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1947)
 
 #### Properties
 
@@ -896,7 +896,7 @@ Defined in: [api/procedures/types.ts:1936](https://github.com/PolymeshAssociatio
 
 > **authSignature**: `` `0x${string}` ``
 
-Defined in: [api/procedures/types.ts:1953](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1953)
+Defined in: [api/procedures/types.ts:1964](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1964)
 
 Off-chain authorization signature generated by `key` signing of the target Id authorization
 
@@ -913,7 +913,7 @@ Signature can also be generated using the method [accountManagement.generateOffC
 
 > **key**: `string` \| [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/procedures/types.ts:1942](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1942)
+Defined in: [api/procedures/types.ts:1953](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1953)
 
 The key that will become the primary key of the new child Identity
 
@@ -925,7 +925,7 @@ This key should not be linked to any other Identity
 
 ### ClaimCountRestrictionValue
 
-Defined in: [api/procedures/types.ts:578](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L578)
+Defined in: [api/procedures/types.ts:578](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L578)
 
 #### Properties
 
@@ -933,31 +933,31 @@ Defined in: [api/procedures/types.ts:578](https://github.com/PolymeshAssociation
 
 > **claim**: [`InputStatClaim`](../wiki/api.entities.types#inputstatclaim)
 
-Defined in: [api/procedures/types.ts:582](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L582)
+Defined in: [api/procedures/types.ts:582](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L582)
 
 ##### issuer
 
 > **issuer**: [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/procedures/types.ts:581](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L581)
+Defined in: [api/procedures/types.ts:581](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L581)
 
 ##### max?
 
 > `optional` **max?**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:580](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L580)
+Defined in: [api/procedures/types.ts:580](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L580)
 
 ##### min
 
 > **min**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:579](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L579)
+Defined in: [api/procedures/types.ts:579](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L579)
 
 ***
 
 ### ClaimCountTransferRestrictionInput
 
-Defined in: [api/procedures/types.ts:628](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L628)
+Defined in: [api/procedures/types.ts:628](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L628)
 
 #### Properties
 
@@ -965,37 +965,37 @@ Defined in: [api/procedures/types.ts:628](https://github.com/PolymeshAssociation
 
 > **claim**: [`InputStatClaim`](../wiki/api.entities.types#inputstatclaim)
 
-Defined in: [api/procedures/types.ts:632](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L632)
+Defined in: [api/procedures/types.ts:632](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L632)
 
 ##### issuer
 
 > **issuer**: [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/procedures/types.ts:631](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L631)
+Defined in: [api/procedures/types.ts:631](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L631)
 
 ##### max?
 
 > `optional` **max?**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:630](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L630)
+Defined in: [api/procedures/types.ts:630](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L630)
 
 ##### min
 
 > **min**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:629](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L629)
+Defined in: [api/procedures/types.ts:629](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L629)
 
 ##### type
 
 > **type**: [`ClaimCount`](../wiki/#claimcount)
 
-Defined in: [api/procedures/types.ts:633](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L633)
+Defined in: [api/procedures/types.ts:633](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L633)
 
 ***
 
 ### ClaimPercentageRestrictionValue
 
-Defined in: [api/procedures/types.ts:585](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L585)
+Defined in: [api/procedures/types.ts:585](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L585)
 
 #### Properties
 
@@ -1003,31 +1003,31 @@ Defined in: [api/procedures/types.ts:585](https://github.com/PolymeshAssociation
 
 > **claim**: [`InputStatClaim`](../wiki/api.entities.types#inputstatclaim)
 
-Defined in: [api/procedures/types.ts:589](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L589)
+Defined in: [api/procedures/types.ts:589](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L589)
 
 ##### issuer
 
 > **issuer**: [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/procedures/types.ts:588](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L588)
+Defined in: [api/procedures/types.ts:588](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L588)
 
 ##### max
 
 > **max**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:587](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L587)
+Defined in: [api/procedures/types.ts:587](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L587)
 
 ##### min
 
 > **min**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:586](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L586)
+Defined in: [api/procedures/types.ts:586](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L586)
 
 ***
 
 ### ClaimPercentageTransferRestrictionInput
 
-Defined in: [api/procedures/types.ts:635](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L635)
+Defined in: [api/procedures/types.ts:635](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L635)
 
 #### Properties
 
@@ -1035,37 +1035,37 @@ Defined in: [api/procedures/types.ts:635](https://github.com/PolymeshAssociation
 
 > **claim**: [`InputStatClaim`](../wiki/api.entities.types#inputstatclaim)
 
-Defined in: [api/procedures/types.ts:639](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L639)
+Defined in: [api/procedures/types.ts:639](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L639)
 
 ##### issuer
 
 > **issuer**: [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/procedures/types.ts:638](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L638)
+Defined in: [api/procedures/types.ts:638](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L638)
 
 ##### max
 
 > **max**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:637](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L637)
+Defined in: [api/procedures/types.ts:637](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L637)
 
 ##### min
 
 > **min**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:636](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L636)
+Defined in: [api/procedures/types.ts:636](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L636)
 
 ##### type
 
 > **type**: [`ClaimPercentage`](../wiki/#claimpercentage)
 
-Defined in: [api/procedures/types.ts:640](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L640)
+Defined in: [api/procedures/types.ts:640](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L640)
 
 ***
 
 ### ConfigureDividendDistributionParams
 
-Defined in: [api/procedures/types.ts:1531](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1531)
+Defined in: [api/procedures/types.ts:1542](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1542)
 
 #### Properties
 
@@ -1073,7 +1073,7 @@ Defined in: [api/procedures/types.ts:1531](https://github.com/PolymeshAssociatio
 
 > **checkpoint**: [`InputCaCheckpoint`](../wiki/api.entities.Asset.Fungible.Checkpoints.types#inputcacheckpoint)
 
-Defined in: [api/procedures/types.ts:1556](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1556)
+Defined in: [api/procedures/types.ts:1567](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1567)
 
 checkpoint to be used to calculate Dividends. If a Schedule is passed, the next Checkpoint it creates will be used.
   If a Date is passed, a Checkpoint will be created at that date and used
@@ -1082,7 +1082,7 @@ checkpoint to be used to calculate Dividends. If a Schedule is passed, the next 
 
 > **currency**: `string`
 
-Defined in: [api/procedures/types.ts:1564](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1564)
+Defined in: [api/procedures/types.ts:1575](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1575)
 
 ticker of the currency in which Dividends will be distributed
 
@@ -1090,7 +1090,7 @@ ticker of the currency in which Dividends will be distributed
 
 > `optional` **declarationDate?**: `Date`
 
-Defined in: [api/procedures/types.ts:1535](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1535)
+Defined in: [api/procedures/types.ts:1546](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1546)
 
 date at which the issuer publicly declared the Dividend Distribution. Optional, defaults to the current date
 
@@ -1098,7 +1098,7 @@ date at which the issuer publicly declared the Dividend Distribution. Optional, 
 
 > `optional` **defaultTaxWithholding?**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:1546](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1546)
+Defined in: [api/procedures/types.ts:1557](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1557)
 
 default percentage (0-100) of the Benefits to be held for tax purposes
 
@@ -1106,13 +1106,13 @@ default percentage (0-100) of the Benefits to be held for tax purposes
 
 > **description**: `string`
 
-Defined in: [api/procedures/types.ts:1536](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1536)
+Defined in: [api/procedures/types.ts:1547](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1547)
 
 ##### expiryDate?
 
 > `optional` **expiryDate?**: `Date`
 
-Defined in: [api/procedures/types.ts:1580](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1580)
+Defined in: [api/procedures/types.ts:1591](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1591)
 
 optional, defaults to never expiring
 
@@ -1120,7 +1120,7 @@ optional, defaults to never expiring
 
 > **maxAmount**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:1572](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1572)
+Defined in: [api/procedures/types.ts:1583](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1583)
 
 maximum amount of `currency` to distribute in total
 
@@ -1128,7 +1128,7 @@ maximum amount of `currency` to distribute in total
 
 > `optional` **originPortfolio?**: `BigNumber` \| [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio#numberedportfolio)
 
-Defined in: [api/procedures/types.ts:1560](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1560)
+Defined in: [api/procedures/types.ts:1571](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1571)
 
 portfolio from which the Dividends will be distributed. Optional, defaults to the Dividend Distributions Agent's Default Portfolio
 
@@ -1136,7 +1136,7 @@ portfolio from which the Dividends will be distributed. Optional, defaults to th
 
 > **paymentDate**: `Date`
 
-Defined in: [api/procedures/types.ts:1576](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1576)
+Defined in: [api/procedures/types.ts:1587](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1587)
 
 date from which Asset Holders can claim their Dividends
 
@@ -1144,7 +1144,7 @@ date from which Asset Holders can claim their Dividends
 
 > **perShare**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:1568](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1568)
+Defined in: [api/procedures/types.ts:1579](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1579)
 
 amount of `currency` to distribute per each share of the Asset that a target holds
 
@@ -1152,7 +1152,7 @@ amount of `currency` to distribute per each share of the Asset that a target hol
 
 > `optional` **targets?**: [`InputCorporateActionTargets`](../wiki/#inputcorporateactiontargets)
 
-Defined in: [api/procedures/types.ts:1542](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1542)
+Defined in: [api/procedures/types.ts:1553](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1553)
 
 Asset Holder Identities to be included (or excluded) from the Dividend Distribution. Inclusion/exclusion is controlled by the `treatment`
   property. When the value is `Include`, all Asset Holders not present in the array are excluded, and vice-versa. If no value is passed,
@@ -1162,7 +1162,7 @@ Asset Holder Identities to be included (or excluded) from the Dividend Distribut
 
 > `optional` **taxWithholdings?**: [`InputCorporateActionTaxWithholdings`](../wiki/#inputcorporateactiontaxwithholdings)
 
-Defined in: [api/procedures/types.ts:1551](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1551)
+Defined in: [api/procedures/types.ts:1562](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1562)
 
 percentage (0-100) of the Benefits to be held for tax purposes from individual Asset Holder Identities.
   This overrides the value of `defaultTaxWithholding`
@@ -1171,7 +1171,7 @@ percentage (0-100) of the Benefits to be held for tax purposes from individual A
 
 ### ControllerTransferParams
 
-Defined in: [api/procedures/types.ts:1279](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1279)
+Defined in: [api/procedures/types.ts:1290](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1290)
 
 #### Properties
 
@@ -1179,7 +1179,7 @@ Defined in: [api/procedures/types.ts:1279](https://github.com/PolymeshAssociatio
 
 > **amount**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:1287](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1287)
+Defined in: [api/procedures/types.ts:1298](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1298)
 
 amount of Asset tokens to transfer
 
@@ -1187,7 +1187,7 @@ amount of Asset tokens to transfer
 
 > `optional` **destination?**: [`AssetHolderLike`](../wiki/api.entities.types#assetholderlike)
 
-Defined in: [api/procedures/types.ts:1292](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1292)
+Defined in: [api/procedures/types.ts:1303](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1303)
 
 (optional) portfolio (or portfolio ID) or account to which Assets will be transferred to. Defaults to default portfolio. If specified it must be one of the callers own portfolios or accounts
 
@@ -1195,7 +1195,7 @@ Defined in: [api/procedures/types.ts:1292](https://github.com/PolymeshAssociatio
 
 > **originPortfolio**: [`PortfolioLike`](../wiki/api.entities.types#portfoliolike)
 
-Defined in: [api/procedures/types.ts:1283](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1283)
+Defined in: [api/procedures/types.ts:1294](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1294)
 
 portfolio (or portfolio ID) from which Assets will be transferred
 
@@ -1203,7 +1203,7 @@ portfolio (or portfolio ID) from which Assets will be transferred
 
 ### CountTransferRestrictionInput
 
-Defined in: [api/procedures/types.ts:612](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L612)
+Defined in: [api/procedures/types.ts:612](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L612)
 
 #### Properties
 
@@ -1211,7 +1211,7 @@ Defined in: [api/procedures/types.ts:612](https://github.com/PolymeshAssociation
 
 > **count**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:616](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L616)
+Defined in: [api/procedures/types.ts:616](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L616)
 
 limit on the amount of different (unique) investors that can hold the Asset at once
 
@@ -1219,13 +1219,13 @@ limit on the amount of different (unique) investors that can hold the Asset at o
 
 > **type**: [`Count`](../wiki/#count)
 
-Defined in: [api/procedures/types.ts:617](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L617)
+Defined in: [api/procedures/types.ts:617](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L617)
 
 ***
 
 ### CreateAssetParams
 
-Defined in: [api/procedures/types.ts:792](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L792)
+Defined in: [api/procedures/types.ts:792](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L792)
 
 #### Extended by
 
@@ -1237,7 +1237,7 @@ Defined in: [api/procedures/types.ts:792](https://github.com/PolymeshAssociation
 
 > **assetType**: `string` \| `BigNumber`
 
-Defined in: [api/procedures/types.ts:812](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L812)
+Defined in: [api/procedures/types.ts:812](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L812)
 
 Type of security that the Asset represents (e.g., Equity, Debt, Commodity). Common values are included in the
   [types!KnownAssetType](../wiki/api.entities.Asset.types#knownassettype) enum, but custom values can be used as well. Custom values must be registered on-chain the first time
@@ -1248,13 +1248,13 @@ Type of security that the Asset represents (e.g., Equity, Debt, Commodity). Comm
 
 > `optional` **documents?**: [`AssetDocument`](../wiki/api.entities.Asset.types#assetdocument)[]
 
-Defined in: [api/procedures/types.ts:821](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L821)
+Defined in: [api/procedures/types.ts:821](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L821)
 
 ##### fundingRound?
 
 > `optional` **fundingRound?**: `string`
 
-Defined in: [api/procedures/types.ts:820](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L820)
+Defined in: [api/procedures/types.ts:820](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L820)
 
 (Optional) funding round in which the Asset currently is (e.g., Series A, Series B).
 
@@ -1262,7 +1262,7 @@ Defined in: [api/procedures/types.ts:820](https://github.com/PolymeshAssociation
 
 > `optional` **initialStatistics?**: [`InputStatType`](../wiki/api.entities.types#inputstattype)[]
 
-Defined in: [api/procedures/types.ts:834](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L834)
+Defined in: [api/procedures/types.ts:834](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L834)
 
 (Optional) type of statistics that should be enabled for the Asset.
 
@@ -1278,7 +1278,7 @@ If you need to create a stat for an Asset after creation, you can use the [Trans
 
 > `optional` **initialSupply?**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:797](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L797)
+Defined in: [api/procedures/types.ts:797](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L797)
 
 Amount of Asset tokens to be minted on creation (optional; by default, no tokens are minted).
 
@@ -1286,7 +1286,7 @@ Amount of Asset tokens to be minted on creation (optional; by default, no tokens
 
 > **isDivisible**: `boolean`
 
-Defined in: [api/procedures/types.ts:805](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L805)
+Defined in: [api/procedures/types.ts:805](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L805)
 
 Whether a single Asset token can be divided into decimal parts.
 
@@ -1294,13 +1294,13 @@ Whether a single Asset token can be divided into decimal parts.
 
 > **name**: `string`
 
-Defined in: [api/procedures/types.ts:793](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L793)
+Defined in: [api/procedures/types.ts:793](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L793)
 
 ##### portfolioId?
 
 > `optional` **portfolioId?**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:801](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L801)
+Defined in: [api/procedures/types.ts:801](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L801)
 
 Portfolio to which the Asset tokens will be issued on creation (optional; defaults to the default portfolio).
 
@@ -1308,7 +1308,7 @@ Portfolio to which the Asset tokens will be issued on creation (optional; defaul
 
 > `optional` **securityIdentifiers?**: [`SecurityIdentifier`](../wiki/api.entities.Asset.types#securityidentifier)[]
 
-Defined in: [api/procedures/types.ts:816](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L816)
+Defined in: [api/procedures/types.ts:816](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L816)
 
 Array of domestic or international alphanumeric security identifiers for the Asset (e.g., ISIN, CUSIP, FIGI).
 
@@ -1316,7 +1316,7 @@ Array of domestic or international alphanumeric security identifiers for the Ass
 
 ### CreateAssetWithTickerParams
 
-Defined in: [api/procedures/types.ts:855](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L855)
+Defined in: [api/procedures/types.ts:855](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L855)
 
 #### Extends
 
@@ -1328,7 +1328,7 @@ Defined in: [api/procedures/types.ts:855](https://github.com/PolymeshAssociation
 
 > **assetType**: `string` \| `BigNumber`
 
-Defined in: [api/procedures/types.ts:812](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L812)
+Defined in: [api/procedures/types.ts:812](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L812)
 
 Type of security that the Asset represents (e.g., Equity, Debt, Commodity). Common values are included in the
   [types!KnownAssetType](../wiki/api.entities.Asset.types#knownassettype) enum, but custom values can be used as well. Custom values must be registered on-chain the first time
@@ -1343,7 +1343,7 @@ Type of security that the Asset represents (e.g., Equity, Debt, Commodity). Comm
 
 > `optional` **documents?**: [`AssetDocument`](../wiki/api.entities.Asset.types#assetdocument)[]
 
-Defined in: [api/procedures/types.ts:821](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L821)
+Defined in: [api/procedures/types.ts:821](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L821)
 
 ###### Inherited from
 
@@ -1353,7 +1353,7 @@ Defined in: [api/procedures/types.ts:821](https://github.com/PolymeshAssociation
 
 > `optional` **fundingRound?**: `string`
 
-Defined in: [api/procedures/types.ts:820](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L820)
+Defined in: [api/procedures/types.ts:820](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L820)
 
 (Optional) funding round in which the Asset currently is (e.g., Series A, Series B).
 
@@ -1365,7 +1365,7 @@ Defined in: [api/procedures/types.ts:820](https://github.com/PolymeshAssociation
 
 > `optional` **initialStatistics?**: [`InputStatType`](../wiki/api.entities.types#inputstattype)[]
 
-Defined in: [api/procedures/types.ts:834](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L834)
+Defined in: [api/procedures/types.ts:834](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L834)
 
 (Optional) type of statistics that should be enabled for the Asset.
 
@@ -1385,7 +1385,7 @@ If you need to create a stat for an Asset after creation, you can use the [Trans
 
 > `optional` **initialSupply?**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:797](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L797)
+Defined in: [api/procedures/types.ts:797](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L797)
 
 Amount of Asset tokens to be minted on creation (optional; by default, no tokens are minted).
 
@@ -1397,7 +1397,7 @@ Amount of Asset tokens to be minted on creation (optional; by default, no tokens
 
 > **isDivisible**: `boolean`
 
-Defined in: [api/procedures/types.ts:805](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L805)
+Defined in: [api/procedures/types.ts:805](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L805)
 
 Whether a single Asset token can be divided into decimal parts.
 
@@ -1409,7 +1409,7 @@ Whether a single Asset token can be divided into decimal parts.
 
 > **name**: `string`
 
-Defined in: [api/procedures/types.ts:793](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L793)
+Defined in: [api/procedures/types.ts:793](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L793)
 
 ###### Inherited from
 
@@ -1419,7 +1419,7 @@ Defined in: [api/procedures/types.ts:793](https://github.com/PolymeshAssociation
 
 > `optional` **portfolioId?**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:801](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L801)
+Defined in: [api/procedures/types.ts:801](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L801)
 
 Portfolio to which the Asset tokens will be issued on creation (optional; defaults to the default portfolio).
 
@@ -1431,7 +1431,7 @@ Portfolio to which the Asset tokens will be issued on creation (optional; defaul
 
 > `optional` **securityIdentifiers?**: [`SecurityIdentifier`](../wiki/api.entities.Asset.types#securityidentifier)[]
 
-Defined in: [api/procedures/types.ts:816](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L816)
+Defined in: [api/procedures/types.ts:816](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L816)
 
 Array of domestic or international alphanumeric security identifiers for the Asset (e.g., ISIN, CUSIP, FIGI).
 
@@ -1443,7 +1443,7 @@ Array of domestic or international alphanumeric security identifiers for the Ass
 
 > `optional` **ticker?**: `string`
 
-Defined in: [api/procedures/types.ts:861](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L861)
+Defined in: [api/procedures/types.ts:861](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L861)
 
 (optional) ticker to be linked with the Asset
 
@@ -1455,7 +1455,7 @@ from 7.x chain, ticker has been made optional. For 6.x chain, it is still mandat
 
 ### CreateBallotParams
 
-Defined in: [api/procedures/types.ts:2052](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2052)
+Defined in: [api/procedures/types.ts:2063](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2063)
 
 #### Properties
 
@@ -1463,7 +1463,7 @@ Defined in: [api/procedures/types.ts:2052](https://github.com/PolymeshAssociatio
 
 > **declarationDate**: `Date`
 
-Defined in: [api/procedures/types.ts:2083](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2083)
+Defined in: [api/procedures/types.ts:2094](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2094)
 
 Date on which the Corporate Action is declared
 
@@ -1471,7 +1471,7 @@ Date on which the Corporate Action is declared
 
 > **description**: `string`
 
-Defined in: [api/procedures/types.ts:2071](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2071)
+Defined in: [api/procedures/types.ts:2082](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2082)
 
 Description of the Corporate Action to which the Ballot is attached
 
@@ -1479,7 +1479,7 @@ Description of the Corporate Action to which the Ballot is attached
 
 > **endDate**: `Date`
 
-Defined in: [api/procedures/types.ts:2066](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2066)
+Defined in: [api/procedures/types.ts:2077](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2077)
 
 Date when Ballot voting ends
 
@@ -1487,7 +1487,7 @@ Date when Ballot voting ends
 
 > **meta**: [`BallotMeta`](../wiki/api.entities.CorporateBallot.types#ballotmeta)
 
-Defined in: [api/procedures/types.ts:2056](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2056)
+Defined in: [api/procedures/types.ts:2067](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2067)
 
 Title and motions of the Ballot
 
@@ -1495,7 +1495,7 @@ Title and motions of the Ballot
 
 > **rcv**: `boolean`
 
-Defined in: [api/procedures/types.ts:2088](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2088)
+Defined in: [api/procedures/types.ts:2099](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2099)
 
 Specifies whether Ranked Choice Voting (RCV) is enabled for this ballot.
 
@@ -1503,7 +1503,7 @@ Specifies whether Ranked Choice Voting (RCV) is enabled for this ballot.
 
 > **startDate**: `Date`
 
-Defined in: [api/procedures/types.ts:2061](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2061)
+Defined in: [api/procedures/types.ts:2072](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2072)
 
 Date when Ballot voting starts
 
@@ -1511,7 +1511,7 @@ Date when Ballot voting starts
 
 > `optional` **targets?**: [`InputCorporateActionTargets`](../wiki/#inputcorporateactiontargets)
 
-Defined in: [api/procedures/types.ts:2078](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2078)
+Defined in: [api/procedures/types.ts:2089](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2089)
 
 Asset Holder Identities to be included (or excluded) from the Ballot. Inclusion/exclusion is controlled by the `treatment`
   property. When the value is `Include`, all Asset Holders not present in the array are excluded, and vice-versa. If no value is passed,
@@ -1521,7 +1521,7 @@ Asset Holder Identities to be included (or excluded) from the Ballot. Inclusion/
 
 ### CreateCheckpointScheduleParams
 
-Defined in: [api/procedures/types.ts:1440](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1440)
+Defined in: [api/procedures/types.ts:1451](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1451)
 
 #### Properties
 
@@ -1529,7 +1529,7 @@ Defined in: [api/procedures/types.ts:1440](https://github.com/PolymeshAssociatio
 
 > **points**: `Date`[]
 
-Defined in: [api/procedures/types.ts:1444](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1444)
+Defined in: [api/procedures/types.ts:1455](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1455)
 
 The points in time in the future for which to create checkpoints for
 
@@ -1537,7 +1537,7 @@ The points in time in the future for which to create checkpoints for
 
 ### CreateChildIdentitiesParams
 
-Defined in: [api/procedures/types.ts:1956](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1956)
+Defined in: [api/procedures/types.ts:1967](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1967)
 
 #### Properties
 
@@ -1545,7 +1545,7 @@ Defined in: [api/procedures/types.ts:1956](https://github.com/PolymeshAssociatio
 
 > **childKeyAuths**: [`ChildKeyWithAuth`](../wiki/#childkeywithauth)[]
 
-Defined in: [api/procedures/types.ts:1965](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1965)
+Defined in: [api/procedures/types.ts:1976](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1976)
 
 List of child keys along with their off chain authorization signatures
 
@@ -1553,7 +1553,7 @@ List of child keys along with their off chain authorization signatures
 
 > **expiresAt**: `Date`
 
-Defined in: [api/procedures/types.ts:1960](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1960)
+Defined in: [api/procedures/types.ts:1971](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1971)
 
 Expiry date until which all the off chain authorizations received from each key will be valid
 
@@ -1561,7 +1561,7 @@ Expiry date until which all the off chain authorizations received from each key 
 
 ### CreateChildIdentityParams
 
-Defined in: [api/procedures/types.ts:1929](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1929)
+Defined in: [api/procedures/types.ts:1940](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1940)
 
 #### Properties
 
@@ -1569,7 +1569,7 @@ Defined in: [api/procedures/types.ts:1929](https://github.com/PolymeshAssociatio
 
 > **secondaryKey**: `string` \| [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/procedures/types.ts:1933](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1933)
+Defined in: [api/procedures/types.ts:1944](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1944)
 
 The secondary key that will become the primary key of the new child Identity
 
@@ -1577,7 +1577,7 @@ The secondary key that will become the primary key of the new child Identity
 
 ### CreateGroupParams
 
-Defined in: [api/procedures/types.ts:1644](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1644)
+Defined in: [api/procedures/types.ts:1655](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1655)
 
 #### Properties
 
@@ -1585,13 +1585,13 @@ Defined in: [api/procedures/types.ts:1644](https://github.com/PolymeshAssociatio
 
 > **permissions**: \{ `transactions`: [`TransactionPermissions`](../wiki/api.entities.types#transactionpermissions); \} \| \{ `transactionGroups`: ([`AdvancedAssetManagement`](../wiki/#advancedassetmanagement) \| [`AssetManagement`](../wiki/#assetmanagement) \| [`AssetDocumentManagement`](../wiki/#assetdocumentmanagement) \| [`AssetMetadataManagement`](../wiki/#assetmetadatamanagement) \| [`CapitalDistribution`](../wiki/#capitaldistribution) \| [`CheckpointManagement`](../wiki/#checkpointmanagement) \| [`ComplianceManagement`](../wiki/#compliancemanagement) \| [`CorporateActionsManagement`](../wiki/#corporateactionsmanagement) \| [`CorporateBallotManagement`](../wiki/#corporateballotmanagement) \| [`ExternalAgentManagement`](../wiki/#externalagentmanagement) \| [`Issuance`](../wiki/#issuance) \| [`Redemption`](../wiki/#redemption) \| [`StoManagement`](../wiki/#stomanagement) \| [`TrustedClaimIssuersManagement`](../wiki/#trustedclaimissuersmanagement))[]; \}
 
-Defined in: [api/procedures/types.ts:1645](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1645)
+Defined in: [api/procedures/types.ts:1656](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1656)
 
 ***
 
 ### CreateMultiSigParams
 
-Defined in: [api/procedures/types.ts:1873](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1873)
+Defined in: [api/procedures/types.ts:1884](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1884)
 
 #### Properties
 
@@ -1599,7 +1599,7 @@ Defined in: [api/procedures/types.ts:1873](https://github.com/PolymeshAssociatio
 
 > `optional` **permissions?**: [`PermissionsLike`](../wiki/api.entities.types#permissionslike)
 
-Defined in: [api/procedures/types.ts:1882](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1882)
+Defined in: [api/procedures/types.ts:1893](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1893)
 
 Grants permissions to the MultiSig upon creation. The caller must be the primary key of the Identity for these to work
 
@@ -1607,13 +1607,13 @@ Grants permissions to the MultiSig upon creation. The caller must be the primary
 
 > **requiredSignatures**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:1878](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1878)
+Defined in: [api/procedures/types.ts:1889](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1889)
 
 ##### signers
 
 > **signers**: [`Signer`](../wiki/api.entities.types#signer)[]
 
-Defined in: [api/procedures/types.ts:1877](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1877)
+Defined in: [api/procedures/types.ts:1888](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1888)
 
 ###### Note
 
@@ -1623,7 +1623,7 @@ Signer must be an Account as of v7
 
 ### CreateNftCollectionParams
 
-Defined in: [api/procedures/types.ts:880](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L880)
+Defined in: [api/procedures/types.ts:880](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L880)
 
 #### Properties
 
@@ -1631,7 +1631,7 @@ Defined in: [api/procedures/types.ts:880](https://github.com/PolymeshAssociation
 
 > `optional` **assetId?**: `string`
 
-Defined in: [api/procedures/types.ts:887](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L887)
+Defined in: [api/procedures/types.ts:887](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L887)
 
 The ID of the asset to be used to create the collection.
 If no assetId is provided, a new asset with `NonFungible` asset type will be created
@@ -1644,7 +1644,7 @@ for spec version before 7.x, this value is overwritten by `ticker` value
 
 > **collectionKeys**: [`CollectionKeyInput`](../wiki/#collectionkeyinput)[]
 
-Defined in: [api/procedures/types.ts:916](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L916)
+Defined in: [api/procedures/types.ts:916](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L916)
 
 The required metadata values each NFT in the collection will have
 
@@ -1657,7 +1657,7 @@ If `imageUri` is specified as a collection key, then each token will need to be 
 
 > `optional` **documents?**: [`AssetDocument`](../wiki/api.entities.Asset.types#assetdocument)[]
 
-Defined in: [api/procedures/types.ts:920](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L920)
+Defined in: [api/procedures/types.ts:920](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L920)
 
 Links to off chain documents related to the NftCollection
 
@@ -1665,7 +1665,7 @@ Links to off chain documents related to the NftCollection
 
 > `optional` **fundingRound?**: `string`
 
-Defined in: [api/procedures/types.ts:925](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L925)
+Defined in: [api/procedures/types.ts:925](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L925)
 
 A optional field that can be used to provide information about the funding state of the asset
 
@@ -1673,7 +1673,7 @@ A optional field that can be used to provide information about the funding state
 
 > `optional` **name?**: `string`
 
-Defined in: [api/procedures/types.ts:900](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L900)
+Defined in: [api/procedures/types.ts:900](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L900)
 
 The collection name. defaults to `ticker`
 
@@ -1681,7 +1681,7 @@ The collection name. defaults to `ticker`
 
 > **nftType**: `string` \| `BigNumber`
 
-Defined in: [api/procedures/types.ts:905](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L905)
+Defined in: [api/procedures/types.ts:905](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L905)
 
 ###### Throws
 
@@ -1695,7 +1695,7 @@ if provided a BigNumber that does not correspond to a custom type
 
 > `optional` **securityIdentifiers?**: [`SecurityIdentifier`](../wiki/api.entities.Asset.types#securityidentifier)[]
 
-Defined in: [api/procedures/types.ts:909](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L909)
+Defined in: [api/procedures/types.ts:909](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L909)
 
 array of domestic or international alphanumeric security identifiers for the Asset (e.g. ISIN, CUSIP, FIGI)
 
@@ -1703,7 +1703,7 @@ array of domestic or international alphanumeric security identifiers for the Ass
 
 > `optional` **ticker?**: `string`
 
-Defined in: [api/procedures/types.ts:896](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L896)
+Defined in: [api/procedures/types.ts:896](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L896)
 
 The primary identifier for the collection.
 The ticker must either be free, or the signer has appropriate permissions if reserved.
@@ -1718,7 +1718,7 @@ This value is mandatory for spec version before 7.x
 
 ### CreateTransactionBatchParams
 
-Defined in: [api/procedures/types.ts:1869](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1869)
+Defined in: [api/procedures/types.ts:1880](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1880)
 
 #### Type Parameters
 
@@ -1732,17 +1732,17 @@ Defined in: [api/procedures/types.ts:1869](https://github.com/PolymeshAssociatio
 
 > **transactions**: `Readonly`\<[`TransactionArray`](../wiki/#transactionarray)\<`ReturnValues`\>\>
 
-Defined in: [api/procedures/types.ts:1870](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1870)
+Defined in: [api/procedures/types.ts:1881](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1881)
 
 ***
 
 ### CreateTransactionBatchProcedureMethod()
 
-Defined in: [api/procedures/types.ts:183](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L183)
+Defined in: [api/procedures/types.ts:183](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L183)
 
 > **CreateTransactionBatchProcedureMethod**\<`ReturnValues`\>(`args`, `opts?`): `Promise`\<[`PolymeshTransactionBatch`](../wiki/base.PolymeshTransactionBatch#polymeshtransactionbatch)\<`ReturnValues`, `ReturnValues`, `unknown`[][]\>\>
 
-Defined in: [api/procedures/types.ts:184](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L184)
+Defined in: [api/procedures/types.ts:184](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L184)
 
 #### Type Parameters
 
@@ -1767,7 +1767,7 @@ Defined in: [api/procedures/types.ts:184](https://github.com/PolymeshAssociation
 
 > **checkAuthorization**: \<`ReturnValues`\>(`args`, `opts?`) => `Promise`\<[`ProcedureAuthorizationStatus`](../wiki/#procedureauthorizationstatus)\>
 
-Defined in: [api/procedures/types.ts:188](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L188)
+Defined in: [api/procedures/types.ts:188](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L188)
 
 ###### Type Parameters
 
@@ -1790,7 +1790,7 @@ Defined in: [api/procedures/types.ts:188](https://github.com/PolymeshAssociation
 
 ### CreateVenueParams
 
-Defined in: [api/procedures/types.ts:1266](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1266)
+Defined in: [api/procedures/types.ts:1277](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1277)
 
 #### Properties
 
@@ -1798,13 +1798,13 @@ Defined in: [api/procedures/types.ts:1266](https://github.com/PolymeshAssociatio
 
 > **description**: `string`
 
-Defined in: [api/procedures/types.ts:1267](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1267)
+Defined in: [api/procedures/types.ts:1278](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1278)
 
 ##### signers?
 
 > `optional` **signers?**: (`string` \| [`Account`](../wiki/api.entities.Account#account))[]
 
-Defined in: [api/procedures/types.ts:1272](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1272)
+Defined in: [api/procedures/types.ts:1283](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1283)
 
 (optional) list of signers that are allowed to sign receipts for this venue
 
@@ -1812,13 +1812,13 @@ Defined in: [api/procedures/types.ts:1272](https://github.com/PolymeshAssociatio
 
 > **type**: [`VenueType`](../wiki/api.entities.Venue.types#venuetype)
 
-Defined in: [api/procedures/types.ts:1268](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1268)
+Defined in: [api/procedures/types.ts:1279](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1279)
 
 ***
 
 ### DecreaseAllowanceParams
 
-Defined in: [api/procedures/types.ts:1742](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1742)
+Defined in: [api/procedures/types.ts:1753](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1753)
 
 #### Properties
 
@@ -1826,7 +1826,7 @@ Defined in: [api/procedures/types.ts:1742](https://github.com/PolymeshAssociatio
 
 > **allowance**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:1746](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1746)
+Defined in: [api/procedures/types.ts:1757](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1757)
 
 amount of POLYX to decrease the allowance by
 
@@ -1834,13 +1834,13 @@ amount of POLYX to decrease the allowance by
 
 > **operation**: [`Decrease`](../wiki/#decrease)
 
-Defined in: [api/procedures/types.ts:1747](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1747)
+Defined in: [api/procedures/types.ts:1758](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1758)
 
 ***
 
 ### DidRegistrarRole
 
-Defined in: [api/procedures/types.ts:296](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L296)
+Defined in: [api/procedures/types.ts:296](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L296)
 
 #### Properties
 
@@ -1848,13 +1848,13 @@ Defined in: [api/procedures/types.ts:296](https://github.com/PolymeshAssociation
 
 > **type**: [`DidRegistrar`](../wiki/#didregistrar)
 
-Defined in: [api/procedures/types.ts:297](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L297)
+Defined in: [api/procedures/types.ts:297](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L297)
 
 ***
 
 ### EditClaimsParams
 
-Defined in: [api/procedures/types.ts:950](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L950)
+Defined in: [api/procedures/types.ts:950](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L950)
 
 #### Properties
 
@@ -1862,7 +1862,7 @@ Defined in: [api/procedures/types.ts:950](https://github.com/PolymeshAssociation
 
 > **claims**: [`ClaimTarget`](../wiki/api.entities.types#claimtarget)[]
 
-Defined in: [api/procedures/types.ts:954](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L954)
+Defined in: [api/procedures/types.ts:954](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L954)
 
 array of claims to be edited
 
@@ -1870,13 +1870,13 @@ array of claims to be edited
 
 > **operation**: [`Edit`](../wiki/#edit)
 
-Defined in: [api/procedures/types.ts:955](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L955)
+Defined in: [api/procedures/types.ts:955](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L955)
 
 ***
 
 ### EnableOffChainFundingParams
 
-Defined in: [api/procedures/types.ts:2147](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2147)
+Defined in: [api/procedures/types.ts:2158](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2158)
 
 #### Properties
 
@@ -1884,7 +1884,7 @@ Defined in: [api/procedures/types.ts:2147](https://github.com/PolymeshAssociatio
 
 > **offChainTicker**: `string`
 
-Defined in: [api/procedures/types.ts:2151](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2151)
+Defined in: [api/procedures/types.ts:2162](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2162)
 
 The ticker of the off-chain asset
 
@@ -1892,7 +1892,7 @@ The ticker of the off-chain asset
 
 ### ExecuteManualInstructionParams
 
-Defined in: [api/procedures/types.ts:1259](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1259)
+Defined in: [api/procedures/types.ts:1270](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1270)
 
 #### Properties
 
@@ -1900,7 +1900,7 @@ Defined in: [api/procedures/types.ts:1259](https://github.com/PolymeshAssociatio
 
 > `optional` **skipAffirmationCheck?**: `boolean`
 
-Defined in: [api/procedures/types.ts:1263](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1263)
+Defined in: [api/procedures/types.ts:1274](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1274)
 
 (optional) Set to `true` to skip affirmation check, useful for batch transactions
 
@@ -1908,7 +1908,7 @@ Defined in: [api/procedures/types.ts:1263](https://github.com/PolymeshAssociatio
 
 ### GlobalCollectionKeyInput
 
-Defined in: [api/procedures/types.ts:864](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L864)
+Defined in: [api/procedures/types.ts:864](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L864)
 
 #### Properties
 
@@ -1916,19 +1916,19 @@ Defined in: [api/procedures/types.ts:864](https://github.com/PolymeshAssociation
 
 > **id**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:866](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L866)
+Defined in: [api/procedures/types.ts:866](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L866)
 
 ##### type
 
 > **type**: [`Global`](../wiki/api.entities.MetadataEntry.types#global)
 
-Defined in: [api/procedures/types.ts:865](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L865)
+Defined in: [api/procedures/types.ts:865](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L865)
 
 ***
 
 ### IdentityRole
 
-Defined in: [api/procedures/types.ts:317](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L317)
+Defined in: [api/procedures/types.ts:317](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L317)
 
 #### Properties
 
@@ -1936,19 +1936,19 @@ Defined in: [api/procedures/types.ts:317](https://github.com/PolymeshAssociation
 
 > **did**: `string`
 
-Defined in: [api/procedures/types.ts:319](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L319)
+Defined in: [api/procedures/types.ts:319](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L319)
 
 ##### type
 
 > **type**: [`Identity`](../wiki/#identity)
 
-Defined in: [api/procedures/types.ts:318](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L318)
+Defined in: [api/procedures/types.ts:318](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L318)
 
 ***
 
 ### ImmortalProcedureOptValue
 
-Defined in: [api/procedures/types.ts:156](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L156)
+Defined in: [api/procedures/types.ts:156](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L156)
 
 This transaction will never expire
 
@@ -1958,13 +1958,13 @@ This transaction will never expire
 
 > `readonly` **immortal**: `true`
 
-Defined in: [api/procedures/types.ts:157](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L157)
+Defined in: [api/procedures/types.ts:157](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L157)
 
 ***
 
 ### IncreaseAllowanceParams
 
-Defined in: [api/procedures/types.ts:1734](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1734)
+Defined in: [api/procedures/types.ts:1745](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1745)
 
 #### Properties
 
@@ -1972,7 +1972,7 @@ Defined in: [api/procedures/types.ts:1734](https://github.com/PolymeshAssociatio
 
 > **allowance**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:1738](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1738)
+Defined in: [api/procedures/types.ts:1749](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1749)
 
 amount of POLYX to increase the allowance by
 
@@ -1980,13 +1980,13 @@ amount of POLYX to increase the allowance by
 
 > **operation**: [`Increase`](../wiki/#increase)
 
-Defined in: [api/procedures/types.ts:1739](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1739)
+Defined in: [api/procedures/types.ts:1750](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1750)
 
 ***
 
 ### InstructionFungibleLeg
 
-Defined in: [api/procedures/types.ts:1061](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1061)
+Defined in: [api/procedures/types.ts:1068](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1068)
 
 #### Properties
 
@@ -1994,31 +1994,31 @@ Defined in: [api/procedures/types.ts:1061](https://github.com/PolymeshAssociatio
 
 > **amount**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:1062](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1062)
+Defined in: [api/procedures/types.ts:1069](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1069)
 
 ##### asset
 
 > **asset**: `string` \| [`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset)
 
-Defined in: [api/procedures/types.ts:1065](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1065)
+Defined in: [api/procedures/types.ts:1072](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1072)
 
 ##### from
 
 > **from**: [`AssetHolderLike`](../wiki/api.entities.types#assetholderlike)
 
-Defined in: [api/procedures/types.ts:1063](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1063)
+Defined in: [api/procedures/types.ts:1070](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1070)
 
 ##### to
 
 > **to**: [`AssetHolderLike`](../wiki/api.entities.types#assetholderlike)
 
-Defined in: [api/procedures/types.ts:1064](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1064)
+Defined in: [api/procedures/types.ts:1071](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1071)
 
 ***
 
 ### InstructionIdParams
 
-Defined in: [api/procedures/types.ts:1142](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1142)
+Defined in: [api/procedures/types.ts:1149](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1149)
 
 #### Properties
 
@@ -2026,13 +2026,13 @@ Defined in: [api/procedures/types.ts:1142](https://github.com/PolymeshAssociatio
 
 > **id**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:1143](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1143)
+Defined in: [api/procedures/types.ts:1150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1150)
 
 ***
 
 ### InstructionNftLeg
 
-Defined in: [api/procedures/types.ts:1068](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1068)
+Defined in: [api/procedures/types.ts:1075](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1075)
 
 #### Properties
 
@@ -2040,31 +2040,31 @@ Defined in: [api/procedures/types.ts:1068](https://github.com/PolymeshAssociatio
 
 > **asset**: `string` \| [`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection#nftcollection)
 
-Defined in: [api/procedures/types.ts:1072](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1072)
+Defined in: [api/procedures/types.ts:1079](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1079)
 
 ##### from
 
 > **from**: [`AssetHolderLike`](../wiki/api.entities.types#assetholderlike)
 
-Defined in: [api/procedures/types.ts:1070](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1070)
+Defined in: [api/procedures/types.ts:1077](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1077)
 
 ##### nfts
 
 > **nfts**: (`BigNumber` \| [`Nft`](../wiki/api.entities.Asset.NonFungible.Nft#nft))[]
 
-Defined in: [api/procedures/types.ts:1069](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1069)
+Defined in: [api/procedures/types.ts:1076](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1076)
 
 ##### to
 
 > **to**: [`AssetHolderLike`](../wiki/api.entities.types#assetholderlike)
 
-Defined in: [api/procedures/types.ts:1071](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1071)
+Defined in: [api/procedures/types.ts:1078](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1078)
 
 ***
 
 ### InstructionOffChainLeg
 
-Defined in: [api/procedures/types.ts:1075](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1075)
+Defined in: [api/procedures/types.ts:1082](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1082)
 
 #### Properties
 
@@ -2072,7 +2072,7 @@ Defined in: [api/procedures/types.ts:1075](https://github.com/PolymeshAssociatio
 
 > **asset**: `string`
 
-Defined in: [api/procedures/types.ts:1081](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1081)
+Defined in: [api/procedures/types.ts:1088](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1088)
 
 the ticker of the off chain asset
 
@@ -2080,25 +2080,25 @@ the ticker of the off chain asset
 
 > **from**: `string` \| [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/procedures/types.ts:1076](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1076)
+Defined in: [api/procedures/types.ts:1083](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1083)
 
 ##### offChainAmount
 
 > **offChainAmount**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:1082](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1082)
+Defined in: [api/procedures/types.ts:1089](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1089)
 
 ##### to
 
 > **to**: `string` \| [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/procedures/types.ts:1077](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1077)
+Defined in: [api/procedures/types.ts:1084](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1084)
 
 ***
 
 ### InviteAccountParams
 
-Defined in: [api/procedures/types.ts:700](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L700)
+Defined in: [api/procedures/types.ts:700](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L700)
 
 #### Properties
 
@@ -2106,25 +2106,25 @@ Defined in: [api/procedures/types.ts:700](https://github.com/PolymeshAssociation
 
 > `optional` **expiry?**: `Date`
 
-Defined in: [api/procedures/types.ts:703](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L703)
+Defined in: [api/procedures/types.ts:703](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L703)
 
 ##### permissions?
 
 > `optional` **permissions?**: [`PermissionsLike`](../wiki/api.entities.types#permissionslike)
 
-Defined in: [api/procedures/types.ts:702](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L702)
+Defined in: [api/procedures/types.ts:702](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L702)
 
 ##### targetAccount
 
 > **targetAccount**: `string` \| [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/procedures/types.ts:701](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L701)
+Defined in: [api/procedures/types.ts:701](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L701)
 
 ***
 
 ### InviteExternalAgentParams
 
-Defined in: [api/procedures/types.ts:1654](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1654)
+Defined in: [api/procedures/types.ts:1665](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1665)
 
 #### Properties
 
@@ -2132,7 +2132,7 @@ Defined in: [api/procedures/types.ts:1654](https://github.com/PolymeshAssociatio
 
 > `optional` **expiry?**: `Date`
 
-Defined in: [api/procedures/types.ts:1671](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1671)
+Defined in: [api/procedures/types.ts:1682](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1682)
 
 date at which the authorization request for invitation expires (optional)
 
@@ -2148,19 +2148,19 @@ due to chain limitations, the expiry will be ignored if the passed `permissions`
 
 > **permissions**: [`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup#custompermissiongroup) \| [`KnownPermissionGroup`](../wiki/api.entities.KnownPermissionGroup#knownpermissiongroup) \| \{ `transactions`: [`TransactionPermissions`](../wiki/api.entities.types#transactionpermissions) \| `null`; \} \| \{ `transactionGroups`: ([`AdvancedAssetManagement`](../wiki/#advancedassetmanagement) \| [`AssetManagement`](../wiki/#assetmanagement) \| [`AssetDocumentManagement`](../wiki/#assetdocumentmanagement) \| [`AssetMetadataManagement`](../wiki/#assetmetadatamanagement) \| [`CapitalDistribution`](../wiki/#capitaldistribution) \| [`CheckpointManagement`](../wiki/#checkpointmanagement) \| [`ComplianceManagement`](../wiki/#compliancemanagement) \| [`CorporateActionsManagement`](../wiki/#corporateactionsmanagement) \| [`CorporateBallotManagement`](../wiki/#corporateballotmanagement) \| [`ExternalAgentManagement`](../wiki/#externalagentmanagement) \| [`Issuance`](../wiki/#issuance) \| [`Redemption`](../wiki/#redemption) \| [`StoManagement`](../wiki/#stomanagement) \| [`TrustedClaimIssuersManagement`](../wiki/#trustedclaimissuersmanagement))[]; \}
 
-Defined in: [api/procedures/types.ts:1656](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1656)
+Defined in: [api/procedures/types.ts:1667](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1667)
 
 ##### target
 
 > **target**: `string` \| [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/procedures/types.ts:1655](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1655)
+Defined in: [api/procedures/types.ts:1666](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1666)
 
 ***
 
 ### IssueTokensParams
 
-Defined in: [api/procedures/types.ts:837](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L837)
+Defined in: [api/procedures/types.ts:837](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L837)
 
 #### Properties
 
@@ -2168,7 +2168,7 @@ Defined in: [api/procedures/types.ts:837](https://github.com/PolymeshAssociation
 
 > `optional` **account?**: `string`
 
-Defined in: [api/procedures/types.ts:852](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L852)
+Defined in: [api/procedures/types.ts:852](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L852)
 
 (optional) Account to which the Asset tokens will be issued
 
@@ -2180,7 +2180,7 @@ only one of `portfolioId` or `account` can be provided. If both are not provided
 
 > **amount**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:841](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L841)
+Defined in: [api/procedures/types.ts:841](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L841)
 
 amount of Asset tokens to be issued
 
@@ -2188,7 +2188,7 @@ amount of Asset tokens to be issued
 
 > `optional` **portfolioId?**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:845](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L845)
+Defined in: [api/procedures/types.ts:845](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L845)
 
 portfolio to which the Asset tokens will be issued (optional, default is the default portfolio)
 
@@ -2196,7 +2196,7 @@ portfolio to which the Asset tokens will be issued (optional, default is the def
 
 ### LaunchOfferingParams
 
-Defined in: [api/procedures/types.ts:1604](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1604)
+Defined in: [api/procedures/types.ts:1615](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1615)
 
 #### Properties
 
@@ -2204,7 +2204,7 @@ Defined in: [api/procedures/types.ts:1604](https://github.com/PolymeshAssociatio
 
 > `optional` **end?**: `Date`
 
-Defined in: [api/procedures/types.ts:1632](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1632)
+Defined in: [api/procedures/types.ts:1643](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1643)
 
 end date of the Offering (optional, defaults to never)
 
@@ -2212,7 +2212,7 @@ end date of the Offering (optional, defaults to never)
 
 > **minInvestment**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:1641](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1641)
+Defined in: [api/procedures/types.ts:1652](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1652)
 
 minimum amount that can be spent on this offering
 
@@ -2220,13 +2220,13 @@ minimum amount that can be spent on this offering
 
 > **name**: `string`
 
-Defined in: [api/procedures/types.ts:1624](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1624)
+Defined in: [api/procedures/types.ts:1635](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1635)
 
 ##### offeringPortfolio
 
 > **offeringPortfolio**: [`PortfolioLike`](../wiki/api.entities.types#portfoliolike)
 
-Defined in: [api/procedures/types.ts:1608](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1608)
+Defined in: [api/procedures/types.ts:1619](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1619)
 
 portfolio in which the Asset tokens to be sold are stored
 
@@ -2234,7 +2234,7 @@ portfolio in which the Asset tokens to be sold are stored
 
 > **raisingCurrency**: `string`
 
-Defined in: [api/procedures/types.ts:1617](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1617)
+Defined in: [api/procedures/types.ts:1628](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1628)
 
 ticker symbol of the currency in which the funds are being raised (e.g. 'USD' or 'CAD').
   Other Assets can be used as currency as well
@@ -2243,7 +2243,7 @@ ticker symbol of the currency in which the funds are being raised (e.g. 'USD' or
 
 > **raisingPortfolio**: [`PortfolioLike`](../wiki/api.entities.types#portfoliolike)
 
-Defined in: [api/procedures/types.ts:1612](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1612)
+Defined in: [api/procedures/types.ts:1623](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1623)
 
 portfolio in which the raised funds will be stored
 
@@ -2251,7 +2251,7 @@ portfolio in which the raised funds will be stored
 
 > `optional` **start?**: `Date`
 
-Defined in: [api/procedures/types.ts:1628](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1628)
+Defined in: [api/procedures/types.ts:1639](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1639)
 
 start date of the Offering (optional, defaults to right now)
 
@@ -2259,7 +2259,7 @@ start date of the Offering (optional, defaults to right now)
 
 > **tiers**: [`OfferingTier`](../wiki/api.entities.Offering.types#offeringtier)[]
 
-Defined in: [api/procedures/types.ts:1637](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1637)
+Defined in: [api/procedures/types.ts:1648](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1648)
 
 array of sale tiers. Each tier consists of an amount of Assets to be sold at a certain price.
   Tokens in a tier can only be bought when all tokens in previous tiers have been bought
@@ -2268,7 +2268,7 @@ array of sale tiers. Each tier consists of an amount of Assets to be sold at a c
 
 > `optional` **venue?**: [`Venue`](../wiki/api.entities.Venue#venue)
 
-Defined in: [api/procedures/types.ts:1623](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1623)
+Defined in: [api/procedures/types.ts:1634](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1634)
 
 venue through which all offering related trades will be settled
   (optional, defaults to the first `Sto` type Venue owned by the owner of the Offering Portfolio.
@@ -2278,7 +2278,7 @@ venue through which all offering related trades will be settled
 
 ### LinkCaDocsParams
 
-Defined in: [api/procedures/types.ts:1678](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1678)
+Defined in: [api/procedures/types.ts:1689](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1689)
 
 #### Properties
 
@@ -2286,7 +2286,7 @@ Defined in: [api/procedures/types.ts:1678](https://github.com/PolymeshAssociatio
 
 > **documents**: [`AssetDocument`](../wiki/api.entities.Asset.types#assetdocument)[]
 
-Defined in: [api/procedures/types.ts:1682](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1682)
+Defined in: [api/procedures/types.ts:1693](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1693)
 
 list of documents
 
@@ -2294,7 +2294,7 @@ list of documents
 
 ### LinkTickerToAssetParams
 
-Defined in: [api/procedures/types.ts:1685](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1685)
+Defined in: [api/procedures/types.ts:1696](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1696)
 
 #### Properties
 
@@ -2302,7 +2302,7 @@ Defined in: [api/procedures/types.ts:1685](https://github.com/PolymeshAssociatio
 
 > **ticker**: `string`
 
-Defined in: [api/procedures/types.ts:1689](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1689)
+Defined in: [api/procedures/types.ts:1700](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1700)
 
 The ticker to attach
 
@@ -2310,7 +2310,7 @@ The ticker to attach
 
 ### LocalCollectionKeyInput
 
-Defined in: [api/procedures/types.ts:869](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L869)
+Defined in: [api/procedures/types.ts:869](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L869)
 
 #### Properties
 
@@ -2318,25 +2318,25 @@ Defined in: [api/procedures/types.ts:869](https://github.com/PolymeshAssociation
 
 > **name**: `string`
 
-Defined in: [api/procedures/types.ts:871](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L871)
+Defined in: [api/procedures/types.ts:871](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L871)
 
 ##### spec
 
 > **spec**: [`MetadataSpec`](../wiki/api.entities.MetadataEntry.types#metadataspec)
 
-Defined in: [api/procedures/types.ts:872](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L872)
+Defined in: [api/procedures/types.ts:872](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L872)
 
 ##### type
 
 > **type**: [`Local`](../wiki/api.entities.MetadataEntry.types#local)
 
-Defined in: [api/procedures/types.ts:870](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L870)
+Defined in: [api/procedures/types.ts:870](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L870)
 
 ***
 
 ### ModifyAssetTrustedClaimIssuersAddSetParams
 
-Defined in: [api/procedures/types.ts:1488](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1488)
+Defined in: [api/procedures/types.ts:1499](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1499)
 
 #### Properties
 
@@ -2344,13 +2344,13 @@ Defined in: [api/procedures/types.ts:1488](https://github.com/PolymeshAssociatio
 
 > **claimIssuers**: [`InputTrustedClaimIssuer`](../wiki/api.entities.types#inputtrustedclaimissuer)[]
 
-Defined in: [api/procedures/types.ts:1489](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1489)
+Defined in: [api/procedures/types.ts:1500](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1500)
 
 ***
 
 ### ModifyAssetTrustedClaimIssuersRemoveParams
 
-Defined in: [api/procedures/types.ts:1492](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1492)
+Defined in: [api/procedures/types.ts:1503](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1503)
 
 #### Properties
 
@@ -2358,7 +2358,7 @@ Defined in: [api/procedures/types.ts:1492](https://github.com/PolymeshAssociatio
 
 > **claimIssuers**: (`string` \| [`Identity`](../wiki/api.entities.Identity#identity))[]
 
-Defined in: [api/procedures/types.ts:1496](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1496)
+Defined in: [api/procedures/types.ts:1507](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1507)
 
 array of Identities (or DIDs) of the default claim issuers
 
@@ -2366,7 +2366,7 @@ array of Identities (or DIDs) of the default claim issuers
 
 ### ModifyCaCheckpointParams
 
-Defined in: [api/procedures/types.ts:1692](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1692)
+Defined in: [api/procedures/types.ts:1703](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1703)
 
 #### Properties
 
@@ -2374,13 +2374,13 @@ Defined in: [api/procedures/types.ts:1692](https://github.com/PolymeshAssociatio
 
 > **checkpoint**: [`InputCaCheckpoint`](../wiki/api.entities.Asset.Fungible.Checkpoints.types#inputcacheckpoint) \| `null`
 
-Defined in: [api/procedures/types.ts:1693](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1693)
+Defined in: [api/procedures/types.ts:1704](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1704)
 
 ***
 
 ### ModifyCorporateActionsAgentParams
 
-Defined in: [api/procedures/types.ts:1503](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1503)
+Defined in: [api/procedures/types.ts:1514](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1514)
 
 #### Properties
 
@@ -2388,7 +2388,7 @@ Defined in: [api/procedures/types.ts:1503](https://github.com/PolymeshAssociatio
 
 > `optional` **requestExpiry?**: `Date`
 
-Defined in: [api/procedures/types.ts:1511](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1511)
+Defined in: [api/procedures/types.ts:1522](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1522)
 
 date at which the authorization request to modify the Corporate Actions Agent expires (optional, never expires if a date is not provided)
 
@@ -2396,7 +2396,7 @@ date at which the authorization request to modify the Corporate Actions Agent ex
 
 > **target**: `string` \| [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/procedures/types.ts:1507](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1507)
+Defined in: [api/procedures/types.ts:1518](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1518)
 
 Identity to be set as Corporate Actions Agent
 
@@ -2404,7 +2404,7 @@ Identity to be set as Corporate Actions Agent
 
 ### ModifyMultiSigParams
 
-Defined in: [api/procedures/types.ts:1885](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1885)
+Defined in: [api/procedures/types.ts:1896](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1896)
 
 #### Properties
 
@@ -2412,7 +2412,7 @@ Defined in: [api/procedures/types.ts:1885](https://github.com/PolymeshAssociatio
 
 > **multiSig**: [`MultiSig`](../wiki/api.entities.Account.MultiSig#multisig)
 
-Defined in: [api/procedures/types.ts:1889](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1889)
+Defined in: [api/procedures/types.ts:1900](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1900)
 
 The MultiSig to be modified
 
@@ -2420,7 +2420,7 @@ The MultiSig to be modified
 
 > `optional` **requiredSignatures?**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:1897](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1897)
+Defined in: [api/procedures/types.ts:1908](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1908)
 
 The required number of signatures for the MultiSig
 
@@ -2428,7 +2428,7 @@ The required number of signatures for the MultiSig
 
 > `optional` **signers?**: [`Account`](../wiki/api.entities.Account#account)[]
 
-Defined in: [api/procedures/types.ts:1893](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1893)
+Defined in: [api/procedures/types.ts:1904](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1904)
 
 The signer accounts to set for the MultiSig
 
@@ -2436,7 +2436,7 @@ The signer accounts to set for the MultiSig
 
 ### ModifyPrimaryIssuanceAgentParams
 
-Defined in: [api/procedures/types.ts:1385](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1385)
+Defined in: [api/procedures/types.ts:1396](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1396)
 
 #### Properties
 
@@ -2444,7 +2444,7 @@ Defined in: [api/procedures/types.ts:1385](https://github.com/PolymeshAssociatio
 
 > `optional` **requestExpiry?**: `Date`
 
-Defined in: [api/procedures/types.ts:1393](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1393)
+Defined in: [api/procedures/types.ts:1404](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1404)
 
 date at which the authorization request to modify the primary issuance agent expires (optional, never expires if a date is not provided)
 
@@ -2452,7 +2452,7 @@ date at which the authorization request to modify the primary issuance agent exp
 
 > **target**: `string` \| [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/procedures/types.ts:1389](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1389)
+Defined in: [api/procedures/types.ts:1400](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1400)
 
 Identity to be set as primary issuance agent
 
@@ -2460,7 +2460,7 @@ Identity to be set as primary issuance agent
 
 ### ModifySignerPermissionsParams
 
-Defined in: [api/procedures/types.ts:718](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L718)
+Defined in: [api/procedures/types.ts:718](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L718)
 
 #### Properties
 
@@ -2468,7 +2468,7 @@ Defined in: [api/procedures/types.ts:718](https://github.com/PolymeshAssociation
 
 > **secondaryAccounts**: [`Modify`](../wiki/types.utils#modify)\<[`PermissionedAccount`](../wiki/api.entities.types#permissionedaccount), \{ `account`: `string` \| [`Account`](../wiki/api.entities.Account#account); `permissions`: [`PermissionsLike`](../wiki/api.entities.types#permissionslike); \}\>[]
 
-Defined in: [api/procedures/types.ts:722](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L722)
+Defined in: [api/procedures/types.ts:722](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L722)
 
 list of secondary Accounts
 
@@ -2476,7 +2476,7 @@ list of secondary Accounts
 
 ### MortalProcedureOptValue
 
-Defined in: [api/procedures/types.ts:163](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L163)
+Defined in: [api/procedures/types.ts:163](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L163)
 
 This transaction will be rejected if not included in a block after a while (default: ~5 minutes)
 
@@ -2486,13 +2486,13 @@ This transaction will be rejected if not included in a block after a while (defa
 
 > `readonly` **immortal**: `false`
 
-Defined in: [api/procedures/types.ts:164](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L164)
+Defined in: [api/procedures/types.ts:164](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L164)
 
 ##### lifetime?
 
 > `readonly` `optional` **lifetime?**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:171](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L171)
+Defined in: [api/procedures/types.ts:171](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L171)
 
 The number of blocks the for which the transaction remains valid. Target block time is 6 seconds. The default should suffice for most use cases
 
@@ -2508,7 +2508,7 @@ this value should not exceed 4096, which is the chain's `BlockHashCount` as the 
 
 ### MoveFundsParams
 
-Defined in: [api/procedures/types.ts:1858](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1858)
+Defined in: [api/procedures/types.ts:1869](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1869)
 
 #### Properties
 
@@ -2516,7 +2516,7 @@ Defined in: [api/procedures/types.ts:1858](https://github.com/PolymeshAssociatio
 
 > **items**: [`PortfolioMovement`](../wiki/api.entities.types#portfoliomovement)[]
 
-Defined in: [api/procedures/types.ts:1866](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1866)
+Defined in: [api/procedures/types.ts:1877](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1877)
 
 list of Assets (and the corresponding token amounts) that will be moved
 
@@ -2524,7 +2524,7 @@ list of Assets (and the corresponding token amounts) that will be moved
 
 > `optional` **to?**: `BigNumber` \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio#defaultportfolio) \| [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio#numberedportfolio)
 
-Defined in: [api/procedures/types.ts:1862](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1862)
+Defined in: [api/procedures/types.ts:1873](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1873)
 
 portfolio (or portfolio ID) that will receive the funds. Optional, if no value is passed, the funds will be moved to the default Portfolio of this Portfolio's owner
 
@@ -2532,7 +2532,7 @@ portfolio (or portfolio ID) that will receive the funds. Optional, if no value i
 
 ### MultiSigProcedureOpt
 
-Defined in: [api/procedures/types.ts:174](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L174)
+Defined in: [api/procedures/types.ts:174](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L174)
 
 #### Properties
 
@@ -2540,7 +2540,7 @@ Defined in: [api/procedures/types.ts:174](https://github.com/PolymeshAssociation
 
 > `optional` **expiry?**: `Date`
 
-Defined in: [api/procedures/types.ts:178](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L178)
+Defined in: [api/procedures/types.ts:178](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L178)
 
 The block number for which the proposal expires
 
@@ -2548,7 +2548,7 @@ The block number for which the proposal expires
 
 ### NftControllerTransferParams
 
-Defined in: [api/procedures/types.ts:1295](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1295)
+Defined in: [api/procedures/types.ts:1306](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1306)
 
 #### Properties
 
@@ -2556,7 +2556,7 @@ Defined in: [api/procedures/types.ts:1295](https://github.com/PolymeshAssociatio
 
 > `optional` **destination?**: [`AssetHolderLike`](../wiki/api.entities.types#assetholderlike)
 
-Defined in: [api/procedures/types.ts:1317](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1317)
+Defined in: [api/procedures/types.ts:1328](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1328)
 
 (optional) portfolio (or portfolio ID) or account to which Assets will be transferred to. Defaults to default portfolio. If specified it must be one of the callers own portfolios or accounts
 
@@ -2568,7 +2568,7 @@ this takes precedence over `destinationPortfolio`
 
 > `optional` **destinationPortfolio?**: [`PortfolioLike`](../wiki/api.entities.types#portfoliolike)
 
-Defined in: [api/procedures/types.ts:1310](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1310)
+Defined in: [api/procedures/types.ts:1321](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1321)
 
 Optional portfolio (or portfolio ID) to which NFTs will be transferred to. Defaults to default portfolio. If specified it must be one of the callers own portfolios
 
@@ -2580,7 +2580,7 @@ in favour of `destination`. If both are passed `destination` will take precedenc
 
 > **nfts**: (`BigNumber` \| [`Nft`](../wiki/api.entities.Asset.NonFungible.Nft#nft))[]
 
-Defined in: [api/procedures/types.ts:1303](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1303)
+Defined in: [api/procedures/types.ts:1314](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1314)
 
 The NFTs to transfer
 
@@ -2588,7 +2588,7 @@ The NFTs to transfer
 
 > **originPortfolio**: [`PortfolioLike`](../wiki/api.entities.types#portfoliolike)
 
-Defined in: [api/procedures/types.ts:1299](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1299)
+Defined in: [api/procedures/types.ts:1310](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1310)
 
 portfolio (or portfolio ID) from which NFTs will be transferred from
 
@@ -2596,7 +2596,7 @@ portfolio (or portfolio ID) from which NFTs will be transferred from
 
 ### NoArgsProcedureMethod()
 
-Defined in: [api/procedures/types.ts:222](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L222)
+Defined in: [api/procedures/types.ts:222](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L222)
 
 #### Type Parameters
 
@@ -2607,7 +2607,7 @@ Defined in: [api/procedures/types.ts:222](https://github.com/PolymeshAssociation
 
 > **NoArgsProcedureMethod**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/#genericpolymeshtransaction)\<`ProcedureReturnValue`, `ReturnValue`\>\>
 
-Defined in: [api/procedures/types.ts:223](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L223)
+Defined in: [api/procedures/types.ts:223](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L223)
 
 #### Parameters
 
@@ -2625,7 +2625,7 @@ Defined in: [api/procedures/types.ts:223](https://github.com/PolymeshAssociation
 
 > **checkAuthorization**: (`opts?`) => `Promise`\<[`ProcedureAuthorizationStatus`](../wiki/#procedureauthorizationstatus)\>
 
-Defined in: [api/procedures/types.ts:224](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L224)
+Defined in: [api/procedures/types.ts:224](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L224)
 
 ###### Parameters
 
@@ -2641,7 +2641,7 @@ Defined in: [api/procedures/types.ts:224](https://github.com/PolymeshAssociation
 
 ### NominateValidatorsParams
 
-Defined in: [api/procedures/types.ts:2048](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2048)
+Defined in: [api/procedures/types.ts:2059](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2059)
 
 #### Properties
 
@@ -2649,21 +2649,29 @@ Defined in: [api/procedures/types.ts:2048](https://github.com/PolymeshAssociatio
 
 > **validators**: (`string` \| [`Account`](../wiki/api.entities.Account#account))[]
 
-Defined in: [api/procedures/types.ts:2049](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2049)
+Defined in: [api/procedures/types.ts:2060](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2060)
 
 ***
 
 ### OffChainAffirmationReceipt
 
-Defined in: [api/procedures/types.ts:1195](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1195)
+Defined in: [api/procedures/types.ts:1202](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1202)
 
 #### Properties
+
+##### expiresAt?
+
+> `optional` **expiresAt?**: `Date`
+
+Defined in: [api/procedures/types.ts:1226](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1226)
+
+Timestamp at which the receipt expires. Mandatory from chain 8.x onwards
 
 ##### legId
 
 > **legId**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:1203](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1203)
+Defined in: [api/procedures/types.ts:1210](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1210)
 
 Index of the off chain leg within the instruction to be affirmed
 
@@ -2671,7 +2679,7 @@ Index of the off chain leg within the instruction to be affirmed
 
 > **metadata**: `string` \| `undefined`
 
-Defined in: [api/procedures/types.ts:1215](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1215)
+Defined in: [api/procedures/types.ts:1222](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1222)
 
 (optional) Metadata value that can be used to attach messages to the receipt
 
@@ -2679,7 +2687,7 @@ Defined in: [api/procedures/types.ts:1215](https://github.com/PolymeshAssociatio
 
 > **signature**: [`OffChainSignature`](../wiki/#offchainsignature)
 
-Defined in: [api/procedures/types.ts:1211](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1211)
+Defined in: [api/procedures/types.ts:1218](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1218)
 
 Signature confirming the receipt details
 
@@ -2687,7 +2695,7 @@ Signature confirming the receipt details
 
 > **signer**: `string` \| [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/procedures/types.ts:1207](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1207)
+Defined in: [api/procedures/types.ts:1214](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1214)
 
 Signer of this receipt
 
@@ -2695,7 +2703,7 @@ Signer of this receipt
 
 > **uid**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:1199](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1199)
+Defined in: [api/procedures/types.ts:1206](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1206)
 
 Unique receipt number set by the signer for their receipts
 
@@ -2703,7 +2711,7 @@ Unique receipt number set by the signer for their receipts
 
 ### OffChainSignature
 
-Defined in: [api/procedures/types.ts:1186](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1186)
+Defined in: [api/procedures/types.ts:1193](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1193)
 
 #### Properties
 
@@ -2711,13 +2719,13 @@ Defined in: [api/procedures/types.ts:1186](https://github.com/PolymeshAssociatio
 
 > **type**: [`SignerKeyRingType`](../wiki/#signerkeyringtype)
 
-Defined in: [api/procedures/types.ts:1187](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1187)
+Defined in: [api/procedures/types.ts:1194](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1194)
 
 ##### value
 
 > **value**: `` `0x${string}` ``
 
-Defined in: [api/procedures/types.ts:1192](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1192)
+Defined in: [api/procedures/types.ts:1199](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1199)
 
 The off chain signature value.
 NOTE: The off chain payload should be wrapped with bytes before signing. For e.g. `<Bytes>Off chain payload</Bytes>` should be signed to get the signature value
@@ -2726,7 +2734,7 @@ NOTE: The off chain payload should be wrapped with bytes before signing. For e.g
 
 ### OptionalArgsProcedureMethod()
 
-Defined in: [api/procedures/types.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L208)
+Defined in: [api/procedures/types.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L208)
 
 #### Type Parameters
 
@@ -2738,7 +2746,7 @@ Defined in: [api/procedures/types.ts:208](https://github.com/PolymeshAssociation
 
 > **OptionalArgsProcedureMethod**(`args?`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/#genericpolymeshtransaction)\<`ProcedureReturnValue`, `ReturnValue`\>\>
 
-Defined in: [api/procedures/types.ts:213](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L213)
+Defined in: [api/procedures/types.ts:213](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L213)
 
 #### Parameters
 
@@ -2757,7 +2765,7 @@ Defined in: [api/procedures/types.ts:213](https://github.com/PolymeshAssociation
 
 > **checkAuthorization**: (`args?`, `opts?`) => `Promise`\<[`ProcedureAuthorizationStatus`](../wiki/#procedureauthorizationstatus)\>
 
-Defined in: [api/procedures/types.ts:216](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L216)
+Defined in: [api/procedures/types.ts:216](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L216)
 
 ###### Parameters
 
@@ -2774,7 +2782,7 @@ Defined in: [api/procedures/types.ts:216](https://github.com/PolymeshAssociation
 
 ### PayDividendsParams
 
-Defined in: [api/procedures/types.ts:1849](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1849)
+Defined in: [api/procedures/types.ts:1860](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1860)
 
 #### Properties
 
@@ -2782,13 +2790,13 @@ Defined in: [api/procedures/types.ts:1849](https://github.com/PolymeshAssociatio
 
 > **targets**: (`string` \| [`Identity`](../wiki/api.entities.Identity#identity))[]
 
-Defined in: [api/procedures/types.ts:1850](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1850)
+Defined in: [api/procedures/types.ts:1861](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1861)
 
 ***
 
 ### PercentageTransferRestrictionInput
 
-Defined in: [api/procedures/types.ts:620](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L620)
+Defined in: [api/procedures/types.ts:620](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L620)
 
 #### Properties
 
@@ -2796,7 +2804,7 @@ Defined in: [api/procedures/types.ts:620](https://github.com/PolymeshAssociation
 
 > **percentage**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:624](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L624)
+Defined in: [api/procedures/types.ts:624](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L624)
 
 maximum percentage (0-100) of the total supply of the Asset that can be held by a single investor at once
 
@@ -2804,13 +2812,13 @@ maximum percentage (0-100) of the total supply of the Asset that can be held by 
 
 > **type**: [`Percentage`](../wiki/#percentage)
 
-Defined in: [api/procedures/types.ts:625](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L625)
+Defined in: [api/procedures/types.ts:625](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L625)
 
 ***
 
 ### PortfolioCustodianRole
 
-Defined in: [api/procedures/types.ts:312](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L312)
+Defined in: [api/procedures/types.ts:312](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L312)
 
 #### Properties
 
@@ -2818,19 +2826,19 @@ Defined in: [api/procedures/types.ts:312](https://github.com/PolymeshAssociation
 
 > **portfolioId**: [`PortfolioId`](../wiki/#portfolioid-4)
 
-Defined in: [api/procedures/types.ts:314](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L314)
+Defined in: [api/procedures/types.ts:314](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L314)
 
 ##### type
 
 > **type**: [`PortfolioCustodian`](../wiki/#portfoliocustodian)
 
-Defined in: [api/procedures/types.ts:313](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L313)
+Defined in: [api/procedures/types.ts:313](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L313)
 
 ***
 
 ### PortfolioId
 
-Defined in: [api/procedures/types.ts:305](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L305)
+Defined in: [api/procedures/types.ts:305](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L305)
 
 #### Properties
 
@@ -2838,19 +2846,19 @@ Defined in: [api/procedures/types.ts:305](https://github.com/PolymeshAssociation
 
 > **did**: `string`
 
-Defined in: [api/procedures/types.ts:306](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L306)
+Defined in: [api/procedures/types.ts:306](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L306)
 
 ##### number?
 
 > `optional` **number?**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:307](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L307)
+Defined in: [api/procedures/types.ts:307](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L307)
 
 ***
 
 ### ProcedureAuthorizationStatus
 
-Defined in: [api/procedures/types.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L69)
+Defined in: [api/procedures/types.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L69)
 
 #### Properties
 
@@ -2858,7 +2866,7 @@ Defined in: [api/procedures/types.ts:69](https://github.com/PolymeshAssociation/
 
 > **accountFrozen**: `boolean`
 
-Defined in: [api/procedures/types.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L85)
+Defined in: [api/procedures/types.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L85)
 
 whether the Account is frozen (i.e. can't perform any transactions)
 
@@ -2866,7 +2874,7 @@ whether the Account is frozen (i.e. can't perform any transactions)
 
 > **agentPermissions**: [`CheckPermissionsResult`](../wiki/api.entities.types#checkpermissionsresult)\<[`Identity`](../wiki/api.entities.types#identity-1)\>
 
-Defined in: [api/procedures/types.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L73)
+Defined in: [api/procedures/types.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L73)
 
 whether the Identity complies with all required Agent permissions
 
@@ -2874,7 +2882,7 @@ whether the Identity complies with all required Agent permissions
 
 > **noIdentity**: `boolean`
 
-Defined in: [api/procedures/types.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L90)
+Defined in: [api/procedures/types.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L90)
 
 true only if the Procedure requires an Identity but the signing Account
   doesn't have one associated
@@ -2883,7 +2891,7 @@ true only if the Procedure requires an Identity but the signing Account
 
 > **roles**: [`CheckRolesResult`](../wiki/api.entities.types#checkrolesresult)
 
-Defined in: [api/procedures/types.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L81)
+Defined in: [api/procedures/types.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L81)
 
 whether the Identity complies with all required Roles
 
@@ -2891,7 +2899,7 @@ whether the Identity complies with all required Roles
 
 > **signerPermissions**: [`CheckPermissionsResult`](../wiki/api.entities.types#checkpermissionsresult)\<[`Account`](../wiki/api.entities.types#account)\>
 
-Defined in: [api/procedures/types.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L77)
+Defined in: [api/procedures/types.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L77)
 
 whether the Account complies with all required Signer permissions
 
@@ -2899,7 +2907,7 @@ whether the Account complies with all required Signer permissions
 
 ### ProcedureMethod()
 
-Defined in: [api/procedures/types.ts:194](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L194)
+Defined in: [api/procedures/types.ts:194](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L194)
 
 #### Type Parameters
 
@@ -2911,7 +2919,7 @@ Defined in: [api/procedures/types.ts:194](https://github.com/PolymeshAssociation
 
 > **ProcedureMethod**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/#genericpolymeshtransaction)\<`ProcedureReturnValue`, `ReturnValue`\>\>
 
-Defined in: [api/procedures/types.ts:199](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L199)
+Defined in: [api/procedures/types.ts:199](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L199)
 
 #### Parameters
 
@@ -2930,7 +2938,7 @@ Defined in: [api/procedures/types.ts:199](https://github.com/PolymeshAssociation
 
 > **checkAuthorization**: (`args`, `opts?`) => `Promise`\<[`ProcedureAuthorizationStatus`](../wiki/#procedureauthorizationstatus)\>
 
-Defined in: [api/procedures/types.ts:202](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L202)
+Defined in: [api/procedures/types.ts:202](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L202)
 
 ###### Parameters
 
@@ -2947,7 +2955,7 @@ Defined in: [api/procedures/types.ts:202](https://github.com/PolymeshAssociation
 
 ### ProcedureOpts
 
-Defined in: [api/procedures/types.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L116)
+Defined in: [api/procedures/types.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L116)
 
 #### Properties
 
@@ -2955,7 +2963,7 @@ Defined in: [api/procedures/types.ts:116](https://github.com/PolymeshAssociation
 
 > `optional` **mortality?**: [`MortalityProcedureOpt`](../wiki/#mortalityprocedureopt)
 
-Defined in: [api/procedures/types.ts:136](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L136)
+Defined in: [api/procedures/types.ts:136](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L136)
 
 This option allows for transactions that never expire, aka "immortal". By default, a transaction is only valid for approximately 5 minutes (250 blocks) after its construction. Allows for transaction construction to be decoupled from its submission, such as requiring manual approval for the signing or providing "at least once" guarantees.
 
@@ -2965,7 +2973,7 @@ More information can be found [here](https://wiki.polkadot.network/docs/build-pr
 
 > `optional` **multiSigOpts?**: [`MultiSigProcedureOpt`](../wiki/#multisigprocedureopt)
 
-Defined in: [api/procedures/types.ts:141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L141)
+Defined in: [api/procedures/types.ts:141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L141)
 
 These options will only apply when the `signingAccount` is a MultiSig signer and the transaction is being wrapped as a proposal
 
@@ -2973,7 +2981,7 @@ These options will only apply when the `signingAccount` is a MultiSig signer and
 
 > `optional` **nonce?**: `BigNumber` \| `Promise`\<`BigNumber`\> \| (() => `BigNumber` \| `Promise`\<`BigNumber`\>)
 
-Defined in: [api/procedures/types.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L129)
+Defined in: [api/procedures/types.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L129)
 
 nonce value for signing the transaction
 
@@ -2987,7 +2995,7 @@ the passed value can be either the nonce itself or a function that returns the n
 
 > `optional` **signingAccount?**: `string` \| [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/procedures/types.ts:120](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L120)
+Defined in: [api/procedures/types.ts:120](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L120)
 
 Account or address of a signing key to replace the current one (for this procedure only)
 
@@ -2995,7 +3003,7 @@ Account or address of a signing key to replace the current one (for this procedu
 
 > `optional` **skipChecks?**: [`SkipChecksOpt`](../wiki/#skipchecksopt)
 
-Defined in: [api/procedures/types.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L150)
+Defined in: [api/procedures/types.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L150)
 
 This option allows for skipping checks for the Procedure. By default, all checks are performed.
 
@@ -3009,7 +3017,7 @@ even if the checks are skipped from being validated on the SDK, they will still 
 
 ### RedeemNftParams
 
-Defined in: [api/procedures/types.ts:1416](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1416)
+Defined in: [api/procedures/types.ts:1427](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1427)
 
 #### Properties
 
@@ -3017,7 +3025,7 @@ Defined in: [api/procedures/types.ts:1416](https://github.com/PolymeshAssociatio
 
 > `optional` **from?**: `BigNumber` \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio#defaultportfolio) \| [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio#numberedportfolio)
 
-Defined in: [api/procedures/types.ts:1422](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1422)
+Defined in: [api/procedures/types.ts:1433](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1433)
 
 portfolio (or portfolio ID) from which Assets will be redeemed (optional, defaults to the default Portfolio)
 
@@ -3029,7 +3037,7 @@ either `from` or `fromAccount` must be provided
 
 > `optional` **fromAccount?**: `string` \| [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/procedures/types.ts:1429](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1429)
+Defined in: [api/procedures/types.ts:1440](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1440)
 
 (optional) Account from which Assets will be redeemed
 
@@ -3041,7 +3049,7 @@ only one of `from` or `fromAccount` can be provided. If none are provided, defau
 
 ### RedeemTokensParams
 
-Defined in: [api/procedures/types.ts:1396](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1396)
+Defined in: [api/procedures/types.ts:1407](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1407)
 
 #### Properties
 
@@ -3049,7 +3057,7 @@ Defined in: [api/procedures/types.ts:1396](https://github.com/PolymeshAssociatio
 
 > **amount**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:1400](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1400)
+Defined in: [api/procedures/types.ts:1411](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1411)
 
 amount of Asset tokens to be redeemed
 
@@ -3057,7 +3065,7 @@ amount of Asset tokens to be redeemed
 
 > `optional` **from?**: `BigNumber` \| [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio#defaultportfolio) \| [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio#numberedportfolio)
 
-Defined in: [api/procedures/types.ts:1406](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1406)
+Defined in: [api/procedures/types.ts:1417](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1417)
 
 portfolio (or portfolio ID) from which Assets will be redeemed (optional, defaults to the default Portfolio)
 
@@ -3069,7 +3077,7 @@ either `from` or `fromAccount` must be provided
 
 > `optional` **fromAccount?**: `string` \| [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/procedures/types.ts:1413](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1413)
+Defined in: [api/procedures/types.ts:1424](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1424)
 
 (optional) Account from which Assets will be redeemed
 
@@ -3081,7 +3089,7 @@ either `from` or `fromAccount` must be provided. `fromAccount` takes precedence 
 
 ### RegisterCustomAssetTypeParams
 
-Defined in: [api/procedures/types.ts:1988](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1988)
+Defined in: [api/procedures/types.ts:1999](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1999)
 
 #### Properties
 
@@ -3089,13 +3097,13 @@ Defined in: [api/procedures/types.ts:1988](https://github.com/PolymeshAssociatio
 
 > **name**: `string`
 
-Defined in: [api/procedures/types.ts:1989](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1989)
+Defined in: [api/procedures/types.ts:2000](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2000)
 
 ***
 
 ### RegisterCustomClaimTypeParams
 
-Defined in: [api/procedures/types.ts:1972](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1972)
+Defined in: [api/procedures/types.ts:1983](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1983)
 
 #### Properties
 
@@ -3103,13 +3111,29 @@ Defined in: [api/procedures/types.ts:1972](https://github.com/PolymeshAssociatio
 
 > **name**: `string`
 
-Defined in: [api/procedures/types.ts:1973](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1973)
+Defined in: [api/procedures/types.ts:1984](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1984)
+
+***
+
+### RegisterDidParams
+
+Defined in: [api/procedures/types.ts:1005](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1005)
+
+#### Properties
+
+##### targetAccount
+
+> **targetAccount**: `string` \| [`Account`](../wiki/api.entities.Account#account)
+
+Defined in: [api/procedures/types.ts:1009](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1009)
+
+The Account that should function as the primary key of the newly created Identity. Can be ss58 encoded address or an instance of Account
 
 ***
 
 ### RegisterIdentityParams
 
-Defined in: [api/procedures/types.ts:985](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L985)
+Defined in: [api/procedures/types.ts:985](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L985)
 
 #### Properties
 
@@ -3117,7 +3141,7 @@ Defined in: [api/procedures/types.ts:985](https://github.com/PolymeshAssociation
 
 > `optional` **createCdd?**: `boolean`
 
-Defined in: [api/procedures/types.ts:998](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L998)
+Defined in: [api/procedures/types.ts:998](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L998)
 
 (optional) also issue a CDD claim for the created DID, completing the onboarding process for the Account
 
@@ -3125,7 +3149,7 @@ Defined in: [api/procedures/types.ts:998](https://github.com/PolymeshAssociation
 
 > `optional` **expiry?**: `Date`
 
-Defined in: [api/procedures/types.ts:1002](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1002)
+Defined in: [api/procedures/types.ts:1002](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1002)
 
 (optional) when the generated CDD claim should expire, `createCdd` must be true if specified
 
@@ -3133,7 +3157,7 @@ Defined in: [api/procedures/types.ts:1002](https://github.com/PolymeshAssociatio
 
 > `optional` **secondaryAccounts?**: [`Modify`](../wiki/types.utils#modify)\<[`PermissionedAccount`](../wiki/api.entities.types#permissionedaccount), \{ `permissions`: [`PermissionsLike`](../wiki/api.entities.types#permissionslike); \}\>[]
 
-Defined in: [api/procedures/types.ts:994](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L994)
+Defined in: [api/procedures/types.ts:994](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L994)
 
 (optional) secondary accounts for the new Identity with their corresponding permissions.
 
@@ -3145,7 +3169,7 @@ Each Account will need to accept the generated authorizations before being linke
 
 > **targetAccount**: `string` \| [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/procedures/types.ts:989](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L989)
+Defined in: [api/procedures/types.ts:989](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L989)
 
 The Account that should function as the primary key of the newly created Identity. Can be ss58 encoded address or an instance of Account
 
@@ -3153,7 +3177,7 @@ The Account that should function as the primary key of the newly created Identit
 
 ### RemoveAssetDocumentsParams
 
-Defined in: [api/procedures/types.ts:1597](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1597)
+Defined in: [api/procedures/types.ts:1608](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1608)
 
 #### Properties
 
@@ -3161,7 +3185,7 @@ Defined in: [api/procedures/types.ts:1597](https://github.com/PolymeshAssociatio
 
 > **documentIds**: `BigNumber`[]
 
-Defined in: [api/procedures/types.ts:1601](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1601)
+Defined in: [api/procedures/types.ts:1612](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1612)
 
 IDs of documents to remove from the asset
 
@@ -3169,7 +3193,7 @@ IDs of documents to remove from the asset
 
 ### RemoveAssetRequirementParams
 
-Defined in: [api/procedures/types.ts:1476](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1476)
+Defined in: [api/procedures/types.ts:1487](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1487)
 
 #### Properties
 
@@ -3177,13 +3201,13 @@ Defined in: [api/procedures/types.ts:1476](https://github.com/PolymeshAssociatio
 
 > **requirement**: `BigNumber` \| [`Requirement`](../wiki/api.entities.types#requirement)
 
-Defined in: [api/procedures/types.ts:1477](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1477)
+Defined in: [api/procedures/types.ts:1488](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1488)
 
 ***
 
 ### RemoveCheckpointScheduleParams
 
-Defined in: [api/procedures/types.ts:1447](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1447)
+Defined in: [api/procedures/types.ts:1458](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1458)
 
 #### Properties
 
@@ -3191,7 +3215,7 @@ Defined in: [api/procedures/types.ts:1447](https://github.com/PolymeshAssociatio
 
 > **schedule**: `BigNumber` \| [`CheckpointSchedule`](../wiki/api.entities.CheckpointSchedule#checkpointschedule)
 
-Defined in: [api/procedures/types.ts:1451](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1451)
+Defined in: [api/procedures/types.ts:1462](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1462)
 
 schedule (or ID) of the schedule to be removed
 
@@ -3199,7 +3223,7 @@ schedule (or ID) of the schedule to be removed
 
 ### RemoveCorporateActionParams
 
-Defined in: [api/procedures/types.ts:1499](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1499)
+Defined in: [api/procedures/types.ts:1510](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1510)
 
 #### Properties
 
@@ -3207,13 +3231,13 @@ Defined in: [api/procedures/types.ts:1499](https://github.com/PolymeshAssociatio
 
 > **corporateAction**: `BigNumber` \| [`CorporateActionBase`](../wiki/api.entities.CorporateActionBase#abstract-corporateactionbase)
 
-Defined in: [api/procedures/types.ts:1500](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1500)
+Defined in: [api/procedures/types.ts:1511](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1511)
 
 ***
 
 ### RemoveExternalAgentParams
 
-Defined in: [api/procedures/types.ts:1674](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1674)
+Defined in: [api/procedures/types.ts:1685](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1685)
 
 #### Properties
 
@@ -3221,13 +3245,13 @@ Defined in: [api/procedures/types.ts:1674](https://github.com/PolymeshAssociatio
 
 > **target**: `string` \| [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/procedures/types.ts:1675](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1675)
+Defined in: [api/procedures/types.ts:1686](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1686)
 
 ***
 
 ### RemoveSecondaryAccountsParams
 
-Defined in: [api/procedures/types.ts:728](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L728)
+Defined in: [api/procedures/types.ts:728](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L728)
 
 #### Properties
 
@@ -3235,13 +3259,13 @@ Defined in: [api/procedures/types.ts:728](https://github.com/PolymeshAssociation
 
 > **accounts**: [`Account`](../wiki/api.entities.Account#account)[]
 
-Defined in: [api/procedures/types.ts:729](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L729)
+Defined in: [api/procedures/types.ts:729](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L729)
 
 ***
 
 ### RenamePortfolioParams
 
-Defined in: [api/procedures/types.ts:1810](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1810)
+Defined in: [api/procedures/types.ts:1821](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1821)
 
 #### Properties
 
@@ -3249,13 +3273,13 @@ Defined in: [api/procedures/types.ts:1810](https://github.com/PolymeshAssociatio
 
 > **name**: `string`
 
-Defined in: [api/procedures/types.ts:1811](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1811)
+Defined in: [api/procedures/types.ts:1822](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1822)
 
 ***
 
 ### ReserveTickerParams
 
-Defined in: [api/procedures/types.ts:928](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L928)
+Defined in: [api/procedures/types.ts:928](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L928)
 
 #### Properties
 
@@ -3263,13 +3287,13 @@ Defined in: [api/procedures/types.ts:928](https://github.com/PolymeshAssociation
 
 > `optional` **extendPeriod?**: `boolean`
 
-Defined in: [api/procedures/types.ts:933](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L933)
+Defined in: [api/procedures/types.ts:933](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L933)
 
 ##### ticker
 
 > **ticker**: `string`
 
-Defined in: [api/procedures/types.ts:932](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L932)
+Defined in: [api/procedures/types.ts:932](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L932)
 
 ticker symbol to reserve
 
@@ -3277,7 +3301,7 @@ ticker symbol to reserve
 
 ### RevokeClaimsParams
 
-Defined in: [api/procedures/types.ts:958](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L958)
+Defined in: [api/procedures/types.ts:958](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L958)
 
 #### Properties
 
@@ -3285,7 +3309,7 @@ Defined in: [api/procedures/types.ts:958](https://github.com/PolymeshAssociation
 
 > **claims**: `Omit`\<[`ClaimTarget`](../wiki/api.entities.types#claimtarget), `"expiry"`\>[]
 
-Defined in: [api/procedures/types.ts:962](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L962)
+Defined in: [api/procedures/types.ts:962](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L962)
 
 array of claims to be revoked
 
@@ -3293,13 +3317,13 @@ array of claims to be revoked
 
 > **operation**: [`Revoke`](../wiki/#revoke)
 
-Defined in: [api/procedures/types.ts:963](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L963)
+Defined in: [api/procedures/types.ts:963](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L963)
 
 ***
 
 ### RevokeSubsidyParams
 
-Defined in: [api/procedures/types.ts:774](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L774)
+Defined in: [api/procedures/types.ts:774](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L774)
 
 #### Properties
 
@@ -3307,7 +3331,7 @@ Defined in: [api/procedures/types.ts:774](https://github.com/PolymeshAssociation
 
 > **beneficiary**: `string` \| [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/procedures/types.ts:778](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L778)
+Defined in: [api/procedures/types.ts:778](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L778)
 
 Account whose pending subsidy will be revoked
 
@@ -3315,7 +3339,7 @@ Account whose pending subsidy will be revoked
 
 ### RotatePrimaryKeyParams
 
-Defined in: [api/procedures/types.ts:1022](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1022)
+Defined in: [api/procedures/types.ts:1029](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1029)
 
 #### Properties
 
@@ -3323,7 +3347,7 @@ Defined in: [api/procedures/types.ts:1022](https://github.com/PolymeshAssociatio
 
 > `optional` **expiry?**: `Date`
 
-Defined in: [api/procedures/types.ts:1031](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1031)
+Defined in: [api/procedures/types.ts:1038](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1038)
 
 (optional) when the generated authorization should expire
 
@@ -3331,7 +3355,7 @@ Defined in: [api/procedures/types.ts:1031](https://github.com/PolymeshAssociatio
 
 > **targetAccount**: `string` \| [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/procedures/types.ts:1026](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1026)
+Defined in: [api/procedures/types.ts:1033](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1033)
 
 The Account that should function as the primary key of the newly created Identity. Can be ss58 encoded address or an instance of Account
 
@@ -3339,7 +3363,7 @@ The Account that should function as the primary key of the newly created Identit
 
 ### ScopeClaimProof
 
-Defined in: [api/procedures/types.ts:968](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L968)
+Defined in: [api/procedures/types.ts:968](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L968)
 
 #### Properties
 
@@ -3347,7 +3371,7 @@ Defined in: [api/procedures/types.ts:968](https://github.com/PolymeshAssociation
 
 > **proofScopeIdCddIdMatch**: `object`
 
-Defined in: [api/procedures/types.ts:970](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L970)
+Defined in: [api/procedures/types.ts:970](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L970)
 
 ###### blindedScopeDidHash
 
@@ -3365,13 +3389,13 @@ Defined in: [api/procedures/types.ts:970](https://github.com/PolymeshAssociation
 
 > **proofScopeIdWellFormed**: `string`
 
-Defined in: [api/procedures/types.ts:969](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L969)
+Defined in: [api/procedures/types.ts:969](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L969)
 
 ***
 
 ### SetAllowanceParams
 
-Defined in: [api/procedures/types.ts:1750](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1750)
+Defined in: [api/procedures/types.ts:1761](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1761)
 
 #### Properties
 
@@ -3379,7 +3403,7 @@ Defined in: [api/procedures/types.ts:1750](https://github.com/PolymeshAssociatio
 
 > **allowance**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:1754](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1754)
+Defined in: [api/procedures/types.ts:1765](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1765)
 
 amount of POLYX to set the allowance to
 
@@ -3387,13 +3411,13 @@ amount of POLYX to set the allowance to
 
 > **operation**: [`Set`](../wiki/#set)
 
-Defined in: [api/procedures/types.ts:1755](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1755)
+Defined in: [api/procedures/types.ts:1766](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1766)
 
 ***
 
 ### SetAssetDocumentsParams
 
-Defined in: [api/procedures/types.ts:1583](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1583)
+Defined in: [api/procedures/types.ts:1594](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1594)
 
 #### Properties
 
@@ -3401,7 +3425,7 @@ Defined in: [api/procedures/types.ts:1583](https://github.com/PolymeshAssociatio
 
 > **documents**: [`AssetDocument`](../wiki/api.entities.Asset.types#assetdocument)[]
 
-Defined in: [api/procedures/types.ts:1587](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1587)
+Defined in: [api/procedures/types.ts:1598](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1598)
 
 list of documents
 
@@ -3409,7 +3433,7 @@ list of documents
 
 ### SetAssetRequirementsParams
 
-Defined in: [api/procedures/types.ts:1480](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1480)
+Defined in: [api/procedures/types.ts:1491](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1491)
 
 #### Properties
 
@@ -3417,7 +3441,7 @@ Defined in: [api/procedures/types.ts:1480](https://github.com/PolymeshAssociatio
 
 > **requirements**: [`InputCondition`](../wiki/api.entities.types#inputcondition)[][]
 
-Defined in: [api/procedures/types.ts:1485](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1485)
+Defined in: [api/procedures/types.ts:1496](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1496)
 
 array of array of conditions. For a transfer to be successful, it must comply with all the conditions of at least one of the arrays.
   In other words, higher level arrays are *OR* between them, while conditions inside each array are *AND* between them
@@ -3426,7 +3450,7 @@ array of array of conditions. For a transfer to be successful, it must comply wi
 
 ### SetClaimCountTransferRestrictionsParams
 
-Defined in: [api/procedures/types.ts:690](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L690)
+Defined in: [api/procedures/types.ts:690](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L690)
 
 #### Properties
 
@@ -3434,19 +3458,19 @@ Defined in: [api/procedures/types.ts:690](https://github.com/PolymeshAssociation
 
 > **restrictions**: [`ClaimCountTransferRestrictionInput`](../wiki/#claimcounttransferrestrictioninput)[]
 
-Defined in: [api/procedures/types.ts:691](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L691)
+Defined in: [api/procedures/types.ts:691](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L691)
 
 ##### type
 
 > **type**: [`ClaimCount`](../wiki/#claimcount)
 
-Defined in: [api/procedures/types.ts:692](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L692)
+Defined in: [api/procedures/types.ts:692](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L692)
 
 ***
 
 ### SetClaimPercentageTransferRestrictionsParams
 
-Defined in: [api/procedures/types.ts:695](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L695)
+Defined in: [api/procedures/types.ts:695](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L695)
 
 #### Properties
 
@@ -3454,19 +3478,19 @@ Defined in: [api/procedures/types.ts:695](https://github.com/PolymeshAssociation
 
 > **restrictions**: [`ClaimPercentageTransferRestrictionInput`](../wiki/#claimpercentagetransferrestrictioninput)[]
 
-Defined in: [api/procedures/types.ts:696](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L696)
+Defined in: [api/procedures/types.ts:696](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L696)
 
 ##### type
 
 > **type**: [`ClaimPercentage`](../wiki/#claimpercentage)
 
-Defined in: [api/procedures/types.ts:697](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L697)
+Defined in: [api/procedures/types.ts:697](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L697)
 
 ***
 
 ### SetCountTransferRestrictionsParams
 
-Defined in: [api/procedures/types.ts:682](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L682)
+Defined in: [api/procedures/types.ts:682](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L682)
 
 #### Properties
 
@@ -3474,7 +3498,7 @@ Defined in: [api/procedures/types.ts:682](https://github.com/PolymeshAssociation
 
 > **restrictions**: [`CountTransferRestrictionInput`](../wiki/#counttransferrestrictioninput)[]
 
-Defined in: [api/procedures/types.ts:686](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L686)
+Defined in: [api/procedures/types.ts:686](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L686)
 
 array of Count Transfer Restrictions with their corresponding exemptions (if applicable)
 
@@ -3482,13 +3506,13 @@ array of Count Transfer Restrictions with their corresponding exemptions (if app
 
 > **type**: [`Count`](../wiki/#count)
 
-Defined in: [api/procedures/types.ts:687](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L687)
+Defined in: [api/procedures/types.ts:687](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L687)
 
 ***
 
 ### SetCustodianParams
 
-Defined in: [api/procedures/types.ts:1853](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1853)
+Defined in: [api/procedures/types.ts:1864](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1864)
 
 #### Properties
 
@@ -3496,19 +3520,19 @@ Defined in: [api/procedures/types.ts:1853](https://github.com/PolymeshAssociatio
 
 > `optional` **expiry?**: `Date`
 
-Defined in: [api/procedures/types.ts:1855](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1855)
+Defined in: [api/procedures/types.ts:1866](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1866)
 
 ##### targetIdentity
 
 > **targetIdentity**: `string` \| [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/procedures/types.ts:1854](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1854)
+Defined in: [api/procedures/types.ts:1865](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1865)
 
 ***
 
 ### SetGroupPermissionsParams
 
-Defined in: [api/procedures/types.ts:1696](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1696)
+Defined in: [api/procedures/types.ts:1707](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1707)
 
 #### Properties
 
@@ -3516,13 +3540,13 @@ Defined in: [api/procedures/types.ts:1696](https://github.com/PolymeshAssociatio
 
 > **permissions**: \{ `transactions`: [`TransactionPermissions`](../wiki/api.entities.types#transactionpermissions); \} \| \{ `transactionGroups`: ([`AdvancedAssetManagement`](../wiki/#advancedassetmanagement) \| [`AssetManagement`](../wiki/#assetmanagement) \| [`AssetDocumentManagement`](../wiki/#assetdocumentmanagement) \| [`AssetMetadataManagement`](../wiki/#assetmetadatamanagement) \| [`CapitalDistribution`](../wiki/#capitaldistribution) \| [`CheckpointManagement`](../wiki/#checkpointmanagement) \| [`ComplianceManagement`](../wiki/#compliancemanagement) \| [`CorporateActionsManagement`](../wiki/#corporateactionsmanagement) \| [`CorporateBallotManagement`](../wiki/#corporateballotmanagement) \| [`ExternalAgentManagement`](../wiki/#externalagentmanagement) \| [`Issuance`](../wiki/#issuance) \| [`Redemption`](../wiki/#redemption) \| [`StoManagement`](../wiki/#stomanagement) \| [`TrustedClaimIssuersManagement`](../wiki/#trustedclaimissuersmanagement))[]; \}
 
-Defined in: [api/procedures/types.ts:1697](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1697)
+Defined in: [api/procedures/types.ts:1708](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1708)
 
 ***
 
 ### SetMultiSigAdminParams
 
-Defined in: [api/procedures/types.ts:1900](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1900)
+Defined in: [api/procedures/types.ts:1911](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1911)
 
 #### Properties
 
@@ -3530,7 +3554,7 @@ Defined in: [api/procedures/types.ts:1900](https://github.com/PolymeshAssociatio
 
 > **admin**: `string` \| [`Identity`](../wiki/api.entities.Identity#identity) \| `null`
 
-Defined in: [api/procedures/types.ts:1904](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1904)
+Defined in: [api/procedures/types.ts:1915](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1915)
 
 The identity to become an admin for the MultiSig. `null` will remove the current admin
 
@@ -3538,7 +3562,7 @@ The identity to become an admin for the MultiSig. `null` will remove the current
 
 ### SetPermissionGroupParams
 
-Defined in: [api/procedures/types.ts:1845](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1845)
+Defined in: [api/procedures/types.ts:1856](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1856)
 
 This procedure can be called with:
   - An Asset's existing Custom Permission Group. The Identity will be assigned as an Agent of that Group for that Asset
@@ -3554,13 +3578,13 @@ This procedure can be called with:
 
 > **group**: [`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup#custompermissiongroup) \| [`KnownPermissionGroup`](../wiki/api.entities.KnownPermissionGroup#knownpermissiongroup) \| [`TransactionsParams`](../wiki/#transactionsparams) \| [`TxGroupParams`](../wiki/#txgroupparams)
 
-Defined in: [api/procedures/types.ts:1846](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1846)
+Defined in: [api/procedures/types.ts:1857](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1857)
 
 ***
 
 ### SetStakingControllerParams
 
-Defined in: [api/procedures/types.ts:2019](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2019)
+Defined in: [api/procedures/types.ts:2030](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2030)
 
 #### Properties
 
@@ -3568,7 +3592,7 @@ Defined in: [api/procedures/types.ts:2019](https://github.com/PolymeshAssociatio
 
 > **controller**: `string` \| [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/procedures/types.ts:2025](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2025)
+Defined in: [api/procedures/types.ts:2036](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2036)
 
 The account responsible for managing the signing stash's staking preferences
 
@@ -3580,7 +3604,7 @@ Chain v8 will ignore this argument. Instead the stash will become its own contro
 
 ### SetStakingPayeeParams
 
-Defined in: [api/procedures/types.ts:2028](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2028)
+Defined in: [api/procedures/types.ts:2039](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2039)
 
 #### Properties
 
@@ -3588,7 +3612,7 @@ Defined in: [api/procedures/types.ts:2028](https://github.com/PolymeshAssociatio
 
 > **autoStake**: `boolean`
 
-Defined in: [api/procedures/types.ts:2038](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2038)
+Defined in: [api/procedures/types.ts:2049](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2049)
 
 If set to true then rewards will be auto staked in order to compound
 
@@ -3600,7 +3624,7 @@ The payee must be the stash account in order to auto stake
 
 > **payee**: `string` \| [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/procedures/types.ts:2032](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2032)
+Defined in: [api/procedures/types.ts:2043](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2043)
 
 The account who will receive the staking rewards
 
@@ -3608,7 +3632,7 @@ The account who will receive the staking rewards
 
 ### SkipChecksOpt
 
-Defined in: [api/procedures/types.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L93)
+Defined in: [api/procedures/types.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L93)
 
 #### Properties
 
@@ -3616,7 +3640,7 @@ Defined in: [api/procedures/types.ts:93](https://github.com/PolymeshAssociation/
 
 > `optional` **accountFrozen?**: `boolean`
 
-Defined in: [api/procedures/types.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L109)
+Defined in: [api/procedures/types.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L109)
 
 whether to skip the account frozen check
 
@@ -3624,7 +3648,7 @@ whether to skip the account frozen check
 
 > `optional` **agentPermissions?**: `boolean`
 
-Defined in: [api/procedures/types.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L105)
+Defined in: [api/procedures/types.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L105)
 
 whether to skip the agent permissions check
 
@@ -3632,7 +3656,7 @@ whether to skip the agent permissions check
 
 > `optional` **identity?**: `boolean`
 
-Defined in: [api/procedures/types.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L113)
+Defined in: [api/procedures/types.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L113)
 
 whether to skip the identity check (i.e. whether the signing Account has an associated Identity)
 
@@ -3640,7 +3664,7 @@ whether to skip the identity check (i.e. whether the signing Account has an asso
 
 > `optional` **roles?**: `boolean`
 
-Defined in: [api/procedures/types.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L97)
+Defined in: [api/procedures/types.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L97)
 
 whether to skip the roles check
 
@@ -3648,7 +3672,7 @@ whether to skip the roles check
 
 > `optional` **signerPermissions?**: `boolean`
 
-Defined in: [api/procedures/types.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L101)
+Defined in: [api/procedures/types.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L101)
 
 whether to skip the signer permissions check
 
@@ -3656,7 +3680,7 @@ whether to skip the signer permissions check
 
 ### SubsidizeAccountParams
 
-Defined in: [api/procedures/types.ts:781](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L781)
+Defined in: [api/procedures/types.ts:781](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L781)
 
 #### Properties
 
@@ -3664,7 +3688,7 @@ Defined in: [api/procedures/types.ts:781](https://github.com/PolymeshAssociation
 
 > **allowance**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:789](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L789)
+Defined in: [api/procedures/types.ts:789](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L789)
 
 amount of POLYX to be subsidized. This can be increased/decreased later on
 
@@ -3672,7 +3696,7 @@ amount of POLYX to be subsidized. This can be increased/decreased later on
 
 > **beneficiary**: `string` \| [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/procedures/types.ts:785](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L785)
+Defined in: [api/procedures/types.ts:785](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L785)
 
 Account to subsidize
 
@@ -3680,7 +3704,7 @@ Account to subsidize
 
 ### TickerOwnerRole
 
-Defined in: [api/procedures/types.ts:287](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L287)
+Defined in: [api/procedures/types.ts:287](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L287)
 
 #### Properties
 
@@ -3688,19 +3712,19 @@ Defined in: [api/procedures/types.ts:287](https://github.com/PolymeshAssociation
 
 > **ticker**: `string`
 
-Defined in: [api/procedures/types.ts:289](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L289)
+Defined in: [api/procedures/types.ts:289](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L289)
 
 ##### type
 
 > **type**: [`TickerOwner`](../wiki/#tickerowner)
 
-Defined in: [api/procedures/types.ts:288](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L288)
+Defined in: [api/procedures/types.ts:288](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L288)
 
 ***
 
 ### TransactionsParams
 
-Defined in: [api/procedures/types.ts:1825](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1825)
+Defined in: [api/procedures/types.ts:1836](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1836)
 
 #### Extends
 
@@ -3712,7 +3736,7 @@ Defined in: [api/procedures/types.ts:1825](https://github.com/PolymeshAssociatio
 
 > **asset**: `string` \| [`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset)
 
-Defined in: [api/procedures/types.ts:1822](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1822)
+Defined in: [api/procedures/types.ts:1833](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1833)
 
 Asset over which the Identity will be granted permissions
 
@@ -3724,7 +3748,7 @@ Asset over which the Identity will be granted permissions
 
 > **transactions**: [`TransactionPermissions`](../wiki/api.entities.types#transactionpermissions) \| `null`
 
-Defined in: [api/procedures/types.ts:1829](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1829)
+Defined in: [api/procedures/types.ts:1840](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1840)
 
 a null value means full permissions
 
@@ -3732,7 +3756,7 @@ a null value means full permissions
 
 ### TransferAssetOwnershipParams
 
-Defined in: [api/procedures/types.ts:1432](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1432)
+Defined in: [api/procedures/types.ts:1443](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1443)
 
 #### Properties
 
@@ -3740,7 +3764,7 @@ Defined in: [api/procedures/types.ts:1432](https://github.com/PolymeshAssociatio
 
 > `optional` **expiry?**: `Date`
 
-Defined in: [api/procedures/types.ts:1437](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1437)
+Defined in: [api/procedures/types.ts:1448](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1448)
 
 date at which the authorization request for transfer expires (optional)
 
@@ -3748,13 +3772,13 @@ date at which the authorization request for transfer expires (optional)
 
 > **target**: `string` \| [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/procedures/types.ts:1433](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1433)
+Defined in: [api/procedures/types.ts:1444](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1444)
 
 ***
 
 ### TransferPolyxParams
 
-Defined in: [api/procedures/types.ts:1046](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1046)
+Defined in: [api/procedures/types.ts:1053](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1053)
 
 #### Properties
 
@@ -3762,7 +3786,7 @@ Defined in: [api/procedures/types.ts:1046](https://github.com/PolymeshAssociatio
 
 > **amount**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:1054](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1054)
+Defined in: [api/procedures/types.ts:1061](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1061)
 
 amount of POLYX to be transferred
 
@@ -3770,7 +3794,7 @@ amount of POLYX to be transferred
 
 > `optional` **memo?**: `string`
 
-Defined in: [api/procedures/types.ts:1058](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1058)
+Defined in: [api/procedures/types.ts:1065](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1065)
 
 identifier string to help differentiate transfers
 
@@ -3778,7 +3802,7 @@ identifier string to help differentiate transfers
 
 > **to**: `string` \| [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/procedures/types.ts:1050](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1050)
+Defined in: [api/procedures/types.ts:1057](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1057)
 
 Account that will receive the POLYX
 
@@ -3786,7 +3810,7 @@ Account that will receive the POLYX
 
 ### TransferRestrictionClaimCountInput
 
-Defined in: [api/procedures/types.ts:648](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L648)
+Defined in: [api/procedures/types.ts:648](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L648)
 
 #### Properties
 
@@ -3794,37 +3818,37 @@ Defined in: [api/procedures/types.ts:648](https://github.com/PolymeshAssociation
 
 > **claim**: [`InputStatClaim`](../wiki/api.entities.types#inputstatclaim)
 
-Defined in: [api/procedures/types.ts:652](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L652)
+Defined in: [api/procedures/types.ts:652](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L652)
 
 ##### issuer
 
 > **issuer**: [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/procedures/types.ts:651](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L651)
+Defined in: [api/procedures/types.ts:651](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L651)
 
 ##### max?
 
 > `optional` **max?**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:650](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L650)
+Defined in: [api/procedures/types.ts:650](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L650)
 
 ##### min
 
 > **min**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:649](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L649)
+Defined in: [api/procedures/types.ts:649](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L649)
 
 ##### type
 
 > **type**: [`ClaimCount`](../wiki/#claimcount)
 
-Defined in: [api/procedures/types.ts:653](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L653)
+Defined in: [api/procedures/types.ts:653](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L653)
 
 ***
 
 ### TransferRestrictionInputClaimPercentage
 
-Defined in: [api/procedures/types.ts:655](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L655)
+Defined in: [api/procedures/types.ts:655](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L655)
 
 #### Properties
 
@@ -3832,37 +3856,37 @@ Defined in: [api/procedures/types.ts:655](https://github.com/PolymeshAssociation
 
 > **claim**: [`InputStatClaim`](../wiki/api.entities.types#inputstatclaim)
 
-Defined in: [api/procedures/types.ts:659](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L659)
+Defined in: [api/procedures/types.ts:659](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L659)
 
 ##### issuer
 
 > **issuer**: [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/procedures/types.ts:658](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L658)
+Defined in: [api/procedures/types.ts:658](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L658)
 
 ##### max
 
 > **max**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:657](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L657)
+Defined in: [api/procedures/types.ts:657](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L657)
 
 ##### min
 
 > **min**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:656](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L656)
+Defined in: [api/procedures/types.ts:656](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L656)
 
 ##### type
 
 > **type**: [`ClaimPercentage`](../wiki/#claimpercentage)
 
-Defined in: [api/procedures/types.ts:660](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L660)
+Defined in: [api/procedures/types.ts:660](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L660)
 
 ***
 
 ### TransferRestrictionInputCount
 
-Defined in: [api/procedures/types.ts:607](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L607)
+Defined in: [api/procedures/types.ts:607](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L607)
 
 #### Properties
 
@@ -3870,19 +3894,19 @@ Defined in: [api/procedures/types.ts:607](https://github.com/PolymeshAssociation
 
 > **count**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:608](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L608)
+Defined in: [api/procedures/types.ts:608](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L608)
 
 ##### type
 
 > **type**: [`Count`](../wiki/#count)
 
-Defined in: [api/procedures/types.ts:609](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L609)
+Defined in: [api/procedures/types.ts:609](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L609)
 
 ***
 
 ### TransferRestrictionInputPercentage
 
-Defined in: [api/procedures/types.ts:643](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L643)
+Defined in: [api/procedures/types.ts:643](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L643)
 
 #### Properties
 
@@ -3890,19 +3914,19 @@ Defined in: [api/procedures/types.ts:643](https://github.com/PolymeshAssociation
 
 > **percentage**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:644](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L644)
+Defined in: [api/procedures/types.ts:644](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L644)
 
 ##### type
 
 > **type**: [`Percentage`](../wiki/#percentage)
 
-Defined in: [api/procedures/types.ts:645](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L645)
+Defined in: [api/procedures/types.ts:645](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L645)
 
 ***
 
 ### TransferTickerOwnershipParams
 
-Defined in: [api/procedures/types.ts:1720](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1720)
+Defined in: [api/procedures/types.ts:1731](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1731)
 
 #### Properties
 
@@ -3910,7 +3934,7 @@ Defined in: [api/procedures/types.ts:1720](https://github.com/PolymeshAssociatio
 
 > `optional` **expiry?**: `Date`
 
-Defined in: [api/procedures/types.ts:1725](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1725)
+Defined in: [api/procedures/types.ts:1736](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1736)
 
 date at which the authorization request for transfer expires (optional)
 
@@ -3918,13 +3942,13 @@ date at which the authorization request for transfer expires (optional)
 
 > **target**: `string` \| [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/procedures/types.ts:1721](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1721)
+Defined in: [api/procedures/types.ts:1732](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1732)
 
 ***
 
 ### TxData
 
-Defined in: [api/procedures/types.ts:260](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L260)
+Defined in: [api/procedures/types.ts:260](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L260)
 
 Transaction data for display purposes
 
@@ -3940,7 +3964,7 @@ Transaction data for display purposes
 
 > **args**: `Args`
 
-Defined in: [api/procedures/types.ts:268](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L268)
+Defined in: [api/procedures/types.ts:268](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L268)
 
 arguments with which the transaction will be called
 
@@ -3948,7 +3972,7 @@ arguments with which the transaction will be called
 
 > **tag**: `TxTag`
 
-Defined in: [api/procedures/types.ts:264](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L264)
+Defined in: [api/procedures/types.ts:264](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L264)
 
 transaction string identifier
 
@@ -3956,7 +3980,7 @@ transaction string identifier
 
 ### TxGroupParams
 
-Defined in: [api/procedures/types.ts:1832](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1832)
+Defined in: [api/procedures/types.ts:1843](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1843)
 
 #### Extends
 
@@ -3968,7 +3992,7 @@ Defined in: [api/procedures/types.ts:1832](https://github.com/PolymeshAssociatio
 
 > **asset**: `string` \| [`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset)
 
-Defined in: [api/procedures/types.ts:1822](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1822)
+Defined in: [api/procedures/types.ts:1833](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1833)
 
 Asset over which the Identity will be granted permissions
 
@@ -3980,13 +4004,13 @@ Asset over which the Identity will be granted permissions
 
 > **transactionGroups**: ([`AdvancedAssetManagement`](../wiki/#advancedassetmanagement) \| [`AssetManagement`](../wiki/#assetmanagement) \| [`AssetDocumentManagement`](../wiki/#assetdocumentmanagement) \| [`AssetMetadataManagement`](../wiki/#assetmetadatamanagement) \| [`CapitalDistribution`](../wiki/#capitaldistribution) \| [`CheckpointManagement`](../wiki/#checkpointmanagement) \| [`ComplianceManagement`](../wiki/#compliancemanagement) \| [`CorporateActionsManagement`](../wiki/#corporateactionsmanagement) \| [`CorporateBallotManagement`](../wiki/#corporateballotmanagement) \| [`ExternalAgentManagement`](../wiki/#externalagentmanagement) \| [`Issuance`](../wiki/#issuance) \| [`Redemption`](../wiki/#redemption) \| [`StoManagement`](../wiki/#stomanagement) \| [`TrustedClaimIssuersManagement`](../wiki/#trustedclaimissuersmanagement))[]
 
-Defined in: [api/procedures/types.ts:1833](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1833)
+Defined in: [api/procedures/types.ts:1844](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1844)
 
 ***
 
 ### UnlinkChildParams
 
-Defined in: [api/procedures/types.ts:1968](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1968)
+Defined in: [api/procedures/types.ts:1979](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1979)
 
 #### Properties
 
@@ -3994,13 +4018,13 @@ Defined in: [api/procedures/types.ts:1968](https://github.com/PolymeshAssociatio
 
 > **child**: `string` \| [`ChildIdentity`](../wiki/api.entities.Identity.ChildIdentity#childidentity)
 
-Defined in: [api/procedures/types.ts:1969](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1969)
+Defined in: [api/procedures/types.ts:1980](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1980)
 
 ***
 
 ### UpdatePolyxBondParams
 
-Defined in: [api/procedures/types.ts:2041](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2041)
+Defined in: [api/procedures/types.ts:2052](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2052)
 
 #### Properties
 
@@ -4008,7 +4032,7 @@ Defined in: [api/procedures/types.ts:2041](https://github.com/PolymeshAssociatio
 
 > **amount**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:2045](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2045)
+Defined in: [api/procedures/types.ts:2056](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2056)
 
 The amount of POLYX to unbond from staking
 
@@ -4016,7 +4040,7 @@ The amount of POLYX to unbond from staking
 
 ### UpdateVenueSignersParams
 
-Defined in: [api/procedures/types.ts:1275](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1275)
+Defined in: [api/procedures/types.ts:1286](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1286)
 
 #### Properties
 
@@ -4024,13 +4048,13 @@ Defined in: [api/procedures/types.ts:1275](https://github.com/PolymeshAssociatio
 
 > **signers**: (`string` \| [`Account`](../wiki/api.entities.Account#account))[]
 
-Defined in: [api/procedures/types.ts:1276](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1276)
+Defined in: [api/procedures/types.ts:1287](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1287)
 
 ***
 
 ### VenueOwnerRole
 
-Defined in: [api/procedures/types.ts:300](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L300)
+Defined in: [api/procedures/types.ts:300](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L300)
 
 #### Properties
 
@@ -4038,19 +4062,19 @@ Defined in: [api/procedures/types.ts:300](https://github.com/PolymeshAssociation
 
 > **type**: [`VenueOwner`](../wiki/#venueowner)
 
-Defined in: [api/procedures/types.ts:301](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L301)
+Defined in: [api/procedures/types.ts:301](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L301)
 
 ##### venueId
 
 > **venueId**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:302](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L302)
+Defined in: [api/procedures/types.ts:302](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L302)
 
 ***
 
 ### WaivePermissionsParams
 
-Defined in: [api/procedures/types.ts:1814](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1814)
+Defined in: [api/procedures/types.ts:1825](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1825)
 
 #### Properties
 
@@ -4058,7 +4082,7 @@ Defined in: [api/procedures/types.ts:1814](https://github.com/PolymeshAssociatio
 
 > **asset**: `string` \| [`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset)
 
-Defined in: [api/procedures/types.ts:1815](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1815)
+Defined in: [api/procedures/types.ts:1826](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1826)
 
 ## Type Aliases
 
@@ -4066,7 +4090,7 @@ Defined in: [api/procedures/types.ts:1815](https://github.com/PolymeshAssociatio
 
 > **AddAssetStatParams** = `object` & [`AddCountStatParams`](../wiki/#addcountstatparams) \| [`AddBalanceStatParams`](../wiki/#addbalancestatparams) \| [`AddClaimCountStatParams`](../wiki/#addclaimcountstatparams) \| [`AddClaimBalanceStatParams`](../wiki/#addclaimbalancestatparams)
 
-Defined in: [api/procedures/types.ts:555](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L555)
+Defined in: [api/procedures/types.ts:555](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L555)
 
 #### Type Declaration
 
@@ -4080,7 +4104,7 @@ Defined in: [api/procedures/types.ts:555](https://github.com/PolymeshAssociation
 
 > **AddBalanceStatInput** = `object`
 
-Defined in: [api/procedures/types.ts:498](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L498)
+Defined in: [api/procedures/types.ts:498](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L498)
 
 #### Properties
 
@@ -4088,7 +4112,7 @@ Defined in: [api/procedures/types.ts:498](https://github.com/PolymeshAssociation
 
 > `optional` **balance?**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:505](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L505)
+Defined in: [api/procedures/types.ts:505](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L505)
 
 The total asset holder balance value for the stat
 
@@ -4103,7 +4127,7 @@ If not provided when enabling a stat, it will default to zero.
 
 > **AddBalanceStatParams** = [`AddBalanceStatInput`](../wiki/#addbalancestatinput) & `object`
 
-Defined in: [api/procedures/types.ts:508](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L508)
+Defined in: [api/procedures/types.ts:508](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L508)
 
 #### Type Declaration
 
@@ -4117,7 +4141,7 @@ Defined in: [api/procedures/types.ts:508](https://github.com/PolymeshAssociation
 
 > **AddClaimBalanceStatParams** = [`ClaimBalanceStatInput`](../wiki/#claimbalancestatinput) & `object`
 
-Defined in: [api/procedures/types.ts:551](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L551)
+Defined in: [api/procedures/types.ts:551](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L551)
 
 #### Type Declaration
 
@@ -4131,7 +4155,7 @@ Defined in: [api/procedures/types.ts:551](https://github.com/PolymeshAssociation
 
 > **AddClaimCountStatParams** = [`ClaimCountStatInput`](../wiki/api.entities.types#claimcountstatinput) & `object`
 
-Defined in: [api/procedures/types.ts:512](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L512)
+Defined in: [api/procedures/types.ts:512](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L512)
 
 #### Type Declaration
 
@@ -4145,7 +4169,7 @@ Defined in: [api/procedures/types.ts:512](https://github.com/PolymeshAssociation
 
 > **AddCountStatParams** = [`AddCountStatInput`](../wiki/api.entities.types#addcountstatinput) & `object`
 
-Defined in: [api/procedures/types.ts:494](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L494)
+Defined in: [api/procedures/types.ts:494](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L494)
 
 #### Type Declaration
 
@@ -4159,7 +4183,7 @@ Defined in: [api/procedures/types.ts:494](https://github.com/PolymeshAssociation
 
 > **AddCountTransferRestrictionParams** = [`CountTransferRestrictionInput`](../wiki/#counttransferrestrictioninput) & `object`
 
-Defined in: [api/procedures/types.ts:672](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L672)
+Defined in: [api/procedures/types.ts:672](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L672)
 
 #### Type Declaration
 
@@ -4173,7 +4197,7 @@ Defined in: [api/procedures/types.ts:672](https://github.com/PolymeshAssociation
 
 > **AddInstructionParams** = `object` & \{ `endBlock?`: `BigNumber`; \} \| \{ `endAfterBlock?`: `BigNumber`; \} \| \{ `endAfterLock?`: `true`; \}
 
-Defined in: [api/procedures/types.ts:1087](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1087)
+Defined in: [api/procedures/types.ts:1094](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1094)
 
 #### Type Declaration
 
@@ -4217,7 +4241,7 @@ date at which the trade was executed (optional, for off chain trades)
 
 > **AddInstructionWithVenueIdParams** = [`AddInstructionParams`](../wiki/#addinstructionparams) & `object`
 
-Defined in: [api/procedures/types.ts:1138](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1138)
+Defined in: [api/procedures/types.ts:1145](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1145)
 
 #### Type Declaration
 
@@ -4231,7 +4255,7 @@ Defined in: [api/procedures/types.ts:1138](https://github.com/PolymeshAssociatio
 
 > **AffirmAsMediatorParams** = `object`
 
-Defined in: [api/procedures/types.ts:1234](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1234)
+Defined in: [api/procedures/types.ts:1245](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1245)
 
 #### Properties
 
@@ -4239,7 +4263,7 @@ Defined in: [api/procedures/types.ts:1234](https://github.com/PolymeshAssociatio
 
 > `optional` **expiry?**: `Date`
 
-Defined in: [api/procedures/types.ts:1235](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1235)
+Defined in: [api/procedures/types.ts:1246](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1246)
 
 ***
 
@@ -4247,7 +4271,7 @@ Defined in: [api/procedures/types.ts:1235](https://github.com/PolymeshAssociatio
 
 > **AffirmInstructionParams** = `object`
 
-Defined in: [api/procedures/types.ts:1218](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1218)
+Defined in: [api/procedures/types.ts:1229](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1229)
 
 #### Properties
 
@@ -4255,7 +4279,7 @@ Defined in: [api/procedures/types.ts:1218](https://github.com/PolymeshAssociatio
 
 > `optional` **holders?**: [`AssetHolderLike`](../wiki/api.entities.types#assetholderlike)[]
 
-Defined in: [api/procedures/types.ts:1224](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1224)
+Defined in: [api/procedures/types.ts:1235](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1235)
 
 (optional) Asset holders that the signer controls and wants to affirm the instruction
 
@@ -4267,7 +4291,7 @@ if empty, all the legs containing any custodied portfolios or accounts of of the
 
 > `optional` **receipts?**: [`OffChainAffirmationReceipt`](../wiki/#offchainaffirmationreceipt)[]
 
-Defined in: [api/procedures/types.ts:1231](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1231)
+Defined in: [api/procedures/types.ts:1242](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1242)
 
 (optional) list of offchain receipts required for affirming offchain legs(if any) in the instruction
 
@@ -4279,7 +4303,7 @@ Receipt can be generated using [generateOffChainAffirmationReceipt](../wiki/api.
 
 > **AgentTxGroup** = *typeof* [`AGENT_TX_GROUP_VALUES`](../wiki/types.txGroupConstants#agent_tx_group_values)\[`number`\]
 
-Defined in: [api/procedures/types.ts:486](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L486)
+Defined in: [api/procedures/types.ts:486](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L486)
 
 Type-level union of the `TxGroup` values that External Agents can use.
 
@@ -4293,7 +4317,7 @@ Type-level union of the `TxGroup` values that External Agents can use.
 
 > **AllowIdentityToCreatePortfoliosParams** = `object`
 
-Defined in: [api/procedures/types.ts:1980](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1980)
+Defined in: [api/procedures/types.ts:1991](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1991)
 
 #### Properties
 
@@ -4301,7 +4325,7 @@ Defined in: [api/procedures/types.ts:1980](https://github.com/PolymeshAssociatio
 
 > **did**: [`Identity`](../wiki/api.entities.Identity#identity) \| `string`
 
-Defined in: [api/procedures/types.ts:1981](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1981)
+Defined in: [api/procedures/types.ts:1992](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1992)
 
 ***
 
@@ -4309,7 +4333,7 @@ Defined in: [api/procedures/types.ts:1981](https://github.com/PolymeshAssociatio
 
 > **AssetHolderId** = `string` \| [`PortfolioId`](../wiki/#portfolioid-4)
 
-Defined in: [api/procedures/types.ts:310](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L310)
+Defined in: [api/procedures/types.ts:310](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L310)
 
 ***
 
@@ -4317,7 +4341,7 @@ Defined in: [api/procedures/types.ts:310](https://github.com/PolymeshAssociation
 
 > **BatchIssueNftParams** = `object`
 
-Defined in: [api/procedures/types.ts:1374](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1374)
+Defined in: [api/procedures/types.ts:1385](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1385)
 
 #### Properties
 
@@ -4325,7 +4349,7 @@ Defined in: [api/procedures/types.ts:1374](https://github.com/PolymeshAssociatio
 
 > **metadataList**: [`NftMetadataInput`](../wiki/#nftmetadatainput)[][]
 
-Defined in: [api/procedures/types.ts:1378](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1378)
+Defined in: [api/procedures/types.ts:1389](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1389)
 
 List of metadata for each NFT to be issued
 
@@ -4333,7 +4357,7 @@ List of metadata for each NFT to be issued
 
 > `optional` **portfolioId?**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:1382](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1382)
+Defined in: [api/procedures/types.ts:1393](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1393)
 
 portfolio to which the NFTCollection will be issued (optional, default is the default portfolio)
 
@@ -4343,7 +4367,7 @@ portfolio to which the NFTCollection will be issued (optional, default is the de
 
 > **CastBallotVoteParams** = `object`
 
-Defined in: [api/procedures/types.ts:2102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2102)
+Defined in: [api/procedures/types.ts:2113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2113)
 
 #### Properties
 
@@ -4351,7 +4375,7 @@ Defined in: [api/procedures/types.ts:2102](https://github.com/PolymeshAssociatio
 
 > **votes**: [`BallotVote`](../wiki/api.entities.CorporateBallot.types#ballotvote)[][]
 
-Defined in: [api/procedures/types.ts:2107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2107)
+Defined in: [api/procedures/types.ts:2118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2118)
 
 The votes to be cast.
 
@@ -4365,7 +4389,7 @@ Votes for all motion choices must be provided.
 
 > **ClaimBalanceStatInput** = \{ `claimType`: [`Accredited`](../wiki/api.entities.types#accredited); `issuer`: [`Identity`](../wiki/api.entities.Identity#identity); `value?`: \{ `accredited`: `BigNumber`; `nonAccredited`: `BigNumber`; \}; \} \| \{ `claimType`: [`Affiliate`](../wiki/api.entities.types#affiliate); `issuer`: [`Identity`](../wiki/api.entities.Identity#identity); `value?`: \{ `affiliate`: `BigNumber`; `nonAffiliate`: `BigNumber`; \}; \} \| \{ `claimType`: [`Jurisdiction`](../wiki/api.entities.types#jurisdiction); `issuer`: [`Identity`](../wiki/api.entities.Identity#identity); `value?`: `object`[]; \}
 
-Defined in: [api/procedures/types.ts:516](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L516)
+Defined in: [api/procedures/types.ts:516](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L516)
 
 #### Union Members
 
@@ -4464,7 +4488,7 @@ If not provided when enabling a stat, values will default to zero.
 
 > **CollectionKeyInput** = [`GlobalCollectionKeyInput`](../wiki/#globalcollectionkeyinput) \| [`LocalCollectionKeyInput`](../wiki/#localcollectionkeyinput)
 
-Defined in: [api/procedures/types.ts:878](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L878)
+Defined in: [api/procedures/types.ts:878](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L878)
 
 Global key must be registered. local keys must provide a specification as they are created with the NftCollection
 
@@ -4474,7 +4498,7 @@ Global key must be registered. local keys must provide a specification as they a
 
 > **CorporateBallotParams** = `Omit`\<[`CreateBallotParams`](../wiki/#createballotparams), `"declarationDate"` \| `"rcv"`\> & `object`
 
-Defined in: [api/procedures/types.ts:2091](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2091)
+Defined in: [api/procedures/types.ts:2102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2102)
 
 #### Type Declaration
 
@@ -4492,7 +4516,7 @@ Defined in: [api/procedures/types.ts:2091](https://github.com/PolymeshAssociatio
 
 > **GenericPolymeshTransaction**\<`ProcedureReturnValue`, `ReturnValue`\> = [`PolymeshTransaction`](../wiki/base.PolymeshTransaction#polymeshtransaction)\<`ProcedureReturnValue`, `ReturnValue`\> \| [`PolymeshTransactionBatch`](../wiki/base.PolymeshTransactionBatch#polymeshtransactionbatch)\<`ProcedureReturnValue`, `ReturnValue`\>
 
-Defined in: [api/procedures/types.ts:247](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L247)
+Defined in: [api/procedures/types.ts:247](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L247)
 
 #### Type Parameters
 
@@ -4507,7 +4531,7 @@ Defined in: [api/procedures/types.ts:247](https://github.com/PolymeshAssociation
 
 > **InitiateCorporateActionParams** = `object`
 
-Defined in: [api/procedures/types.ts:2110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2110)
+Defined in: [api/procedures/types.ts:2121](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2121)
 
 #### Properties
 
@@ -4515,7 +4539,7 @@ Defined in: [api/procedures/types.ts:2110](https://github.com/PolymeshAssociatio
 
 > **checkpoint**: [`InputCaCheckpoint`](../wiki/api.entities.Asset.Fungible.Checkpoints.types#inputcacheckpoint) \| `null`
 
-Defined in: [api/procedures/types.ts:2129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2129)
+Defined in: [api/procedures/types.ts:2140](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2140)
 
 The checkpoint of the Corporate Action (the record date on which the Corporate Action is applied)
 
@@ -4523,7 +4547,7 @@ The checkpoint of the Corporate Action (the record date on which the Corporate A
 
 > **declarationDate**: `Date`
 
-Defined in: [api/procedures/types.ts:2119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2119)
+Defined in: [api/procedures/types.ts:2130](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2130)
 
 The date on which the Corporate Action is declared
 
@@ -4531,7 +4555,7 @@ The date on which the Corporate Action is declared
 
 > **defaultTaxWithholding**: `BigNumber` \| `null`
 
-Defined in: [api/procedures/types.ts:2144](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2144)
+Defined in: [api/procedures/types.ts:2155](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2155)
 
 The default tax withholding to be applied to the Corporate Action
 
@@ -4539,7 +4563,7 @@ The default tax withholding to be applied to the Corporate Action
 
 > **description**: `string`
 
-Defined in: [api/procedures/types.ts:2124](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2124)
+Defined in: [api/procedures/types.ts:2135](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2135)
 
 The description of the Corporate Action
 
@@ -4547,7 +4571,7 @@ The description of the Corporate Action
 
 > **kind**: [`CorporateActionKind`](../wiki/api.entities.CorporateActionBase.types#corporateactionkind)
 
-Defined in: [api/procedures/types.ts:2114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2114)
+Defined in: [api/procedures/types.ts:2125](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2125)
 
 The kind of Corporate Action to initiate
 
@@ -4555,7 +4579,7 @@ The kind of Corporate Action to initiate
 
 > **targets**: [`InputCorporateActionTargets`](../wiki/#inputcorporateactiontargets) \| `null`
 
-Defined in: [api/procedures/types.ts:2139](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2139)
+Defined in: [api/procedures/types.ts:2150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2150)
 
 The targets of the Corporate Action
 
@@ -4563,7 +4587,7 @@ The targets of the Corporate Action
 
 > **taxWithholdings**: [`InputTaxWithholding`](../wiki/api.entities.CorporateActionBase.types#inputtaxwithholding)[]
 
-Defined in: [api/procedures/types.ts:2134](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2134)
+Defined in: [api/procedures/types.ts:2145](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2145)
 
 The tax withholdings to be applied to the Corporate Action
 
@@ -4573,7 +4597,7 @@ The tax withholdings to be applied to the Corporate Action
 
 > **InputCorporateActionTargets** = [`Modify`](../wiki/types.utils#modify)\<[`CorporateActionTargets`](../wiki/api.entities.CorporateActionBase.types#corporateactiontargets), \{ `identities`: (`string` \| [`Identity`](../wiki/api.entities.Identity#identity))[]; \}\>
 
-Defined in: [api/procedures/types.ts:230](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L230)
+Defined in: [api/procedures/types.ts:230](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L230)
 
 Targets of a corporate action in a flexible structure for input purposes
 
@@ -4583,7 +4607,7 @@ Targets of a corporate action in a flexible structure for input purposes
 
 > **InputCorporateActionTaxWithholdings** = [`Modify`](../wiki/types.utils#modify)\<[`TaxWithholding`](../wiki/api.entities.CorporateActionBase.types#taxwithholding), \{ `identity`: `string` \| [`Identity`](../wiki/api.entities.Identity#identity); \}\>[]
 
-Defined in: [api/procedures/types.ts:240](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L240)
+Defined in: [api/procedures/types.ts:240](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L240)
 
 Per-Identity tax withholdings of a corporate action in a flexible structure for input purposes
 
@@ -4593,7 +4617,7 @@ Per-Identity tax withholdings of a corporate action in a flexible structure for 
 
 > **InstructionLeg** = [`InstructionFungibleLeg`](../wiki/#instructionfungibleleg) \| [`InstructionNftLeg`](../wiki/#instructionnftleg) \| [`InstructionOffChainLeg`](../wiki/#instructionoffchainleg)
 
-Defined in: [api/procedures/types.ts:1085](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1085)
+Defined in: [api/procedures/types.ts:1092](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1092)
 
 ***
 
@@ -4601,7 +4625,7 @@ Defined in: [api/procedures/types.ts:1085](https://github.com/PolymeshAssociatio
 
 > **InvestInOfferingParams** = `object` & \{ `fundingPortfolio`: [`PortfolioLike`](../wiki/api.entities.types#portfoliolike); \} \| \{ `offChainFundingReceipt`: [`OffChainFundingReceipt`](../wiki/api.entities.Offering.types#offchainfundingreceipt); `offChainTicker`: `string`; \}
 
-Defined in: [api/procedures/types.ts:1775](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1775)
+Defined in: [api/procedures/types.ts:1786](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1786)
 
 ***
 
@@ -4609,7 +4633,7 @@ Defined in: [api/procedures/types.ts:1775](https://github.com/PolymeshAssociatio
 
 > **IssueNftParams** = `object`
 
-Defined in: [api/procedures/types.ts:1366](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1366)
+Defined in: [api/procedures/types.ts:1377](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1377)
 
 #### Properties
 
@@ -4617,13 +4641,13 @@ Defined in: [api/procedures/types.ts:1366](https://github.com/PolymeshAssociatio
 
 > **metadata**: [`NftMetadataInput`](../wiki/#nftmetadatainput)[]
 
-Defined in: [api/procedures/types.ts:1367](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1367)
+Defined in: [api/procedures/types.ts:1378](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1378)
 
 ##### portfolioId?
 
 > `optional` **portfolioId?**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:1371](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1371)
+Defined in: [api/procedures/types.ts:1382](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1382)
 
 portfolio to which the NFTCollection will be issued (optional, default is the default portfolio)
 
@@ -4633,7 +4657,7 @@ portfolio to which the NFTCollection will be issued (optional, default is the de
 
 > **ModifyAssetParams** = \{ `assetType?`: [`KnownAssetType`](../wiki/api.entities.Asset.types#knownassettype) \| `string` \| `BigNumber`; `fundingRound?`: `string`; `identifiers?`: [`SecurityIdentifier`](../wiki/api.entities.Asset.types#securityidentifier)[]; `makeDivisible?`: `true`; `name`: `string`; \} \| \{ `assetType?`: [`KnownAssetType`](../wiki/api.entities.Asset.types#knownassettype) \| `string` \| `BigNumber`; `fundingRound?`: `string`; `identifiers?`: [`SecurityIdentifier`](../wiki/api.entities.Asset.types#securityidentifier)[]; `makeDivisible`: `true`; `name?`: `string`; \} \| \{ `assetType?`: [`KnownAssetType`](../wiki/api.entities.Asset.types#knownassettype) \| `string` \| `BigNumber`; `fundingRound`: `string`; `identifiers?`: [`SecurityIdentifier`](../wiki/api.entities.Asset.types#securityidentifier)[]; `makeDivisible?`: `true`; `name?`: `string`; \} \| \{ `assetType?`: [`KnownAssetType`](../wiki/api.entities.Asset.types#knownassettype) \| `string` \| `BigNumber`; `fundingRound?`: `string`; `identifiers`: [`SecurityIdentifier`](../wiki/api.entities.Asset.types#securityidentifier)[]; `makeDivisible?`: `true`; `name?`: `string`; \} \| \{ `assetType`: [`KnownAssetType`](../wiki/api.entities.Asset.types#knownassettype) \| `string` \| `BigNumber`; `fundingRound?`: `string`; `identifiers?`: [`SecurityIdentifier`](../wiki/api.entities.Asset.types#securityidentifier)[]; `makeDivisible?`: `true`; `name?`: `string`; \}
 
-Defined in: [api/procedures/types.ts:1320](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1320)
+Defined in: [api/procedures/types.ts:1331](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1331)
 
 #### Union Members
 
@@ -4693,7 +4717,7 @@ makes an indivisible Asset divisible
 
 > **ModifyCaDefaultConfigParams** = \{ `defaultTaxWithholding`: `BigNumber`; `targets?`: [`InputTargets`](../wiki/api.entities.CorporateActionBase.types#inputtargets); `taxWithholdings?`: [`InputTaxWithholding`](../wiki/api.entities.CorporateActionBase.types#inputtaxwithholding)[]; \} \| \{ `defaultTaxWithholding?`: `BigNumber`; `targets`: [`InputTargets`](../wiki/api.entities.CorporateActionBase.types#inputtargets); `taxWithholdings?`: [`InputTaxWithholding`](../wiki/api.entities.CorporateActionBase.types#inputtaxwithholding)[]; \} \| \{ `defaultTaxWithholding?`: `BigNumber`; `targets?`: [`InputTargets`](../wiki/api.entities.CorporateActionBase.types#inputtargets); `taxWithholdings`: [`InputTaxWithholding`](../wiki/api.entities.CorporateActionBase.types#inputtaxwithholding)[]; \}
 
-Defined in: [api/procedures/types.ts:1514](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1514)
+Defined in: [api/procedures/types.ts:1525](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1525)
 
 ***
 
@@ -4701,7 +4725,7 @@ Defined in: [api/procedures/types.ts:1514](https://github.com/PolymeshAssociatio
 
 > **ModifyClaimsParams** = [`AddClaimsParams`](../wiki/#addclaimsparams) \| [`EditClaimsParams`](../wiki/#editclaimsparams) \| [`RevokeClaimsParams`](../wiki/#revokeclaimsparams)
 
-Defined in: [api/procedures/types.ts:966](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L966)
+Defined in: [api/procedures/types.ts:966](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L966)
 
 ***
 
@@ -4709,7 +4733,7 @@ Defined in: [api/procedures/types.ts:966](https://github.com/PolymeshAssociation
 
 > **ModifyComplianceRequirementParams** = `object`
 
-Defined in: [api/procedures/types.ts:1463](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1463)
+Defined in: [api/procedures/types.ts:1474](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1474)
 
 #### Properties
 
@@ -4717,7 +4741,7 @@ Defined in: [api/procedures/types.ts:1463](https://github.com/PolymeshAssociatio
 
 > **conditions**: [`InputCondition`](../wiki/api.entities.types#inputcondition)[]
 
-Defined in: [api/procedures/types.ts:1473](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1473)
+Defined in: [api/procedures/types.ts:1484](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1484)
 
 array of conditions to replace the existing array of conditions for the requirement (identified by `id`).
   Conditions within a requirement are *AND* between them. This means that in order
@@ -4727,7 +4751,7 @@ array of conditions to replace the existing array of conditions for the requirem
 
 > **id**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:1467](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1467)
+Defined in: [api/procedures/types.ts:1478](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1478)
 
 ID of the Compliance Requirement
 
@@ -4737,7 +4761,7 @@ ID of the Compliance Requirement
 
 > **ModifyCorporateBallotParams** = `Partial`\<`Pick`\<[`CreateBallotParams`](../wiki/#createballotparams), `"meta"` \| `"endDate"` \| `"rcv"`\>\> & `object`
 
-Defined in: [api/procedures/types.ts:2096](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2096)
+Defined in: [api/procedures/types.ts:2107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2107)
 
 #### Type Declaration
 
@@ -4751,7 +4775,7 @@ Defined in: [api/procedures/types.ts:2096](https://github.com/PolymeshAssociatio
 
 > **ModifyInstructionAffirmationParams** = [`InstructionIdParams`](../wiki/#instructionidparams) & `object` & [`AffirmInstructionParams`](../wiki/#affirminstructionparams) \| `object` & [`WithdrawInstructionParams`](../wiki/#withdrawinstructionparams) \| `object` & [`RejectInstructionParams`](../wiki/#rejectinstructionparams) \| `object` & [`AffirmAsMediatorParams`](../wiki/#affirmasmediatorparams) \| \{ `operation`: [`WithdrawAsMediator`](../wiki/#withdrawasmediator) \| [`RejectAsMediator`](../wiki/#rejectasmediator); \}
 
-Defined in: [api/procedures/types.ts:1238](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1238)
+Defined in: [api/procedures/types.ts:1249](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1249)
 
 ***
 
@@ -4759,7 +4783,7 @@ Defined in: [api/procedures/types.ts:1238](https://github.com/PolymeshAssociatio
 
 > **ModifyOfferingTimesParams** = \{ `end`: `Date` \| `null`; `start?`: `Date`; \} \| \{ `end?`: `Date` \| `null`; `start`: `Date`; \} \| \{ `end`: `Date` \| `null`; `start`: `Date`; \}
 
-Defined in: [api/procedures/types.ts:1758](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1758)
+Defined in: [api/procedures/types.ts:1769](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1769)
 
 #### Union Members
 
@@ -4797,7 +4821,7 @@ new start time (optional, will be left the same if not passed)
 
 > **ModifyVenueParams** = \{ `description?`: `string`; `type`: [`VenueType`](../wiki/api.entities.Venue.types#venuetype); \} \| \{ `description`: `string`; `type?`: [`VenueType`](../wiki/api.entities.Venue.types#venuetype); \} \| \{ `description`: `string`; `type`: [`VenueType`](../wiki/api.entities.Venue.types#venuetype); \}
 
-Defined in: [api/procedures/types.ts:1706](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1706)
+Defined in: [api/procedures/types.ts:1717](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1717)
 
 ***
 
@@ -4805,7 +4829,7 @@ Defined in: [api/procedures/types.ts:1706](https://github.com/PolymeshAssociatio
 
 > **MortalityProcedureOpt** = [`ImmortalProcedureOptValue`](../wiki/#immortalprocedureoptvalue) \| [`MortalProcedureOptValue`](../wiki/#mortalprocedureoptvalue)
 
-Defined in: [api/procedures/types.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L181)
+Defined in: [api/procedures/types.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L181)
 
 ***
 
@@ -4813,7 +4837,7 @@ Defined in: [api/procedures/types.ts:181](https://github.com/PolymeshAssociation
 
 > **NftMetadataInput** = `object`
 
-Defined in: [api/procedures/types.ts:1360](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1360)
+Defined in: [api/procedures/types.ts:1371](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1371)
 
 #### Properties
 
@@ -4821,19 +4845,19 @@ Defined in: [api/procedures/types.ts:1360](https://github.com/PolymeshAssociatio
 
 > **id**: `BigNumber`
 
-Defined in: [api/procedures/types.ts:1362](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1362)
+Defined in: [api/procedures/types.ts:1373](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1373)
 
 ##### type
 
 > **type**: [`MetadataType`](../wiki/api.entities.MetadataEntry.types#metadatatype)
 
-Defined in: [api/procedures/types.ts:1361](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1361)
+Defined in: [api/procedures/types.ts:1372](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1372)
 
 ##### value
 
 > **value**: `string`
 
-Defined in: [api/procedures/types.ts:1363](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1363)
+Defined in: [api/procedures/types.ts:1374](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1374)
 
 ***
 
@@ -4841,7 +4865,7 @@ Defined in: [api/procedures/types.ts:1363](https://github.com/PolymeshAssociatio
 
 > **RegisterMetadataParams** = \{ `name`: `string`; `specs`: [`MetadataSpec`](../wiki/api.entities.MetadataEntry.types#metadataspec); \} \| \{ `details?`: [`MetadataValueDetails`](../wiki/api.entities.MetadataEntry.types#metadatavaluedetails); `name`: `string`; `specs`: [`MetadataSpec`](../wiki/api.entities.MetadataEntry.types#metadataspec); `value`: `string`; \}
 
-Defined in: [api/procedures/types.ts:1911](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1911)
+Defined in: [api/procedures/types.ts:1922](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1922)
 
 ***
 
@@ -4849,7 +4873,7 @@ Defined in: [api/procedures/types.ts:1911](https://github.com/PolymeshAssociatio
 
 > **RejectInstructionParams** = `object`
 
-Defined in: [api/procedures/types.ts:1161](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1161)
+Defined in: [api/procedures/types.ts:1168](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1168)
 
 #### Properties
 
@@ -4857,7 +4881,7 @@ Defined in: [api/procedures/types.ts:1161](https://github.com/PolymeshAssociatio
 
 > `optional` **assetHolder?**: [`AssetHolderLike`](../wiki/api.entities.types#assetholderlike)
 
-Defined in: [api/procedures/types.ts:1165](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1165)
+Defined in: [api/procedures/types.ts:1172](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1172)
 
 (optional) Asset holder that the signer controls and wants to reject the instruction
 
@@ -4867,7 +4891,7 @@ Defined in: [api/procedures/types.ts:1165](https://github.com/PolymeshAssociatio
 
 > **RevokeIdentityToCreatePortfoliosParams** = `object`
 
-Defined in: [api/procedures/types.ts:1984](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1984)
+Defined in: [api/procedures/types.ts:1995](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1995)
 
 #### Properties
 
@@ -4875,7 +4899,7 @@ Defined in: [api/procedures/types.ts:1984](https://github.com/PolymeshAssociatio
 
 > **did**: [`Identity`](../wiki/api.entities.Identity#identity) \| `string`
 
-Defined in: [api/procedures/types.ts:1985](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1985)
+Defined in: [api/procedures/types.ts:1996](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1996)
 
 ***
 
@@ -4883,7 +4907,7 @@ Defined in: [api/procedures/types.ts:1985](https://github.com/PolymeshAssociatio
 
 > **Role** = [`TickerOwnerRole`](../wiki/#tickerownerrole) \| [`CddProviderRole`](../wiki/#cddproviderrole) \| [`VenueOwnerRole`](../wiki/#venueownerrole) \| [`PortfolioCustodianRole`](../wiki/#portfoliocustodianrole) \| [`IdentityRole`](../wiki/#identityrole) \| [`DidRegistrarRole`](../wiki/#didregistrarrole)
 
-Defined in: [api/procedures/types.ts:322](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L322)
+Defined in: [api/procedures/types.ts:322](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L322)
 
 ***
 
@@ -4891,7 +4915,7 @@ Defined in: [api/procedures/types.ts:322](https://github.com/PolymeshAssociation
 
 > **RotatePrimaryKeyToSecondaryParams** = `object`
 
-Defined in: [api/procedures/types.ts:1034](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1034)
+Defined in: [api/procedures/types.ts:1041](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1041)
 
 #### Properties
 
@@ -4899,7 +4923,7 @@ Defined in: [api/procedures/types.ts:1034](https://github.com/PolymeshAssociatio
 
 > `optional` **expiry?**: `Date`
 
-Defined in: [api/procedures/types.ts:1043](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1043)
+Defined in: [api/procedures/types.ts:1050](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1050)
 
 (optional) when the generated authorization should expire
 
@@ -4907,13 +4931,13 @@ Defined in: [api/procedures/types.ts:1043](https://github.com/PolymeshAssociatio
 
 > **permissions**: [`PermissionsLike`](../wiki/api.entities.types#permissionslike)
 
-Defined in: [api/procedures/types.ts:1035](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1035)
+Defined in: [api/procedures/types.ts:1042](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1042)
 
 ##### targetAccount
 
 > **targetAccount**: `string` \| [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/procedures/types.ts:1039](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1039)
+Defined in: [api/procedures/types.ts:1046](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1046)
 
 The Account that should function as the primary key of the newly created Identity. Can be ss58 encoded address or an instance of Account
 
@@ -4923,7 +4947,7 @@ The Account that should function as the primary key of the newly created Identit
 
 > **SetMetadataParams** = \{ `details?`: [`MetadataValueDetails`](../wiki/api.entities.MetadataEntry.types#metadatavaluedetails); `value`: `string`; \} \| \{ `details`: [`MetadataValueDetails`](../wiki/api.entities.MetadataEntry.types#metadatavaluedetails); \}
 
-Defined in: [api/procedures/types.ts:1907](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1907)
+Defined in: [api/procedures/types.ts:1918](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1918)
 
 ***
 
@@ -4931,7 +4955,7 @@ Defined in: [api/procedures/types.ts:1907](https://github.com/PolymeshAssociatio
 
 > **SetTransferRestrictionParams** = [`CountTransferRestrictionInput`](../wiki/#counttransferrestrictioninput) \| [`PercentageTransferRestrictionInput`](../wiki/#percentagetransferrestrictioninput) \| [`ClaimCountTransferRestrictionInput`](../wiki/#claimcounttransferrestrictioninput) \| [`ClaimPercentageTransferRestrictionInput`](../wiki/#claimpercentagetransferrestrictioninput)
 
-Defined in: [api/procedures/types.ts:488](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L488)
+Defined in: [api/procedures/types.ts:488](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L488)
 
 ***
 
@@ -4939,7 +4963,7 @@ Defined in: [api/procedures/types.ts:488](https://github.com/PolymeshAssociation
 
 > **SetTransferRestrictionStatParams** = `object`
 
-Defined in: [api/procedures/types.ts:562](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L562)
+Defined in: [api/procedures/types.ts:562](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L562)
 
 #### Properties
 
@@ -4947,7 +4971,7 @@ Defined in: [api/procedures/types.ts:562](https://github.com/PolymeshAssociation
 
 > **stats**: ([`AddCountStatParams`](../wiki/#addcountstatparams) \| [`AddBalanceStatParams`](../wiki/#addbalancestatparams) \| [`AddClaimCountStatParams`](../wiki/#addclaimcountstatparams) \| [`AddClaimBalanceStatParams`](../wiki/#addclaimbalancestatparams))[]
 
-Defined in: [api/procedures/types.ts:563](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L563)
+Defined in: [api/procedures/types.ts:563](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L563)
 
 ***
 
@@ -4955,7 +4979,7 @@ Defined in: [api/procedures/types.ts:563](https://github.com/PolymeshAssociation
 
 > **SetVenueFilteringParams** = `object`
 
-Defined in: [api/procedures/types.ts:1923](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1923)
+Defined in: [api/procedures/types.ts:1934](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1934)
 
 #### Properties
 
@@ -4963,19 +4987,19 @@ Defined in: [api/procedures/types.ts:1923](https://github.com/PolymeshAssociatio
 
 > `optional` **allowedVenues?**: `BigNumber`[]
 
-Defined in: [api/procedures/types.ts:1925](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1925)
+Defined in: [api/procedures/types.ts:1936](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1936)
 
 ##### disallowedVenues?
 
 > `optional` **disallowedVenues?**: `BigNumber`[]
 
-Defined in: [api/procedures/types.ts:1926](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1926)
+Defined in: [api/procedures/types.ts:1937](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1937)
 
 ##### enabled?
 
 > `optional` **enabled?**: `boolean`
 
-Defined in: [api/procedures/types.ts:1924](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1924)
+Defined in: [api/procedures/types.ts:1935](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1935)
 
 ***
 
@@ -4983,7 +5007,7 @@ Defined in: [api/procedures/types.ts:1924](https://github.com/PolymeshAssociatio
 
 > **TransactionArray**\<`ReturnValues`\> = `{ [K in keyof ReturnValues]: GenericPolymeshTransaction<any, ReturnValues[K]> }`
 
-Defined in: [api/procedures/types.ts:251](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L251)
+Defined in: [api/procedures/types.ts:251](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L251)
 
 #### Type Parameters
 
@@ -4997,7 +5021,7 @@ Defined in: [api/procedures/types.ts:251](https://github.com/PolymeshAssociation
 
 > **TransferFundsParams** = [`InstructionFungibleLeg`](../wiki/#instructionfungibleleg) \| [`InstructionNftLeg`](../wiki/#instructionnftleg) & `object`
 
-Defined in: [api/procedures/types.ts:2166](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L2166)
+Defined in: [api/procedures/types.ts:2177](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L2177)
 
 #### Type Declaration
 
@@ -5011,7 +5035,7 @@ Defined in: [api/procedures/types.ts:2166](https://github.com/PolymeshAssociatio
 
 > **TransferRestriction** = \{ `type`: [`Count`](../wiki/#count); `value`: `BigNumber`; \} \| \{ `type`: [`Percentage`](../wiki/#percentage); `value`: `BigNumber`; \} \| \{ `type`: [`ClaimCount`](../wiki/#claimcount); `value`: [`ClaimCountRestrictionValue`](../wiki/#claimcountrestrictionvalue); \} \| \{ `type`: [`ClaimPercentage`](../wiki/#claimpercentage); `value`: [`ClaimPercentageRestrictionValue`](../wiki/#claimpercentagerestrictionvalue); \}
 
-Defined in: [api/procedures/types.ts:592](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L592)
+Defined in: [api/procedures/types.ts:592](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L592)
 
 ***
 
@@ -5019,7 +5043,7 @@ Defined in: [api/procedures/types.ts:592](https://github.com/PolymeshAssociation
 
 > **TransferRestrictionExemptionParams** = `object`
 
-Defined in: [api/procedures/types.ts:676](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L676)
+Defined in: [api/procedures/types.ts:676](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L676)
 
 #### Properties
 
@@ -5027,19 +5051,19 @@ Defined in: [api/procedures/types.ts:676](https://github.com/PolymeshAssociation
 
 > `optional` **claim?**: [`ClaimType`](../wiki/api.entities.types#claimtype)
 
-Defined in: [api/procedures/types.ts:679](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L679)
+Defined in: [api/procedures/types.ts:679](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L679)
 
 ##### identities
 
 > **identities**: ([`Identity`](../wiki/api.entities.Identity#identity) \| `string`)[]
 
-Defined in: [api/procedures/types.ts:678](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L678)
+Defined in: [api/procedures/types.ts:678](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L678)
 
 ##### type
 
 > **type**: [`StatType`](../wiki/api.entities.types#stattype)
 
-Defined in: [api/procedures/types.ts:677](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L677)
+Defined in: [api/procedures/types.ts:677](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L677)
 
 ***
 
@@ -5047,7 +5071,7 @@ Defined in: [api/procedures/types.ts:677](https://github.com/PolymeshAssociation
 
 > **TransferRestrictionParams** = `object`
 
-Defined in: [api/procedures/types.ts:663](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L663)
+Defined in: [api/procedures/types.ts:663](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L663)
 
 #### Properties
 
@@ -5055,7 +5079,7 @@ Defined in: [api/procedures/types.ts:663](https://github.com/PolymeshAssociation
 
 > **restrictions**: ([`TransferRestrictionInputCount`](../wiki/#transferrestrictioninputcount) \| [`TransferRestrictionInputPercentage`](../wiki/#transferrestrictioninputpercentage) \| [`TransferRestrictionClaimCountInput`](../wiki/#transferrestrictionclaimcountinput) \| [`TransferRestrictionInputClaimPercentage`](../wiki/#transferrestrictioninputclaimpercentage))[]
 
-Defined in: [api/procedures/types.ts:664](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L664)
+Defined in: [api/procedures/types.ts:664](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L664)
 
 ***
 
@@ -5063,7 +5087,7 @@ Defined in: [api/procedures/types.ts:664](https://github.com/PolymeshAssociation
 
 > **WithdrawInstructionParams** = `object`
 
-Defined in: [api/procedures/types.ts:1171](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1171)
+Defined in: [api/procedures/types.ts:1178](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1178)
 
 #### Deprecated
 
@@ -5075,7 +5099,7 @@ withdrawing affirmation is no longer supported in chain v8
 
 > `optional` **holders?**: [`AssetHolderLike`](../wiki/api.entities.types#assetholderlike)[]
 
-Defined in: [api/procedures/types.ts:1177](https://github.com/PolymeshAssociation/polymesh-sdk/blob/8cfcdd85e51109951da8624e8070476695327c69/src/api/procedures/types.ts#L1177)
+Defined in: [api/procedures/types.ts:1184](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/procedures/types.ts#L1184)
 
 (optional) Asset holders that the signer controls and wants to affirm the instruction or withdraw affirmation
 
