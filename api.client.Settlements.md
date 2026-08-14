@@ -6,7 +6,7 @@
 
 ### Settlements
 
-Defined in: [api/client/Settlements.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Settlements.ts#L33)
+Defined in: [api/client/Settlements.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Settlements.ts#L33)
 
 Handles all Settlement related functionality
 
@@ -16,7 +16,7 @@ Handles all Settlement related functionality
 
 > **addInstruction**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction#instruction)[], [`Instruction`](../wiki/api.entities.Instruction#instruction)\>\>
 
-Defined in: [api/client/Settlements.ts:119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Settlements.ts#L119)
+Defined in: [api/client/Settlements.ts:119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Settlements.ts#L119)
 
 Create an Instruction to exchange Assets
 
@@ -39,7 +39,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **affirmInstruction**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction#instruction), [`Instruction`](../wiki/api.entities.Instruction#instruction)\>\>
 
-Defined in: [api/client/Settlements.ts:128](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Settlements.ts#L128)
+Defined in: [api/client/Settlements.ts:128](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Settlements.ts#L128)
 
 Affirm an Instruction (authorize)
 
@@ -62,7 +62,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **createVenue**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Venue`](../wiki/api.entities.Venue#venue), [`Venue`](../wiki/api.entities.Venue#venue)\>\>
 
-Defined in: [api/client/Settlements.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Settlements.ts#L114)
+Defined in: [api/client/Settlements.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Settlements.ts#L114)
 
 Create a Venue under the ownership of the signing Identity
 
@@ -85,7 +85,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **getHistoricalInstructions**(`filter`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`HistoricInstruction`](../wiki/api.entities.Venue.types#historicinstruction)\>\>
 
-Defined in: [api/client/Settlements.ts:137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Settlements.ts#L137)
+Defined in: [api/client/Settlements.ts:137](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Settlements.ts#L137)
 
 Retrieve all Instructions that have been associated with this Identity's DID
 
@@ -111,7 +111,7 @@ supports pagination
 
 > **getInstruction**(`args`): `Promise`\<[`Instruction`](../wiki/api.entities.Instruction#instruction)\>
 
-Defined in: [api/client/Settlements.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Settlements.ts#L95)
+Defined in: [api/client/Settlements.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Settlements.ts#L95)
 
 Retrieve an Instruction by its ID
 
@@ -130,7 +130,7 @@ Retrieve an Instruction by its ID
 
 > **getVenue**(`args`): `Promise`\<[`Venue`](../wiki/api.entities.Venue#venue)\>
 
-Defined in: [api/client/Settlements.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Settlements.ts#L74)
+Defined in: [api/client/Settlements.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Settlements.ts#L74)
 
 Retrieve a Venue by its ID
 

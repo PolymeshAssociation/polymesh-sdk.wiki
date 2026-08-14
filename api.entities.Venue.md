@@ -6,7 +6,7 @@
 
 ### Venue
 
-Defined in: [api/entities/Venue/index.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/index.ts#L75)
+Defined in: [api/entities/Venue/index.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/index.ts#L75)
 
 Represents a Venue through which settlements are handled
 
@@ -20,7 +20,7 @@ Represents a Venue through which settlements are handled
 
 > **id**: `BigNumber`
 
-Defined in: [api/entities/Venue/index.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/index.ts#L89)
+Defined in: [api/entities/Venue/index.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/index.ts#L89)
 
 identifier number of the Venue
 
@@ -28,7 +28,7 @@ identifier number of the Venue
 
 > **uuid**: `string`
 
-Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L46)
+Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L46)
 
 ###### Inherited from
 
@@ -40,7 +40,7 @@ Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/p
 
 > **addInstruction**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction#instruction)[], [`Instruction`](../wiki/api.entities.Instruction#instruction)\>\>
 
-Defined in: [api/entities/Venue/index.ts:346](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/index.ts#L346)
+Defined in: [api/entities/Venue/index.ts:345](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/index.ts#L345)
 
 Creates a settlement Instruction in this Venue
 
@@ -68,7 +68,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **addInstructions**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction#instruction)[], [`Instruction`](../wiki/api.entities.Instruction#instruction)[]\>\>
 
-Defined in: [api/entities/Venue/index.ts:354](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/index.ts#L354)
+Defined in: [api/entities/Venue/index.ts:353](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/index.ts#L353)
 
 Creates a batch of settlement Instructions in this Venue
 
@@ -96,7 +96,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **addSigners**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Venue/index.ts:372](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/index.ts#L372)
+Defined in: [api/entities/Venue/index.ts:371](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/index.ts#L371)
 
 Adds a list of signers allowed to sign receipts for this Venue
 
@@ -128,7 +128,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **details**(): `Promise`\<[`VenueDetails`](../wiki/api.entities.Venue.types#venuedetails)\>
 
-Defined in: [api/entities/Venue/index.ts:162](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/index.ts#L162)
+Defined in: [api/entities/Venue/index.ts:162](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/index.ts#L162)
 
 Retrieve information specific to this Venue
 
@@ -140,7 +140,7 @@ Retrieve information specific to this Venue
 
 > **exists**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/Venue/index.ts:143](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/index.ts#L143)
+Defined in: [api/entities/Venue/index.ts:143](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/index.ts#L143)
 
 Determine whether this Venue exists on chain
 
@@ -156,7 +156,7 @@ Determine whether this Venue exists on chain
 
 > **getAllowedSigners**(): `Promise`\<[`Account`](../wiki/api.entities.Account#account)[]\>
 
-Defined in: [api/entities/Venue/index.ts:299](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/index.ts#L299)
+Defined in: [api/entities/Venue/index.ts:298](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/index.ts#L298)
 
 Get all signers allowed by this Venue.
 Only these signers are allowed to affirm off-chain instructions
@@ -169,7 +169,7 @@ Only these signers are allowed to affirm off-chain instructions
 
 > **getHistoricalInstructions**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`HistoricInstruction`](../wiki/api.entities.Venue.types#historicinstruction)\>\>
 
-Defined in: [api/entities/Venue/index.ts:255](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/index.ts#L255)
+Defined in: [api/entities/Venue/index.ts:255](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/index.ts#L255)
 
 Retrieve all Instructions that have been associated with this Venue instance
 
@@ -197,7 +197,7 @@ supports pagination
 
 > **getInstructions**(): `Promise`\<`Pick`\<[`GroupedInstructions`](../wiki/api.entities.Instruction.types#groupedinstructions), `"failed"` \| `"pending"`\>\>
 
-Defined in: [api/entities/Venue/index.ts:191](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/index.ts#L191)
+Defined in: [api/entities/Venue/index.ts:191](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/index.ts#L191)
 
 Retrieve all pending and failed Instructions in this Venue
 
@@ -209,7 +209,7 @@ Retrieve all pending and failed Instructions in this Venue
 
 > **getSignerCount**(): `Promise`\<`BigNumber`\>
 
-Defined in: [api/entities/Venue/index.ts:324](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/index.ts#L324)
+Defined in: [api/entities/Venue/index.ts:323](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/index.ts#L323)
 
 Get the number of signers allowed by this Venue
 
@@ -221,7 +221,7 @@ Get the number of signers allowed by this Venue
 
 > **isEqual**(`entity`): `boolean`
 
-Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L61)
+Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L61)
 
 Determine whether this Entity is the same as another one
 
@@ -243,7 +243,7 @@ Determine whether this Entity is the same as another one
 
 > **modify**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Venue/index.ts:362](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/index.ts#L362)
+Defined in: [api/entities/Venue/index.ts:361](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/index.ts#L361)
 
 Modify description and type
 
@@ -271,7 +271,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **removeSigners**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Venue/index.ts:382](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/index.ts#L382)
+Defined in: [api/entities/Venue/index.ts:381](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/index.ts#L381)
 
 Adds a list of signers allowed to sign receipts for this Venue
 
@@ -303,7 +303,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **toHuman**(): `string`
 
-Defined in: [api/entities/Venue/index.ts:387](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/index.ts#L387)
+Defined in: [api/entities/Venue/index.ts:386](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/index.ts#L386)
 
 Return the Venue's ID
 
@@ -319,7 +319,7 @@ Return the Venue's ID
 
 > `static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
 
-Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L14)
+Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L14)
 
 Generate the Entity's UUID from its identifying properties
 
@@ -347,7 +347,7 @@ Generate the Entity's UUID from its identifying properties
 
 > `static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
 
-Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L23)
+Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L23)
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -375,7 +375,7 @@ Unserialize a UUID into its Unique Identifiers
 
 ### UniqueIdentifiers
 
-Defined in: [api/entities/Venue/index.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/index.ts#L42)
+Defined in: [api/entities/Venue/index.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/index.ts#L42)
 
 #### Properties
 
@@ -383,4 +383,4 @@ Defined in: [api/entities/Venue/index.ts:42](https://github.com/PolymeshAssociat
 
 > **id**: `BigNumber`
 
-Defined in: [api/entities/Venue/index.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/index.ts#L43)
+Defined in: [api/entities/Venue/index.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/index.ts#L43)

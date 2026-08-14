@@ -6,7 +6,7 @@
 
 ### Offerings
 
-Defined in: [api/entities/Asset/Fungible/Offerings/index.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/Offerings/index.ts#L29)
+Defined in: [api/entities/Asset/Fungible/Offerings/index.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Offerings/index.ts#L29)
 
 Handles all Asset Offering related functionality
 
@@ -20,7 +20,7 @@ Handles all Asset Offering related functionality
 
 > **get**(`opts?`): `Promise`\<[`OfferingWithDetails`](../wiki/api.entities.types#offeringwithdetails)[]\>
 
-Defined in: [api/entities/Asset/Fungible/Offerings/index.ts:78](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/Offerings/index.ts#L78)
+Defined in: [api/entities/Asset/Fungible/Offerings/index.ts:78](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Offerings/index.ts#L78)
 
 Retrieve all of the Asset's Offerings and their details. Can be filtered using parameters
 
@@ -39,7 +39,7 @@ Retrieve all of the Asset's Offerings and their details. Can be filtered using p
 
 > **getOne**(`args`): `Promise`\<[`Offering`](../wiki/api.entities.Offering#offering)\>
 
-Defined in: [api/entities/Asset/Fungible/Offerings/index.ts:56](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/Offerings/index.ts#L56)
+Defined in: [api/entities/Asset/Fungible/Offerings/index.ts:56](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Offerings/index.ts#L56)
 
 Retrieve a single Offering associated to this Asset by its ID
 
@@ -62,7 +62,7 @@ if there is no Offering with the passed ID
 
 > **launch**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Offering`](../wiki/api.entities.Offering#offering), [`Offering`](../wiki/api.entities.Offering#offering)\>\>
 
-Defined in: [api/entities/Asset/Fungible/Offerings/index.ts:49](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/Offerings/index.ts#L49)
+Defined in: [api/entities/Asset/Fungible/Offerings/index.ts:49](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Offerings/index.ts#L49)
 
 Launch an Asset Offering
 

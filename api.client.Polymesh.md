@@ -6,7 +6,7 @@
 
 ### Polymesh
 
-Defined in: [api/client/Polymesh.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L88)
+Defined in: [api/client/Polymesh.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L88)
 
 Main entry point of the Polymesh SDK
 
@@ -16,7 +16,7 @@ Main entry point of the Polymesh SDK
 
 > **accountManagement**: [`AccountManagement`](../wiki/api.client.AccountManagement#accountmanagement)
 
-Defined in: [api/client/Polymesh.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L112)
+Defined in: [api/client/Polymesh.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L112)
 
 A set of methods for managing a Polymesh Identity's Accounts and their permissions
 
@@ -24,7 +24,7 @@ A set of methods for managing a Polymesh Identity's Accounts and their permissio
 
 > **assets**: [`Assets`](../wiki/api.client.Assets#assets)
 
-Defined in: [api/client/Polymesh.ts:120](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L120)
+Defined in: [api/client/Polymesh.ts:120](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L120)
 
 A set of methods for interacting with Assets
 
@@ -32,7 +32,7 @@ A set of methods for interacting with Assets
 
 > **claims**: [`Claims`](../wiki/api.client.Claims#claims)
 
-Defined in: [api/client/Polymesh.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L96)
+Defined in: [api/client/Polymesh.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L96)
 
 A set of methods to deal with Claims
 
@@ -40,7 +40,7 @@ A set of methods to deal with Claims
 
 > **identities**: [`Identities`](../wiki/api.client.Identities#identities)
 
-Defined in: [api/client/Polymesh.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L116)
+Defined in: [api/client/Polymesh.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L116)
 
 A set of methods for interacting with Polymesh Identities.
 
@@ -48,7 +48,7 @@ A set of methods for interacting with Polymesh Identities.
 
 > **network**: [`Network`](../wiki/api.client.Network#network)
 
-Defined in: [api/client/Polymesh.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L100)
+Defined in: [api/client/Polymesh.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L100)
 
 A set of methods to interact with the Polymesh network. This includes transferring POLYX, reading network properties and querying for historical events
 
@@ -56,7 +56,7 @@ A set of methods to interact with the Polymesh network. This includes transferri
 
 > **settlements**: [`Settlements`](../wiki/api.client.Settlements#settlements)
 
-Defined in: [api/client/Polymesh.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L104)
+Defined in: [api/client/Polymesh.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L104)
 
 A set of methods for exchanging Assets
 
@@ -64,7 +64,7 @@ A set of methods for exchanging Assets
 
 > **staking**: [`Staking`](../wiki/api.client.Staking#staking)
 
-Defined in: [api/client/Polymesh.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L108)
+Defined in: [api/client/Polymesh.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L108)
 
 A set of methods for staking POLYX
 
@@ -76,7 +76,7 @@ A set of methods for staking POLYX
 
 > **get** **\_middlewareApiV2**(): `ApolloClient`\<`NormalizedCacheObject`\>
 
-Defined in: [api/client/Polymesh.ts:357](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L357)
+Defined in: [api/client/Polymesh.ts:355](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L355)
 
 MiddlewareV2 client
 
@@ -90,7 +90,7 @@ MiddlewareV2 client
 
 > **get** **\_polkadotApi**(): `ApiPromise`
 
-Defined in: [api/client/Polymesh.ts:341](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L341)
+Defined in: [api/client/Polymesh.ts:339](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L339)
 
 Polkadot client
 
@@ -104,7 +104,7 @@ Polkadot client
 
 > **get** **\_signingAddress**(): `string`
 
-Defined in: [api/client/Polymesh.ts:349](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L349)
+Defined in: [api/client/Polymesh.ts:347](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L347)
 
 signing address (to manually submit transactions with the polkadot API)
 
@@ -118,7 +118,7 @@ signing address (to manually submit transactions with the polkadot API)
 
 > **createTransactionBatch**\<`ReturnValues`\>(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`ReturnValues`, `ReturnValues`\>\>
 
-Defined in: [api/client/Polymesh.ts:334](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L334)
+Defined in: [api/client/Polymesh.ts:332](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L332)
 
 Create a batch transaction from a list of separate transactions. The list can contain batch transactions as well.
   The result of running this transaction will be an array of the results of each transaction in the list, in the same order.
@@ -185,7 +185,7 @@ this method is of type [CreateTransactionBatchProcedureMethod](../wiki/api.proce
 
 > **disconnect**(): `Promise`\<`void`\>
 
-Defined in: [api/client/Polymesh.ts:279](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L279)
+Defined in: [api/client/Polymesh.ts:277](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L277)
 
 Disconnect the client and close all open connections and subscriptions
 
@@ -203,7 +203,7 @@ the SDK will become unusable after this operation. It will throw an error when a
 
 > **getSigningIdentity**(): `Promise`\<[`Identity`](../wiki/api.entities.Identity#identity) \| `null`\>
 
-Defined in: [api/client/Polymesh.ts:234](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L234)
+Defined in: [api/client/Polymesh.ts:232](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L232)
 
 Retrieve the Identity associated to the signing Account (null if there is none)
 
@@ -219,7 +219,7 @@ if there is no signing Account associated to the SDK
 
 > **onConnectionError**(`callback`): [`UnsubCallback`](../wiki/api.entities.types#unsubcallback)
 
-Defined in: [api/client/Polymesh.ts:243](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L243)
+Defined in: [api/client/Polymesh.ts:241](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L241)
 
 Handle connection errors
 
@@ -239,7 +239,7 @@ an unsubscribe callback
 
 > **onDisconnect**(`callback`): [`UnsubCallback`](../wiki/api.entities.types#unsubcallback)
 
-Defined in: [api/client/Polymesh.ts:260](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L260)
+Defined in: [api/client/Polymesh.ts:258](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L258)
 
 Handle disconnection
 
@@ -259,7 +259,7 @@ an unsubscribe callback
 
 > **setSigningAccount**(`signer`): `void`
 
-Defined in: [api/client/Polymesh.ts:288](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L288)
+Defined in: [api/client/Polymesh.ts:286](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L286)
 
 Set the SDK's signing Account to the provided one
 
@@ -281,7 +281,7 @@ if the passed Account is not present in the Signing Manager (or there is no Sign
 
 > **setSigningManager**(`signingManager`): `Promise`\<`void`\>
 
-Defined in: [api/client/Polymesh.ts:297](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L297)
+Defined in: [api/client/Polymesh.ts:295](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L295)
 
 Set the SDK's Signing Manager to the provided one.
 
@@ -303,7 +303,7 @@ Pass `null` to unset the current signing manager
 
 > `static` **connect**(`params`): `Promise`\<[`Polymesh`](../wiki/#polymesh)\>
 
-Defined in: [api/client/Polymesh.ts:154](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L154)
+Defined in: [api/client/Polymesh.ts:154](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L154)
 
 Create an SDK instance and connect to a Polymesh node
 
@@ -321,7 +321,7 @@ Create an SDK instance and connect to a Polymesh node
 
 ### ConnectParams
 
-Defined in: [api/client/Polymesh.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L37)
+Defined in: [api/client/Polymesh.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L37)
 
 #### Properties
 
@@ -329,7 +329,7 @@ Defined in: [api/client/Polymesh.ts:37](https://github.com/PolymeshAssociation/p
 
 > `optional` **middlewareV2?**: [`MiddlewareConfig`](../wiki/api.client.types#middlewareconfig)
 
-Defined in: [api/client/Polymesh.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L51)
+Defined in: [api/client/Polymesh.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L51)
 
 Allows for historical data to be queried. Required for some methods to work
 
@@ -337,7 +337,7 @@ Allows for historical data to be queried. Required for some methods to work
 
 > **nodeUrl**: `string`
 
-Defined in: [api/client/Polymesh.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L43)
+Defined in: [api/client/Polymesh.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L43)
 
 The websocket or http URL for the Polymesh node to connect to
 
@@ -349,7 +349,7 @@ subscription features are not available if an http URL is provided
 
 > `optional` **polkadot?**: [`PolkadotConfig`](../wiki/api.client.types#polkadotconfig)
 
-Defined in: [api/client/Polymesh.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L55)
+Defined in: [api/client/Polymesh.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L55)
 
 Advanced options that will be used with the underling polkadot.js instance
 
@@ -357,6 +357,6 @@ Advanced options that will be used with the underling polkadot.js instance
 
 > `optional` **signingManager?**: `SigningManager`
 
-Defined in: [api/client/Polymesh.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Polymesh.ts#L47)
+Defined in: [api/client/Polymesh.ts:47](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Polymesh.ts#L47)
 
 Handles signing of transactions. Required to be set before submitting transactions

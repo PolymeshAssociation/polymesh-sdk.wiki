@@ -172,6 +172,12 @@ Re-exports [MetadataKeyId](../wiki/api.entities.Asset.types#metadatakeyid)
 
 ***
 
+### NextCheckpoints
+
+Re-exports [NextCheckpoints](../wiki/api.entities.Asset.Fungible.Checkpoints.types#nextcheckpoints)
+
+***
+
 ### Nft
 
 Re-exports [Nft](../wiki/api.entities.Asset.NonFungible.Nft#nft)
@@ -199,6 +205,12 @@ Re-exports [NftOwnerStatus](../wiki/api.entities.Asset.types#nftownerstatus)
 ### NftUniqueIdentifiers
 
 Re-exports [NftUniqueIdentifiers](../wiki/api.entities.Asset.NonFungible.Nft#nftuniqueidentifiers)
+
+***
+
+### ScheduleNextCheckpoint
+
+Re-exports [ScheduleNextCheckpoint](../wiki/api.entities.Asset.Fungible.Checkpoints.types#schedulenextcheckpoint)
 
 ***
 
@@ -253,12 +265,6 @@ Re-exports [TransferRestrictionResult](../wiki/api.entities.Asset.types#transfer
 ### TransferRestrictionStatValues
 
 Re-exports [TransferRestrictionStatValues](../wiki/api.entities.Asset.types#transferrestrictionstatvalues)
-
-***
-
-### TransferStatus
-
-Re-exports [TransferStatus](../wiki/api.entities.Asset.types#transferstatus)
 
 ***
 

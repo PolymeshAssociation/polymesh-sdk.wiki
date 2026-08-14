@@ -6,7 +6,7 @@
 
 ### DistributionParticipant
 
-Defined in: [api/entities/DividendDistribution/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/types.ts#L13)
+Defined in: [api/entities/DividendDistribution/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/types.ts#L13)
 
 #### Properties
 
@@ -14,13 +14,13 @@ Defined in: [api/entities/DividendDistribution/types.ts:13](https://github.com/P
 
 > **amount**: `BigNumber`
 
-Defined in: [api/entities/DividendDistribution/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/types.ts#L15)
+Defined in: [api/entities/DividendDistribution/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/types.ts#L15)
 
 ##### amountAfterTax
 
 > **amountAfterTax**: `BigNumber`
 
-Defined in: [api/entities/DividendDistribution/types.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/types.ts#L23)
+Defined in: [api/entities/DividendDistribution/types.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/types.ts#L23)
 
 amount to be paid to the participant after tax deductions
 
@@ -28,19 +28,19 @@ amount to be paid to the participant after tax deductions
 
 > **identity**: [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/entities/DividendDistribution/types.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/types.ts#L14)
+Defined in: [api/entities/DividendDistribution/types.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/types.ts#L14)
 
 ##### paid
 
 > **paid**: `boolean`
 
-Defined in: [api/entities/DividendDistribution/types.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/types.ts#L24)
+Defined in: [api/entities/DividendDistribution/types.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/types.ts#L24)
 
 ##### taxWithholdingPercentage
 
 > **taxWithholdingPercentage**: `BigNumber`
 
-Defined in: [api/entities/DividendDistribution/types.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/types.ts#L19)
+Defined in: [api/entities/DividendDistribution/types.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/types.ts#L19)
 
 percentage (0-100) of tax withholding for this participant
 
@@ -48,7 +48,7 @@ percentage (0-100) of tax withholding for this participant
 
 ### DividendDistributionDetails
 
-Defined in: [api/entities/DividendDistribution/types.ts:5](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/types.ts#L5)
+Defined in: [api/entities/DividendDistribution/types.ts:5](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/types.ts#L5)
 
 #### Properties
 
@@ -56,7 +56,7 @@ Defined in: [api/entities/DividendDistribution/types.ts:5](https://github.com/Po
 
 > **fundsReclaimed**: `boolean`
 
-Defined in: [api/entities/DividendDistribution/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/types.ts#L10)
+Defined in: [api/entities/DividendDistribution/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/types.ts#L10)
 
 whether the unclaimed funds have been reclaimed
 
@@ -64,7 +64,7 @@ whether the unclaimed funds have been reclaimed
 
 > **remainingFunds**: `BigNumber`
 
-Defined in: [api/entities/DividendDistribution/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/types.ts#L6)
+Defined in: [api/entities/DividendDistribution/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/types.ts#L6)
 
 ## References
 

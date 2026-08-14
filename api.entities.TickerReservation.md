@@ -6,7 +6,7 @@
 
 ### TickerReservation
 
-Defined in: [api/entities/TickerReservation/index.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/TickerReservation/index.ts#L44)
+Defined in: [api/entities/TickerReservation/index.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/TickerReservation/index.ts#L44)
 
 Represents a reserved Asset symbol in the Polymesh blockchain. Ticker reservations expire
   after a set length of time, after which they can be reserved by another Identity.
@@ -22,7 +22,7 @@ Represents a reserved Asset symbol in the Polymesh blockchain. Ticker reservatio
 
 > **ticker**: `string`
 
-Defined in: [api/entities/TickerReservation/index.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/TickerReservation/index.ts#L58)
+Defined in: [api/entities/TickerReservation/index.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/TickerReservation/index.ts#L58)
 
 reserved ticker
 
@@ -30,7 +30,7 @@ reserved ticker
 
 > **uuid**: `string`
 
-Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L46)
+Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L46)
 
 ###### Inherited from
 
@@ -42,7 +42,7 @@ Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/p
 
 > **createAsset**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset), [`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset)\>\>
 
-Defined in: [api/entities/TickerReservation/index.ts:210](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/TickerReservation/index.ts#L210)
+Defined in: [api/entities/TickerReservation/index.ts:210](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/TickerReservation/index.ts#L210)
 
 Create an Asset using the reserved ticker
 
@@ -72,7 +72,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **details**(): `Promise`\<[`TickerReservationDetails`](../wiki/api.entities.TickerReservation.types#tickerreservationdetails)\>
 
-Defined in: [api/entities/TickerReservation/index.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/TickerReservation/index.ts#L96)
+Defined in: [api/entities/TickerReservation/index.ts:96](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/TickerReservation/index.ts#L96)
 
 Retrieve the Reservation's owner, expiry date and status
 
@@ -84,7 +84,7 @@ Retrieve the Reservation's owner, expiry date and status
 
 > **details**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
-Defined in: [api/entities/TickerReservation/index.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/TickerReservation/index.ts#L105)
+Defined in: [api/entities/TickerReservation/index.ts:105](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/TickerReservation/index.ts#L105)
 
 Retrieve the Reservation's owner, expiry date and status
 
@@ -106,7 +106,7 @@ can be subscribed to, if connected to node using a web socket
 
 > **exists**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/TickerReservation/index.ts:228](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/TickerReservation/index.ts#L228)
+Defined in: [api/entities/TickerReservation/index.ts:228](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/TickerReservation/index.ts#L228)
 
 Determine whether this Ticker Reservation exists on chain
 
@@ -122,7 +122,7 @@ Determine whether this Ticker Reservation exists on chain
 
 > **extend**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`TickerReservation`](../wiki/#tickerreservation), [`TickerReservation`](../wiki/#tickerreservation)\>\>
 
-Defined in: [api/entities/TickerReservation/index.ts:202](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/TickerReservation/index.ts#L202)
+Defined in: [api/entities/TickerReservation/index.ts:202](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/TickerReservation/index.ts#L202)
 
 Extend the Reservation time period of the ticker for 60 days from now
 to later use it in the creation of an Asset.
@@ -150,7 +150,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 > **isEqual**(`entity`): `boolean`
 
-Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L61)
+Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L61)
 
 Determine whether this Entity is the same as another one
 
@@ -172,7 +172,7 @@ Determine whether this Entity is the same as another one
 
 > **toHuman**(): `string`
 
-Defined in: [api/entities/TickerReservation/index.ts:247](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/TickerReservation/index.ts#L247)
+Defined in: [api/entities/TickerReservation/index.ts:247](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/TickerReservation/index.ts#L247)
 
 Return the Reservation's ticker
 
@@ -188,7 +188,7 @@ Return the Reservation's ticker
 
 > **transferOwnership**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest#authorizationrequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest#authorizationrequest)\>\>
 
-Defined in: [api/entities/TickerReservation/index.ts:223](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/TickerReservation/index.ts#L223)
+Defined in: [api/entities/TickerReservation/index.ts:223](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/TickerReservation/index.ts#L223)
 
 Transfer ownership of the Ticker Reservation to another Identity. This generates an authorization request that must be accepted
   by the target
@@ -223,7 +223,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > `static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
 
-Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L14)
+Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L14)
 
 Generate the Entity's UUID from its identifying properties
 
@@ -251,7 +251,7 @@ Generate the Entity's UUID from its identifying properties
 
 > `static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
 
-Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L23)
+Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L23)
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -279,7 +279,7 @@ Unserialize a UUID into its Unique Identifiers
 
 ### UniqueIdentifiers
 
-Defined in: [api/entities/TickerReservation/index.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/TickerReservation/index.ts#L35)
+Defined in: [api/entities/TickerReservation/index.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/TickerReservation/index.ts#L35)
 
 Properties that uniquely identify a TickerReservation
 
@@ -289,4 +289,4 @@ Properties that uniquely identify a TickerReservation
 
 > **ticker**: `string`
 
-Defined in: [api/entities/TickerReservation/index.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/TickerReservation/index.ts#L36)
+Defined in: [api/entities/TickerReservation/index.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/TickerReservation/index.ts#L36)

@@ -6,7 +6,7 @@
 
 ### Schedules
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/Schedules.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L26)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/Schedules.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L27)
 
 Handles all Asset Checkpoint Schedules related functionality
 
@@ -20,7 +20,7 @@ Handles all Asset Checkpoint Schedules related functionality
 
 > **create**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`CheckpointSchedule`](../wiki/api.entities.CheckpointSchedule#checkpointschedule), [`CheckpointSchedule`](../wiki/api.entities.CheckpointSchedule#checkpointschedule)\>\>
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/Schedules.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L52)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/Schedules.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L53)
 
 Create a schedule for Checkpoint creation (e.g. "Create a checkpoint every week for 5 weeks, starting next tuesday")
 
@@ -53,7 +53,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **get**(): `Promise`\<[`ScheduleWithDetails`](../wiki/api.entities.types#schedulewithdetails)[]\>
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/Schedules.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L82)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/Schedules.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L83)
 
 Retrieve all active Checkpoint Schedules
 
@@ -61,11 +61,25 @@ Retrieve all active Checkpoint Schedules
 
 `Promise`\<[`ScheduleWithDetails`](../wiki/api.entities.types#schedulewithdetails)[]\>
 
+##### getNextCheckpoint()
+
+> **getNextCheckpoint**(): `Promise`\<[`NextCheckpoints`](../wiki/api.entities.Asset.Fungible.Checkpoints.types#nextcheckpoints) \| `null`\>
+
+Defined in: [api/entities/Asset/Fungible/Checkpoints/Schedules.ts:141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L141)
+
+Retrieve the cached next Checkpoint information for this Asset, aggregated across all of its active Schedules
+
+###### Returns
+
+`Promise`\<[`NextCheckpoints`](../wiki/api.entities.Asset.Fungible.Checkpoints.types#nextcheckpoints) \| `null`\>
+
+`null` if the Asset has no active Schedules
+
 ##### getOne()
 
 > **getOne**(`__namedParameters`): `Promise`\<[`ScheduleWithDetails`](../wiki/api.entities.types#schedulewithdetails)\>
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/Schedules.ts:64](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L64)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/Schedules.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L65)
 
 Retrieve a single Checkpoint Schedule associated to this Asset by its ID
 
@@ -88,7 +102,7 @@ if there is no Schedule with the passed ID
 
 > **maxComplexity**(): `Promise`\<`BigNumber`\>
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/Schedules.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L127)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/Schedules.ts:128](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L128)
 
 Retrieve the maximum allowed Schedule complexity for this Asset
 
@@ -100,7 +114,7 @@ Retrieve the maximum allowed Schedule complexity for this Asset
 
 > **remove**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/Schedules.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L57)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/Schedules.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Checkpoints/Schedules.ts#L58)
 
 Remove the supplied Checkpoint Schedule for a given Asset
 

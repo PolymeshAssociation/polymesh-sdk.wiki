@@ -6,7 +6,7 @@
 
 ### PolymeshError
 
-Defined in: [base/PolymeshError.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/base/PolymeshError.ts#L15)
+Defined in: [base/PolymeshError.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshError.ts#L15)
 
 Wraps an error to give more information about its type
 
@@ -20,10 +20,10 @@ Wraps an error to give more information about its type
 
 > **code**: [`ErrorCode`](../wiki/api.client.types#errorcode)
 
-Defined in: [base/PolymeshError.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/base/PolymeshError.ts#L16)
+Defined in: [base/PolymeshError.ts:16](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshError.ts#L16)
 
 ##### data
 
 > **data**: `Record`\<`string`, `unknown`\> \| `undefined`
 
-Defined in: [base/PolymeshError.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/base/PolymeshError.ts#L18)
+Defined in: [base/PolymeshError.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshError.ts#L18)

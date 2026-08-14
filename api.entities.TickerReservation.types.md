@@ -6,7 +6,7 @@
 
 ### TickerReservationStatus
 
-Defined in: [api/entities/TickerReservation/types.ts:3](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/TickerReservation/types.ts#L3)
+Defined in: [api/entities/TickerReservation/types.ts:3](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/TickerReservation/types.ts#L3)
 
 #### Enumeration Members
 
@@ -14,7 +14,7 @@ Defined in: [api/entities/TickerReservation/types.ts:3](https://github.com/Polym
 
 > **AssetCreated**: `"AssetCreated"`
 
-Defined in: [api/entities/TickerReservation/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/TickerReservation/types.ts#L15)
+Defined in: [api/entities/TickerReservation/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/TickerReservation/types.ts#L15)
 
 an Asset using this ticker has already been created
 
@@ -22,7 +22,7 @@ an Asset using this ticker has already been created
 
 > **Free**: `"Free"`
 
-Defined in: [api/entities/TickerReservation/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/TickerReservation/types.ts#L7)
+Defined in: [api/entities/TickerReservation/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/TickerReservation/types.ts#L7)
 
 ticker hasn't been reserved or previous reservation expired
 
@@ -30,7 +30,7 @@ ticker hasn't been reserved or previous reservation expired
 
 > **Reserved**: `"Reserved"`
 
-Defined in: [api/entities/TickerReservation/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/TickerReservation/types.ts#L11)
+Defined in: [api/entities/TickerReservation/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/TickerReservation/types.ts#L11)
 
 ticker is currently reserved
 
@@ -40,7 +40,7 @@ ticker is currently reserved
 
 > **TickerReservationDetails** = `object` & \{ `status`: [`Free`](../wiki/#free) \| [`Reserved`](../wiki/#reserved); \} \| \{ `assetId`: `string`; `status`: [`AssetCreated`](../wiki/#assetcreated); \}
 
-Defined in: [api/entities/TickerReservation/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/TickerReservation/types.ts#L18)
+Defined in: [api/entities/TickerReservation/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/TickerReservation/types.ts#L18)
 
 #### Type Declaration
 

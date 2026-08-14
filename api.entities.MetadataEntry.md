@@ -6,7 +6,7 @@
 
 ### MetadataEntry
 
-Defined in: [api/entities/MetadataEntry/index.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/MetadataEntry/index.ts#L45)
+Defined in: [api/entities/MetadataEntry/index.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MetadataEntry/index.ts#L45)
 
 Represents an Asset MetadataEntry in the Polymesh blockchain
 
@@ -20,7 +20,7 @@ Represents an Asset MetadataEntry in the Polymesh blockchain
 
 > **asset**: [`BaseAsset`](../wiki/api.entities.Asset.Base.BaseAsset#baseasset)
 
-Defined in: [api/entities/MetadataEntry/index.ts:49](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/MetadataEntry/index.ts#L49)
+Defined in: [api/entities/MetadataEntry/index.ts:49](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MetadataEntry/index.ts#L49)
 
 Asset for which this is the metadata
 
@@ -28,7 +28,7 @@ Asset for which this is the metadata
 
 > **id**: `BigNumber`
 
-Defined in: [api/entities/MetadataEntry/index.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/MetadataEntry/index.ts#L59)
+Defined in: [api/entities/MetadataEntry/index.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MetadataEntry/index.ts#L59)
 
 identifier number of the MetadataEntry
 
@@ -36,7 +36,7 @@ identifier number of the MetadataEntry
 
 > **type**: [`MetadataType`](../wiki/api.entities.MetadataEntry.types#metadatatype)
 
-Defined in: [api/entities/MetadataEntry/index.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/MetadataEntry/index.ts#L54)
+Defined in: [api/entities/MetadataEntry/index.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MetadataEntry/index.ts#L54)
 
 Type of metadata represented by this instance
 
@@ -44,7 +44,7 @@ Type of metadata represented by this instance
 
 > **uuid**: `string`
 
-Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L46)
+Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L46)
 
 ###### Inherited from
 
@@ -56,7 +56,7 @@ Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/p
 
 > **clear**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/MetadataEntry/index.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/MetadataEntry/index.ts#L111)
+Defined in: [api/entities/MetadataEntry/index.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MetadataEntry/index.ts#L111)
 
 Removes the asset metadata value
 
@@ -83,7 +83,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 > **details**(): `Promise`\<[`MetadataDetails`](../wiki/api.entities.MetadataEntry.types#metadatadetails)\>
 
-Defined in: [api/entities/MetadataEntry/index.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/MetadataEntry/index.ts#L129)
+Defined in: [api/entities/MetadataEntry/index.ts:129](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MetadataEntry/index.ts#L129)
 
 Retrieve name and specs for this MetadataEntry
 
@@ -95,7 +95,7 @@ Retrieve name and specs for this MetadataEntry
 
 > **exists**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/MetadataEntry/index.ts:205](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/MetadataEntry/index.ts#L205)
+Defined in: [api/entities/MetadataEntry/index.ts:205](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MetadataEntry/index.ts#L205)
 
 Determine whether this MetadataEntry exists on chain
 
@@ -111,7 +111,7 @@ Determine whether this MetadataEntry exists on chain
 
 > **isEqual**(`entity`): `boolean`
 
-Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L61)
+Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L61)
 
 Determine whether this Entity is the same as another one
 
@@ -133,7 +133,7 @@ Determine whether this Entity is the same as another one
 
 > **isModifiable**(): `Promise`\<\{ `canModify`: `boolean`; `reason?`: [`PolymeshError`](../wiki/base.PolymeshError#polymesherror); \}\>
 
-Defined in: [api/entities/MetadataEntry/index.ts:238](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/MetadataEntry/index.ts#L238)
+Defined in: [api/entities/MetadataEntry/index.ts:238](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MetadataEntry/index.ts#L238)
 
 Check if the MetadataEntry can be modified.
 A MetadataEntry is modifiable if it exists and is not locked
@@ -146,7 +146,7 @@ A MetadataEntry is modifiable if it exists and is not locked
 
 > **remove**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/MetadataEntry/index.ts:124](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/MetadataEntry/index.ts#L124)
+Defined in: [api/entities/MetadataEntry/index.ts:124](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MetadataEntry/index.ts#L124)
 
 Removes a local Asset Metadata key along with its value
 
@@ -179,7 +179,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 > **set**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`MetadataEntry`](../wiki/#metadataentry), [`MetadataEntry`](../wiki/#metadataentry)\>\>
 
-Defined in: [api/entities/MetadataEntry/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/MetadataEntry/index.ts#L102)
+Defined in: [api/entities/MetadataEntry/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MetadataEntry/index.ts#L102)
 
 Assign new value for the MetadataEntry along with its details or optionally only set the details (expiry + lock status) of any Metadata value
 
@@ -206,7 +206,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **toHuman**(): [`HumanReadable`](../wiki/#humanreadable)
 
-Defined in: [api/entities/MetadataEntry/index.ts:301](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/MetadataEntry/index.ts#L301)
+Defined in: [api/entities/MetadataEntry/index.ts:301](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MetadataEntry/index.ts#L301)
 
 Return the MetadataEntry's ID, Asset ticker and Metadata type
 
@@ -222,7 +222,7 @@ Return the MetadataEntry's ID, Asset ticker and Metadata type
 
 > **value**(): `Promise`\<[`MetadataValue`](../wiki/api.entities.MetadataEntry.types#metadatavalue) \| `null`\>
 
-Defined in: [api/entities/MetadataEntry/index.ts:176](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/MetadataEntry/index.ts#L176)
+Defined in: [api/entities/MetadataEntry/index.ts:176](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MetadataEntry/index.ts#L176)
 
 Retrieve the value and details (expiry + lock status) for this MetadataEntry
 
@@ -238,7 +238,7 @@ Retrieve the value and details (expiry + lock status) for this MetadataEntry
 
 > `static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
 
-Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L14)
+Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L14)
 
 Generate the Entity's UUID from its identifying properties
 
@@ -266,7 +266,7 @@ Generate the Entity's UUID from its identifying properties
 
 > `static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
 
-Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L23)
+Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L23)
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -294,7 +294,7 @@ Unserialize a UUID into its Unique Identifiers
 
 ### HumanReadable
 
-Defined in: [api/entities/MetadataEntry/index.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/MetadataEntry/index.ts#L36)
+Defined in: [api/entities/MetadataEntry/index.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MetadataEntry/index.ts#L36)
 
 #### Properties
 
@@ -302,25 +302,25 @@ Defined in: [api/entities/MetadataEntry/index.ts:36](https://github.com/Polymesh
 
 > **assetId**: `string`
 
-Defined in: [api/entities/MetadataEntry/index.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/MetadataEntry/index.ts#L38)
+Defined in: [api/entities/MetadataEntry/index.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MetadataEntry/index.ts#L38)
 
 ##### id
 
 > **id**: `string`
 
-Defined in: [api/entities/MetadataEntry/index.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/MetadataEntry/index.ts#L37)
+Defined in: [api/entities/MetadataEntry/index.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MetadataEntry/index.ts#L37)
 
 ##### type
 
 > **type**: [`MetadataType`](../wiki/api.entities.MetadataEntry.types#metadatatype)
 
-Defined in: [api/entities/MetadataEntry/index.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/MetadataEntry/index.ts#L39)
+Defined in: [api/entities/MetadataEntry/index.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MetadataEntry/index.ts#L39)
 
 ***
 
 ### UniqueIdentifiers
 
-Defined in: [api/entities/MetadataEntry/index.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/MetadataEntry/index.ts#L30)
+Defined in: [api/entities/MetadataEntry/index.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MetadataEntry/index.ts#L30)
 
 #### Properties
 
@@ -328,16 +328,16 @@ Defined in: [api/entities/MetadataEntry/index.ts:30](https://github.com/Polymesh
 
 > **assetId**: `string`
 
-Defined in: [api/entities/MetadataEntry/index.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/MetadataEntry/index.ts#L33)
+Defined in: [api/entities/MetadataEntry/index.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MetadataEntry/index.ts#L33)
 
 ##### id
 
 > **id**: `BigNumber`
 
-Defined in: [api/entities/MetadataEntry/index.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/MetadataEntry/index.ts#L32)
+Defined in: [api/entities/MetadataEntry/index.ts:32](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MetadataEntry/index.ts#L32)
 
 ##### type
 
 > **type**: [`MetadataType`](../wiki/api.entities.MetadataEntry.types#metadatatype)
 
-Defined in: [api/entities/MetadataEntry/index.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/MetadataEntry/index.ts#L31)
+Defined in: [api/entities/MetadataEntry/index.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MetadataEntry/index.ts#L31)

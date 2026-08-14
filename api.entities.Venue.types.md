@@ -6,7 +6,7 @@
 
 ### VenueType
 
-Defined in: [api/entities/Venue/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/types.ts#L7)
+Defined in: [api/entities/Venue/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/types.ts#L7)
 
 #### Enumeration Members
 
@@ -14,7 +14,7 @@ Defined in: [api/entities/Venue/types.ts:7](https://github.com/PolymeshAssociati
 
 > **Distribution**: `"Distribution"`
 
-Defined in: [api/entities/Venue/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/types.ts#L15)
+Defined in: [api/entities/Venue/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/types.ts#L15)
 
 Primary issuance
 
@@ -22,13 +22,13 @@ Primary issuance
 
 > **Exchange**: `"Exchange"`
 
-Defined in: [api/entities/Venue/types.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/types.ts#L20)
+Defined in: [api/entities/Venue/types.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/types.ts#L20)
 
 ##### Other
 
 > **Other**: `"Other"`
 
-Defined in: [api/entities/Venue/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/types.ts#L11)
+Defined in: [api/entities/Venue/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/types.ts#L11)
 
 Default type
 
@@ -36,7 +36,7 @@ Default type
 
 > **Sto**: `"Sto"`
 
-Defined in: [api/entities/Venue/types.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/types.ts#L19)
+Defined in: [api/entities/Venue/types.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/types.ts#L19)
 
 Offering/Fundraise
 
@@ -44,7 +44,7 @@ Offering/Fundraise
 
 ### VenueDetails
 
-Defined in: [api/entities/Venue/types.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/types.ts#L23)
+Defined in: [api/entities/Venue/types.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/types.ts#L23)
 
 #### Properties
 
@@ -52,19 +52,19 @@ Defined in: [api/entities/Venue/types.ts:23](https://github.com/PolymeshAssociat
 
 > **description**: `string`
 
-Defined in: [api/entities/Venue/types.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/types.ts#L26)
+Defined in: [api/entities/Venue/types.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/types.ts#L26)
 
 ##### owner
 
 > **owner**: [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/entities/Venue/types.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/types.ts#L25)
+Defined in: [api/entities/Venue/types.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/types.ts#L25)
 
 ##### type
 
 > **type**: [`VenueType`](../wiki/#venuetype)
 
-Defined in: [api/entities/Venue/types.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/types.ts#L24)
+Defined in: [api/entities/Venue/types.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/types.ts#L24)
 
 ## Type Aliases
 
@@ -72,7 +72,7 @@ Defined in: [api/entities/Venue/types.ts:24](https://github.com/PolymeshAssociat
 
 > **HistoricInstruction** = `Omit`\<[`InstructionDetails`](../wiki/api.entities.Instruction.types#instructiondetails), `"status"` \| `"venue"`\> & `object`
 
-Defined in: [api/entities/Venue/types.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Venue/types.ts#L29)
+Defined in: [api/entities/Venue/types.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Venue/types.ts#L29)
 
 #### Type Declaration
 

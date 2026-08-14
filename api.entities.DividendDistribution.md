@@ -6,7 +6,7 @@
 
 ### DividendDistribution
 
-Defined in: [api/entities/DividendDistribution/index.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L86)
+Defined in: [api/entities/DividendDistribution/index.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L86)
 
 Represents a Corporate Action via which an Asset issuer wishes to distribute dividends
   between a subset of the Asset Holders (targets)
@@ -21,7 +21,7 @@ Represents a Corporate Action via which an Asset issuer wishes to distribute div
 
 > **asset**: [`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset)
 
-Defined in: [api/entities/CorporateActionBase/index.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateActionBase/index.ts#L82)
+Defined in: [api/entities/CorporateActionBase/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateActionBase/index.ts#L85)
 
 Asset affected by this Corporate Action
 
@@ -33,7 +33,7 @@ Asset affected by this Corporate Action
 
 > **currency**: `string`
 
-Defined in: [api/entities/DividendDistribution/index.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L95)
+Defined in: [api/entities/DividendDistribution/index.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L95)
 
 Asset ID of the currency in which dividends are being distributed
 
@@ -41,7 +41,7 @@ Asset ID of the currency in which dividends are being distributed
 
 > **declarationDate**: `Date`
 
-Defined in: [api/entities/CorporateActionBase/index.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateActionBase/index.ts#L87)
+Defined in: [api/entities/CorporateActionBase/index.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateActionBase/index.ts#L90)
 
 date at which the Corporate Action was created
 
@@ -53,7 +53,7 @@ date at which the Corporate Action was created
 
 > **defaultTaxWithholding**: `BigNumber`
 
-Defined in: [api/entities/CorporateActionBase/index.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateActionBase/index.ts#L103)
+Defined in: [api/entities/CorporateActionBase/index.ts:106](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateActionBase/index.ts#L106)
 
 default percentage (0-100) of tax withholding for this Corporate Action
 
@@ -65,7 +65,7 @@ default percentage (0-100) of tax withholding for this Corporate Action
 
 > **description**: `string`
 
-Defined in: [api/entities/CorporateActionBase/index.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateActionBase/index.ts#L92)
+Defined in: [api/entities/CorporateActionBase/index.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateActionBase/index.ts#L95)
 
 brief text description of the Corporate Action
 
@@ -77,7 +77,7 @@ brief text description of the Corporate Action
 
 > **expiryDate**: `Date` \| `null`
 
-Defined in: [api/entities/DividendDistribution/index.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L111)
+Defined in: [api/entities/DividendDistribution/index.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L111)
 
 date after which dividends can no longer be paid/reclaimed. A null value means the distribution never expires
 
@@ -85,7 +85,7 @@ date after which dividends can no longer be paid/reclaimed. A null value means t
 
 > **id**: `BigNumber`
 
-Defined in: [api/entities/CorporateActionBase/index.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateActionBase/index.ts#L77)
+Defined in: [api/entities/CorporateActionBase/index.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateActionBase/index.ts#L80)
 
 internal Corporate Action ID
 
@@ -97,7 +97,7 @@ internal Corporate Action ID
 
 > **maxAmount**: `BigNumber`
 
-Defined in: [api/entities/DividendDistribution/index.ts:106](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L106)
+Defined in: [api/entities/DividendDistribution/index.ts:106](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L106)
 
 maximum amount of `currency` to be distributed. Distributions are "first come, first served", so funds can be depleted before
   every Asset Holder receives their corresponding amount
@@ -106,7 +106,7 @@ maximum amount of `currency` to be distributed. Distributions are "first come, f
 
 > **origin**: [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio#defaultportfolio) \| [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio#numberedportfolio)
 
-Defined in: [api/entities/DividendDistribution/index.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L90)
+Defined in: [api/entities/DividendDistribution/index.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L90)
 
 Portfolio from which the dividends will be distributed
 
@@ -114,7 +114,7 @@ Portfolio from which the dividends will be distributed
 
 > **paymentDate**: `Date`
 
-Defined in: [api/entities/DividendDistribution/index.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L116)
+Defined in: [api/entities/DividendDistribution/index.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L116)
 
 date starting from which dividends can be paid/reclaimed
 
@@ -122,7 +122,7 @@ date starting from which dividends can be paid/reclaimed
 
 > **perShare**: `BigNumber`
 
-Defined in: [api/entities/DividendDistribution/index.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L100)
+Defined in: [api/entities/DividendDistribution/index.ts:100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L100)
 
 amount of `currency` to pay for each share held by the Asset Holders
 
@@ -130,7 +130,7 @@ amount of `currency` to pay for each share held by the Asset Holders
 
 > **targets**: [`CorporateActionTargets`](../wiki/api.entities.CorporateActionBase.types#corporateactiontargets)
 
-Defined in: [api/entities/CorporateActionBase/index.ts:98](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateActionBase/index.ts#L98)
+Defined in: [api/entities/CorporateActionBase/index.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateActionBase/index.ts#L101)
 
 Asset Holder Identities related to this Corporate action. If the treatment is `Exclude`, the Identities
   in the array will not be targeted by the Action, Identities not in the array will be targeted, and vice versa
@@ -143,7 +143,7 @@ Asset Holder Identities related to this Corporate action. If the treatment is `E
 
 > **taxWithholdings**: [`TaxWithholding`](../wiki/api.entities.CorporateActionBase.types#taxwithholding)[]
 
-Defined in: [api/entities/CorporateActionBase/index.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateActionBase/index.ts#L109)
+Defined in: [api/entities/CorporateActionBase/index.ts:112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateActionBase/index.ts#L112)
 
 percentage (0-100) of tax withholding per Identity. Any Identity not present
   in this array uses the default tax withholding percentage
@@ -156,7 +156,7 @@ percentage (0-100) of tax withholding per Identity. Any Identity not present
 
 > **uuid**: `string`
 
-Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L46)
+Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L46)
 
 ###### Inherited from
 
@@ -168,7 +168,7 @@ Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/p
 
 > **checkpoint**(): `Promise`\<[`Checkpoint`](../wiki/api.entities.Checkpoint#checkpoint) \| [`CheckpointSchedule`](../wiki/api.entities.CheckpointSchedule#checkpointschedule)\>
 
-Defined in: [api/entities/DividendDistribution/index.ts:233](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L233)
+Defined in: [api/entities/DividendDistribution/index.ts:233](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L233)
 
 Retrieve the Checkpoint associated with this Dividend Distribution. If the Checkpoint is scheduled and has not been created yet,
   the corresponding CheckpointSchedule is returned instead
@@ -185,7 +185,7 @@ Retrieve the Checkpoint associated with this Dividend Distribution. If the Check
 
 > **claim**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/DividendDistribution/index.ts:196](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L196)
+Defined in: [api/entities/DividendDistribution/index.ts:196](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L196)
 
 Claim the Dividends corresponding to the signing Identity
 
@@ -211,7 +211,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 > **details**(): `Promise`\<[`DividendDistributionDetails`](../wiki/api.entities.DividendDistribution.types#dividenddistributiondetails)\>
 
-Defined in: [api/entities/DividendDistribution/index.ts:261](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L261)
+Defined in: [api/entities/DividendDistribution/index.ts:261](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L261)
 
 Retrieve details associated with this Dividend Distribution
 
@@ -223,7 +223,7 @@ Retrieve details associated with this Dividend Distribution
 
 > **exists**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/DividendDistribution/index.ts:252](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L252)
+Defined in: [api/entities/DividendDistribution/index.ts:252](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L252)
 
 Retrieve whether the Distribution exists
 
@@ -235,11 +235,27 @@ Retrieve whether the Distribution exists
 
 [`CorporateActionBase`](../wiki/api.entities.CorporateActionBase#abstract-corporateactionbase).[`exists`](../wiki/api.entities.CorporateActionBase#exists)
 
+##### getDocuments()
+
+> **getDocuments**(): `Promise`\<[`AssetDocumentWithId`](../wiki/api.entities.Asset.types#assetdocumentwithid)[]\>
+
+Defined in: [api/entities/CorporateActionBase/index.ts:167](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateActionBase/index.ts#L167)
+
+Retrieve the documents linked to this Corporate Action
+
+###### Returns
+
+`Promise`\<[`AssetDocumentWithId`](../wiki/api.entities.Asset.types#assetdocumentwithid)[]\>
+
+###### Inherited from
+
+[`CorporateActionBase`](../wiki/api.entities.CorporateActionBase#abstract-corporateactionbase).[`getDocuments`](../wiki/api.entities.CorporateActionBase#getdocuments)
+
 ##### getParticipant()
 
 > **getParticipant**(`args?`): `Promise`\<[`DistributionParticipant`](../wiki/api.entities.DividendDistribution.types#distributionparticipant) \| `null`\>
 
-Defined in: [api/entities/DividendDistribution/index.ts:354](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L354)
+Defined in: [api/entities/DividendDistribution/index.ts:354](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L354)
 
 Retrieve an Identity that is entitled to dividends in this Distribution (participant),
   the amount it is entitled to and whether it has been paid or not
@@ -264,7 +280,7 @@ if the Distribution Checkpoint hasn't been created yet, the result will be null.
 
 > **getParticipants**(): `Promise`\<[`DistributionParticipant`](../wiki/api.entities.DividendDistribution.types#distributionparticipant)[]\>
 
-Defined in: [api/entities/DividendDistribution/index.ts:287](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L287)
+Defined in: [api/entities/DividendDistribution/index.ts:287](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L287)
 
 Retrieve a comprehensive list of all Identities that are entitled to dividends in this Distribution (participants),
   the amount they are entitled to and whether they have been paid or not
@@ -286,7 +302,7 @@ if the Distribution Checkpoint hasn't been created yet, the result will be an em
 
 > **getPaymentHistory**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`DistributionPayment`](../wiki/api.entities.types#distributionpayment)\>\>
 
-Defined in: [api/entities/DividendDistribution/index.ts:493](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L493)
+Defined in: [api/entities/DividendDistribution/index.ts:493](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L493)
 
 Retrieve the payment history for this Distribution
 
@@ -314,7 +330,7 @@ supports pagination
 
 > **getWithheldTax**(): `Promise`\<`BigNumber`\>
 
-Defined in: [api/entities/DividendDistribution/index.ts:452](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L452)
+Defined in: [api/entities/DividendDistribution/index.ts:452](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L452)
 
 Retrieve the amount of taxes that have been withheld up to this point in this Distribution
 
@@ -330,7 +346,7 @@ uses the middlewareV2
 
 > **isEqual**(`entity`): `boolean`
 
-Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L61)
+Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L61)
 
 Determine whether this Entity is the same as another one
 
@@ -352,7 +368,7 @@ Determine whether this Entity is the same as another one
 
 > **linkDocuments**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/CorporateActionBase/index.ts:159](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateActionBase/index.ts#L159)
+Defined in: [api/entities/CorporateActionBase/index.ts:162](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateActionBase/index.ts#L162)
 
 Link a list of documents to this corporate action
 
@@ -383,7 +399,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **modifyCheckpoint**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/DividendDistribution/index.ts:201](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L201)
+Defined in: [api/entities/DividendDistribution/index.ts:201](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L201)
 
 Modify the Distribution's Checkpoint
 
@@ -410,7 +426,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **pay**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/DividendDistribution/index.ts:217](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L217)
+Defined in: [api/entities/DividendDistribution/index.ts:217](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L217)
 
 Transfer the corresponding share of the dividends to a list of Identities
 
@@ -441,7 +457,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **reclaimFunds**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/DividendDistribution/index.ts:227](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L227)
+Defined in: [api/entities/DividendDistribution/index.ts:227](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L227)
 
 Reclaim any remaining funds back to the origin Portfolio. This can only be done after the Distribution has expired
 
@@ -472,7 +488,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 > **toHuman**(): [`HumanReadable`](../wiki/#humanreadable)
 
-Defined in: [api/entities/DividendDistribution/index.ts:608](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L608)
+Defined in: [api/entities/DividendDistribution/index.ts:608](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L608)
 
 Return the Dividend Distribution's static data
 
@@ -488,7 +504,7 @@ Return the Dividend Distribution's static data
 
 > `static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
 
-Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L14)
+Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L14)
 
 Generate the Entity's UUID from its identifying properties
 
@@ -516,7 +532,7 @@ Generate the Entity's UUID from its identifying properties
 
 > `static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
 
-Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Entity.ts#L23)
+Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L23)
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -544,7 +560,7 @@ Unserialize a UUID into its Unique Identifiers
 
 ### DividendDistributionParams
 
-Defined in: [api/entities/DividendDistribution/index.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L69)
+Defined in: [api/entities/DividendDistribution/index.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L69)
 
 #### Properties
 
@@ -552,43 +568,43 @@ Defined in: [api/entities/DividendDistribution/index.ts:69](https://github.com/P
 
 > **currency**: `string`
 
-Defined in: [api/entities/DividendDistribution/index.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L71)
+Defined in: [api/entities/DividendDistribution/index.ts:71](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L71)
 
 ##### expiryDate
 
 > **expiryDate**: `Date` \| `null`
 
-Defined in: [api/entities/DividendDistribution/index.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L74)
+Defined in: [api/entities/DividendDistribution/index.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L74)
 
 ##### maxAmount
 
 > **maxAmount**: `BigNumber`
 
-Defined in: [api/entities/DividendDistribution/index.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L73)
+Defined in: [api/entities/DividendDistribution/index.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L73)
 
 ##### origin
 
 > **origin**: [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio#defaultportfolio) \| [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio#numberedportfolio)
 
-Defined in: [api/entities/DividendDistribution/index.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L70)
+Defined in: [api/entities/DividendDistribution/index.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L70)
 
 ##### paymentDate
 
 > **paymentDate**: `Date`
 
-Defined in: [api/entities/DividendDistribution/index.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L75)
+Defined in: [api/entities/DividendDistribution/index.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L75)
 
 ##### perShare
 
 > **perShare**: `BigNumber`
 
-Defined in: [api/entities/DividendDistribution/index.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L72)
+Defined in: [api/entities/DividendDistribution/index.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L72)
 
 ***
 
 ### HumanReadable
 
-Defined in: [api/entities/DividendDistribution/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L60)
+Defined in: [api/entities/DividendDistribution/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L60)
 
 #### Extends
 
@@ -600,7 +616,7 @@ Defined in: [api/entities/DividendDistribution/index.ts:60](https://github.com/P
 
 > **assetId**: `string`
 
-Defined in: [api/entities/CorporateAction.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L21)
+Defined in: [api/entities/CorporateAction.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateAction.ts#L21)
 
 ###### Inherited from
 
@@ -610,13 +626,13 @@ Defined in: [api/entities/CorporateAction.ts:21](https://github.com/PolymeshAsso
 
 > **currency**: `string`
 
-Defined in: [api/entities/DividendDistribution/index.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L62)
+Defined in: [api/entities/DividendDistribution/index.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L62)
 
 ##### declarationDate
 
 > **declarationDate**: `string`
 
-Defined in: [api/entities/CorporateAction.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L22)
+Defined in: [api/entities/CorporateAction.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateAction.ts#L22)
 
 ###### Inherited from
 
@@ -626,7 +642,7 @@ Defined in: [api/entities/CorporateAction.ts:22](https://github.com/PolymeshAsso
 
 > **defaultTaxWithholding**: `string`
 
-Defined in: [api/entities/CorporateAction.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L25)
+Defined in: [api/entities/CorporateAction.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateAction.ts#L25)
 
 ###### Inherited from
 
@@ -636,7 +652,7 @@ Defined in: [api/entities/CorporateAction.ts:25](https://github.com/PolymeshAsso
 
 > **description**: `string`
 
-Defined in: [api/entities/CorporateAction.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L23)
+Defined in: [api/entities/CorporateAction.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateAction.ts#L23)
 
 ###### Inherited from
 
@@ -646,13 +662,13 @@ Defined in: [api/entities/CorporateAction.ts:23](https://github.com/PolymeshAsso
 
 > **expiryDate**: `string` \| `null`
 
-Defined in: [api/entities/DividendDistribution/index.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L65)
+Defined in: [api/entities/DividendDistribution/index.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L65)
 
 ##### id
 
 > **id**: `string`
 
-Defined in: [api/entities/CorporateAction.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L20)
+Defined in: [api/entities/CorporateAction.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateAction.ts#L20)
 
 ###### Inherited from
 
@@ -662,13 +678,13 @@ Defined in: [api/entities/CorporateAction.ts:20](https://github.com/PolymeshAsso
 
 > **maxAmount**: `string`
 
-Defined in: [api/entities/DividendDistribution/index.ts:64](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L64)
+Defined in: [api/entities/DividendDistribution/index.ts:64](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L64)
 
 ##### origin
 
 > **origin**: `object`
 
-Defined in: [api/entities/DividendDistribution/index.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L61)
+Defined in: [api/entities/DividendDistribution/index.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L61)
 
 ###### did
 
@@ -682,19 +698,19 @@ Defined in: [api/entities/DividendDistribution/index.ts:61](https://github.com/P
 
 > **paymentDate**: `string`
 
-Defined in: [api/entities/DividendDistribution/index.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L66)
+Defined in: [api/entities/DividendDistribution/index.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L66)
 
 ##### perShare
 
 > **perShare**: `string`
 
-Defined in: [api/entities/DividendDistribution/index.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L63)
+Defined in: [api/entities/DividendDistribution/index.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L63)
 
 ##### targets
 
 > **targets**: `object`
 
-Defined in: [api/entities/CorporateAction.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L24)
+Defined in: [api/entities/CorporateAction.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateAction.ts#L24)
 
 ###### identities
 
@@ -712,7 +728,7 @@ Defined in: [api/entities/CorporateAction.ts:24](https://github.com/PolymeshAsso
 
 > **taxWithholdings**: `object`[]
 
-Defined in: [api/entities/CorporateAction.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/CorporateAction.ts#L26)
+Defined in: [api/entities/CorporateAction.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateAction.ts#L26)
 
 ###### identity
 
@@ -732,4 +748,4 @@ Defined in: [api/entities/CorporateAction.ts:26](https://github.com/PolymeshAsso
 
 > **Params** = [`Params`](../wiki/api.entities.CorporateAction#params) & [`DividendDistributionParams`](../wiki/#dividenddistributionparams)
 
-Defined in: [api/entities/DividendDistribution/index.ts:78](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/DividendDistribution/index.ts#L78)
+Defined in: [api/entities/DividendDistribution/index.ts:78](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DividendDistribution/index.ts#L78)

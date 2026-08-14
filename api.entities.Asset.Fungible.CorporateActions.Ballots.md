@@ -6,7 +6,7 @@
 
 ### Ballots
 
-Defined in: [api/entities/Asset/Fungible/CorporateActions/Ballots.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/CorporateActions/Ballots.ts#L21)
+Defined in: [api/entities/Asset/Fungible/CorporateActions/Ballots.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/CorporateActions/Ballots.ts#L21)
 
 Handles all Asset Ballots related functionality
 
@@ -20,7 +20,7 @@ Handles all Asset Ballots related functionality
 
 > **create**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`CorporateBallotWithDetails`](../wiki/api.entities.types#corporateballotwithdetails), [`CorporateBallotWithDetails`](../wiki/api.entities.types#corporateballotwithdetails)\>\>
 
-Defined in: [api/entities/Asset/Fungible/CorporateActions/Ballots.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/CorporateActions/Ballots.ts#L25)
+Defined in: [api/entities/Asset/Fungible/CorporateActions/Ballots.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/CorporateActions/Ballots.ts#L25)
 
 Create a Ballot for an Asset
 
@@ -43,7 +43,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **get**(): `Promise`\<[`CorporateBallotWithDetails`](../wiki/api.entities.types#corporateballotwithdetails)[]\>
 
-Defined in: [api/entities/Asset/Fungible/CorporateActions/Ballots.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/CorporateActions/Ballots.ts#L72)
+Defined in: [api/entities/Asset/Fungible/CorporateActions/Ballots.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/CorporateActions/Ballots.ts#L72)
 
 Retrieve all Ballots associated to this Asset
 
@@ -55,7 +55,7 @@ Retrieve all Ballots associated to this Asset
 
 > **getOne**(`args`): `Promise`\<[`CorporateBallotWithDetails`](../wiki/api.entities.types#corporateballotwithdetails)\>
 
-Defined in: [api/entities/Asset/Fungible/CorporateActions/Ballots.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Asset/Fungible/CorporateActions/Ballots.ts#L45)
+Defined in: [api/entities/Asset/Fungible/CorporateActions/Ballots.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/CorporateActions/Ballots.ts#L45)
 
 Retrieve a single Ballot associated to this Asset by its ID
 

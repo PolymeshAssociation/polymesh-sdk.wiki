@@ -8,7 +8,7 @@
 
 > **getMissingPortfolioPermissions**(`requiredPermissions`, `currentPermissions`): ([`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio#defaultportfolio) \| [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio#numberedportfolio))[] \| `null` \| `undefined`
 
-Defined in: [api/entities/Account/helpers.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/entities/Account/helpers.ts#L30)
+Defined in: [api/entities/Account/helpers.ts:30](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Account/helpers.ts#L30)
 
 Calculate the difference between the required Transaction permissions and the current ones
 

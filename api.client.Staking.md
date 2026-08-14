@@ -6,7 +6,7 @@
 
 ### Staking
 
-Defined in: [api/client/Staking.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Staking.ts#L43)
+Defined in: [api/client/Staking.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Staking.ts#L42)
 
 Handles Staking related functionality
 
@@ -16,7 +16,7 @@ Handles Staking related functionality
 
 > **bond**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/Staking.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Staking.ts#L108)
+Defined in: [api/client/Staking.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Staking.ts#L108)
 
 Bond POLYX for staking
 
@@ -43,7 +43,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **bondExtra**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/Staking.ts:115](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Staking.ts#L115)
+Defined in: [api/client/Staking.ts:115](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Staking.ts#L115)
 
 Bond extra POLYX for staking
 
@@ -72,7 +72,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **eraInfo**(): `Promise`\<[`StakingEraInfo`](../wiki/api.client.types#stakingerainfo)\>
 
-Defined in: [api/client/Staking.ts:204](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Staking.ts#L204)
+Defined in: [api/client/Staking.ts:203](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Staking.ts#L203)
 
 Retrieve the current staking era information
 
@@ -86,7 +86,7 @@ Promise that resolves to the current era information
 
 > **eraInfo**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
-Defined in: [api/client/Staking.ts:215](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Staking.ts#L215)
+Defined in: [api/client/Staking.ts:214](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Staking.ts#L214)
 
 Retrieve the current staking era information (with subscription support)
 
@@ -110,7 +110,7 @@ can be subscribed to, if connected to node using a web socket
 
 > **getValidators**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`StakingCommission`](../wiki/api.entities.Account.types#stakingcommission)\>\>
 
-Defined in: [api/client/Staking.ts:156](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Staking.ts#L156)
+Defined in: [api/client/Staking.ts:155](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Staking.ts#L155)
 
 Return information about nomination targets
 
@@ -132,7 +132,7 @@ supports pagination
 
 > **nominate**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/Staking.ts:134](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Staking.ts#L134)
+Defined in: [api/client/Staking.ts:134](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Staking.ts#L134)
 
 Nominate validators for the bonded POLYX
 
@@ -157,17 +157,16 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 ##### setController()
 
-> **setController**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+> **setController**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/Staking.ts:142](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Staking.ts#L142)
+Defined in: [api/client/Staking.ts:141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Staking.ts#L141)
 
-Allow for a stash account to update its controller
+Allow for a stash account to update its controller so the stash becomes its own controller
 
 ###### Parameters
 
 | Parameter | Type |
 | ------ | ------ |
-| `args` | [`SetStakingControllerParams`](../wiki/api.procedures.types#setstakingcontrollerparams) |
 | `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types#procedureopts) |
 
 ###### Returns
@@ -180,17 +179,13 @@ the transaction must be signed by a stash account
 
 ###### Note
 
-Polymesh v8 makes it so the stash will become its own controller account
-
-###### Note
-
-this method is of type [ProcedureMethod](../wiki/api.procedures.types#proceduremethod), which means you can call [setController.checkAuthorization](../wiki/api.procedures.types#checkauthorization-3) on it to see whether the signing Account and Identity have the required roles and permissions to run it
+this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noargsproceduremethod), which means you can call [setController.checkAuthorization](../wiki/api.procedures.types#checkauthorization-1) on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
 ##### setPayee()
 
 > **setPayee**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/Staking.ts:149](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Staking.ts#L149)
+Defined in: [api/client/Staking.ts:148](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Staking.ts#L148)
 
 Allow for a stash account to update where it's staking rewards are deposited
 
@@ -217,7 +212,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **unbond**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/Staking.ts:120](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Staking.ts#L120)
+Defined in: [api/client/Staking.ts:120](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Staking.ts#L120)
 
 Unbond POLYX for staking. The unbonded amount can be withdrawn after the lockup period
 
@@ -240,7 +235,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **withdraw**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/Staking.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/2fe0cba4cc5d1c342310555a6f23b51fd3fb9701/src/api/client/Staking.ts#L127)
+Defined in: [api/client/Staking.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Staking.ts#L127)
 
 Withdraw unbonded POLYX to free it for the stash account
 
