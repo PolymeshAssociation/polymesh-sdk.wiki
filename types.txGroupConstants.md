@@ -6,9 +6,9 @@
 
 ### ADVANCED\_ASSET\_MANAGEMENT\_TX\_TAGS
 
-> `const` **ADVANCED\_ASSET\_MANAGEMENT\_TX\_TAGS**: \[`AcceptAssetOwnershipTransfer`, `ControllerTransfer`, `Freeze`, `Unfreeze`, `ControllerTransfer`\]
+> `const` **ADVANCED\_ASSET\_MANAGEMENT\_TX\_TAGS**: \[`AcceptAssetOwnershipTransfer`, `ControllerTransfer`, `ControllerTransferTo`, `Freeze`, `FreezePartialTokens`, `SetFrozenTokens`, `SetHolderFrozen`, `Unfreeze`, `UnfreezePartialTokens`, `ControllerTransfer`, `ControllerTransferTo`\]
 
-Defined in: [types/txGroupConstants.ts:27](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L27)
+Defined in: [types/txGroupConstants.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L33)
 
 Transaction tags for Advanced Asset Management operations
 Contains asset freeze/unfreeze, controller transfer, and NFT management operations.
@@ -16,9 +16,15 @@ Contains asset freeze/unfreeze, controller transfer, and NFT management operatio
 Values:
 - TxTags.asset.AcceptAssetOwnershipTransfer
 - TxTags.asset.ControllerTransfer
+- TxTags.asset.ControllerTransferTo
 - TxTags.asset.Freeze
+- TxTags.asset.FreezePartialTokens
+- TxTags.asset.SetFrozenTokens
+- TxTags.asset.SetHolderFrozen
 - TxTags.asset.Unfreeze
+- TxTags.asset.UnfreezePartialTokens
 - TxTags.nft.ControllerTransfer
+- TxTags.nft.ControllerTransferTo
 
 #### Note
 
@@ -32,7 +38,7 @@ permission can transfer the ownership of the asset.
 
 > `const` **AGENT\_TX\_GROUP\_VALUES**: readonly \[[`AdvancedAssetManagement`](../wiki/api.procedures.types#advancedassetmanagement), [`AssetDocumentManagement`](../wiki/api.procedures.types#assetdocumentmanagement), [`AssetManagement`](../wiki/api.procedures.types#assetmanagement), [`AssetMetadataManagement`](../wiki/api.procedures.types#assetmetadatamanagement), [`CapitalDistribution`](../wiki/api.procedures.types#capitaldistribution), [`CheckpointManagement`](../wiki/api.procedures.types#checkpointmanagement), [`ComplianceManagement`](../wiki/api.procedures.types#compliancemanagement), [`CorporateActionsManagement`](../wiki/api.procedures.types#corporateactionsmanagement), [`CorporateBallotManagement`](../wiki/api.procedures.types#corporateballotmanagement), [`ExternalAgentManagement`](../wiki/api.procedures.types#externalagentmanagement), [`Issuance`](../wiki/api.procedures.types#issuance), [`Redemption`](../wiki/api.procedures.types#redemption), [`StoManagement`](../wiki/api.procedures.types#stomanagement), [`TrustedClaimIssuersManagement`](../wiki/api.procedures.types#trustedclaimissuersmanagement)\]
 
-Defined in: [types/txGroupConstants.ts:591](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L591)
+Defined in: [types/txGroupConstants.ts:607](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L607)
 
 Runtime list of `TxGroup` values that are permitted for External Agent permissions.
 
@@ -59,7 +65,7 @@ AGENT_TX_GROUP_VALUES.forEach(group => {
 
 > `const` **ASSET\_DOCUMENT\_MANAGEMENT\_TX\_TAGS**: \[`AddDocuments`, `RemoveDocuments`\]
 
-Defined in: [types/txGroupConstants.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L66)
+Defined in: [types/txGroupConstants.ts:78](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L78)
 
 Transaction tags for Asset Document Management operations
 Contains operations for managing asset documents.
@@ -74,7 +80,7 @@ Values:
 
 > `const` **ASSET\_MANAGEMENT\_TX\_TAGS**: \[`LinkTickerToAssetId`, `MakeDivisible`, `RenameAsset`, `SetFundingRound`, `UnlinkTickerFromAssetId`, `UpdateAssetType`, `UpdateIdentifiers`\]
 
-Defined in: [types/txGroupConstants.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L48)
+Defined in: [types/txGroupConstants.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L60)
 
 Transaction tags for Asset Management operations
 Contains basic asset management operations like divisibility, linking, and metadata.
@@ -94,7 +100,7 @@ Values:
 
 > `const` **ASSET\_METADATA\_MANAGEMENT\_TX\_TAGS**: \[`RegisterAndSetLocalAssetMetadata`, `RegisterAssetMetadataLocalType`, `RemoveLocalMetadataKey`, `RemoveMetadataValue`, `SetAssetMetadata`, `SetAssetMetadataDetails`\]
 
-Defined in: [types/txGroupConstants.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L83)
+Defined in: [types/txGroupConstants.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L95)
 
 Transaction tags for Asset Metadata Management operations
 Contains operations for managing asset metadata.
@@ -113,7 +119,7 @@ Values:
 
 > `const` **ASSET\_REGISTRATION\_TX\_TAGS**: \[`AcceptAssetOwnershipTransfer`, `AcceptTickerTransfer`, `CreateAsset`, `CreateAssetWithCustomType`, `RegisterCustomAssetType`, `RegisterUniqueTicker`, `CreateNftCollection`\]
 
-Defined in: [types/txGroupConstants.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L109)
+Defined in: [types/txGroupConstants.ts:121](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L121)
 
 Transaction tags for Asset Registration operations
 Contains operations for registering assets, custom types, and NFT collections.
@@ -139,7 +145,7 @@ Values:
 
 > `const` **AUTHORIZATION\_MANAGEMENT\_TX\_TAGS**: \[`AddAuthorization`, `RemoveAuthorization`\]
 
-Defined in: [types/txGroupConstants.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L127)
+Defined in: [types/txGroupConstants.ts:139](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L139)
 
 Transaction tags for Authorization Management operations
 Contains operations for managing identity authorizations.
@@ -154,7 +160,7 @@ Values:
 
 > `const` **CAPITAL\_DISTRIBUTION\_TX\_TAGS**: \[`Distribute`, `PushBenefit`, `Reclaim`, `RemoveDistribution`\]
 
-Defined in: [types/txGroupConstants.ts:142](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L142)
+Defined in: [types/txGroupConstants.ts:154](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L154)
 
 Transaction tags for Capital Distribution operations
 Contains operations for managing capital distributions.
@@ -171,7 +177,7 @@ Values:
 
 > `const` **CDD\_REGISTRATION\_TX\_TAGS**: \[`CddRegisterDid`, `CddRegisterDidWithCdd`\]
 
-Defined in: [types/txGroupConstants.ts:160](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L160)
+Defined in: [types/txGroupConstants.ts:172](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L172)
 
 Transaction tags for CDD Registration operations
 Contains the deprecated DID registration extrinsics.
@@ -191,7 +197,7 @@ these extrinsics no longer attach a `CustomerDueDiligence` claim as of chain v8.
 
 > `const` **CHECKPOINT\_MANAGEMENT\_TX\_TAGS**: \[`CreateCheckpoint`, `CreateSchedule`, `RemoveSchedule`\]
 
-Defined in: [types/txGroupConstants.ts:185](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L185)
+Defined in: [types/txGroupConstants.ts:197](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L197)
 
 Transaction tags for Checkpoint Management operations
 Contains operations for creating and managing asset checkpoints.
@@ -207,7 +213,7 @@ Values:
 
 > `const` **CLAIMS\_MANAGEMENT\_TX\_TAGS**: \[`AddClaim`, `RegisterCustomClaimType`, `RevokeClaim`, `RevokeClaimByIndex`\]
 
-Defined in: [types/txGroupConstants.ts:201](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L201)
+Defined in: [types/txGroupConstants.ts:213](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L213)
 
 Transaction tags for Claims Management operations
 Contains operations for adding, revoking, and managing identity claims.
@@ -224,7 +230,7 @@ Values:
 
 > `const` **COMPLIANCE\_MANAGEMENT\_TX\_TAGS**: \[`AddMandatoryMediators`, `RemoveMandatoryMediators`, `AddComplianceRequirement`, `ChangeComplianceRequirement`, `PauseAssetCompliance`, `RemoveComplianceRequirement`, `ReplaceAssetCompliance`\]
 
-Defined in: [types/txGroupConstants.ts:230](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L230)
+Defined in: [types/txGroupConstants.ts:242](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L242)
 
 Transaction tags for Compliance Management operations
 Contains comprehensive compliance management operations.
@@ -253,7 +259,7 @@ Values:
 
 > `const` **CORPORATE\_ACTIONS\_MANAGEMENT\_TX\_TAGS**: \[`ChangeRecordDate`, `InitiateCorporateAction`, `InitiateCorporateActionAndBallot`, `InitiateCorporateActionAndDistribute`, `LinkCaDoc`, `RemoveCa`, `SetDefaultTargets`, `SetDefaultWithholdingTax`, `SetDidWithholdingTax`\]
 
-Defined in: [types/txGroupConstants.ts:264](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L264)
+Defined in: [types/txGroupConstants.ts:276](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L276)
 
 Transaction tags for Corporate Actions Management operations
 Contains operations for managing corporate actions.
@@ -275,7 +281,7 @@ Values:
 
 > `const` **CORPORATE\_BALLOT\_MANAGEMENT\_TX\_TAGS**: \[`AttachBallot`, `ChangeEnd`, `ChangeMeta`, `ChangeRcv`, `RemoveBallot`\]
 
-Defined in: [types/txGroupConstants.ts:287](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L287)
+Defined in: [types/txGroupConstants.ts:299](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L299)
 
 Transaction tags for Corporate Ballot Management operations
 Contains operations for managing corporate ballots.
@@ -293,7 +299,7 @@ Values:
 
 > `const` **CORPORATE\_VOTING\_TX\_TAGS**: \[`Vote`\]
 
-Defined in: [types/txGroupConstants.ts:302](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L302)
+Defined in: [types/txGroupConstants.ts:314](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L314)
 
 Transaction tags for Corporate Voting operations
 Contains operations for voting in corporate ballots.
@@ -307,7 +313,7 @@ Values:
 
 > `const` **DID\_REGISTRATION\_TX\_TAGS**: \[`RegisterDid`\]
 
-Defined in: [types/txGroupConstants.ts:172](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L172)
+Defined in: [types/txGroupConstants.ts:184](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L184)
 
 Transaction tags for DID Registration operations
 Contains registrar-gated DID registration, superseding CDD registration.
@@ -321,7 +327,7 @@ Values:
 
 > `const` **EXTERNAL\_AGENT\_MANAGEMENT\_TX\_TAGS**: \[`AcceptBecomeAgent`, `ChangeGroup`, `CreateAndChangeCustomGroup`, `CreateGroup`, `CreateGroupAndAddAuth`, `RemoveAgent`, `SetGroupPermissions`\]
 
-Defined in: [types/txGroupConstants.ts:325](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L325)
+Defined in: [types/txGroupConstants.ts:337](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L337)
 
 Transaction tags for External Agent Management operations
 Contains operations for managing external agents and their permissions.
@@ -349,7 +355,7 @@ accept an invitation on its own Identity's behalf.
 
 > `const` **EXTERNAL\_AGENT\_PARTICIPATION\_TX\_TAGS**: \[`Abdicate`, `AcceptBecomeAgent`\]
 
-Defined in: [types/txGroupConstants.ts:343](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L343)
+Defined in: [types/txGroupConstants.ts:355](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L355)
 
 Transaction tags for External Agent Participation operations
 Contains operations for joining and leaving external agent roles.
@@ -364,7 +370,7 @@ Values:
 
 > `const` **INSTRUCTION\_MEDIATION\_TX\_TAGS**: \[`AffirmInstructionAsMediator`, `LockInstruction`, `RejectInstructionAsMediator`, `UnlockInstruction`\]
 
-Defined in: [types/txGroupConstants.ts:424](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L424)
+Defined in: [types/txGroupConstants.ts:440](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L440)
 
 Transaction tags for Instruction Mediation operations
 Contains the operations available to an Instruction's mediators — affirming or rejecting as a
@@ -382,7 +388,7 @@ Values:
 
 > `const` **ISSUANCE\_TX\_TAGS**: \[`Issue`, `CreateNftCollection`, `IssueNft`\]
 
-Defined in: [types/txGroupConstants.ts:446](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L446)
+Defined in: [types/txGroupConstants.ts:462](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L462)
 
 Transaction tags for Issuance operations
 Contains fungible asset and NFT issuance operations.
@@ -406,7 +412,7 @@ Values:
 
 > `const` **MULTISIG\_MANAGEMENT\_TX\_TAGS**: \[`CreateMultisig`\]
 
-Defined in: [types/txGroupConstants.ts:463](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L463)
+Defined in: [types/txGroupConstants.ts:479](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L479)
 
 Transaction tags for MultiSig Management operations
 Contains operations for managing multi-signature accounts.
@@ -426,7 +432,7 @@ a MultiSig executes proposals under its own origin, so what it may do via propos
 
 > `const` **PORTFOLIO\_MANAGEMENT\_TX\_TAGS**: \[`AcceptPortfolioCustody`, `AllowIdentityToCreatePortfolios`, `CreateCustodyPortfolio`, `CreatePortfolio`, `DeletePortfolio`, `MovePortfolioFunds`, `QuitPortfolioCustody`, `RenamePortfolio`, `RevokeCreatePortfoliosPermission`\]
 
-Defined in: [types/txGroupConstants.ts:482](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L482)
+Defined in: [types/txGroupConstants.ts:498](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L498)
 
 Transaction tags for Portfolio Management operations
 Contains comprehensive portfolio management including creation, custody, movement, and operations.
@@ -448,7 +454,7 @@ Values:
 
 > `const` **REDEMPTION\_TX\_TAGS**: \[`Redeem`, `RedeemNft`\]
 
-Defined in: [types/txGroupConstants.ts:502](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L502)
+Defined in: [types/txGroupConstants.ts:518](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L518)
 
 Transaction tags for Redemption operations
 Contains fungible asset and NFT redemption operations.
@@ -461,9 +467,9 @@ Values:
 
 ### SETTLEMENT\_MANAGEMENT\_TX\_TAGS
 
-> `const` **SETTLEMENT\_MANAGEMENT\_TX\_TAGS**: \[`Approve`, `PreApproveAsset`, `ReceiverAffirmAssetTransfer`, `RejectAssetTransfer`, `RemoveAssetPreApproval`, `TransferAsset`, `Claim`, `TransferNft`, `PreApprovePortfolio`, `RemovePortfolioPreApproval`\]
+> `const` **SETTLEMENT\_MANAGEMENT\_TX\_TAGS**: \[`Approve`, `PreApproveAsset`, `ReceiverAffirmAssetTransfer`, `RejectAssetTransfer`, `RemoveAssetPreApproval`, `TransferAsset`, `Claim`, `Approve`, `SetApprovalForAll`, `TransferNft`\]
 
-Defined in: [types/txGroupConstants.ts:382](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L382)
+Defined in: [types/txGroupConstants.ts:396](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L396)
 
 Transaction tags for Settlement Management operations
 Contains comprehensive settlement instruction, venue management, asset pre-approval, and investment operations.
@@ -476,6 +482,8 @@ Values:
 - TxTags.asset.RemoveAssetPreApproval
 - TxTags.asset.TransferAsset
 - TxTags.capitalDistribution.Claim
+- TxTags.nft.Approve
+- TxTags.nft.SetApprovalForAll
 - TxTags.nft.TransferNft
 - TxTags.portfolio.PreApprovePortfolio
 - TxTags.portfolio.RemovePortfolioPreApproval
@@ -504,7 +512,7 @@ Values:
 
 > `const` **STO\_MANAGEMENT\_TX\_TAGS**: \[`CreateFundraiser`, `EnableOffchainFunding`, `FreezeFundraiser`, `ModifyFundraiserWindow`, `Stop`, `UnfreezeFundraiser`\]
 
-Defined in: [types/txGroupConstants.ts:519](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L519)
+Defined in: [types/txGroupConstants.ts:535](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L535)
 
 Transaction tags for STO Management operations
 Contains operations for Security Token Offerings management.
@@ -523,7 +531,7 @@ Values:
 
 > `const` **TRUSTED\_CLAIM\_ISSUERS\_MANAGEMENT\_TX\_TAGS**: \[`AddDefaultTrustedClaimIssuer`, `RemoveDefaultTrustedClaimIssuer`\]
 
-Defined in: [types/txGroupConstants.ts:536](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L536)
+Defined in: [types/txGroupConstants.ts:552](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L552)
 
 Transaction tags for Trusted Claim Issuers Management operations
 Contains operations for managing trusted claim issuers.
@@ -538,7 +546,7 @@ Values:
 
 > `const` **TX\_GROUP\_TO\_TAGS\_MAP**: `Record`\<[`TxGroup`](../wiki/api.procedures.types#txgroup), `TxTag`[]\>
 
-Defined in: [types/txGroupConstants.ts:546](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/types/txGroupConstants.ts#L546)
+Defined in: [types/txGroupConstants.ts:562](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/types/txGroupConstants.ts#L562)
 
 Mapping of transaction groups to their corresponding transaction tags
 Used by txGroupToTxTags function for efficient lookups

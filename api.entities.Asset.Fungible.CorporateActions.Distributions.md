@@ -6,7 +6,7 @@
 
 ### Distributions
 
-Defined in: [api/entities/Asset/Fungible/CorporateActions/Distributions.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/CorporateActions/Distributions.ts#L31)
+Defined in: [api/entities/Asset/Fungible/CorporateActions/Distributions.ts:31](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Fungible/CorporateActions/Distributions.ts#L31)
 
 Handles all Asset Distributions related functionality
 
@@ -20,7 +20,7 @@ Handles all Asset Distributions related functionality
 
 > **configureDividendDistribution**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`DividendDistribution`](../wiki/api.entities.DividendDistribution#dividenddistribution), [`DividendDistribution`](../wiki/api.entities.DividendDistribution#dividenddistribution)\>\>
 
-Defined in: [api/entities/Asset/Fungible/CorporateActions/Distributions.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/CorporateActions/Distributions.ts#L38)
+Defined in: [api/entities/Asset/Fungible/CorporateActions/Distributions.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Fungible/CorporateActions/Distributions.ts#L38)
 
 Create a Dividend Distribution for a subset of the Asset Holders at a certain (existing or future) Checkpoint
 
@@ -48,7 +48,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **get**(): `Promise`\<[`DistributionWithDetails`](../wiki/api.entities.types#distributionwithdetails)[]\>
 
-Defined in: [api/entities/Asset/Fungible/CorporateActions/Distributions.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/CorporateActions/Distributions.ts#L113)
+Defined in: [api/entities/Asset/Fungible/CorporateActions/Distributions.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Fungible/CorporateActions/Distributions.ts#L113)
 
 Retrieve all Dividend Distributions associated to this Asset, along with their details
 
@@ -60,7 +60,7 @@ Retrieve all Dividend Distributions associated to this Asset, along with their d
 
 > **getOne**(`args`): `Promise`\<[`DistributionWithDetails`](../wiki/api.entities.types#distributionwithdetails)\>
 
-Defined in: [api/entities/Asset/Fungible/CorporateActions/Distributions.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/CorporateActions/Distributions.ts#L60)
+Defined in: [api/entities/Asset/Fungible/CorporateActions/Distributions.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Fungible/CorporateActions/Distributions.ts#L60)
 
 Retrieve a single Dividend Distribution associated to this Asset by its ID
 

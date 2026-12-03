@@ -6,7 +6,7 @@
 
 ### CorporateActionDefaultConfig
 
-Defined in: [api/entities/Asset/Fungible/CorporateActions/types.ts:5](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/CorporateActions/types.ts#L5)
+Defined in: [api/entities/Asset/Fungible/CorporateActions/types.ts:5](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Fungible/CorporateActions/types.ts#L5)
 
 #### Properties
 
@@ -14,16 +14,16 @@ Defined in: [api/entities/Asset/Fungible/CorporateActions/types.ts:5](https://gi
 
 > **defaultTaxWithholding**: `BigNumber`
 
-Defined in: [api/entities/Asset/Fungible/CorporateActions/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/CorporateActions/types.ts#L7)
+Defined in: [api/entities/Asset/Fungible/CorporateActions/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Fungible/CorporateActions/types.ts#L7)
 
 ##### targets
 
 > **targets**: [`CorporateActionTargets`](../wiki/api.entities.CorporateActionBase.types#corporateactiontargets)
 
-Defined in: [api/entities/Asset/Fungible/CorporateActions/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/CorporateActions/types.ts#L6)
+Defined in: [api/entities/Asset/Fungible/CorporateActions/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Fungible/CorporateActions/types.ts#L6)
 
 ##### taxWithholdings
 
 > **taxWithholdings**: [`TaxWithholding`](../wiki/api.entities.CorporateActionBase.types#taxwithholding)[]
 
-Defined in: [api/entities/Asset/Fungible/CorporateActions/types.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/CorporateActions/types.ts#L8)
+Defined in: [api/entities/Asset/Fungible/CorporateActions/types.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Fungible/CorporateActions/types.ts#L8)

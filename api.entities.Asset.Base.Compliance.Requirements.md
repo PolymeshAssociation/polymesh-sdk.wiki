@@ -6,7 +6,7 @@
 
 ### Requirements
 
-Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Base/Compliance/Requirements.ts#L39)
+Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:39](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Base/Compliance/Requirements.ts#L39)
 
 Handles all Asset Compliance Requirements related functionality
 
@@ -20,7 +20,7 @@ Handles all Asset Compliance Requirements related functionality
 
 > **add**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Base/Compliance/Requirements.ts#L88)
+Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Base/Compliance/Requirements.ts#L88)
 
 Add a new compliance requirement to the the Asset. This doesn't modify existing requirements
 
@@ -43,7 +43,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **arePaused**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:197](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Base/Compliance/Requirements.ts#L197)
+Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:197](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Base/Compliance/Requirements.ts#L197)
 
 Check whether Asset compliance requirements are paused or not
 
@@ -57,7 +57,7 @@ Check whether Asset compliance requirements are paused or not
 
 > **get**(): `Promise`\<[`ComplianceRequirements`](../wiki/api.entities.types#compliancerequirements-1)\>
 
-Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Base/Compliance/Requirements.ts#L108)
+Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Base/Compliance/Requirements.ts#L108)
 
 Retrieve all of the Asset's compliance requirements, together with the Default Trusted Claim Issuers
 
@@ -71,7 +71,7 @@ Promise that resolves to the compliance requirements and trusted claim issuers
 
 > **get**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
-Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Base/Compliance/Requirements.ts#L118)
+Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Base/Compliance/Requirements.ts#L118)
 
 Retrieve all of the Asset's compliance requirements, together with the Default Trusted Claim Issuers
 
@@ -95,7 +95,7 @@ can be subscribed to, if connected to node using a web socket
 
 > **modify**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:218](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Base/Compliance/Requirements.ts#L218)
+Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:218](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Base/Compliance/Requirements.ts#L218)
 
 Modify a compliance requirement for the Asset
 
@@ -118,7 +118,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **pause**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:187](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Base/Compliance/Requirements.ts#L187)
+Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:187](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Base/Compliance/Requirements.ts#L187)
 
 Pause all the Asset's requirements. This means that all transfers will be allowed until requirements are unpaused
 
@@ -140,7 +140,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 > **remove**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Base/Compliance/Requirements.ts#L93)
+Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Base/Compliance/Requirements.ts#L93)
 
 Remove an existing compliance requirement from the Asset
 
@@ -163,7 +163,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **reset**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:182](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Base/Compliance/Requirements.ts#L182)
+Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:182](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Base/Compliance/Requirements.ts#L182)
 
 Delete all the current requirements for the Asset.
 
@@ -185,7 +185,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 > **set**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Base/Compliance/Requirements.ts#L101)
+Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:101](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Base/Compliance/Requirements.ts#L101)
 
 Configure compliance requirements for the Asset. This operation will replace all existing requirements with a new requirement set
 
@@ -215,7 +215,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **unpause**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:192](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Base/Compliance/Requirements.ts#L192)
+Defined in: [api/entities/Asset/Base/Compliance/Requirements.ts:192](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Base/Compliance/Requirements.ts#L192)
 
 Un-pause all the Asset's current requirements
 

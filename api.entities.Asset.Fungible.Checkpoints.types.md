@@ -6,7 +6,7 @@
 
 ### CaCheckpointType
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:5](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L5)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:5](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L5)
 
 #### Enumeration Members
 
@@ -14,19 +14,19 @@ Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:5](https://github.
 
 > **Existing**: `"Existing"`
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L6)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L6)
 
 ##### Schedule
 
 > **Schedule**: `"Schedule"`
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L7)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L7)
 
 ## Interfaces
 
 ### NextCheckpoints
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L40)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L40)
 
 #### Properties
 
@@ -34,7 +34,7 @@ Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:40](https://github
 
 > **nextAt**: `Date`
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L44)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L44)
 
 closest upcoming Checkpoint creation date across all of the Asset's active Schedules
 
@@ -42,7 +42,7 @@ closest upcoming Checkpoint creation date across all of the Asset's active Sched
 
 > **schedules**: [`ScheduleNextCheckpoint`](../wiki/#schedulenextcheckpoint)[]
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L52)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L52)
 
 next Checkpoint creation date for each active Schedule
 
@@ -50,7 +50,7 @@ next Checkpoint creation date for each active Schedule
 
 > **totalPending**: `BigNumber`
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L48)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L48)
 
 total amount of pending Checkpoints across all of the Asset's active Schedules
 
@@ -58,7 +58,7 @@ total amount of pending Checkpoints across all of the Asset's active Schedules
 
 ### ScheduleNextCheckpoint
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L29)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L29)
 
 #### Properties
 
@@ -66,7 +66,7 @@ Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:29](https://github
 
 > **id**: `BigNumber`
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L33)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L33)
 
 identifier for the Checkpoint Schedule
 
@@ -74,7 +74,7 @@ identifier for the Checkpoint Schedule
 
 > **nextAt**: `Date`
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L37)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L37)
 
 next Checkpoint creation date for this Schedule
 
@@ -84,7 +84,7 @@ next Checkpoint creation date for this Schedule
 
 > **InputCaCheckpoint** = [`Checkpoint`](../wiki/api.entities.Checkpoint#checkpoint) \| [`CheckpointSchedule`](../wiki/api.entities.CheckpointSchedule#checkpointschedule) \| `Date` \| \{ `id`: `BigNumber`; `type`: [`Existing`](../wiki/#existing); \} \| \{ `id`: `BigNumber`; `type`: [`Schedule`](../wiki/#schedule); \}
 
-Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L10)
+Defined in: [api/entities/Asset/Fungible/Checkpoints/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Fungible/Checkpoints/types.ts#L10)
 
 #### Union Members
 

@@ -6,7 +6,7 @@
 
 ### AssetPermissions
 
-Defined in: [api/entities/Identity/AssetPermissions.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/AssetPermissions.ts#L82)
+Defined in: [api/entities/Identity/AssetPermissions.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/AssetPermissions.ts#L88)
 
 Handles all Asset Permissions (External Agents) related functionality on the Identity side
 
@@ -20,7 +20,7 @@ Handles all Asset Permissions (External Agents) related functionality on the Ide
 
 > **checkPermissions**(`args`): `Promise`\<[`CheckPermissionsResult`](../wiki/api.entities.types#checkpermissionsresult)\<[`Identity`](../wiki/api.entities.types#identity-1)\>\>
 
-Defined in: [api/entities/Identity/AssetPermissions.ts:135](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/AssetPermissions.ts#L135)
+Defined in: [api/entities/Identity/AssetPermissions.ts:141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/AssetPermissions.ts#L141)
 
 Check whether this Identity has specific transaction Permissions over an Asset
 
@@ -40,7 +40,7 @@ Check whether this Identity has specific transaction Permissions over an Asset
 
 > **enabledAt**(`__namedParameters`): `Promise`\<[`EventIdentifier`](../wiki/api.client.types#eventidentifier) \| `null`\>
 
-Defined in: [api/entities/Identity/AssetPermissions.ts:326](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/AssetPermissions.ts#L326)
+Defined in: [api/entities/Identity/AssetPermissions.ts:332](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/AssetPermissions.ts#L332)
 
 Retrieve the identifier data (block number, date and event index) of the event that was emitted when this Identity was enabled/added as
   an Agent with permissions over a specific Asset
@@ -49,8 +49,8 @@ Retrieve the identifier data (block number, date and event index) of the event t
 
 | Parameter | Type |
 | ------ | ------ |
-| `__namedParameters` | \{ `asset`: `string` \| [`Asset`](../wiki/api.entities.Asset.types#asset-3); \} |
-| `__namedParameters.asset` | `string` \| [`Asset`](../wiki/api.entities.Asset.types#asset-3) |
+| `__namedParameters` | \{ `asset`: `string` \| [`Asset`](../wiki/api.entities.Asset.types#asset-5); \} |
+| `__namedParameters.asset` | `string` \| [`Asset`](../wiki/api.entities.Asset.types#asset-5) |
 
 ###### Returns
 
@@ -68,7 +68,7 @@ there is a possibility that the data is not ready by the time it is requested. I
 
 > **get**(): `Promise`\<[`AssetWithGroup`](../wiki/api.entities.Asset.types#assetwithgroup)[]\>
 
-Defined in: [api/entities/Identity/AssetPermissions.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/AssetPermissions.ts#L103)
+Defined in: [api/entities/Identity/AssetPermissions.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/AssetPermissions.ts#L109)
 
 Retrieve all the Assets over which this Identity has permissions, with the corresponding Permission Group
 
@@ -80,7 +80,7 @@ Retrieve all the Assets over which this Identity has permissions, with the corre
 
 > **getGroup**(`__namedParameters`): `Promise`\<[`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup#custompermissiongroup) \| [`KnownPermissionGroup`](../wiki/api.entities.KnownPermissionGroup#knownpermissiongroup)\>
 
-Defined in: [api/entities/Identity/AssetPermissions.ts:285](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/AssetPermissions.ts#L285)
+Defined in: [api/entities/Identity/AssetPermissions.ts:291](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/AssetPermissions.ts#L291)
 
 Retrieve this Identity's Permission Group for a specific Asset
 
@@ -99,20 +99,15 @@ Retrieve this Identity's Permission Group for a specific Asset
 
 > **getOperationHistory**(`opts`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`EventIdentifier`](../wiki/api.client.types#eventidentifier)\>\>
 
-Defined in: [api/entities/Identity/AssetPermissions.ts:370](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/AssetPermissions.ts#L370)
+Defined in: [api/entities/Identity/AssetPermissions.ts:379](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/AssetPermissions.ts#L379)
 
 Retrieve all Events triggered by Operations this Identity has performed on a specific Asset
 
 ###### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `opts` | \{ `asset`: `string` \| [`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset); `eventId?`: [`EventIdEnum`](../wiki/types#eventidenum); `moduleId?`: [`ModuleIdEnum`](../wiki/types#moduleidenum); `size?`: `BigNumber`; `start?`: `BigNumber`; \} | - |
-| `opts.asset` | `string` \| [`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset) | - |
-| `opts.eventId?` | [`EventIdEnum`](../wiki/types#eventidenum) | filters results by event |
-| `opts.moduleId?` | [`ModuleIdEnum`](../wiki/types#moduleidenum) | filters results by module |
-| `opts.size?` | `BigNumber` | page size |
-| `opts.start?` | `BigNumber` | page offset |
+| Parameter | Type |
+| ------ | ------ |
+| `opts` | [`MiddlewarePaginationOptions`](../wiki/api.entities.types#middlewarepaginationoptions) & `object` |
 
 ###### Returns
 
@@ -130,7 +125,7 @@ supports pagination
 
 > **setGroup**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup#custompermissiongroup) \| [`KnownPermissionGroup`](../wiki/api.entities.KnownPermissionGroup#knownpermissiongroup), [`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup#custompermissiongroup) \| [`KnownPermissionGroup`](../wiki/api.entities.KnownPermissionGroup#knownpermissiongroup)\>\>
 
-Defined in: [api/entities/Identity/AssetPermissions.ts:354](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/AssetPermissions.ts#L354)
+Defined in: [api/entities/Identity/AssetPermissions.ts:360](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/AssetPermissions.ts#L360)
 
 Assign this Identity to a different Permission Group for a given Asset
 
@@ -153,7 +148,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **waive**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Identity/AssetPermissions.ts:349](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/AssetPermissions.ts#L349)
+Defined in: [api/entities/Identity/AssetPermissions.ts:355](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/AssetPermissions.ts#L355)
 
 Abdicate from the current Permissions Group for a given Asset. This means that this Identity will no longer have any permissions over said Asset
 

@@ -6,7 +6,7 @@
 
 ### Authorizations
 
-Defined in: [api/entities/common/namespaces/Authorizations.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/common/namespaces/Authorizations.ts#L35)
+Defined in: [api/entities/common/namespaces/Authorizations.ts:44](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/common/namespaces/Authorizations.ts#L44)
 
 Handles all Authorization related functionality
 
@@ -30,19 +30,15 @@ Handles all Authorization related functionality
 
 > **getHistoricalAuthorizations**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest#authorizationrequest)\>\>
 
-Defined in: [api/entities/common/namespaces/Authorizations.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/common/namespaces/Authorizations.ts#L150)
+Defined in: [api/entities/common/namespaces/Authorizations.ts:171](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/common/namespaces/Authorizations.ts#L171)
 
 Fetch all historical Authorization Requests for which this Signer is the target
 
 ###### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `opts` | \{ `size?`: `BigNumber`; `start?`: `BigNumber`; `status?`: [`AuthorizationStatusEnum`](../wiki/types#authorizationstatusenum); `type?`: [`AuthTypeEnum`](../wiki/types#authtypeenum); \} | - |
-| `opts.size?` | `BigNumber` | page size |
-| `opts.start?` | `BigNumber` | page offset |
-| `opts.status?` | [`AuthorizationStatusEnum`](../wiki/types#authorizationstatusenum) | fetch only authorizations with this status. Fetches all statuses if not passed |
-| `opts.type?` | [`AuthTypeEnum`](../wiki/types#authtypeenum) | fetch only authorizations of this type. Fetches all types if not passed |
+| Parameter | Type |
+| ------ | ------ |
+| `opts` | [`MiddlewarePaginationOptions`](../wiki/api.entities.types#middlewarepaginationoptions) & `object` |
 
 ###### Returns
 
@@ -60,7 +56,7 @@ uses the middlewareV2
 
 > **getOne**(`args`): `Promise`\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest#authorizationrequest)\>
 
-Defined in: [api/entities/common/namespaces/Authorizations.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/common/namespaces/Authorizations.ts#L80)
+Defined in: [api/entities/common/namespaces/Authorizations.ts:95](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/common/namespaces/Authorizations.ts#L95)
 
 Retrieve a single Authorization Request targeting this Signer by its ID
 
@@ -79,11 +75,16 @@ Retrieve a single Authorization Request targeting this Signer by its ID
 
 if there is no Authorization Request with the passed ID targeting this Signer
 
+###### Note
+
+an expired Authorization Request is still returned — it exists on chain until it is
+  consumed or removed. Check [isExpired](../wiki/api.entities.AuthorizationRequest#isexpired) before acting on it
+
 ##### getReceived()
 
 > **getReceived**(`opts?`): `Promise`\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest#authorizationrequest)[]\>
 
-Defined in: [api/entities/common/namespaces/Authorizations.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/common/namespaces/Authorizations.ts#L42)
+Defined in: [api/entities/common/namespaces/Authorizations.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/common/namespaces/Authorizations.ts#L54)
 
 Fetch all pending Authorization Requests for which this Signer is the target
 
@@ -92,9 +93,13 @@ Fetch all pending Authorization Requests for which this Signer is the target
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
 | `opts?` | \{ `includeExpired?`: `boolean`; `type?`: [`AuthorizationType`](../wiki/api.entities.types#authorizationtype); \} | - |
-| `opts.includeExpired?` | `boolean` | whether to include expired authorizations. Defaults to true |
+| `opts.includeExpired?` | `boolean` | whether to include expired authorizations. Defaults to true. The chain applies this filter, against the timestamp of the last block |
 | `opts.type?` | [`AuthorizationType`](../wiki/api.entities.types#authorizationtype) | fetch only authorizations of this type. Fetches all types if not passed |
 
 ###### Returns
 
 `Promise`\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest#authorizationrequest)[]\>
+
+###### Note
+
+expired Authorization Requests can be told apart with [isExpired](../wiki/api.entities.AuthorizationRequest#isexpired)

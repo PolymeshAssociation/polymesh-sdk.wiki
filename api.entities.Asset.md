@@ -18,7 +18,13 @@ Re-exports [AgentWithGroup](../wiki/api.entities.Asset.types#agentwithgroup)
 
 ### Asset
 
-Re-exports [Asset](../wiki/api.entities.Asset.types#asset-3)
+Re-exports [Asset](../wiki/api.entities.Asset.types#asset-5)
+
+***
+
+### AssetAllowance
+
+Re-exports [AssetAllowance](../wiki/api.entities.Asset.types#assetallowance)
 
 ***
 
@@ -100,6 +106,12 @@ Re-exports [FungibleAsset](../wiki/api.entities.Asset.Fungible#fungibleasset)
 
 ***
 
+### FungibleAssetHolding
+
+Re-exports [FungibleAssetHolding](../wiki/api.entities.Asset.types#fungibleassetholding)
+
+***
+
 ### HeldNfts
 
 Re-exports [HeldNfts](../wiki/api.entities.Asset.types#heldnfts)
@@ -121,6 +133,12 @@ Re-exports [HistoricAssetTransaction](../wiki/api.entities.Asset.types#historica
 ### HistoricNftTransaction
 
 Re-exports [HistoricNftTransaction](../wiki/api.entities.Asset.types#historicnfttransaction)
+
+***
+
+### HolderFreezeStatus
+
+Re-exports [HolderFreezeStatus](../wiki/api.entities.Asset.types#holderfreezestatus)
 
 ***
 
@@ -190,9 +208,21 @@ Re-exports [NftCollection](../wiki/api.entities.Asset.NonFungible.NftCollection#
 
 ***
 
+### NftHolderFreezeStatus
+
+Re-exports [NftHolderFreezeStatus](../wiki/api.entities.Asset.types#nftholderfreezestatus)
+
+***
+
 ### NftMetadata
 
 Re-exports [NftMetadata](../wiki/api.entities.Asset.types#nftmetadata)
+
+***
+
+### NftOperatorApproval
+
+Re-exports [NftOperatorApproval](../wiki/api.entities.Asset.types#nftoperatorapproval)
 
 ***
 

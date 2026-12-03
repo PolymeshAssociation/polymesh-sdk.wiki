@@ -6,7 +6,7 @@
 
 ### Assets
 
-Defined in: [api/client/Assets.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Assets.ts#L59)
+Defined in: [api/client/Assets.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L62)
 
 Handles all Asset related functionality
 
@@ -16,7 +16,7 @@ Handles all Asset related functionality
 
 > **createAsset**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset), [`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset)\>\>
 
-Defined in: [api/client/Assets.ts:116](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Assets.ts#L116)
+Defined in: [api/client/Assets.ts:119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L119)
 
 Create an Asset
 
@@ -44,7 +44,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **createNftCollection**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection#nftcollection), [`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection#nftcollection)\>\>
 
-Defined in: [api/client/Assets.ts:124](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Assets.ts#L124)
+Defined in: [api/client/Assets.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L127)
 
 Create an NftCollection
 
@@ -70,9 +70,9 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 ##### get()
 
-> **get**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`Asset`](../wiki/api.entities.Asset.types#asset-3)\>\>
+> **get**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`Asset`](../wiki/api.entities.Asset.types#asset-5)\>\>
 
-Defined in: [api/client/Assets.ts:413](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Assets.ts#L413)
+Defined in: [api/client/Assets.ts:450](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L450)
 
 Retrieve all the Assets on chain
 
@@ -84,7 +84,7 @@ Retrieve all the Assets on chain
 
 ###### Returns
 
-`Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`Asset`](../wiki/api.entities.Asset.types#asset-3)\>\>
+`Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`Asset`](../wiki/api.entities.Asset.types#asset-5)\>\>
 
 ###### Note
 
@@ -94,9 +94,9 @@ supports pagination
 
 ###### Call Signature
 
-> **getAsset**(`args`): `Promise`\<[`Asset`](../wiki/api.entities.Asset.types#asset-3)\>
+> **getAsset**(`args`): `Promise`\<[`Asset`](../wiki/api.entities.Asset.types#asset-5)\>
 
-Defined in: [api/client/Assets.ts:236](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Assets.ts#L236)
+Defined in: [api/client/Assets.ts:239](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L239)
 
 Retrieve a FungibleAsset or NftCollection by ticker
 
@@ -109,7 +109,7 @@ Retrieve a FungibleAsset or NftCollection by ticker
 
 ###### Returns
 
-`Promise`\<[`Asset`](../wiki/api.entities.Asset.types#asset-3)\>
+`Promise`\<[`Asset`](../wiki/api.entities.Asset.types#asset-5)\>
 
 ###### Note
 
@@ -117,9 +117,9 @@ Retrieve a FungibleAsset or NftCollection by ticker
 
 ###### Call Signature
 
-> **getAsset**(`args`): `Promise`\<[`Asset`](../wiki/api.entities.Asset.types#asset-3)\>
+> **getAsset**(`args`): `Promise`\<[`Asset`](../wiki/api.entities.Asset.types#asset-5)\>
 
-Defined in: [api/client/Assets.ts:245](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Assets.ts#L245)
+Defined in: [api/client/Assets.ts:248](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L248)
 
 Retrieve a FungibleAsset or NftCollection by Asset ID
 
@@ -132,17 +132,45 @@ Retrieve a FungibleAsset or NftCollection by Asset ID
 
 ###### Returns
 
-`Promise`\<[`Asset`](../wiki/api.entities.Asset.types#asset-3)\>
+`Promise`\<[`Asset`](../wiki/api.entities.Asset.types#asset-5)\>
 
 ###### Note
 
 `getFungibleAsset` and `getNftCollection` are similar to this method, but return a more specific type
 
+##### getAssetFromEvmAddress()
+
+> **getAssetFromEvmAddress**(`args`): `Promise`\<[`Asset`](../wiki/api.entities.Asset.types#asset-5)\>
+
+Defined in: [api/client/Assets.ts:274](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L274)
+
+Retrieve the FungibleAsset or NftCollection that an EVM precompile address exposes, i.e. the
+  inverse of [FungibleAsset.evmAddress](../wiki/api.entities.Asset.Fungible#evmaddress)
+  and [NftCollection.evmAddress](../wiki/api.entities.Asset.NonFungible.NftCollection#evmaddress)
+
+###### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `args` | \{ `address`: `string`; \} | - |
+| `args.address` | `string` | the `0x`-prefixed 20 byte address, in any letter case |
+
+###### Returns
+
+`Promise`\<[`Asset`](../wiki/api.entities.Asset.types#asset-5)\>
+
+###### Throws
+
+if the address does not have the layout of an Asset precompile's address, if no Asset
+  exists with the Asset ID it encodes, or if the kind of precompile it addresses does not match
+  the type of that Asset: a fungible precompile address for an NFT collection, or a
+  non-fungible precompile address for a fungible Asset (neither answers on chain)
+
 ##### getAssets()
 
-> **getAssets**(`args?`): `Promise`\<[`Asset`](../wiki/api.entities.Asset.types#asset-3)[]\>
+> **getAssets**(`args?`): `Promise`\<[`Asset`](../wiki/api.entities.Asset.types#asset-5)[]\>
 
-Defined in: [api/client/Assets.ts:266](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Assets.ts#L266)
+Defined in: [api/client/Assets.ts:303](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L303)
 
 Retrieve all of the Assets owned by an Identity
 
@@ -155,7 +183,7 @@ Retrieve all of the Assets owned by an Identity
 
 ###### Returns
 
-`Promise`\<[`Asset`](../wiki/api.entities.Asset.types#asset-3)[]\>
+`Promise`\<[`Asset`](../wiki/api.entities.Asset.types#asset-5)[]\>
 
 ###### Note
 
@@ -167,7 +195,7 @@ Assets with unreadable characters in their tickers will be left out
 
 > **getFungibleAsset**(`args`): `Promise`\<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset)\>
 
-Defined in: [api/client/Assets.ts:314](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Assets.ts#L314)
+Defined in: [api/client/Assets.ts:351](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L351)
 
 Retrieve a FungibleAsset by Asset ID
 
@@ -187,7 +215,7 @@ Retrieve a FungibleAsset by Asset ID
 
 > **getFungibleAsset**(`args`): `Promise`\<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset)\>
 
-Defined in: [api/client/Assets.ts:326](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Assets.ts#L326)
+Defined in: [api/client/Assets.ts:363](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L363)
 
 Retrieve a FungibleAsset by ticker
 
@@ -210,7 +238,7 @@ The Asset must exist on chain to be retrieved by ticker
 
 > **getGlobalMetadataKeys**(): `Promise`\<[`GlobalMetadataKey`](../wiki/api.entities.MetadataEntry.types#globalmetadatakey)[]\>
 
-Defined in: [api/client/Assets.ts:454](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Assets.ts#L454)
+Defined in: [api/client/Assets.ts:490](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L490)
 
 Retrieve all the Asset Global Metadata on chain. This includes metadata id, name and specs
 
@@ -222,7 +250,7 @@ Retrieve all the Asset Global Metadata on chain. This includes metadata id, name
 
 > **getNextCustomAssetTypeId**(): `Promise`\<`BigNumber`\>
 
-Defined in: [api/client/Assets.ts:507](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Assets.ts#L507)
+Defined in: [api/client/Assets.ts:543](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L543)
 
 Gets the next custom Asset type Id
 
@@ -236,7 +264,7 @@ Gets the next custom Asset type Id
 
 > **getNftCollection**(`args`): `Promise`\<[`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection#nftcollection)\>
 
-Defined in: [api/client/Assets.ts:365](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Assets.ts#L365)
+Defined in: [api/client/Assets.ts:402](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L402)
 
 Retrieve an NftCollection by ticker
 
@@ -259,7 +287,7 @@ The NftCollection must exist on chain to be retrieved by ticker
 
 > **getNftCollection**(`args`): `Promise`\<[`NftCollection`](../wiki/api.entities.Asset.NonFungible.NftCollection#nftcollection)\>
 
-Defined in: [api/client/Assets.ts:373](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Assets.ts#L373)
+Defined in: [api/client/Assets.ts:410](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L410)
 
 Retrieve an NftCollection by Asset ID
 
@@ -279,7 +307,7 @@ Retrieve an NftCollection by Asset ID
 
 > **getTickerRegistrationConfig**(): `Promise`\<[`TickerRegistrationConfig`](../wiki/api.entities.Asset.types#tickerregistrationconfig)\>
 
-Defined in: [api/client/Assets.ts:535](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Assets.ts#L535)
+Defined in: [api/client/Assets.ts:571](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L571)
 
 Gets the chain-wide rules used to validate ticker registrations
 
@@ -291,7 +319,7 @@ Gets the chain-wide rules used to validate ticker registrations
 
 > **getTickerReservation**(`args`): [`TickerReservation`](../wiki/api.entities.TickerReservation#tickerreservation)
 
-Defined in: [api/client/Assets.ts:222](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Assets.ts#L222)
+Defined in: [api/client/Assets.ts:225](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L225)
 
 Retrieve a Ticker Reservation
 
@@ -310,7 +338,7 @@ Retrieve a Ticker Reservation
 
 > **getTickerReservations**(`args?`): `Promise`\<[`TickerReservation`](../wiki/api.entities.TickerReservation#tickerreservation)[]\>
 
-Defined in: [api/client/Assets.ts:181](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Assets.ts#L181)
+Defined in: [api/client/Assets.ts:184](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L184)
 
 Retrieve all the ticker reservations currently owned by an Identity. This doesn't include tickers already
 associated with an Asset
@@ -338,7 +366,7 @@ Reservations with unreadable ticker characters are excluded.
 
 > **isTickerAvailable**(`args`): `Promise`\<`boolean`\>
 
-Defined in: [api/client/Assets.ts:133](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Assets.ts#L133)
+Defined in: [api/client/Assets.ts:136](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L136)
 
 Check if a ticker hasn't been reserved
 
@@ -359,7 +387,7 @@ Promise that resolves to true if ticker is available, false otherwise
 
 > **isTickerAvailable**(`args`, `callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
-Defined in: [api/client/Assets.ts:145](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Assets.ts#L145)
+Defined in: [api/client/Assets.ts:148](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L148)
 
 Check if a ticker hasn't been reserved (with subscription support)
 
@@ -385,7 +413,7 @@ can be subscribed to, if connected to node using a web socket
 
 > **registerCustomAssetType**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`BigNumber`, `BigNumber`\>\>
 
-Defined in: [api/client/Assets.ts:502](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Assets.ts#L502)
+Defined in: [api/client/Assets.ts:538](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L538)
 
 Register a custom asset type
 
@@ -408,7 +436,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **reserveTicker**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`TickerReservation`](../wiki/api.entities.TickerReservation#tickerreservation), [`TickerReservation`](../wiki/api.entities.TickerReservation#tickerreservation)\>\>
 
-Defined in: [api/client/Assets.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Assets.ts#L108)
+Defined in: [api/client/Assets.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L111)
 
 Reserve a ticker symbol under the ownership of the signing Identity to later use in the creation of an Asset.
   The ticker will expire after a set amount of time, after which other users can reserve it
@@ -432,7 +460,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **transferFunds**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Instruction`](../wiki/api.entities.Instruction#instruction) \| `undefined`, [`Instruction`](../wiki/api.entities.Instruction#instruction) \| `undefined`\>\>
 
-Defined in: [api/client/Assets.ts:530](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/Assets.ts#L530)
+Defined in: [api/client/Assets.ts:566](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/Assets.ts#L566)
 
 Transfer funds between two asset holders (Account or Portfolio), which may be owned by the same or different identities.
 

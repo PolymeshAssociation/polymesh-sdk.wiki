@@ -6,7 +6,7 @@
 
 ### CorporateBallotStatus
 
-Defined in: [api/entities/CorporateBallot/types.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L73)
+Defined in: [api/entities/CorporateBallot/types.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L73)
 
 #### Enumeration Members
 
@@ -14,25 +14,25 @@ Defined in: [api/entities/CorporateBallot/types.ts:73](https://github.com/Polyme
 
 > **Active**: `"Active"`
 
-Defined in: [api/entities/CorporateBallot/types.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L75)
+Defined in: [api/entities/CorporateBallot/types.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L75)
 
 ##### Closed
 
 > **Closed**: `"Closed"`
 
-Defined in: [api/entities/CorporateBallot/types.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L76)
+Defined in: [api/entities/CorporateBallot/types.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L76)
 
 ##### Pending
 
 > **Pending**: `"Pending"`
 
-Defined in: [api/entities/CorporateBallot/types.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L74)
+Defined in: [api/entities/CorporateBallot/types.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L74)
 
 ## Interfaces
 
 ### BallotMeta
 
-Defined in: [api/entities/CorporateBallot/types.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L36)
+Defined in: [api/entities/CorporateBallot/types.ts:36](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L36)
 
 #### Properties
 
@@ -40,7 +40,7 @@ Defined in: [api/entities/CorporateBallot/types.ts:36](https://github.com/Polyme
 
 > **motions**: [`BallotMotion`](../wiki/#ballotmotion)[]
 
-Defined in: [api/entities/CorporateBallot/types.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L45)
+Defined in: [api/entities/CorporateBallot/types.ts:45](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L45)
 
 All the motions of the ballot, with their associated titles, choices, etc.
 
@@ -48,7 +48,7 @@ All the motions of the ballot, with their associated titles, choices, etc.
 
 > **title**: `string`
 
-Defined in: [api/entities/CorporateBallot/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L40)
+Defined in: [api/entities/CorporateBallot/types.ts:40](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L40)
 
 Title of the ballot.
 
@@ -56,7 +56,7 @@ Title of the ballot.
 
 ### BallotMotion
 
-Defined in: [api/entities/CorporateBallot/types.ts:3](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L3)
+Defined in: [api/entities/CorporateBallot/types.ts:3](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L3)
 
 #### Properties
 
@@ -64,7 +64,7 @@ Defined in: [api/entities/CorporateBallot/types.ts:3](https://github.com/Polymes
 
 > **choices**: `string`[]
 
-Defined in: [api/entities/CorporateBallot/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L18)
+Defined in: [api/entities/CorporateBallot/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L18)
 
 Choices for the motion excluding abstain.
 
@@ -76,7 +76,7 @@ Voting power not used is considered abstained.
 
 > **infoLink**: `string`
 
-Defined in: [api/entities/CorporateBallot/types.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L12)
+Defined in: [api/entities/CorporateBallot/types.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L12)
 
 Link to more information about the motion.
 
@@ -84,7 +84,7 @@ Link to more information about the motion.
 
 > **title**: `string`
 
-Defined in: [api/entities/CorporateBallot/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L7)
+Defined in: [api/entities/CorporateBallot/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L7)
 
 Title of the motion.
 
@@ -92,7 +92,7 @@ Title of the motion.
 
 ### CorporateBallotDetails
 
-Defined in: [api/entities/CorporateBallot/types.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L48)
+Defined in: [api/entities/CorporateBallot/types.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L48)
 
 #### Properties
 
@@ -100,7 +100,7 @@ Defined in: [api/entities/CorporateBallot/types.ts:48](https://github.com/Polyme
 
 > **endDate**: `Date`
 
-Defined in: [api/entities/CorporateBallot/types.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L57)
+Defined in: [api/entities/CorporateBallot/types.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L57)
 
 End date of the ballot.
 
@@ -108,7 +108,7 @@ End date of the ballot.
 
 > **meta**: [`BallotMeta`](../wiki/#ballotmeta)
 
-Defined in: [api/entities/CorporateBallot/types.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L62)
+Defined in: [api/entities/CorporateBallot/types.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L62)
 
 Metadata for the ballot.
 
@@ -116,7 +116,7 @@ Metadata for the ballot.
 
 > **rcv**: `boolean`
 
-Defined in: [api/entities/CorporateBallot/types.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L70)
+Defined in: [api/entities/CorporateBallot/types.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L70)
 
 Whether Ranked-Choice Voting (RCV) has been enabled.
 
@@ -127,7 +127,7 @@ preference fail to reach a certain threshold or, for example, be eliminated in t
 
 > **startDate**: `Date`
 
-Defined in: [api/entities/CorporateBallot/types.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L52)
+Defined in: [api/entities/CorporateBallot/types.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L52)
 
 Start date of the ballot.
 
@@ -137,7 +137,7 @@ Start date of the ballot.
 
 > **BallotVote** = `object`
 
-Defined in: [api/entities/CorporateBallot/types.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L21)
+Defined in: [api/entities/CorporateBallot/types.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L21)
 
 #### Properties
 
@@ -145,7 +145,7 @@ Defined in: [api/entities/CorporateBallot/types.ts:21](https://github.com/Polyme
 
 > `optional` **fallback?**: `BigNumber`
 
-Defined in: [api/entities/CorporateBallot/types.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L33)
+Defined in: [api/entities/CorporateBallot/types.ts:33](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L33)
 
 The fallback vote to be used if the choice is not found in the ballot.
 
@@ -165,7 +165,7 @@ Must not point to the same choice as the `vote` property (index != choiceIndex).
 
 > **power**: `BigNumber`
 
-Defined in: [api/entities/CorporateBallot/types.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L25)
+Defined in: [api/entities/CorporateBallot/types.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L25)
 
 The power of the vote.
 
@@ -175,7 +175,7 @@ The power of the vote.
 
 > **ChoiceWithParticipation** = `object`
 
-Defined in: [api/entities/CorporateBallot/types.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L110)
+Defined in: [api/entities/CorporateBallot/types.ts:110](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L110)
 
 #### Properties
 
@@ -183,7 +183,7 @@ Defined in: [api/entities/CorporateBallot/types.ts:110](https://github.com/Polym
 
 > **choice**: `string`
 
-Defined in: [api/entities/CorporateBallot/types.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L114)
+Defined in: [api/entities/CorporateBallot/types.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L114)
 
 The choice of the motion for which the votes are cast.
 
@@ -191,7 +191,7 @@ The choice of the motion for which the votes are cast.
 
 > `optional` **fallback?**: `BigNumber`
 
-Defined in: [api/entities/CorporateBallot/types.ts:124](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L124)
+Defined in: [api/entities/CorporateBallot/types.ts:124](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L124)
 
 The fallback choice for the vote.
 
@@ -199,7 +199,7 @@ The fallback choice for the vote.
 
 > **power**: `BigNumber`
 
-Defined in: [api/entities/CorporateBallot/types.ts:119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L119)
+Defined in: [api/entities/CorporateBallot/types.ts:119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L119)
 
 The power of the vote.
 
@@ -209,7 +209,7 @@ The power of the vote.
 
 > **ChoiceWithVotes** = `object`
 
-Defined in: [api/entities/CorporateBallot/types.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L79)
+Defined in: [api/entities/CorporateBallot/types.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L79)
 
 #### Properties
 
@@ -217,7 +217,7 @@ Defined in: [api/entities/CorporateBallot/types.ts:79](https://github.com/Polyme
 
 > **choice**: `string`
 
-Defined in: [api/entities/CorporateBallot/types.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L83)
+Defined in: [api/entities/CorporateBallot/types.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L83)
 
 The choice of the motion for which the votes are cast.
 
@@ -225,7 +225,7 @@ The choice of the motion for which the votes are cast.
 
 > **votes**: `BigNumber`
 
-Defined in: [api/entities/CorporateBallot/types.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L88)
+Defined in: [api/entities/CorporateBallot/types.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L88)
 
 The number of votes for the choice.
 
@@ -235,7 +235,7 @@ The number of votes for the choice.
 
 > **CorporateBallotMetaWithResults** = `Omit`\<[`BallotMeta`](../wiki/#ballotmeta), `"motions"`\> & `object`
 
-Defined in: [api/entities/CorporateBallot/types.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L103)
+Defined in: [api/entities/CorporateBallot/types.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L103)
 
 #### Type Declaration
 
@@ -251,7 +251,7 @@ The motions with their associated choices and votes.
 
 > **CorporateBallotMotionWithParticipation** = `Pick`\<[`BallotMotion`](../wiki/#ballotmotion), `"title"` \| `"infoLink"`\> & `object`
 
-Defined in: [api/entities/CorporateBallot/types.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L127)
+Defined in: [api/entities/CorporateBallot/types.ts:127](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L127)
 
 #### Type Declaration
 
@@ -267,7 +267,7 @@ The choices with their associated votes and fallback choices.
 
 > **CorporateBallotMotionWithResults** = `Pick`\<[`BallotMotion`](../wiki/#ballotmotion), `"title"` \| `"infoLink"`\> & `object`
 
-Defined in: [api/entities/CorporateBallot/types.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L91)
+Defined in: [api/entities/CorporateBallot/types.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L91)
 
 #### Type Declaration
 
@@ -289,7 +289,7 @@ The total number of votes cast for the motion.
 
 > **CorporateBallotWithParticipation** = `Omit`\<[`BallotMeta`](../wiki/#ballotmeta), `"motions"`\> & `object`
 
-Defined in: [api/entities/CorporateBallot/types.ts:134](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CorporateBallot/types.ts#L134)
+Defined in: [api/entities/CorporateBallot/types.ts:134](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CorporateBallot/types.ts#L134)
 
 #### Type Declaration
 

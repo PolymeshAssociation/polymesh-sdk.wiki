@@ -248,6 +248,7 @@ Polymesh uses an `Identity` to provide flexibility in managing permissions. Port
 - [api/entities/Venue](../wiki/api.entities.Venue)
 - [api/entities/Venue/types](../wiki/api.entities.Venue.types)
 - [api/procedures/types](../wiki/api.procedures.types)
+- [base/ethTransaction](../wiki/base.ethTransaction)
 - [base/PolymeshError](../wiki/base.PolymeshError)
 - [base/PolymeshTransaction](../wiki/base.PolymeshTransaction)
 - [base/PolymeshTransactionBase](../wiki/base.PolymeshTransactionBase)

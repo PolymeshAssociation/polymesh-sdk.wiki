@@ -6,7 +6,7 @@
 
 ### Permissions
 
-Defined in: [api/entities/Asset/Base/Permissions/index.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Base/Permissions/index.ts#L37)
+Defined in: [api/entities/Asset/Base/Permissions/index.ts:37](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Base/Permissions/index.ts#L37)
 
 Handles all Asset Permissions related functionality
 
@@ -20,7 +20,7 @@ Handles all Asset Permissions related functionality
 
 > **createGroup**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup#custompermissiongroup), [`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup#custompermissiongroup)\>\>
 
-Defined in: [api/entities/Asset/Base/Permissions/index.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Base/Permissions/index.ts#L63)
+Defined in: [api/entities/Asset/Base/Permissions/index.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Base/Permissions/index.ts#L63)
 
 Create a Permission Group for this Asset. Identities can be assigned to Permission Groups as agents. Agents assigned to a Permission Group have said group's permissions over the Asset
 
@@ -43,7 +43,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **getAgents**(): `Promise`\<[`AgentWithGroup`](../wiki/api.entities.Asset.types#agentwithgroup)[]\>
 
-Defined in: [api/entities/Asset/Base/Permissions/index.ts:169](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Base/Permissions/index.ts#L169)
+Defined in: [api/entities/Asset/Base/Permissions/index.ts:169](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Base/Permissions/index.ts#L169)
 
 Retrieve a list of agents (Identities which have permissions over the Asset) and
   their respective Permission Groups
@@ -58,7 +58,7 @@ Retrieve a list of agents (Identities which have permissions over the Asset) and
 
 > **getGroup**(`args`): `Promise`\<[`CustomPermissionGroup`](../wiki/api.entities.CustomPermissionGroup#custompermissiongroup)\>
 
-Defined in: [api/entities/Asset/Base/Permissions/index.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Base/Permissions/index.ts#L94)
+Defined in: [api/entities/Asset/Base/Permissions/index.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Base/Permissions/index.ts#L94)
 
 Retrieve a Custom Permission Group by its ID
 
@@ -83,7 +83,7 @@ if there is no Permission Group with the passed ID
 
 > **getGroup**(`args`): `Promise`\<[`KnownPermissionGroup`](../wiki/api.entities.KnownPermissionGroup#knownpermissiongroup)\>
 
-Defined in: [api/entities/Asset/Base/Permissions/index.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Base/Permissions/index.ts#L103)
+Defined in: [api/entities/Asset/Base/Permissions/index.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Base/Permissions/index.ts#L103)
 
 Retrieve a Known Permission Group by its type
 
@@ -104,7 +104,7 @@ Promise that resolves to the Known Permission Group
 
 > **getGroups**(): `Promise`\<[`PermissionGroups`](../wiki/api.entities.types#permissiongroups)\>
 
-Defined in: [api/entities/Asset/Base/Permissions/index.ts:132](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Base/Permissions/index.ts#L132)
+Defined in: [api/entities/Asset/Base/Permissions/index.ts:132](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Base/Permissions/index.ts#L132)
 
 Retrieve all Permission Groups of this Asset
 
@@ -116,7 +116,7 @@ Retrieve all Permission Groups of this Asset
 
 > **inviteAgent**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest#authorizationrequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest#authorizationrequest)\>\>
 
-Defined in: [api/entities/Asset/Base/Permissions/index.ts:78](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Base/Permissions/index.ts#L78)
+Defined in: [api/entities/Asset/Base/Permissions/index.ts:78](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Base/Permissions/index.ts#L78)
 
 Invite an Identity to be an agent with permissions over this Asset
 
@@ -153,7 +153,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **removeAgent**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Asset/Base/Permissions/index.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Asset/Base/Permissions/index.ts#L83)
+Defined in: [api/entities/Asset/Base/Permissions/index.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Asset/Base/Permissions/index.ts#L83)
 
 Revoke an agent's permissions over this Asset
 

@@ -6,7 +6,7 @@
 
 ### SubsidyData
 
-Defined in: [api/entities/Subsidy/types.ts:5](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Subsidy/types.ts#L5)
+Defined in: [api/entities/Subsidy/types.ts:5](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Subsidy/types.ts#L5)
 
 #### Properties
 
@@ -14,7 +14,7 @@ Defined in: [api/entities/Subsidy/types.ts:5](https://github.com/PolymeshAssocia
 
 > **allowance**: `BigNumber`
 
-Defined in: [api/entities/Subsidy/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Subsidy/types.ts#L17)
+Defined in: [api/entities/Subsidy/types.ts:17](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Subsidy/types.ts#L17)
 
 amount of POLYX to be subsidized. This can be increased/decreased later on
 
@@ -22,7 +22,7 @@ amount of POLYX to be subsidized. This can be increased/decreased later on
 
 > **beneficiary**: [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/entities/Subsidy/types.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Subsidy/types.ts#L9)
+Defined in: [api/entities/Subsidy/types.ts:9](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Subsidy/types.ts#L9)
 
 Account whose transactions are being paid for
 
@@ -30,7 +30,7 @@ Account whose transactions are being paid for
 
 > **subsidizer**: [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/entities/Subsidy/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Subsidy/types.ts#L13)
+Defined in: [api/entities/Subsidy/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Subsidy/types.ts#L13)
 
 Account that is paying for the transactions
 
@@ -38,7 +38,7 @@ Account that is paying for the transactions
 
 ### SubsidyWithAllowance
 
-Defined in: [api/entities/Subsidy/types.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Subsidy/types.ts#L20)
+Defined in: [api/entities/Subsidy/types.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Subsidy/types.ts#L20)
 
 #### Properties
 
@@ -46,10 +46,10 @@ Defined in: [api/entities/Subsidy/types.ts:20](https://github.com/PolymeshAssoci
 
 > **allowance**: `BigNumber`
 
-Defined in: [api/entities/Subsidy/types.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Subsidy/types.ts#L22)
+Defined in: [api/entities/Subsidy/types.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Subsidy/types.ts#L22)
 
 ##### subsidy
 
 > **subsidy**: [`Subsidy`](../wiki/api.entities.Subsidy#subsidy)
 
-Defined in: [api/entities/Subsidy/types.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Subsidy/types.ts#L21)
+Defined in: [api/entities/Subsidy/types.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Subsidy/types.ts#L21)

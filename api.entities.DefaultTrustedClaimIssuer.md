@@ -6,7 +6,7 @@
 
 ### DefaultTrustedClaimIssuer
 
-Defined in: [api/entities/DefaultTrustedClaimIssuer.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DefaultTrustedClaimIssuer.ts#L21)
+Defined in: [api/entities/DefaultTrustedClaimIssuer.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/DefaultTrustedClaimIssuer.ts#L21)
 
 Represents a default trusted claim issuer for a specific Asset in the Polymesh blockchain
 
@@ -20,7 +20,7 @@ Represents a default trusted claim issuer for a specific Asset in the Polymesh b
 
 > **asset**: [`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset)
 
-Defined in: [api/entities/DefaultTrustedClaimIssuer.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DefaultTrustedClaimIssuer.ts#L35)
+Defined in: [api/entities/DefaultTrustedClaimIssuer.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/DefaultTrustedClaimIssuer.ts#L35)
 
 Asset for which this Identity is a Default Trusted Claim Issuer
 
@@ -28,7 +28,7 @@ Asset for which this Identity is a Default Trusted Claim Issuer
 
 > **assetPermissions**: [`AssetPermissions`](../wiki/api.entities.Identity.AssetPermissions#assetpermissions)
 
-Defined in: [api/entities/Identity/index.ts:122](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L122)
+Defined in: [api/entities/Identity/index.ts:144](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L144)
 
 ###### Inherited from
 
@@ -38,7 +38,7 @@ Defined in: [api/entities/Identity/index.ts:122](https://github.com/PolymeshAsso
 
 > **authorizations**: [`IdentityAuthorizations`](../wiki/api.entities.Identity.IdentityAuthorizations#identityauthorizations)
 
-Defined in: [api/entities/Identity/index.ts:120](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L120)
+Defined in: [api/entities/Identity/index.ts:142](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L142)
 
 ###### Inherited from
 
@@ -48,7 +48,7 @@ Defined in: [api/entities/Identity/index.ts:120](https://github.com/PolymeshAsso
 
 > **did**: `string`
 
-Defined in: [api/entities/Identity/index.ts:117](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L117)
+Defined in: [api/entities/Identity/index.ts:139](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L139)
 
 Identity ID as stored in the blockchain
 
@@ -60,7 +60,7 @@ Identity ID as stored in the blockchain
 
 > **portfolios**: [`Portfolios`](../wiki/api.entities.Identity.Portfolios#portfolios)
 
-Defined in: [api/entities/Identity/index.ts:121](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L121)
+Defined in: [api/entities/Identity/index.ts:143](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L143)
 
 ###### Inherited from
 
@@ -70,7 +70,7 @@ Defined in: [api/entities/Identity/index.ts:121](https://github.com/PolymeshAsso
 
 > **uuid**: `string`
 
-Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L46)
+Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Entity.ts#L46)
 
 ###### Inherited from
 
@@ -82,7 +82,7 @@ Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/p
 
 > **addedAt**(): `Promise`\<[`EventIdentifier`](../wiki/api.client.types#eventidentifier) \| `null`\>
 
-Defined in: [api/entities/DefaultTrustedClaimIssuer.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DefaultTrustedClaimIssuer.ts#L54)
+Defined in: [api/entities/DefaultTrustedClaimIssuer.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/DefaultTrustedClaimIssuer.ts#L54)
 
 Retrieve the identifier data (block number, date and event index) of the event that was emitted when the trusted claim issuer was added
 
@@ -104,7 +104,7 @@ there is a possibility that the data is not ready by the time it is requested. I
 
 > **areSecondaryAccountsFrozen**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/Identity/index.ts:757](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L757)
+Defined in: [api/entities/Identity/index.ts:866](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L866)
 
 Check whether secondary Accounts are frozen
 
@@ -122,7 +122,7 @@ Promise that resolves to true if secondary accounts are frozen, false otherwise
 
 > **areSecondaryAccountsFrozen**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
-Defined in: [api/entities/Identity/index.ts:768](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L768)
+Defined in: [api/entities/Identity/index.ts:877](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L877)
 
 Check whether secondary Accounts are frozen (with subscription support)
 
@@ -150,7 +150,7 @@ can be subscribed to, if connected to node using a web socket
 
 > **checkRoles**(`roles`): `Promise`\<[`CheckRolesResult`](../wiki/api.entities.types#checkrolesresult)\>
 
-Defined in: [api/entities/Identity/index.ts:497](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L497)
+Defined in: [api/entities/Identity/index.ts:603](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L603)
 
 Check whether this Identity possesses all specified roles
 
@@ -172,7 +172,7 @@ Check whether this Identity possesses all specified roles
 
 > **exists**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/Identity/index.ts:968](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L968)
+Defined in: [api/entities/Identity/index.ts:1077](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L1077)
 
 Determine whether this Identity exists on chain
 
@@ -194,7 +194,7 @@ asset Identities aren't considered to exist for this check
 
 > **getAssetBalance**(`args`): `Promise`\<`BigNumber`\>
 
-Defined in: [api/entities/Identity/index.ts:199](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L199)
+Defined in: [api/entities/Identity/index.ts:221](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L221)
 
 Retrieve the balance of a particular Asset by ticker
 
@@ -219,7 +219,7 @@ Promise that resolves to the Asset balance
 
 > **getAssetBalance**(`args`): `Promise`\<`BigNumber`\>
 
-Defined in: [api/entities/Identity/index.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L208)
+Defined in: [api/entities/Identity/index.ts:230](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L230)
 
 Retrieve the balance of a particular Asset by Asset ID
 
@@ -244,7 +244,7 @@ Promise that resolves to the Asset balance
 
 > **getAssetBalance**(`args`, `callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
-Defined in: [api/entities/Identity/index.ts:220](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L220)
+Defined in: [api/entities/Identity/index.ts:242](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L242)
 
 Retrieve the balance of a particular Asset by ticker (with subscription support)
 
@@ -274,7 +274,7 @@ can be subscribed to, if connected to node using a web socket
 
 > **getAssetBalance**(`args`, `callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
-Defined in: [api/entities/Identity/index.ts:235](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L235)
+Defined in: [api/entities/Identity/index.ts:257](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L257)
 
 Retrieve the balance of a particular Asset by Asset ID (with subscription support)
 
@@ -300,11 +300,41 @@ can be subscribed to, if connected to node using a web socket
 
 [`Identity`](../wiki/api.entities.Identity#identity).[`getAssetBalance`](../wiki/api.entities.Identity#getassetbalance)
 
-##### getHeldAssets()
+##### getAssetHoldings()
+
+> **getAssetHoldings**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`FungibleAssetHolding`](../wiki/api.entities.Asset.types#fungibleassetholding)\>\>
+
+Defined in: [api/entities/Identity/index.ts:483](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L483)
+
+Retrieve the fungible Assets held by this Identity, with the amount held of each
+
+###### Parameters
+
+| Parameter | Type |
+| ------ | ------ |
+| `opts` | [`MiddlewarePaginationOptions`](../wiki/api.entities.types#middlewarepaginationoptions) & `object` |
+
+###### Returns
+
+`Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`FungibleAssetHolding`](../wiki/api.entities.Asset.types#fungibleassetholding)\>\>
+
+###### Note
+
+uses the middlewareV2
+
+###### Note
+
+supports pagination
+
+###### Inherited from
+
+[`Identity`](../wiki/api.entities.Identity#identity).[`getAssetHoldings`](../wiki/api.entities.Identity#getassetholdings)
+
+##### ~~getHeldAssets()~~
 
 > **getHeldAssets**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset)\>\>
 
-Defined in: [api/entities/Identity/index.ts:394](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L394)
+Defined in: [api/entities/Identity/index.ts:426](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L426)
 
 Retrieve a list of all Assets which were held at one point by this Identity
 
@@ -312,14 +342,17 @@ Retrieve a list of all Assets which were held at one point by this Identity
 
 | Parameter | Type |
 | ------ | ------ |
-| `opts` | \{ `order?`: [`AssetHoldersOrderBy`](../wiki/types#assetholdersorderby); `size?`: `BigNumber`; `start?`: `BigNumber`; \} |
-| `opts.order?` | [`AssetHoldersOrderBy`](../wiki/types#assetholdersorderby) |
-| `opts.size?` | `BigNumber` |
-| `opts.start?` | `BigNumber` |
+| `opts` | [`MiddlewarePaginationOptions`](../wiki/api.entities.types#middlewarepaginationoptions) & `object` |
 
 ###### Returns
 
 `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset)\>\>
+
+###### Deprecated
+
+in favour of [getAssetHoldings](../wiki/api.entities.Identity#getassetholdings), which reports the amount held alongside
+  each Asset and can exclude the ones held down to zero. This method will be removed in the
+  next major version
 
 ###### Note
 
@@ -337,7 +370,7 @@ supports pagination
 
 > **getHeldNfts**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`HeldNfts`](../wiki/api.entities.Asset.types#heldnfts)\>\>
 
-Defined in: [api/entities/Identity/index.ts:440](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L440)
+Defined in: [api/entities/Identity/index.ts:540](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L540)
 
 Retrieve a list of all NftCollections which were held at one point by this Identity
 
@@ -345,10 +378,7 @@ Retrieve a list of all NftCollections which were held at one point by this Ident
 
 | Parameter | Type |
 | ------ | ------ |
-| `opts` | \{ `order?`: [`NftHoldersOrderBy`](../wiki/types#nftholdersorderby); `size?`: `BigNumber`; `start?`: `BigNumber`; \} |
-| `opts.order?` | [`NftHoldersOrderBy`](../wiki/types#nftholdersorderby) |
-| `opts.size?` | `BigNumber` |
-| `opts.start?` | `BigNumber` |
+| `opts` | [`MiddlewarePaginationOptions`](../wiki/api.entities.types#middlewarepaginationoptions) & `object` |
 
 ###### Returns
 
@@ -370,7 +400,7 @@ supports pagination
 
 > **getHistoricalInstructions**(`filter?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`HistoricInstruction`](../wiki/api.entities.Venue.types#historicinstruction)\>\>
 
-Defined in: [api/entities/Identity/index.ts:1002](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L1002)
+Defined in: [api/entities/Identity/index.ts:1111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L1111)
 
 Retrieve all Instructions that have been associated with this Identity's DID
 
@@ -400,7 +430,7 @@ supports pagination
 
 > **getInstructions**(): `Promise`\<[`GroupedInstructions`](../wiki/api.entities.Instruction.types#groupedinstructions)\>
 
-Defined in: [api/entities/Identity/index.ts:570](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L570)
+Defined in: [api/entities/Identity/index.ts:676](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L676)
 
 Retrieve all Instructions where this Identity is either the custodian of one or more portfolios in the legs or owns one or more accounts in the legs,
   grouped by status
@@ -417,7 +447,7 @@ Retrieve all Instructions where this Identity is either the custodian of one or 
 
 > **getInvolvedInstructions**(): `Promise`\<[`GroupedInvolvedInstructions`](../wiki/api.entities.Instruction.types#groupedinvolvedinstructions)\>
 
-Defined in: [api/entities/Identity/index.ts:683](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L683)
+Defined in: [api/entities/Identity/index.ts:792](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L792)
 
 Retrieve all Instructions where this Identity is a participant (owner/custodian),
   grouped by the role of the Identity and Instruction status
@@ -434,7 +464,7 @@ Retrieve all Instructions where this Identity is a participant (owner/custodian)
 
 > **getMultiSigSigners**(): `Promise`\<[`MultiSigSigners`](../wiki/api.entities.Account.MultiSig.types#multisigsigners)[]\>
 
-Defined in: [api/entities/Identity/index.ts:1125](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L1125)
+Defined in: [api/entities/Identity/index.ts:1238](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L1238)
 
 Returns the list of MultiSig accounts along with their signatories this identity has responsibility for.
 The roles possible are:
@@ -457,7 +487,7 @@ this query can be potentially **SLOW** depending on the number of MultiSigs pres
 
 > **getOffChainAuthorizationNonce**(): `Promise`\<`BigNumber`\>
 
-Defined in: [api/entities/Identity/index.ts:1203](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L1203)
+Defined in: [api/entities/Identity/index.ts:1316](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L1316)
 
 Returns the off chain authorization nonce for this Identity
 
@@ -473,7 +503,7 @@ Returns the off chain authorization nonce for this Identity
 
 > **getPendingDistributions**(): `Promise`\<[`DistributionWithDetails`](../wiki/api.entities.types#distributionwithdetails)[]\>
 
-Defined in: [api/entities/Identity/index.ts:806](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L806)
+Defined in: [api/entities/Identity/index.ts:915](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L915)
 
 Retrieve every Dividend Distribution for which this Identity is eligible and hasn't been paid
 
@@ -499,7 +529,7 @@ this query can be potentially **SLOW** depending on which Assets this Identity h
 
 > **getPrimaryAccount**(): `Promise`\<[`PermissionedAccount`](../wiki/api.entities.types#permissionedaccount)\>
 
-Defined in: [api/entities/Identity/index.ts:320](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L320)
+Defined in: [api/entities/Identity/index.ts:342](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L342)
 
 Retrieve the primary Account associated with the Identity
 
@@ -517,7 +547,7 @@ Promise that resolves to the primary Account information
 
 > **getPrimaryAccount**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
-Defined in: [api/entities/Identity/index.ts:331](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L331)
+Defined in: [api/entities/Identity/index.ts:353](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L353)
 
 Retrieve the primary Account associated with the Identity (with subscription support)
 
@@ -547,7 +577,7 @@ can be subscribed to, if connected to node using a web socket
 
 > **getSecondaryAccounts**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`PermissionedAccount`](../wiki/api.entities.types#permissionedaccount)\>\>
 
-Defined in: [api/entities/Identity/index.ts:865](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L865)
+Defined in: [api/entities/Identity/index.ts:974](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L974)
 
 Get the list of secondary Accounts related to the Identity
 
@@ -575,7 +605,7 @@ supports pagination
 
 > **getSecondaryAccounts**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
-Defined in: [api/entities/Identity/index.ts:878](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L878)
+Defined in: [api/entities/Identity/index.ts:987](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L987)
 
 Get the list of secondary Accounts related to the Identity (with subscription support)
 
@@ -603,7 +633,7 @@ can be subscribed to, if connected to node using a web socket
 
 > **getSecondaryAccounts**(`paginationOpts`, `callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
-Defined in: [api/entities/Identity/index.ts:893](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L893)
+Defined in: [api/entities/Identity/index.ts:1002](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L1002)
 
 Get the list of secondary Accounts related to the Identity (with pagination and subscription support)
 
@@ -636,7 +666,7 @@ can be subscribed to, if connected to node using a web socket
 
 > **getTrustingAssets**(): `Promise`\<[`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset)[]\>
 
-Defined in: [api/entities/Identity/index.ts:523](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L523)
+Defined in: [api/entities/Identity/index.ts:629](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L629)
 
 Get the list of Assets for which this Identity is a trusted claim issuer
 
@@ -656,7 +686,7 @@ uses the middlewareV2
 
 > **getVenues**(): `Promise`\<[`Venue`](../wiki/api.entities.Venue#venue)[]\>
 
-Defined in: [api/entities/Identity/index.ts:542](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L542)
+Defined in: [api/entities/Identity/index.ts:648](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L648)
 
 Retrieve all Venues created by this Identity
 
@@ -672,7 +702,7 @@ Retrieve all Venues created by this Identity
 
 > **hasRole**(`role`): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/Identity/index.ts:150](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L150)
+Defined in: [api/entities/Identity/index.ts:172](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L172)
 
 Check whether this Identity possesses the specified Role
 
@@ -694,7 +724,7 @@ Check whether this Identity possesses the specified Role
 
 > **isAssetPreApproved**(`asset`): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/Identity/index.ts:1064](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L1064)
+Defined in: [api/entities/Identity/index.ts:1177](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L1177)
 
 Returns whether or not this Identity has pre-approved a particular asset
 
@@ -716,7 +746,7 @@ Returns whether or not this Identity has pre-approved a particular asset
 
 > **isDidRegistrar**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/Identity/index.ts:303](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L303)
+Defined in: [api/entities/Identity/index.ts:325](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L325)
 
 Check whether this Identity is a DID Registrar
 
@@ -732,7 +762,7 @@ Check whether this Identity is a DID Registrar
 
 > **isEqual**(`entity`): `boolean`
 
-Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L61)
+Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Entity.ts#L61)
 
 Determine whether this Entity is the same as another one
 
@@ -754,7 +784,7 @@ Determine whether this Entity is the same as another one
 
 > **isGcMember**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/Identity/index.ts:286](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L286)
+Defined in: [api/entities/Identity/index.ts:308](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L308)
 
 Check whether this Identity is Governance Committee member
 
@@ -770,7 +800,7 @@ Check whether this Identity is Governance Committee member
 
 > **isMandatoryReceiverAffirmationEnabled**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/Identity/index.ts:1089](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L1089)
+Defined in: [api/entities/Identity/index.ts:1202](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L1202)
 
 Returns whether or not this Identity has opted in to mandatory receiver affirmation.
 When `true`, the identity must explicitly affirm incoming asset transfer in settlements
@@ -786,9 +816,9 @@ unless an asset level or portfolio level exemption applies.
 
 ##### preApprovedAssets()
 
-> **preApprovedAssets**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`Asset`](../wiki/api.entities.Asset.types#asset-3)\>\>
+> **preApprovedAssets**(`paginationOpts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`Asset`](../wiki/api.entities.Asset.types#asset-5)\>\>
 
-Defined in: [api/entities/Identity/index.ts:1030](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L1030)
+Defined in: [api/entities/Identity/index.ts:1143](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L1143)
 
 Returns a list of all assets this Identity has pre-approved. These assets will not require affirmation when being received in settlements
 
@@ -800,7 +830,7 @@ Returns a list of all assets this Identity has pre-approved. These assets will n
 
 ###### Returns
 
-`Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`Asset`](../wiki/api.entities.Asset.types#asset-3)\>\>
+`Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`Asset`](../wiki/api.entities.Asset.types#asset-5)\>\>
 
 ###### Inherited from
 
@@ -810,7 +840,7 @@ Returns a list of all assets this Identity has pre-approved. These assets will n
 
 > **setMandatoryReceiverAffirmation**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Identity/index.ts:1112](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L1112)
+Defined in: [api/entities/Identity/index.ts:1225](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L1225)
 
 Enable or disable mandatory receiver affirmation for incoming settlement transfers.
 When enabled (`ReceiverAffirmationRequirement.Required`), the signing identity must explicitly affirm
@@ -841,7 +871,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **toHuman**(): `string`
 
-Defined in: [api/entities/Identity/index.ts:991](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Identity/index.ts#L991)
+Defined in: [api/entities/Identity/index.ts:1100](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Identity/index.ts#L1100)
 
 Return the Identity's DID
 
@@ -857,7 +887,7 @@ Return the Identity's DID
 
 > **trustedFor**(): `Promise`\<[`TrustedFor`](../wiki/api.entities.types#trustedfor-1)[] \| `null`\>
 
-Defined in: [api/entities/DefaultTrustedClaimIssuer.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DefaultTrustedClaimIssuer.ts#L81)
+Defined in: [api/entities/DefaultTrustedClaimIssuer.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/DefaultTrustedClaimIssuer.ts#L81)
 
 Retrieve claim types for which this Claim Issuer is trusted. A null value means that the issuer is trusted for all claim types
 
@@ -869,7 +899,7 @@ Retrieve claim types for which this Claim Issuer is trusted. A null value means 
 
 > `static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
 
-Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L14)
+Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Entity.ts#L14)
 
 Generate the Entity's UUID from its identifying properties
 
@@ -897,7 +927,7 @@ Generate the Entity's UUID from its identifying properties
 
 > `static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
 
-Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L23)
+Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Entity.ts#L23)
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -925,7 +955,7 @@ Unserialize a UUID into its Unique Identifiers
 
 ### UniqueIdentifiers
 
-Defined in: [api/entities/DefaultTrustedClaimIssuer.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DefaultTrustedClaimIssuer.ts#L13)
+Defined in: [api/entities/DefaultTrustedClaimIssuer.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/DefaultTrustedClaimIssuer.ts#L13)
 
 #### Properties
 
@@ -933,10 +963,10 @@ Defined in: [api/entities/DefaultTrustedClaimIssuer.ts:13](https://github.com/Po
 
 > **assetId**: `string`
 
-Defined in: [api/entities/DefaultTrustedClaimIssuer.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DefaultTrustedClaimIssuer.ts#L15)
+Defined in: [api/entities/DefaultTrustedClaimIssuer.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/DefaultTrustedClaimIssuer.ts#L15)
 
 ##### did
 
 > **did**: `string`
 
-Defined in: [api/entities/DefaultTrustedClaimIssuer.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/DefaultTrustedClaimIssuer.ts#L14)
+Defined in: [api/entities/DefaultTrustedClaimIssuer.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/DefaultTrustedClaimIssuer.ts#L14)

@@ -6,7 +6,7 @@
 
 ### Offering
 
-Defined in: [api/entities/Offering/index.ts:67](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L67)
+Defined in: [api/entities/Offering/index.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L68)
 
 Represents an Asset Offering in the Polymesh blockchain
 
@@ -20,7 +20,7 @@ Represents an Asset Offering in the Polymesh blockchain
 
 > **asset**: [`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset)
 
-Defined in: [api/entities/Offering/index.ts:86](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L86)
+Defined in: [api/entities/Offering/index.ts:87](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L87)
 
 Asset being offered
 
@@ -28,7 +28,7 @@ Asset being offered
 
 > **id**: `BigNumber`
 
-Defined in: [api/entities/Offering/index.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L81)
+Defined in: [api/entities/Offering/index.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L82)
 
 identifier number of the Offering
 
@@ -36,7 +36,7 @@ identifier number of the Offering
 
 > **uuid**: `string`
 
-Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L46)
+Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Entity.ts#L46)
 
 ###### Inherited from
 
@@ -48,7 +48,7 @@ Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/p
 
 > **close**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Offering/index.ts:202](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L202)
+Defined in: [api/entities/Offering/index.ts:203](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L203)
 
 Close the Offering
 
@@ -72,7 +72,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 > **details**(): `Promise`\<[`OfferingDetails`](../wiki/api.entities.Offering.types#offeringdetails)\>
 
-Defined in: [api/entities/Offering/index.ts:141](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L141)
+Defined in: [api/entities/Offering/index.ts:142](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L142)
 
 Retrieve the Offering's details
 
@@ -86,7 +86,7 @@ Promise that resolves to the Offering details
 
 > **details**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
-Defined in: [api/entities/Offering/index.ts:152](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L152)
+Defined in: [api/entities/Offering/index.ts:153](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L153)
 
 Retrieve the Offering's details (with subscription support)
 
@@ -110,7 +110,7 @@ can be subscribed to, if connected to node using a web socket
 
 > **enableOffChainFunding**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Offering/index.ts:222](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L222)
+Defined in: [api/entities/Offering/index.ts:223](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L223)
 
 Enable off-chain funding for the Offering
 
@@ -140,7 +140,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **exists**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/Offering/index.ts:330](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L330)
+Defined in: [api/entities/Offering/index.ts:332](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L332)
 
 Determine whether this Offering exists on chain
 
@@ -156,7 +156,7 @@ Determine whether this Offering exists on chain
 
 > **freeze**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Offering`](../wiki/#offering), [`Offering`](../wiki/#offering)\>\>
 
-Defined in: [api/entities/Offering/index.ts:207](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L207)
+Defined in: [api/entities/Offering/index.ts:208](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L208)
 
 Freeze the Offering
 
@@ -178,7 +178,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 > **generateOffChainFundingReceipt**(`args`): `Promise`\<[`OffChainFundingReceipt`](../wiki/api.entities.Offering.types#offchainfundingreceipt)\>
 
-Defined in: [api/entities/Offering/index.ts:380](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L380)
+Defined in: [api/entities/Offering/index.ts:382](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L382)
 
 Generate an off-chain funding receipt for this offering
 
@@ -221,17 +221,15 @@ The amount must represent the exact investment cost as calculated by the STO's b
 
 > **getInvestments**(`opts?`): `Promise`\<[`ResultSet`](../wiki/api.entities.types#resultset)\<[`Investment`](../wiki/api.entities.Offering.types#investment)\>\>
 
-Defined in: [api/entities/Offering/index.ts:252](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L252)
+Defined in: [api/entities/Offering/index.ts:256](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L256)
 
 Retrieve all investments made on this Offering
 
 ###### Parameters
 
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `opts` | \{ `size?`: `BigNumber`; `start?`: `BigNumber`; \} | - |
-| `opts.size?` | `BigNumber` | page size |
-| `opts.start?` | `BigNumber` | page offset |
+| Parameter | Type |
+| ------ | ------ |
+| `opts` | [`MiddlewarePaginationOptions`](../wiki/api.entities.types#middlewarepaginationoptions) & `object` |
 
 ###### Returns
 
@@ -249,7 +247,7 @@ uses the middleware V2
 
 > **invest**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Offering/index.ts:241](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L241)
+Defined in: [api/entities/Offering/index.ts:242](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L242)
 
 Invest in the Offering
 
@@ -278,7 +276,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **isEqual**(`entity`): `boolean`
 
-Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L61)
+Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Entity.ts#L61)
 
 Determine whether this Entity is the same as another one
 
@@ -300,7 +298,7 @@ Determine whether this Entity is the same as another one
 
 > **modifyTimes**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/Offering/index.ts:232](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L232)
+Defined in: [api/entities/Offering/index.ts:233](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L233)
 
 Modify the start/end time of the Offering
 
@@ -330,7 +328,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **offChainFundingDetails**(): `Promise`\<[`OffChainFundingDetails`](../wiki/api.entities.Offering.types#offchainfundingdetails)\>
 
-Defined in: [api/entities/Offering/index.ts:303](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L303)
+Defined in: [api/entities/Offering/index.ts:305](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L305)
 
 Retrieve off chain funding details
 
@@ -342,7 +340,7 @@ Retrieve off chain funding details
 
 > **toHuman**(): [`HumanReadable`](../wiki/#humanreadable)
 
-Defined in: [api/entities/Offering/index.ts:346](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L346)
+Defined in: [api/entities/Offering/index.ts:348](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L348)
 
 Return the Offering's ID and Asset ticker
 
@@ -358,7 +356,7 @@ Return the Offering's ID and Asset ticker
 
 > **unfreeze**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Offering`](../wiki/#offering), [`Offering`](../wiki/#offering)\>\>
 
-Defined in: [api/entities/Offering/index.ts:212](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L212)
+Defined in: [api/entities/Offering/index.ts:213](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L213)
 
 Unfreeze the Offering
 
@@ -380,7 +378,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 > `static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
 
-Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L14)
+Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Entity.ts#L14)
 
 Generate the Entity's UUID from its identifying properties
 
@@ -408,7 +406,7 @@ Generate the Entity's UUID from its identifying properties
 
 > `static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
 
-Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L23)
+Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Entity.ts#L23)
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -436,7 +434,7 @@ Unserialize a UUID into its Unique Identifiers
 
 ### HumanReadable
 
-Defined in: [api/entities/Offering/index.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L59)
+Defined in: [api/entities/Offering/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L60)
 
 #### Properties
 
@@ -444,19 +442,19 @@ Defined in: [api/entities/Offering/index.ts:59](https://github.com/PolymeshAssoc
 
 > **assetId**: `string`
 
-Defined in: [api/entities/Offering/index.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L61)
+Defined in: [api/entities/Offering/index.ts:62](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L62)
 
 ##### id
 
 > **id**: `string`
 
-Defined in: [api/entities/Offering/index.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L60)
+Defined in: [api/entities/Offering/index.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L61)
 
 ***
 
 ### UniqueIdentifiers
 
-Defined in: [api/entities/Offering/index.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L54)
+Defined in: [api/entities/Offering/index.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L55)
 
 #### Properties
 
@@ -464,10 +462,10 @@ Defined in: [api/entities/Offering/index.ts:54](https://github.com/PolymeshAssoc
 
 > **assetId**: `string`
 
-Defined in: [api/entities/Offering/index.ts:56](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L56)
+Defined in: [api/entities/Offering/index.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L57)
 
 ##### id
 
 > **id**: `BigNumber`
 
-Defined in: [api/entities/Offering/index.ts:55](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/index.ts#L55)
+Defined in: [api/entities/Offering/index.ts:56](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/index.ts#L56)

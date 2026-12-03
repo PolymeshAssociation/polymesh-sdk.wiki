@@ -6,7 +6,7 @@
 
 ### OfferingBalanceStatus
 
-Defined in: [api/entities/Offering/types.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L21)
+Defined in: [api/entities/Offering/types.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L21)
 
 #### Enumeration Members
 
@@ -14,7 +14,7 @@ Defined in: [api/entities/Offering/types.ts:21](https://github.com/PolymeshAssoc
 
 > **Available**: `"Available"`
 
-Defined in: [api/entities/Offering/types.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L25)
+Defined in: [api/entities/Offering/types.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L25)
 
 There still are Asset tokens available for purchase
 
@@ -22,7 +22,7 @@ There still are Asset tokens available for purchase
 
 > **Residual**: `"Residual"`
 
-Defined in: [api/entities/Offering/types.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L35)
+Defined in: [api/entities/Offering/types.ts:35](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L35)
 
 There are remaining Asset tokens, but their added value is lower than the Offering's
   minimum investment, so they cannot be purchased. The Offering should be manually closed
@@ -32,7 +32,7 @@ There are remaining Asset tokens, but their added value is lower than the Offeri
 
 > **SoldOut**: `"SoldOut"`
 
-Defined in: [api/entities/Offering/types.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L29)
+Defined in: [api/entities/Offering/types.ts:29](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L29)
 
 All Asset tokens in the Offering have been sold
 
@@ -40,7 +40,7 @@ All Asset tokens in the Offering have been sold
 
 ### OfferingSaleStatus
 
-Defined in: [api/entities/Offering/types.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L38)
+Defined in: [api/entities/Offering/types.ts:38](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L38)
 
 #### Enumeration Members
 
@@ -48,7 +48,7 @@ Defined in: [api/entities/Offering/types.ts:38](https://github.com/PolymeshAssoc
 
 > **Closed**: `"Closed"`
 
-Defined in: [api/entities/Offering/types.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L54)
+Defined in: [api/entities/Offering/types.ts:54](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L54)
 
 Sale was manually closed after the end date was reached
 
@@ -56,7 +56,7 @@ Sale was manually closed after the end date was reached
 
 > **ClosedEarly**: `"ClosedEarly"`
 
-Defined in: [api/entities/Offering/types.ts:50](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L50)
+Defined in: [api/entities/Offering/types.ts:50](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L50)
 
 Sale was manually closed before the end date was reached
 
@@ -64,7 +64,7 @@ Sale was manually closed before the end date was reached
 
 > **Frozen**: `"Frozen"`
 
-Defined in: [api/entities/Offering/types.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L42)
+Defined in: [api/entities/Offering/types.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L42)
 
 Sale temporarily paused, can be resumed (unfrozen)
 
@@ -72,7 +72,7 @@ Sale temporarily paused, can be resumed (unfrozen)
 
 > **Live**: `"Live"`
 
-Defined in: [api/entities/Offering/types.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L46)
+Defined in: [api/entities/Offering/types.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L46)
 
 Investments can be made
 
@@ -80,7 +80,7 @@ Investments can be made
 
 ### OfferingTimingStatus
 
-Defined in: [api/entities/Offering/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L6)
+Defined in: [api/entities/Offering/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L6)
 
 #### Enumeration Members
 
@@ -88,7 +88,7 @@ Defined in: [api/entities/Offering/types.ts:6](https://github.com/PolymeshAssoci
 
 > **Expired**: `"Expired"`
 
-Defined in: [api/entities/Offering/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L18)
+Defined in: [api/entities/Offering/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L18)
 
 End date reached
 
@@ -96,7 +96,7 @@ End date reached
 
 > **NotStarted**: `"NotStarted"`
 
-Defined in: [api/entities/Offering/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L10)
+Defined in: [api/entities/Offering/types.ts:10](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L10)
 
 Start date not reached yet
 
@@ -104,7 +104,7 @@ Start date not reached yet
 
 > **Started**: `"Started"`
 
-Defined in: [api/entities/Offering/types.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L14)
+Defined in: [api/entities/Offering/types.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L14)
 
 Between start and end date
 
@@ -112,7 +112,7 @@ Between start and end date
 
 ### Investment
 
-Defined in: [api/entities/Offering/types.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L88)
+Defined in: [api/entities/Offering/types.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L88)
 
 #### Properties
 
@@ -120,25 +120,25 @@ Defined in: [api/entities/Offering/types.ts:88](https://github.com/PolymeshAssoc
 
 > **investedAmount**: `BigNumber`
 
-Defined in: [api/entities/Offering/types.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L91)
+Defined in: [api/entities/Offering/types.ts:91](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L91)
 
 ##### investor
 
 > **investor**: [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/entities/Offering/types.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L89)
+Defined in: [api/entities/Offering/types.ts:89](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L89)
 
 ##### soldAmount
 
 > **soldAmount**: `BigNumber`
 
-Defined in: [api/entities/Offering/types.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L90)
+Defined in: [api/entities/Offering/types.ts:90](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L90)
 
 ***
 
 ### OffChainFundingReceipt
 
-Defined in: [api/entities/Offering/types.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L103)
+Defined in: [api/entities/Offering/types.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L103)
 
 #### Properties
 
@@ -146,7 +146,7 @@ Defined in: [api/entities/Offering/types.ts:103](https://github.com/PolymeshAsso
 
 > **expiresAt**: `Date`
 
-Defined in: [api/entities/Offering/types.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L123)
+Defined in: [api/entities/Offering/types.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L123)
 
 Timestamp at which the receipt expires
 
@@ -154,7 +154,7 @@ Timestamp at which the receipt expires
 
 > **metadata**: `string` \| `undefined`
 
-Defined in: [api/entities/Offering/types.ts:119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L119)
+Defined in: [api/entities/Offering/types.ts:119](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L119)
 
 (optional) Metadata value that can be used to attach messages to the receipt
 
@@ -162,7 +162,7 @@ Defined in: [api/entities/Offering/types.ts:119](https://github.com/PolymeshAsso
 
 > **signature**: [`OffChainSignature`](../wiki/api.procedures.types#offchainsignature)
 
-Defined in: [api/entities/Offering/types.ts:115](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L115)
+Defined in: [api/entities/Offering/types.ts:115](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L115)
 
 Signature confirming the receipt details
 
@@ -170,7 +170,7 @@ Signature confirming the receipt details
 
 > **signer**: `string` \| [`Account`](../wiki/api.entities.Account#account)
 
-Defined in: [api/entities/Offering/types.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L111)
+Defined in: [api/entities/Offering/types.ts:111](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L111)
 
 Signer of this receipt
 
@@ -178,7 +178,7 @@ Signer of this receipt
 
 > **uid**: `BigNumber`
 
-Defined in: [api/entities/Offering/types.ts:107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L107)
+Defined in: [api/entities/Offering/types.ts:107](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L107)
 
 Unique receipt number set by the signer for their receipts
 
@@ -186,7 +186,7 @@ Unique receipt number set by the signer for their receipts
 
 ### OfferingDetails
 
-Defined in: [api/entities/Offering/types.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L72)
+Defined in: [api/entities/Offering/types.ts:72](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L72)
 
 #### Properties
 
@@ -194,85 +194,85 @@ Defined in: [api/entities/Offering/types.ts:72](https://github.com/PolymeshAssoc
 
 > **creator**: [`Identity`](../wiki/api.entities.Identity#identity)
 
-Defined in: [api/entities/Offering/types.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L73)
+Defined in: [api/entities/Offering/types.ts:73](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L73)
 
 ##### end
 
 > **end**: `Date` \| `null`
 
-Defined in: [api/entities/Offering/types.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L81)
+Defined in: [api/entities/Offering/types.ts:81](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L81)
 
 ##### minInvestment
 
 > **minInvestment**: `BigNumber`
 
-Defined in: [api/entities/Offering/types.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L83)
+Defined in: [api/entities/Offering/types.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L83)
 
 ##### name
 
 > **name**: `string`
 
-Defined in: [api/entities/Offering/types.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L74)
+Defined in: [api/entities/Offering/types.ts:74](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L74)
 
 ##### offeringPortfolio
 
 > **offeringPortfolio**: [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio#defaultportfolio) \| [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio#numberedportfolio)
 
-Defined in: [api/entities/Offering/types.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L75)
+Defined in: [api/entities/Offering/types.ts:75](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L75)
 
 ##### raisingCurrency
 
 > **raisingCurrency**: `string`
 
-Defined in: [api/entities/Offering/types.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L77)
+Defined in: [api/entities/Offering/types.ts:77](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L77)
 
 ##### raisingPortfolio
 
 > **raisingPortfolio**: [`DefaultPortfolio`](../wiki/api.entities.DefaultPortfolio#defaultportfolio) \| [`NumberedPortfolio`](../wiki/api.entities.NumberedPortfolio#numberedportfolio)
 
-Defined in: [api/entities/Offering/types.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L76)
+Defined in: [api/entities/Offering/types.ts:76](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L76)
 
 ##### start
 
 > **start**: `Date`
 
-Defined in: [api/entities/Offering/types.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L80)
+Defined in: [api/entities/Offering/types.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L80)
 
 ##### status
 
 > **status**: [`OfferingStatus`](../wiki/#offeringstatus)
 
-Defined in: [api/entities/Offering/types.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L82)
+Defined in: [api/entities/Offering/types.ts:82](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L82)
 
 ##### tiers
 
 > **tiers**: [`Tier`](../wiki/#tier)[]
 
-Defined in: [api/entities/Offering/types.ts:78](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L78)
+Defined in: [api/entities/Offering/types.ts:78](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L78)
 
 ##### totalAmount
 
 > **totalAmount**: `BigNumber`
 
-Defined in: [api/entities/Offering/types.ts:84](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L84)
+Defined in: [api/entities/Offering/types.ts:84](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L84)
 
 ##### totalRemaining
 
 > **totalRemaining**: `BigNumber`
 
-Defined in: [api/entities/Offering/types.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L85)
+Defined in: [api/entities/Offering/types.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L85)
 
 ##### venue
 
 > **venue**: [`Venue`](../wiki/api.entities.Venue#venue)
 
-Defined in: [api/entities/Offering/types.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L79)
+Defined in: [api/entities/Offering/types.ts:79](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L79)
 
 ***
 
 ### OfferingStatus
 
-Defined in: [api/entities/Offering/types.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L57)
+Defined in: [api/entities/Offering/types.ts:57](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L57)
 
 #### Properties
 
@@ -280,25 +280,25 @@ Defined in: [api/entities/Offering/types.ts:57](https://github.com/PolymeshAssoc
 
 > **balance**: [`OfferingBalanceStatus`](../wiki/#offeringbalancestatus)
 
-Defined in: [api/entities/Offering/types.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L59)
+Defined in: [api/entities/Offering/types.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L59)
 
 ##### sale
 
 > **sale**: [`OfferingSaleStatus`](../wiki/#offeringsalestatus)
 
-Defined in: [api/entities/Offering/types.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L60)
+Defined in: [api/entities/Offering/types.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L60)
 
 ##### timing
 
 > **timing**: [`OfferingTimingStatus`](../wiki/#offeringtimingstatus)
 
-Defined in: [api/entities/Offering/types.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L58)
+Defined in: [api/entities/Offering/types.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L58)
 
 ***
 
 ### OfferingTier
 
-Defined in: [api/entities/Offering/types.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L63)
+Defined in: [api/entities/Offering/types.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L63)
 
 #### Extended by
 
@@ -310,19 +310,19 @@ Defined in: [api/entities/Offering/types.ts:63](https://github.com/PolymeshAssoc
 
 > **amount**: `BigNumber`
 
-Defined in: [api/entities/Offering/types.ts:64](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L64)
+Defined in: [api/entities/Offering/types.ts:64](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L64)
 
 ##### price
 
 > **price**: `BigNumber`
 
-Defined in: [api/entities/Offering/types.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L65)
+Defined in: [api/entities/Offering/types.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L65)
 
 ***
 
 ### Tier
 
-Defined in: [api/entities/Offering/types.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L68)
+Defined in: [api/entities/Offering/types.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L68)
 
 #### Extends
 
@@ -334,7 +334,7 @@ Defined in: [api/entities/Offering/types.ts:68](https://github.com/PolymeshAssoc
 
 > **amount**: `BigNumber`
 
-Defined in: [api/entities/Offering/types.ts:64](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L64)
+Defined in: [api/entities/Offering/types.ts:64](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L64)
 
 ###### Inherited from
 
@@ -344,7 +344,7 @@ Defined in: [api/entities/Offering/types.ts:64](https://github.com/PolymeshAssoc
 
 > **price**: `BigNumber`
 
-Defined in: [api/entities/Offering/types.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L65)
+Defined in: [api/entities/Offering/types.ts:65](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L65)
 
 ###### Inherited from
 
@@ -354,7 +354,7 @@ Defined in: [api/entities/Offering/types.ts:65](https://github.com/PolymeshAssoc
 
 > **remaining**: `BigNumber`
 
-Defined in: [api/entities/Offering/types.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L69)
+Defined in: [api/entities/Offering/types.ts:69](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L69)
 
 ## Type Aliases
 
@@ -362,4 +362,4 @@ Defined in: [api/entities/Offering/types.ts:69](https://github.com/PolymeshAssoc
 
 > **OffChainFundingDetails** = \{ `enabled`: `false`; \} \| \{ `enabled`: `true`; `offChainTicker`: `string`; \}
 
-Defined in: [api/entities/Offering/types.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Offering/types.ts#L94)
+Defined in: [api/entities/Offering/types.ts:94](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Offering/types.ts#L94)

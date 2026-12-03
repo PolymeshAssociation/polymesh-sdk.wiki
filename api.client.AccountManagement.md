@@ -6,7 +6,7 @@
 
 ### AccountManagement
 
-Defined in: [api/client/AccountManagement.ts:52](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L52)
+Defined in: [api/client/AccountManagement.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L59)
 
 Handles functionality related to Account Management
 
@@ -16,7 +16,7 @@ Handles functionality related to Account Management
 
 > **acceptPrimaryKey**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/AccountManagement.ts:364](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L364)
+Defined in: [api/client/AccountManagement.ts:448](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L448)
 
 Accepts the authorization to become the new primary key of the issuing identity.
 
@@ -46,7 +46,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **acceptSubsidy**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/AccountManagement.ts:212](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L212)
+Defined in: [api/client/AccountManagement.ts:264](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L264)
 
 Accepts a pending subsidy request from subsidizer
 
@@ -73,7 +73,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **addSecondaryAccounts**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`Identity`](../wiki/api.entities.Identity#identity), [`Identity`](../wiki/api.entities.Identity#identity)\>\>
 
-Defined in: [api/client/AccountManagement.ts:161](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L161)
+Defined in: [api/client/AccountManagement.ts:182](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L182)
 
 Adds a list of secondary Accounts to the signing Identity
 
@@ -100,7 +100,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **approveSubsidy**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/AccountManagement.ts:205](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L205)
+Defined in: [api/client/AccountManagement.ts:257](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L257)
 
 Approves a subsidy request
 
@@ -133,7 +133,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **createMultiSigAccount**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`MultiSig`](../wiki/api.entities.Account.MultiSig#multisig), [`MultiSig`](../wiki/api.entities.Account.MultiSig#multisig)\>\>
 
-Defined in: [api/client/AccountManagement.ts:228](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L228)
+Defined in: [api/client/AccountManagement.ts:280](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L280)
 
 Create a MultiSig Account
 
@@ -162,7 +162,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **freezeSecondaryAccounts**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/AccountManagement.ts:189](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L189)
+Defined in: [api/client/AccountManagement.ts:210](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L210)
 
 Freeze all of the secondary Accounts in the signing Identity. This means revoking their permission to perform any operation on the blockchain and freezing their funds until the Accounts are unfrozen via [unfreezeSecondaryAccounts](../wiki/#unfreezesecondaryaccounts)
 
@@ -184,7 +184,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 > **generateOffChainAuthSignature**(`args`): `Promise`\<`` `0x${string}` ``\>
 
-Defined in: [api/client/AccountManagement.ts:373](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L373)
+Defined in: [api/client/AccountManagement.ts:457](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L457)
 
 Generate an offchain authorization signature with a specified signer
 
@@ -205,7 +205,7 @@ Generate an offchain authorization signature with a specified signer
 
 > **getAccount**(`args`): `Promise`\<[`Account`](../wiki/api.entities.Account#account) \| [`MultiSig`](../wiki/api.entities.Account.MultiSig#multisig)\>
 
-Defined in: [api/client/AccountManagement.ts:302](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L302)
+Defined in: [api/client/AccountManagement.ts:354](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L354)
 
 Return an Account instance from an address. If the Account has multiSig signers, the returned value will be a [MultiSig](../wiki/api.entities.Account.MultiSig#multisig) instance
 
@@ -226,7 +226,7 @@ Return an Account instance from an address. If the Account has multiSig signers,
 
 > **getAccountBalance**(`args?`): `Promise`\<[`AccountBalance`](../wiki/api.entities.Account.types#accountbalance)\>
 
-Defined in: [api/client/AccountManagement.ts:237](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L237)
+Defined in: [api/client/AccountManagement.ts:289](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L289)
 
 Get the free/locked POLYX balance of an Account
 
@@ -251,7 +251,7 @@ can be subscribed to, if connected to node using a web socket
 
 > **getAccountBalance**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
-Defined in: [api/client/AccountManagement.ts:246](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L246)
+Defined in: [api/client/AccountManagement.ts:298](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L298)
 
 Get the free/locked POLYX balance of the signing Account (with subscription)
 
@@ -275,7 +275,7 @@ can be subscribed to, if connected to node using a web socket
 
 > **getAccountBalance**(`args`, `callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
-Defined in: [api/client/AccountManagement.ts:256](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L256)
+Defined in: [api/client/AccountManagement.ts:308](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L308)
 
 Get the free/locked POLYX balance of an Account (with subscription)
 
@@ -297,11 +297,44 @@ An unsubscribe function
 
 can be subscribed to, if connected to node using a web socket
 
+##### getAccountByEvmAddress()
+
+> **getAccountByEvmAddress**(`args`): `Promise`\<[`Account`](../wiki/api.entities.Account#account) \| [`MultiSig`](../wiki/api.entities.Account.MultiSig#multisig)\>
+
+Defined in: [api/client/AccountManagement.ts:374](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L374)
+
+Return the Account the chain credits for an Ethereum (H160) address, mirroring the `revive`
+  pallet's address mapper
+
+- if the address has been mapped via [mapEvmAccount](../wiki/#mapevmaccount), this is the Account that mapped it
+- otherwise it is the fallback Account `ss58(<address> ++ [0xEE; 12])`, which is also the
+  Account controlled by the Ethereum key itself when `address` is a native Ethereum address
+
+###### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `args` | \{ `evmAddress`: `string`; \} | - |
+| `args.evmAddress` | `string` | 20 byte hex encoded Ethereum address. Checksummed or not |
+
+###### Returns
+
+`Promise`\<[`Account`](../wiki/api.entities.Account#account) \| [`MultiSig`](../wiki/api.entities.Account.MultiSig#multisig)\>
+
+###### Note
+
+this always resolves to an Account, so the result alone does not say whether a mapping
+  exists. Use [Account.getEvmAddressDetails](../wiki/api.entities.Account#getevmaddressdetails) on the Account you expect for that
+
+###### Throws
+
+if `evmAddress` is not a 20 byte hex encoded address
+
 ##### getSigningAccount()
 
 > **getSigningAccount**(): [`Account`](../wiki/api.entities.Account#account) \| `null`
 
-Defined in: [api/client/AccountManagement.ts:309](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L309)
+Defined in: [api/client/AccountManagement.ts:393](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L393)
 
 Return the signing Account, or null if no signing Account has been set
 
@@ -313,7 +346,7 @@ Return the signing Account, or null if no signing Account has been set
 
 > **getSigningAccounts**(): `Promise`\<[`Account`](../wiki/api.entities.Account#account)[]\>
 
-Defined in: [api/client/AccountManagement.ts:322](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L322)
+Defined in: [api/client/AccountManagement.ts:406](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L406)
 
 Return a list that contains all the signing Accounts associated to the SDK instance's Signing Manager
 
@@ -329,7 +362,7 @@ Return a list that contains all the signing Accounts associated to the SDK insta
 
 > **getSubsidy**(`args`): [`Subsidy`](../wiki/api.entities.Subsidy#subsidy)
 
-Defined in: [api/client/AccountManagement.ts:329](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L329)
+Defined in: [api/client/AccountManagement.ts:413](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L413)
 
 Return an Subsidy instance for a pair of beneficiary and subsidizer Account
 
@@ -349,7 +382,7 @@ Return an Subsidy instance for a pair of beneficiary and subsidizer Account
 
 > **inviteAccount**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<[`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest#authorizationrequest), [`AuthorizationRequest`](../wiki/api.entities.AuthorizationRequest#authorizationrequest)\>\>
 
-Defined in: [api/client/AccountManagement.ts:184](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L184)
+Defined in: [api/client/AccountManagement.ts:205](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L205)
 
 Send an invitation to an Account to join the signing Identity as a secondary Account
 
@@ -378,7 +411,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **isValidAddress**(`args`): `boolean`
 
-Defined in: [api/client/AccountManagement.ts:346](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L346)
+Defined in: [api/client/AccountManagement.ts:430](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L430)
 
 Returns `true`
 
@@ -397,7 +430,7 @@ Returns `true`
 
 > **leaveIdentity**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/AccountManagement.ts:149](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L149)
+Defined in: [api/client/AccountManagement.ts:170](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L170)
 
 Disassociate the signing Account from its Identity. This operation can only be done if the signing Account is a secondary Account
 
@@ -415,11 +448,54 @@ Disassociate the signing Account from its Identity. This operation can only be d
 
 this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noargsproceduremethod), which means you can call [leaveIdentity.checkAuthorization](../wiki/api.procedures.types#checkauthorization-1) on it to see whether the signing Account and Identity have the required roles and permissions to run it
 
+##### mapEvmAccount()
+
+> **mapEvmAccount**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+Defined in: [api/client/AccountManagement.ts:234](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L234)
+
+Register the signing Account against its derived Ethereum address, so that the chain can
+  resolve that address back to the Account
+
+The derived address (see [Account.evmAddress](../wiki/api.entities.Account#evmaddress))
+  is `keccak256` of the Account, which the chain cannot invert on its own. Until it is mapped,
+  anything sent to the address is credited to the fallback Account reported by
+  [Account.getEvmAddressDetails](../wiki/api.entities.Account#getevmaddressdetails)
+  instead, and recovering it needs the chain's `revive.dispatchAsFallbackAccount`. Map the
+  Account *before* advertising the address or receiving funds at it
+
+###### Parameters
+
+| Parameter | Type |
+| ------ | ------ |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types#procedureopts) |
+
+###### Returns
+
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+###### Note
+
+this takes a deposit from the signing Account, released by [unmapEvmAccount](../wiki/#unmapevmaccount)
+
+###### Throws
+
+if the signing Account is Ethereum-derived — the chain resolves its address by
+  stripping the padding, so there is nothing to map
+
+###### Throws
+
+if the signing Account is already mapped
+
+###### Note
+
+this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noargsproceduremethod), which means you can call [mapEvmAccount.checkAuthorization](../wiki/api.procedures.types#checkauthorization-1) on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
 ##### modifyPermissions()
 
 > **modifyPermissions**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/AccountManagement.ts:175](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L175)
+Defined in: [api/client/AccountManagement.ts:196](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L196)
 
 Modify all permissions of a list of secondary Accounts associated with the signing Identity
 
@@ -446,7 +522,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **removeSecondaryAccounts**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/AccountManagement.ts:154](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L154)
+Defined in: [api/client/AccountManagement.ts:175](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L175)
 
 Remove a list of secondary Accounts associated with the signing Identity
 
@@ -469,7 +545,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **revokePermissions**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/AccountManagement.ts:168](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L168)
+Defined in: [api/client/AccountManagement.ts:189](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L189)
 
 Revoke all permissions of a list of secondary Accounts associated with the signing Identity
 
@@ -497,7 +573,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **revokeSubsidy**(`args`, `opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/AccountManagement.ts:219](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L219)
+Defined in: [api/client/AccountManagement.ts:271](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L271)
 
 Revokes an already approved subsidy request
 
@@ -524,7 +600,7 @@ this method is of type [ProcedureMethod](../wiki/api.procedures.types#procedurem
 
 > **unfreezeSecondaryAccounts**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/client/AccountManagement.ts:194](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/client/AccountManagement.ts#L194)
+Defined in: [api/client/AccountManagement.ts:215](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L215)
 
 Unfreeze all of the secondary Accounts in the signing Identity. This will restore their permissions as they were before being frozen
 
@@ -541,3 +617,36 @@ Unfreeze all of the secondary Accounts in the signing Identity. This will restor
 ###### Note
 
 this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noargsproceduremethod), which means you can call [unfreezeSecondaryAccounts.checkAuthorization](../wiki/api.procedures.types#checkauthorization-1) on it to see whether the signing Account and Identity have the required roles and permissions to run it
+
+##### unmapEvmAccount()
+
+> **unmapEvmAccount**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+Defined in: [api/client/AccountManagement.ts:246](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/client/AccountManagement.ts#L246)
+
+Unregister the signing Account from its derived Ethereum address, releasing the deposit taken
+  by [mapEvmAccount](../wiki/#mapevmaccount)
+
+###### Parameters
+
+| Parameter | Type |
+| ------ | ------ |
+| `opts?` | [`ProcedureOpts`](../wiki/api.procedures.types#procedureopts) |
+
+###### Returns
+
+`Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
+
+###### Note
+
+after this, the chain can no longer resolve the derived address back to the Account, so
+  anything sent to it is credited to the fallback Account instead. Only do this for an Account
+  that will no longer be used
+
+###### Throws
+
+if the signing Account is not mapped
+
+###### Note
+
+this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noargsproceduremethod), which means you can call [unmapEvmAccount.checkAuthorization](../wiki/api.procedures.types#checkauthorization-1) on it to see whether the signing Account and Identity have the required roles and permissions to run it

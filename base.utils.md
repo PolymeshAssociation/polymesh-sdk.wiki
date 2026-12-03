@@ -8,7 +8,7 @@
 
 > **dispatchErrorToMessage**(`error`): `string`
 
-Defined in: [base/utils.ts:154](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/utils.ts#L154)
+Defined in: [base/utils.ts:156](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/utils.ts#L156)
 
 #### Parameters
 
@@ -26,7 +26,7 @@ Defined in: [base/utils.ts:154](https://github.com/PolymeshAssociation/polymesh-
 
 > **handleTransactionSubmissionError**(`err`): [`PolymeshError`](../wiki/base.PolymeshError#polymesherror)
 
-Defined in: [base/utils.ts:185](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/utils.ts#L185)
+Defined in: [base/utils.ts:271](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/utils.ts#L271)
 
 #### Parameters
 
@@ -40,11 +40,35 @@ Defined in: [base/utils.ts:185](https://github.com/PolymeshAssociation/polymesh-
 
 ***
 
+### pollForTransactionFinalization()
+
+> **pollForTransactionFinalization**(`matcher`, `startingBlock`, `context`, `pollOptions?`, `onInBlock?`): `Promise`\<`SubmittableResult`\>
+
+Defined in: [base/utils.ts:486](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/utils.ts#L486)
+
+#### Parameters
+
+| Parameter | Type | Default value |
+| ------ | ------ | ------ |
+| `matcher` | `ExtrinsicMatcher` | `undefined` |
+| `startingBlock` | `BigNumber` | `undefined` |
+| `context` | `Context` | `undefined` |
+| `pollOptions` | \{ `delayMs`: `number`; `maxAttempts`: `number`; \} | `DEFAULT_POLL_OPTIONS` |
+| `pollOptions.delayMs` | `number` | `3000` |
+| `pollOptions.maxAttempts?` | `number` | `10` |
+| `onInBlock?` | (`info`) => `void` | `undefined` |
+
+#### Returns
+
+`Promise`\<`SubmittableResult`\>
+
+***
+
 ### processType()
 
 > **processType**(`rawType`, `name`): [`TransactionArgument`](../wiki/base.types#transactionargument)
 
-Defined in: [base/utils.ts:66](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/utils.ts#L66)
+Defined in: [base/utils.ts:68](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/utils.ts#L68)
 
 #### Parameters
 

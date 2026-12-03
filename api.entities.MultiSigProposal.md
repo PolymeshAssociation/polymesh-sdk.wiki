@@ -6,7 +6,7 @@
 
 ### MultiSigProposal
 
-Defined in: [api/entities/MultiSigProposal/index.ts:49](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MultiSigProposal/index.ts#L49)
+Defined in: [api/entities/MultiSigProposal/index.ts:49](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/MultiSigProposal/index.ts#L49)
 
 A proposal for a MultiSig transaction. This is a wrapper around an extrinsic that will be executed when the amount of approvals reaches the signature threshold set on the MultiSig Account
 
@@ -20,19 +20,19 @@ A proposal for a MultiSig transaction. This is a wrapper around an extrinsic tha
 
 > **id**: `BigNumber`
 
-Defined in: [api/entities/MultiSigProposal/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MultiSigProposal/index.ts#L51)
+Defined in: [api/entities/MultiSigProposal/index.ts:51](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/MultiSigProposal/index.ts#L51)
 
 ##### multiSig
 
 > **multiSig**: [`MultiSig`](../wiki/api.entities.Account.MultiSig#multisig)
 
-Defined in: [api/entities/MultiSigProposal/index.ts:50](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MultiSigProposal/index.ts#L50)
+Defined in: [api/entities/MultiSigProposal/index.ts:50](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/MultiSigProposal/index.ts#L50)
 
 ##### uuid
 
 > **uuid**: `string`
 
-Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L46)
+Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Entity.ts#L46)
 
 ###### Inherited from
 
@@ -44,7 +44,7 @@ Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/p
 
 > **approve**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/MultiSigProposal/index.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MultiSigProposal/index.ts#L92)
+Defined in: [api/entities/MultiSigProposal/index.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/MultiSigProposal/index.ts#L92)
 
 Approve this MultiSig proposal
 
@@ -66,7 +66,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 > **createdAt**(): `Promise`\<[`EventIdentifier`](../wiki/api.client.types#eventidentifier) \| `null`\>
 
-Defined in: [api/entities/MultiSigProposal/index.ts:272](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MultiSigProposal/index.ts#L272)
+Defined in: [api/entities/MultiSigProposal/index.ts:272](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/MultiSigProposal/index.ts#L272)
 
 Retrieve the identifier data (block number, date and event index) of the event that was emitted when this MultiSig Proposal was created
 
@@ -86,7 +86,7 @@ there is a possibility that the data is not ready by the time it is requested. I
 
 > **creator**(): `Promise`\<[`Account`](../wiki/api.entities.Account#account) \| `null`\>
 
-Defined in: [api/entities/MultiSigProposal/index.ts:287](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MultiSigProposal/index.ts#L287)
+Defined in: [api/entities/MultiSigProposal/index.ts:287](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/MultiSigProposal/index.ts#L287)
 
 Retrieve the account which created this MultiSig Proposal
 
@@ -106,7 +106,7 @@ there is a possibility that the data is not ready by the time it is requested. I
 
 > **details**(): `Promise`\<[`MultiSigProposalDetails`](../wiki/api.entities.MultiSigProposal.types#multisigproposaldetails)\>
 
-Defined in: [api/entities/MultiSigProposal/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MultiSigProposal/index.ts#L102)
+Defined in: [api/entities/MultiSigProposal/index.ts:102](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/MultiSigProposal/index.ts#L102)
 
 Fetches the details of the Proposal. This includes the amount of approvals and rejections, the expiry, and details of the wrapped extrinsic
 
@@ -118,7 +118,7 @@ Fetches the details of the Proposal. This includes the amount of approvals and r
 
 > **exists**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/MultiSigProposal/index.ts:168](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MultiSigProposal/index.ts#L168)
+Defined in: [api/entities/MultiSigProposal/index.ts:168](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/MultiSigProposal/index.ts#L168)
 
 Determines whether this Proposal exists on chain
 
@@ -134,7 +134,7 @@ Determines whether this Proposal exists on chain
 
 > **isEqual**(`entity`): `boolean`
 
-Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L61)
+Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Entity.ts#L61)
 
 Determine whether this Entity is the same as another one
 
@@ -156,7 +156,7 @@ Determine whether this Entity is the same as another one
 
 > **reject**(`opts?`): `Promise`\<[`GenericPolymeshTransaction`](../wiki/api.procedures.types#genericpolymeshtransaction)\<`void`, `void`\>\>
 
-Defined in: [api/entities/MultiSigProposal/index.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MultiSigProposal/index.ts#L97)
+Defined in: [api/entities/MultiSigProposal/index.ts:97](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/MultiSigProposal/index.ts#L97)
 
 Reject this MultiSig proposal
 
@@ -178,7 +178,7 @@ this method is of type [NoArgsProcedureMethod](../wiki/api.procedures.types#noar
 
 > **toHuman**(): [`HumanReadable`](../wiki/#humanreadable)
 
-Defined in: [api/entities/MultiSigProposal/index.ts:190](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MultiSigProposal/index.ts#L190)
+Defined in: [api/entities/MultiSigProposal/index.ts:190](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/MultiSigProposal/index.ts#L190)
 
 Returns a human readable representation
 
@@ -194,7 +194,7 @@ Returns a human readable representation
 
 > **votes**(): `Promise`\<[`MultiSigProposalVote`](../wiki/api.entities.MultiSigProposal.types#multisigproposalvote)[]\>
 
-Defined in: [api/entities/MultiSigProposal/index.ts:207](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MultiSigProposal/index.ts#L207)
+Defined in: [api/entities/MultiSigProposal/index.ts:207](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/MultiSigProposal/index.ts#L207)
 
 Fetches the individual votes for this MultiSig proposal and their identifier data (block number, date and event index) of the event that was emitted when this MultiSig Proposal Vote was casted
 
@@ -210,7 +210,7 @@ uses the middlewareV2
 
 > `static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
 
-Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L14)
+Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Entity.ts#L14)
 
 Generate the Entity's UUID from its identifying properties
 
@@ -238,7 +238,7 @@ Generate the Entity's UUID from its identifying properties
 
 > `static` **isUniqueIdentifiers**(`identifiers`): `boolean`
 
-Defined in: [api/entities/Entity.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L42)
+Defined in: [api/entities/Entity.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Entity.ts#L42)
 
 Typeguard that checks whether the object passed corresponds to the unique identifiers of the class. Must be overridden
 
@@ -260,7 +260,7 @@ Typeguard that checks whether the object passed corresponds to the unique identi
 
 > `static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
 
-Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L23)
+Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Entity.ts#L23)
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -288,7 +288,7 @@ Unserialize a UUID into its Unique Identifiers
 
 ### HumanReadable
 
-Defined in: [api/entities/MultiSigProposal/index.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MultiSigProposal/index.ts#L41)
+Defined in: [api/entities/MultiSigProposal/index.ts:41](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/MultiSigProposal/index.ts#L41)
 
 #### Properties
 
@@ -296,10 +296,10 @@ Defined in: [api/entities/MultiSigProposal/index.ts:41](https://github.com/Polym
 
 > **id**: `string`
 
-Defined in: [api/entities/MultiSigProposal/index.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MultiSigProposal/index.ts#L43)
+Defined in: [api/entities/MultiSigProposal/index.ts:43](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/MultiSigProposal/index.ts#L43)
 
 ##### multiSigAddress
 
 > **multiSigAddress**: `string`
 
-Defined in: [api/entities/MultiSigProposal/index.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/MultiSigProposal/index.ts#L42)
+Defined in: [api/entities/MultiSigProposal/index.ts:42](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/MultiSigProposal/index.ts#L42)

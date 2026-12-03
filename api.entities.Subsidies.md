@@ -6,7 +6,7 @@
 
 ### Subsidies
 
-Defined in: [api/entities/Subsidies.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Subsidies.ts#L8)
+Defined in: [api/entities/Subsidies.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Subsidies.ts#L8)
 
 Handles all Account Subsidies related functionality
 
@@ -20,7 +20,7 @@ Handles all Account Subsidies related functionality
 
 > **getBeneficiaries**(): `Promise`\<[`SubsidyWithAllowance`](../wiki/api.entities.Subsidy.types#subsidywithallowance)[]\>
 
-Defined in: [api/entities/Subsidies.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Subsidies.ts#L12)
+Defined in: [api/entities/Subsidies.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Subsidies.ts#L12)
 
 Get the list of Subsidy relationship along with their subsidized amount for which this Account is the subsidizer
 
@@ -32,7 +32,7 @@ Get the list of Subsidy relationship along with their subsidized amount for whic
 
 > **getPendingSubsidies**(): `Promise`\<[`SubsidyWithAllowance`](../wiki/api.entities.Subsidy.types#subsidywithallowance)[]\>
 
-Defined in: [api/entities/Subsidies.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Subsidies.ts#L92)
+Defined in: [api/entities/Subsidies.ts:92](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Subsidies.ts#L92)
 
 Get pending subsidies (for which this Account is the beneficiary) that have been authorised but not yet accepted.
 
@@ -46,7 +46,7 @@ Get pending subsidies (for which this Account is the beneficiary) that have been
 
 > **getSubsidizer**(): `Promise`\<[`SubsidyWithAllowance`](../wiki/api.entities.Subsidy.types#subsidywithallowance) \| `null`\>
 
-Defined in: [api/entities/Subsidies.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Subsidies.ts#L60)
+Defined in: [api/entities/Subsidies.ts:60](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Subsidies.ts#L60)
 
 Get the Subsidy relationship along with the subsidized amount for this Account is the beneficiary.
 
@@ -60,7 +60,7 @@ the Subsidy relationship, or null if this Account isn't being subsidized
 
 > **getSubsidizer**(`callback`): `Promise`\<[`UnsubCallback`](../wiki/api.entities.types#unsubcallback)\>
 
-Defined in: [api/entities/Subsidies.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Subsidies.ts#L70)
+Defined in: [api/entities/Subsidies.ts:70](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Subsidies.ts#L70)
 
 Get the Subsidy relationship along with the subsidized amount for this Account is the beneficiary.
 

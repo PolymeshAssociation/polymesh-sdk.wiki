@@ -6,7 +6,7 @@
 
 ### CheckpointSchedule
 
-Defined in: [api/entities/CheckpointSchedule/index.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CheckpointSchedule/index.ts#L34)
+Defined in: [api/entities/CheckpointSchedule/index.ts:34](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CheckpointSchedule/index.ts#L34)
 
 Represents a Checkpoint Schedule for an Asset. Schedules can be set up to create Checkpoints at regular intervals
 
@@ -20,7 +20,7 @@ Represents a Checkpoint Schedule for an Asset. Schedules can be set up to create
 
 > **asset**: [`FungibleAsset`](../wiki/api.entities.Asset.Fungible#fungibleasset)
 
-Defined in: [api/entities/CheckpointSchedule/index.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CheckpointSchedule/index.ts#L53)
+Defined in: [api/entities/CheckpointSchedule/index.ts:53](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CheckpointSchedule/index.ts#L53)
 
 Asset for which Checkpoints are scheduled
 
@@ -28,7 +28,7 @@ Asset for which Checkpoints are scheduled
 
 > **expiryDate**: `Date`
 
-Defined in: [api/entities/CheckpointSchedule/index.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CheckpointSchedule/index.ts#L63)
+Defined in: [api/entities/CheckpointSchedule/index.ts:63](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CheckpointSchedule/index.ts#L63)
 
 date at which the last Checkpoint will be created with this Schedule.
 
@@ -36,7 +36,7 @@ date at which the last Checkpoint will be created with this Schedule.
 
 > **id**: `BigNumber`
 
-Defined in: [api/entities/CheckpointSchedule/index.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CheckpointSchedule/index.ts#L48)
+Defined in: [api/entities/CheckpointSchedule/index.ts:48](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CheckpointSchedule/index.ts#L48)
 
 schedule identifier number
 
@@ -44,7 +44,7 @@ schedule identifier number
 
 > **pendingPoints**: `Date`[]
 
-Defined in: [api/entities/CheckpointSchedule/index.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CheckpointSchedule/index.ts#L58)
+Defined in: [api/entities/CheckpointSchedule/index.ts:58](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CheckpointSchedule/index.ts#L58)
 
 dates in the future where checkpoints are schedule to be created
 
@@ -52,7 +52,7 @@ dates in the future where checkpoints are schedule to be created
 
 > **uuid**: `string`
 
-Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L46)
+Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Entity.ts#L46)
 
 ###### Inherited from
 
@@ -64,7 +64,7 @@ Defined in: [api/entities/Entity.ts:46](https://github.com/PolymeshAssociation/p
 
 > **details**(): `Promise`\<[`ScheduleDetails`](../wiki/api.entities.CheckpointSchedule.types#scheduledetails)\>
 
-Defined in: [api/entities/CheckpointSchedule/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CheckpointSchedule/index.ts#L85)
+Defined in: [api/entities/CheckpointSchedule/index.ts:85](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CheckpointSchedule/index.ts#L85)
 
 Retrieve information specific to this Schedule
 
@@ -76,7 +76,7 @@ Retrieve information specific to this Schedule
 
 > **exists**(): `Promise`\<`boolean`\>
 
-Defined in: [api/entities/CheckpointSchedule/index.ts:165](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CheckpointSchedule/index.ts#L165)
+Defined in: [api/entities/CheckpointSchedule/index.ts:165](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CheckpointSchedule/index.ts#L165)
 
 Determine whether this Checkpoint Schedule exists on chain
 
@@ -92,7 +92,7 @@ Determine whether this Checkpoint Schedule exists on chain
 
 > **getCheckpoints**(): `Promise`\<[`Checkpoint`](../wiki/api.entities.Checkpoint#checkpoint)[]\>
 
-Defined in: [api/entities/CheckpointSchedule/index.ts:132](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CheckpointSchedule/index.ts#L132)
+Defined in: [api/entities/CheckpointSchedule/index.ts:132](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CheckpointSchedule/index.ts#L132)
 
 Retrieve all Checkpoints created by this Schedule
 
@@ -104,7 +104,7 @@ Retrieve all Checkpoints created by this Schedule
 
 > **isEqual**(`entity`): `boolean`
 
-Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L61)
+Defined in: [api/entities/Entity.ts:61](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Entity.ts#L61)
 
 Determine whether this Entity is the same as another one
 
@@ -126,7 +126,7 @@ Determine whether this Entity is the same as another one
 
 > **toHuman**(): [`HumanReadable`](../wiki/#humanreadable)
 
-Defined in: [api/entities/CheckpointSchedule/index.ts:190](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CheckpointSchedule/index.ts#L190)
+Defined in: [api/entities/CheckpointSchedule/index.ts:190](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CheckpointSchedule/index.ts#L190)
 
 Return the Schedule's static data
 
@@ -142,7 +142,7 @@ Return the Schedule's static data
 
 > `static` **generateUuid**\<`Identifiers`\>(`identifiers`): `string`
 
-Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L14)
+Defined in: [api/entities/Entity.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Entity.ts#L14)
 
 Generate the Entity's UUID from its identifying properties
 
@@ -170,7 +170,7 @@ Generate the Entity's UUID from its identifying properties
 
 > `static` **unserialize**\<`Identifiers`\>(`serialized`): `Identifiers`
 
-Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Entity.ts#L23)
+Defined in: [api/entities/Entity.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Entity.ts#L23)
 
 Unserialize a UUID into its Unique Identifiers
 
@@ -198,7 +198,7 @@ Unserialize a UUID into its Unique Identifiers
 
 ### HumanReadable
 
-Defined in: [api/entities/CheckpointSchedule/index.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CheckpointSchedule/index.ts#L18)
+Defined in: [api/entities/CheckpointSchedule/index.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CheckpointSchedule/index.ts#L18)
 
 #### Properties
 
@@ -206,31 +206,31 @@ Defined in: [api/entities/CheckpointSchedule/index.ts:18](https://github.com/Pol
 
 > **assetId**: `string`
 
-Defined in: [api/entities/CheckpointSchedule/index.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CheckpointSchedule/index.ts#L20)
+Defined in: [api/entities/CheckpointSchedule/index.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CheckpointSchedule/index.ts#L20)
 
 ##### expiryDate
 
 > **expiryDate**: `string` \| `null`
 
-Defined in: [api/entities/CheckpointSchedule/index.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CheckpointSchedule/index.ts#L22)
+Defined in: [api/entities/CheckpointSchedule/index.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CheckpointSchedule/index.ts#L22)
 
 ##### id
 
 > **id**: `string`
 
-Defined in: [api/entities/CheckpointSchedule/index.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CheckpointSchedule/index.ts#L19)
+Defined in: [api/entities/CheckpointSchedule/index.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CheckpointSchedule/index.ts#L19)
 
 ##### pendingPoints
 
 > **pendingPoints**: `string`[]
 
-Defined in: [api/entities/CheckpointSchedule/index.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CheckpointSchedule/index.ts#L21)
+Defined in: [api/entities/CheckpointSchedule/index.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CheckpointSchedule/index.ts#L21)
 
 ***
 
 ### Params
 
-Defined in: [api/entities/CheckpointSchedule/index.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CheckpointSchedule/index.ts#L25)
+Defined in: [api/entities/CheckpointSchedule/index.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CheckpointSchedule/index.ts#L25)
 
 #### Properties
 
@@ -238,13 +238,13 @@ Defined in: [api/entities/CheckpointSchedule/index.ts:25](https://github.com/Pol
 
 > **pendingPoints**: `Date`[]
 
-Defined in: [api/entities/CheckpointSchedule/index.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CheckpointSchedule/index.ts#L26)
+Defined in: [api/entities/CheckpointSchedule/index.ts:26](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CheckpointSchedule/index.ts#L26)
 
 ***
 
 ### UniqueIdentifiers
 
-Defined in: [api/entities/CheckpointSchedule/index.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CheckpointSchedule/index.ts#L13)
+Defined in: [api/entities/CheckpointSchedule/index.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CheckpointSchedule/index.ts#L13)
 
 #### Properties
 
@@ -252,10 +252,10 @@ Defined in: [api/entities/CheckpointSchedule/index.ts:13](https://github.com/Pol
 
 > **assetId**: `string`
 
-Defined in: [api/entities/CheckpointSchedule/index.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CheckpointSchedule/index.ts#L15)
+Defined in: [api/entities/CheckpointSchedule/index.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CheckpointSchedule/index.ts#L15)
 
 ##### id
 
 > **id**: `BigNumber`
 
-Defined in: [api/entities/CheckpointSchedule/index.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/CheckpointSchedule/index.ts#L14)
+Defined in: [api/entities/CheckpointSchedule/index.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/CheckpointSchedule/index.ts#L14)

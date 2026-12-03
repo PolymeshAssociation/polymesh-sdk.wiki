@@ -4,6 +4,7 @@
 
 ### Modules
 - [Procedures](../wiki/)
+- [Eth Transaction](../wiki/base.ethTransaction)
 - [Polymesh Error](../wiki/base.PolymeshError)
 - [Polymesh Transaction](../wiki/base.PolymeshTransaction)
 - [Polymesh Transaction Base](../wiki/base.PolymeshTransactionBase)

@@ -6,7 +6,7 @@
 
 ### `abstract` PolymeshTransactionBase
 
-Defined in: [base/PolymeshTransactionBase.ts:59](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshTransactionBase.ts#L59)
+Defined in: [base/PolymeshTransactionBase.ts:80](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L80)
 
 Wrapper class for a Polymesh Transaction
 
@@ -28,7 +28,7 @@ Wrapper class for a Polymesh Transaction
 
 > `optional` **blockHash?**: `string`
 
-Defined in: [base/PolymeshTransactionBase.ts:108](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshTransactionBase.ts#L108)
+Defined in: [base/PolymeshTransactionBase.ts:140](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L140)
 
 hash of the block where this transaction resides (status: `Succeeded`, `Failed`)
 
@@ -36,7 +36,7 @@ hash of the block where this transaction resides (status: `Succeeded`, `Failed`)
 
 > `optional` **blockNumber?**: `BigNumber`
 
-Defined in: [base/PolymeshTransactionBase.ts:113](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshTransactionBase.ts#L113)
+Defined in: [base/PolymeshTransactionBase.ts:145](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L145)
 
 number of the block where this transaction resides (status: `Succeeded`, `Failed`)
 
@@ -44,15 +44,25 @@ number of the block where this transaction resides (status: `Succeeded`, `Failed
 
 > `optional` **error?**: [`PolymeshError`](../wiki/base.PolymeshError#polymesherror)
 
-Defined in: [base/PolymeshTransactionBase.ts:88](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshTransactionBase.ts#L88)
+Defined in: [base/PolymeshTransactionBase.ts:109](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L109)
 
 stores errors thrown while running the transaction (status: `Failed`, `Aborted`)
+
+##### ethTxHash?
+
+> `optional` **ethTxHash?**: `string`
+
+Defined in: [base/PolymeshTransactionBase.ts:130](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L130)
+
+the Ethereum transaction hash, set only when this transaction was signed by an Ethereum key
+  and the wallet broadcast it itself. `undefined` for the native path, and when the SDK
+  submits the Ethereum transaction itself
 
 ##### multiSig
 
 > **multiSig**: [`MultiSig`](../wiki/api.entities.Account.MultiSig#multisig) \| `null`
 
-Defined in: [base/PolymeshTransactionBase.ts:121](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshTransactionBase.ts#L121)
+Defined in: [base/PolymeshTransactionBase.ts:153](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L153)
 
 This will be set if the signingAddress is a MultiSig signer, otherwise `null`
 
@@ -63,7 +73,7 @@ meaning `.runAsProposal` should be used instead of `.run`
 
 > `optional` **receipt?**: `ISubmittableResult`
 
-Defined in: [base/PolymeshTransactionBase.ts:93](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshTransactionBase.ts#L93)
+Defined in: [base/PolymeshTransactionBase.ts:114](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L114)
 
 stores the transaction receipt (if successful)
 
@@ -71,7 +81,7 @@ stores the transaction receipt (if successful)
 
 > **status**: [`TransactionStatus`](../wiki/base.types#transactionstatus) = `TransactionStatus.Idle`
 
-Defined in: [base/PolymeshTransactionBase.ts:83](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshTransactionBase.ts#L83)
+Defined in: [base/PolymeshTransactionBase.ts:104](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L104)
 
 current status of the transaction
 
@@ -79,15 +89,21 @@ current status of the transaction
 
 > `optional` **txHash?**: `string`
 
-Defined in: [base/PolymeshTransactionBase.ts:98](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshTransactionBase.ts#L98)
+Defined in: [base/PolymeshTransactionBase.ts:123](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L123)
 
 transaction hash (status: `Running`, `Succeeded`, `Failed`)
+
+###### Note
+
+when this transaction was signed by an Ethereum key and the wallet broadcast it
+  itself, this is the Ethereum transaction hash, since that is the handle the user
+  has and can look up in a block explorer
 
 ##### txIndex?
 
 > `optional` **txIndex?**: `BigNumber`
 
-Defined in: [base/PolymeshTransactionBase.ts:103](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshTransactionBase.ts#L103)
+Defined in: [base/PolymeshTransactionBase.ts:135](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L135)
 
 transaction index within its block (status: `Succeeded`, `Failed`)
 
@@ -99,7 +115,7 @@ transaction index within its block (status: `Succeeded`, `Failed`)
 
 > **get** **isSuccess**(): `boolean`
 
-Defined in: [base/PolymeshTransactionBase.ts:963](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshTransactionBase.ts#L963)
+Defined in: [base/PolymeshTransactionBase.ts:1558](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L1558)
 
 returns true if transaction has completed successfully
 
@@ -113,7 +129,7 @@ returns true if transaction has completed successfully
 
 > **get** **result**(): `TransformedReturnValue`
 
-Defined in: [base/PolymeshTransactionBase.ts:874](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshTransactionBase.ts#L874)
+Defined in: [base/PolymeshTransactionBase.ts:1403](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L1403)
 
 returns the transaction result - this is the same value as the Promise run returns
 
@@ -131,11 +147,47 @@ if the [transaction.isSuccess](../wiki/#issuccess) property is false — be sure
 
 #### Methods
 
+##### broadcast()
+
+> **broadcast**(): `Promise`\<[`TransactionBroadcastHandle`](../wiki/base.types#transactionbroadcasthandle)\<`TransformedReturnValue`\>\>
+
+Defined in: [base/PolymeshTransactionBase.ts:391](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L391)
+
+Broadcast the transaction and return as soon as it has been accepted, without waiting for it
+  to be included in a block. This is [run](../wiki/#run) split at its natural seam — the returned
+  handle's `watch` performs the second half and yields the exact value `run` would have — so
+  `await (await tx.broadcast()).watch()` is equivalent to `await tx.run()`
+
+Use it when waiting is not wanted, or not safe to depend on: an Ethereum wallet that
+  broadcasts on the user's behalf, a long finalization window a UI should not block on, or a
+  flow that persists the hash and resumes tracking later via
+  [network.watchTransaction](../wiki/api.client.Network#watchtransaction)
+
+###### Returns
+
+`Promise`\<[`TransactionBroadcastHandle`](../wiki/base.types#transactionbroadcasthandle)\<`TransformedReturnValue`\>\>
+
+###### Note
+
+this always submits without an extrinsic status subscription, since that channel cannot
+  report a hash without also waiting for the result. The trade-off is that `Future` status
+  reporting and in-pool `Aborted` detection are unavailable — those come from the node's
+  status stream, which only [run](../wiki/#run) attaches to
+
+###### Throws
+
+if the transaction has already been run or broadcast
+
+###### Throws
+
+`NotSupported` if the signing Account is a MultiSig signer. Use `runAsProposal`, which
+  needs the finalized receipt to report the resulting proposal
+
 ##### getProtocolFees()
 
 > `abstract` **getProtocolFees**(): `Promise`\<`BigNumber`\>
 
-Defined in: [base/PolymeshTransactionBase.ts:805](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshTransactionBase.ts#L805)
+Defined in: [base/PolymeshTransactionBase.ts:1334](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L1334)
 
 Return this transaction's protocol fees. These are extra fees charged for
   specific operations on the chain. Not to be confused with network fees (which
@@ -150,7 +202,7 @@ Return this transaction's protocol fees. These are extra fees charged for
 
 > **getTotalFees**(`asProposal?`): `Promise`\<[`PayingAccountFees`](../wiki/base.types#payingaccountfees)\>
 
-Defined in: [base/PolymeshTransactionBase.ts:597](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshTransactionBase.ts#L597)
+Defined in: [base/PolymeshTransactionBase.ts:1118](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L1118)
 
 Retrieve a breakdown of the fees required to run this transaction, as well as the Account responsible for paying them
 
@@ -169,11 +221,17 @@ Retrieve a breakdown of the fees required to run this transaction, as well as th
 these values might be inaccurate if the transaction is run at a later time. This can be due to a governance vote or other
   chain related factors (like modifications to a specific subsidizer relationship or a chain upgrade)
 
+###### Note
+
+for a transaction signed by an Ethereum key, the `gas` component is derived from
+  `ethGas * gasPrice / nativeToEthRatio` (a dry run over the `revive` pallet) rather than
+  `payment_queryInfo`, and so may differ slightly from the equivalent native call
+
 ##### onProcessedByMiddleware()
 
 > **onProcessedByMiddleware**(`listener`): [`UnsubCallback`](../wiki/api.entities.types#unsubcallback)
 
-Defined in: [base/PolymeshTransactionBase.ts:637](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshTransactionBase.ts#L637)
+Defined in: [base/PolymeshTransactionBase.ts:1165](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L1165)
 
 Subscribe to the results of this transaction being processed by the indexing service (and as such, available to the middleware)
 
@@ -201,7 +259,7 @@ if the middleware wasn't enabled when instantiating the SDK client
 
 > **onStatusChange**(`listener`): [`UnsubCallback`](../wiki/api.entities.types#unsubcallback)
 
-Defined in: [base/PolymeshTransactionBase.ts:576](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshTransactionBase.ts#L576)
+Defined in: [base/PolymeshTransactionBase.ts:1094](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L1094)
 
 Subscribe to status changes
 
@@ -221,7 +279,7 @@ unsubscribe function
 
 > **run**(): `Promise`\<`TransformedReturnValue`\>
 
-Defined in: [base/PolymeshTransactionBase.ts:286](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshTransactionBase.ts#L286)
+Defined in: [base/PolymeshTransactionBase.ts:337](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L337)
 
 Run the transaction, update its status and return a result if applicable.
   Certain transactions create Entities on the blockchain, and those Entities are returned
@@ -236,7 +294,7 @@ Run the transaction, update its status and return a result if applicable.
 
 > **runAsProposal**(): `Promise`\<[`MultiSigProposal`](../wiki/api.entities.MultiSigProposal#multisigproposal)\>
 
-Defined in: [base/PolymeshTransactionBase.ts:239](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshTransactionBase.ts#L239)
+Defined in: [base/PolymeshTransactionBase.ts:290](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L290)
 
 Run the transaction as a multiSig proposal
 
@@ -248,7 +306,7 @@ Run the transaction as a multiSig proposal
 
 > `abstract` **supportsSubsidy**(): `void`
 
-Defined in: [base/PolymeshTransactionBase.ts:766](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshTransactionBase.ts#L766)
+Defined in: [base/PolymeshTransactionBase.ts:1295](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L1295)
 
 Return whether the transaction can be subsidized. If the result is false
   AND the caller is being subsidized by a third party, the transaction can't be executed and trying
@@ -262,11 +320,51 @@ Return whether the transaction can be subsidized. If the result is false
 
 this depends on the type of transaction itself (e.g. `staking.bond` can't be subsidized, but `asset.createAsset` can)
 
+##### toEthSignablePayload()
+
+> **toEthSignablePayload**(`metadata?`, `opts?`): `Promise`\<[`EthTransactionPayload`](../wiki/base.types#ethtransactionpayload)\>
+
+Defined in: [base/PolymeshTransactionBase.ts:1520](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L1520)
+
+Returns a representation intended for offline/detached signing of a transaction signed by an
+  Ethereum-derived Account. Unlocks Fireblocks / KMS / HSM / air-gapped custody flows: the
+  caller signs the returned `transaction` and submits the raw signed bytes via
+  [sdk.network.submitEthTransaction](../wiki/api.client.Network#submitethtransaction)
+
+###### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `metadata` | `Record`\<`string`, `string`\> | Additional information attached to the payload, such as IDs or memos about the transaction |
+| `opts` | \{ `eip1559?`: `boolean`; \} | - |
+| `opts.eip1559?` | `boolean` | whether to build an EIP-1559 (type 2) transaction. Defaults to `true`; pass `false` for a custody service or hardware signer that can only encode legacy (type 0) transactions |
+
+###### Returns
+
+`Promise`\<[`EthTransactionPayload`](../wiki/base.types#ethtransactionpayload)\>
+
+###### Note
+
+no Signing Manager is required. The whole point of this method is detached signing, so
+  it must work on an SDK instance connected without one — the payload is built entirely from
+  chain state and the signing address
+
+###### Note
+
+every field of `transaction` is 0x-prefixed hex, never a number or bigint — the only
+  encoding that survives being serialized and sent to a remote signer. ethers and viem both
+  need it converted first; `@polymeshassociation/eth-signing-manager` exports
+  `toEthersTransaction` / `toViemTransaction` for that, usable without the manager itself
+
+###### Throws
+
+`ValidationError` if the signing Account is not Ethereum-derived
+
 ##### toSignablePayload()
 
 > **toSignablePayload**(`metadata?`, `asProposal?`): `Promise`\<[`TransactionPayload`](../wiki/base.types#transactionpayload)\>
 
-Defined in: [base/PolymeshTransactionBase.ts:899](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/base/PolymeshTransactionBase.ts#L899)
+Defined in: [base/PolymeshTransactionBase.ts:1428](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/base/PolymeshTransactionBase.ts#L1428)
 
 Returns a representation intended for offline signers.
 

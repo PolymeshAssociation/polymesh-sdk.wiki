@@ -6,7 +6,7 @@
 
 ### HistoricalMultiSigProposal
 
-Defined in: [api/entities/Account/MultiSig/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Account/MultiSig/types.ts#L18)
+Defined in: [api/entities/Account/MultiSig/types.ts:18](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Account/MultiSig/types.ts#L18)
 
 #### Properties
 
@@ -14,49 +14,49 @@ Defined in: [api/entities/Account/MultiSig/types.ts:18](https://github.com/Polym
 
 > **approvalAmount**: `BigNumber`
 
-Defined in: [api/entities/Account/MultiSig/types.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Account/MultiSig/types.ts#L21)
+Defined in: [api/entities/Account/MultiSig/types.ts:21](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Account/MultiSig/types.ts#L21)
 
 ##### args
 
 > **args**: [`AnyJson`](../wiki/api.entities.MultiSigProposal.types#anyjson)
 
-Defined in: [api/entities/Account/MultiSig/types.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Account/MultiSig/types.ts#L25)
+Defined in: [api/entities/Account/MultiSig/types.ts:25](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Account/MultiSig/types.ts#L25)
 
 ##### expiry
 
 > **expiry**: `Date` \| `null`
 
-Defined in: [api/entities/Account/MultiSig/types.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Account/MultiSig/types.ts#L23)
+Defined in: [api/entities/Account/MultiSig/types.ts:23](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Account/MultiSig/types.ts#L23)
 
 ##### proposal
 
 > **proposal**: [`MultiSigProposal`](../wiki/api.entities.MultiSigProposal#multisigproposal)
 
-Defined in: [api/entities/Account/MultiSig/types.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Account/MultiSig/types.ts#L19)
+Defined in: [api/entities/Account/MultiSig/types.ts:19](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Account/MultiSig/types.ts#L19)
 
 ##### rejectionAmount
 
 > **rejectionAmount**: `BigNumber`
 
-Defined in: [api/entities/Account/MultiSig/types.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Account/MultiSig/types.ts#L22)
+Defined in: [api/entities/Account/MultiSig/types.ts:22](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Account/MultiSig/types.ts#L22)
 
 ##### status
 
 > **status**: [`ProposalStatus`](../wiki/api.entities.MultiSigProposal.types#proposalstatus)
 
-Defined in: [api/entities/Account/MultiSig/types.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Account/MultiSig/types.ts#L20)
+Defined in: [api/entities/Account/MultiSig/types.ts:20](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Account/MultiSig/types.ts#L20)
 
 ##### txTag
 
 > **txTag**: `TxTag`
 
-Defined in: [api/entities/Account/MultiSig/types.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Account/MultiSig/types.ts#L24)
+Defined in: [api/entities/Account/MultiSig/types.ts:24](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Account/MultiSig/types.ts#L24)
 
 ***
 
 ### MultiSigDetails
 
-Defined in: [api/entities/Account/MultiSig/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Account/MultiSig/types.ts#L6)
+Defined in: [api/entities/Account/MultiSig/types.ts:6](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Account/MultiSig/types.ts#L6)
 
 #### Properties
 
@@ -64,19 +64,19 @@ Defined in: [api/entities/Account/MultiSig/types.ts:6](https://github.com/Polyme
 
 > **requiredSignatures**: `BigNumber`
 
-Defined in: [api/entities/Account/MultiSig/types.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Account/MultiSig/types.ts#L8)
+Defined in: [api/entities/Account/MultiSig/types.ts:8](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Account/MultiSig/types.ts#L8)
 
 ##### signers
 
 > **signers**: [`Account`](../wiki/api.entities.Account#account)[]
 
-Defined in: [api/entities/Account/MultiSig/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Account/MultiSig/types.ts#L7)
+Defined in: [api/entities/Account/MultiSig/types.ts:7](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Account/MultiSig/types.ts#L7)
 
 ***
 
 ### MultiSigSigners
 
-Defined in: [api/entities/Account/MultiSig/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Account/MultiSig/types.ts#L11)
+Defined in: [api/entities/Account/MultiSig/types.ts:11](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Account/MultiSig/types.ts#L11)
 
 #### Properties
 
@@ -84,22 +84,22 @@ Defined in: [api/entities/Account/MultiSig/types.ts:11](https://github.com/Polym
 
 > **isAdmin**: `boolean`
 
-Defined in: [api/entities/Account/MultiSig/types.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Account/MultiSig/types.ts#L14)
+Defined in: [api/entities/Account/MultiSig/types.ts:14](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Account/MultiSig/types.ts#L14)
 
 ##### isPayer
 
 > **isPayer**: `boolean`
 
-Defined in: [api/entities/Account/MultiSig/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Account/MultiSig/types.ts#L15)
+Defined in: [api/entities/Account/MultiSig/types.ts:15](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Account/MultiSig/types.ts#L15)
 
 ##### signerFor
 
 > **signerFor**: [`MultiSig`](../wiki/api.entities.Account.MultiSig#multisig)
 
-Defined in: [api/entities/Account/MultiSig/types.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Account/MultiSig/types.ts#L12)
+Defined in: [api/entities/Account/MultiSig/types.ts:12](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Account/MultiSig/types.ts#L12)
 
 ##### signers
 
 > **signers**: [`Account`](../wiki/api.entities.Account#account)[]
 
-Defined in: [api/entities/Account/MultiSig/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/1473bc3749248826a69330d9fc1dbaf67202c736/src/api/entities/Account/MultiSig/types.ts#L13)
+Defined in: [api/entities/Account/MultiSig/types.ts:13](https://github.com/PolymeshAssociation/polymesh-sdk/blob/b5eb9c6b995194465b5276fc6b595a44718fa29b/src/api/entities/Account/MultiSig/types.ts#L13)
